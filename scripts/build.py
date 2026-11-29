@@ -93,6 +93,15 @@ for ind, lst in stocks.items():
         universe[s[0]] = (s[1], s[2], ind)
 
 # ---------- core (inlined + polled) ----------
+# weekly calendar: a company that already reported in the last 35 days (it has a report card) is not "reporting this week"
+# (the calendar source can keep an old announced date after an early release)
+try:
+    import datetime as _dc
+    _lo = (_dc.date.today() - _dc.timedelta(days=35)).isoformat(); _hi = _dc.date.today().isoformat()
+    _done = {r.get("t") for r in reports if _lo <= str(r.get("date", ""))[:10] <= _hi}
+    for _day in (data.get("calendar") or {}).get("days", []):
+        _day["items"] = [it for it in _day.get("items", []) if it.get("t") not in _done]
+except Exception as _e: print("calendar guard failed", _e)
 core = {k: v for k, v in data.items() if k not in ("profiles", "earnDates", "hl52", "insiders", "premkt")}
 # insider trades: own file, loaded by the stock page and the insiders section
 
@@ -298,11 +307,36 @@ def earn_hist(t):
             for c in cards[:1]:
                 if isinstance(c.get("epsAct"), (int, float)) and abs(c["epsAct"] - a) <= max(0.02, abs(a) * 0.02) and isinstance(c.get("epsYoy"), (int, float)):
                     x["ay"] = round(c["epsYoy"])
+        # newest quarter: check Finnhub's EPS against our report card of the same quarter. Finnhub's figure is sometimes GAAP,
+        # sometimes simply wrong (sign, share class). A card written by hand from the company's release replaces it;
+        # when the card is automatic too and the two are far apart (opposite sign or 3x), neither EPS is shown.
+        if k == 0 and cards and isinstance(a, (int, float)):
+            c = cards[0]; ca = c.get("epsAct")
+            try: fresh = abs((D(str(c.get("date"))[:10]) - day).days) <= 100
+            except Exception: fresh = False
+            if fresh and isinstance(ca, (int, float)) and abs(ca - a) > max(0.03, abs(a) * 0.05) and "פיצול" not in str(c.get("epsBasis") or "") and not c.get("revCur"):
+                if not c.get("auto"):
+                    x["a"] = ca
+                    for kk in ("e", "ay", "pa", "g", "ga"): x.pop(kk, None)
+                    if isinstance(c.get("epsEst"), (int, float)): x["e"] = c["epsEst"]
+                    if isinstance(c.get("epsYoy"), (int, float)) and abs(c["epsYoy"]) <= 999: x["ay"] = round(c["epsYoy"])
+                elif ca * a < 0 or abs(ca) > 3 * abs(a) or abs(a) > 3 * abs(ca):
+                    for kk in ("a", "e", "ay", "pa", "g", "ga"): x.pop(kk, None)
         out.append({k2: v for k2, v in x.items() if v is not None})
     # companies that do not file quarterly with the SEC (foreign filers): Finnhub may give EPS in the local currency,
     # so the table is shown only when the quarters are matched to the SEC file
     if not ok: return None
     return out if out else None
+
+# the next report date comes from Yahoo; when Finnhub's calendar puts it more than 3 days away, the date is shown as an estimate
+def _next_date(t):
+    e = earn.get(t)
+    try:
+        n = (_nx.get(t) or {}).get("d")
+        if isinstance(e, dict) and e.get("d") and n and not e.get("est") and str(e["d"])[:10] >= _dts.date.today().isoformat():
+            if abs((_dts.date.fromisoformat(str(e["d"])[:10]) - _dts.date.fromisoformat(str(n)[:10])).days) > 3: return {**e, "est": True}
+    except Exception: pass
+    return e
 
 # ---------- per-stock details ----------
 _rep_by = {}
@@ -340,7 +374,7 @@ n_s = 0
 for t in sorted(set(universe) | set(profiles) | set(facts) | set(earn)):
     if not re.fullmatch(r"[A-Z0-9.\-]{1,10}", t):
         continue
-    rec = {"p": profiles.get(t) or {}, "f": dict(facts.get(t) or {}), "e": earn.get(t)}
+    rec = {"p": profiles.get(t) or {}, "f": dict(facts.get(t) or {}), "e": _next_date(t)}
     rec["f"].pop("siAt", None)
     _roe = _roe_of(t)
     if _roe: rec["f"]["roe"] = _roe

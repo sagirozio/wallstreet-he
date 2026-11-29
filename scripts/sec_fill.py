@@ -73,5 +73,22 @@ for r in d["reports"]:
     if r.get("revYoy") is not None and abs(r["revYoy"]) > 1000: r["revYoy"] = None; n_bad += 1
 d["reports"] = keep
 print("sanity: duplicates dropped", n_dup, "implausible estimates cleared", n_bad)
+# basis of an automatic card: Yahoo's "reported EPS" is sometimes the GAAP figure (one-off gains, impairments). When the card's EPS equals
+# the GAAP diluted EPS of the SEC file while Finnhub's actual for the quarter is a different number, the card is GAAP: it is labelled so
+n_gaap = 0
+try: _eh = json.loads((root / "earnhist.json").read_text(encoding="utf-8")).get("h", {})
+except Exception: _eh = {}
+_close = lambda a, b, tol: abs(a - b) <= max(0.03, abs(b) * tol)
+for r in d["reports"]:
+    if not r.get("auto") or r.get("revCur") or r.get("epsBasis") != "מתואם" or not isinstance(r.get("epsAct"), (int, float)): continue
+    f = fund(r["t"]); day = D(r["date"]); a = r["epsAct"]
+    if not f or not f.get("eps"): continue
+    g = None
+    for i, q in enumerate(f["q"]):
+        if 3 <= (day - D(q)).days <= 80 and i < len(f["eps"]) and f["eps"][i] is not None: g = f["eps"][i]
+    if g is None or not _close(a, g, 0.03): continue
+    fh = [x[3] for x in (_eh.get(r["t"]) or []) if x[3] is not None and abs((day - D(x[0])).days) <= 100]
+    if fh and not any(_close(a, x, 0.05) for x in fh): r["epsBasis"] = "GAAP"; n_gaap += 1
+print("basis: automatic cards relabelled GAAP", n_gaap)
 p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 print("SEC fill: revYoy", n_rev, "revAct", n_act, "epsYoy (from last year's card)", n_eps)

@@ -37,6 +37,8 @@ oldi = {}
 if same:
     for day in old.get("days", []):
         for it in day.get("items", []): oldi[(day["d"], it["t"])] = it
+_lo = (mon - dt.timedelta(days=35)).isoformat()
+DONE = {r.get("t") for r in d.get("reports", []) if _lo <= str(r.get("date", ""))[:10] <= ny.isoformat()}   # companies with a report card from the last 5 weeks
 HE = ["שני", "שלישי", "רביעי", "חמישי", "שישי"]
 days = []
 for i in range(5):
@@ -46,6 +48,7 @@ for i in range(5):
         if r.get("date") != day.isoformat(): continue
         t = (r.get("symbol") or "").replace(".", "-")
         if t not in U: continue
+        if t in DONE: continue   # already reported (an early release): Finnhub can keep the old announced date
         h = {"bmo": "bmo", "amc": "amc"}.get(r.get("hour") or "", "")
         it = {"t": t, "co": U[t][0], "time": h or "amc", "star": False, "a": 1}   # a = added automatically
         if r.get("epsEstimate") is not None: it["eps"] = round(float(r["epsEstimate"]), 2)

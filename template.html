@@ -1756,12 +1756,16 @@ function card(r){
   const g=GUIDE[r.guide]||GUIDE.none, gc=r.guide==='raised'||r.guide==='above'?'up':r.guide==='below'?'down':'';
   const rs=reactScore(r.react), rc=rs>0?'up':rs<0?'down':'';
   const hasRev=typeof r.revAct==='number';
+  /* a company that reports in another currency: revenue carries the currency code and EPS has no dollar sign */
+  const mny=x=>r.revCur?money(x).replace('$','')+' '+esc(r.revCur):money(x), epf=x=>r.revCur?eps(x).replace('$',''):eps(x);
+  /* an automatic card takes its EPS from Yahoo's "reported EPS": usually the adjusted figure, not always, so it is not called "adjusted" */
+  const basis=r.auto&&r.epsBasis==='מתואם'?'כפי שדווח':r.epsBasis;
   return `<div class="card rc">
     <div class="rctop">${tl(r.t,mono(r.t))}<div class="rcn">${tl(r.t,`<b dir="auto" style="text-align:right">${esc(r.co)}</b>`)}<small>${esc(r.t)} · ${esc(r.q)} · ${fmtDate(r.date).slice(0,5)} · ${esc(r.sector)}</small></div><span class="rcres ${RES[1]}">${lab}${gq('BEAT')}</span></div>
     <div class="rct">
       <div class="rcr h"><span></span><span>בפועל</span><span>צפי</span><span>הפתעה</span></div>
-      <div class="rcr"><span>רווח למניה${gq('EPS')}${r.epsBasis?`<small>${esc(r.epsBasis)}</small>`:''}</span>${act(r.epsAct,r.epsEst,eps)}${est(r.epsEst,eps)}${sp(r.epsAct,r.epsEst)}</div>
-      ${hasRev?`<div class="rcr"><span>מכירות${gq('REV')}</span>${act(r.revAct,r.revEst,money)}${est(r.revEst,money)}${sp(r.revAct,r.revEst)}</div>`:`<div class="rcr"><span>מכירות</span><span class="rcnote">${r.auto?(r.revCur?`החברה מדווחת ב-${esc(r.revCur)}${typeof r.revYoy==='number'?` · שינוי לעומת אשתקד ${pct(r.revYoy)}`:''}`:'נתון המכירות לא זמין עדיין.'):'אין הכנסות ממכירות. חברה בשלב קליני.'}</span></div>`}
+      <div class="rcr"><span>רווח למניה${gq('EPS')}${basis?`<small>${esc(basis)}</small>`:''}</span>${act(r.epsAct,r.epsEst,epf)}${est(r.epsEst,epf)}${sp(r.epsAct,r.epsEst)}</div>
+      ${hasRev?`<div class="rcr"><span>מכירות${gq('REV')}</span>${act(r.revAct,r.revEst,mny)}${est(r.revEst,mny)}${sp(r.revAct,r.revEst)}</div>`:`<div class="rcr"><span>מכירות</span><span class="rcnote">${r.auto?(r.revCur?`החברה מדווחת ב-${esc(r.revCur)}${typeof r.revYoy==='number'?` · שינוי לעומת אשתקד ${pct(r.revYoy)}`:''}`:'נתון המכירות לא זמין עדיין.'):'אין הכנסות ממכירות. חברה בשלב קליני.'}</span></div>`}
     </div>
     ${typeof r.epsYoy==='number'||typeof r.revYoy==='number'?`<div class="rcl rcy">לעומת אשתקד${gq('YOY')}: רווח למניה ${yo(r.epsYoy)}${hasRev?` · מכירות ${yo(r.revYoy)}`:''}</div>`:''}
     ${(r.guide&&r.guide!=='none')||r.guideText?`<div class="rcl"><b class="${gc}">${g[1]}</b>${gq('GUIDE')}${r.guideText?` · <span class="flat">${esc(r.guideText)}</span>`:''}</div>`:''}
@@ -1770,7 +1774,7 @@ function card(r){
     ${r.note?`<div class="rcl flat">${esc(r.note)}</div>`:''}
     ${Array.isArray(r.call)&&r.call.length?`<div class="rcl"><b>מה אמרה ההנהלה:</b><ul class="rcc">${r.call.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
     ${r.react?`<div class="rcl"><b>תגובת המניה:</b> <span class="${rc}">${esc(r.react)}</span></div>`:''}
-    ${/^https:\/\//.test(r.ir||'')?`<div class="rcf"><a href="${esc(r.ir)}" target="_blank" rel="noopener">מצגת וחומרי הדוח ↗</a></div>`:''}
+    ${/^https:\/\//.test(r.ir||'')?`<div class="rcf"><a href="${esc(r.ir)}" target="_blank" rel="noopener">${/earningswhispers\.com/.test(r.ir)?'עמוד הדוח ב-Earnings Whispers ↗':'מצגת וחומרי הדוח ↗'}</a></div>`:''}
   </div>`;
 }
 let earnLim=60, EVIEW='table'; const EOPEN=new Set();
@@ -1806,8 +1810,8 @@ function renderEarn(){
     const hd=(k,l,c='')=>`<span class="n ${c}${so===k?' on':''}" data-es="${k}">${l}${so===k?' ▾':''}</span>`;
     $('earnGrid').innerHTML = `<div class="erw ehd"><span data-es="date" class="${so==='date'||so==='group'?'on':''}">חברה${so==='date'||so==='group'?' ▾':''}</span>${hd('epsSurp','הפתעת EPS')}${hd('revSurp','הפתעת הכנסות')}${hd('revYoy','צמיחת הכנסות')}${hd('epsYoy','צמיחת EPS','ew')}<span class="n ew">EPS · צפי</span><span class="n ew">הכנסות · צפי</span><span class="n ew">תחזית</span></div>`+
       (list.slice(0,earnLim).map(r=>{ const g=GUIDE[r.guide]||GUIDE.none, op=EOPEN.has(r.id), gc=['raised','above'].includes(r.guide)?'up':r.guide==='below'?'down':'flat';
-        const mny=x=>r.revCur?money(x).replace('$','')+' '+esc(r.revCur):money(x);
-        return `<div class="erw${op?' open':''}" data-er="${esc(r.id)}"><div class="nm2"><b><bdi>${esc(r.t)}</bdi> <span class="eco">${esc(r.co)}</span></b><small>${dm(r.date)} · ${esc(r.q||'')}${r.guide&&r.guide!=='none'?` · <span class="${gc} egm" title="${esc(g[1])}">${g[0]} <i>${esc(g[1].replace('התחזית ','תחזית '))}</i></span>`:''}</small></div>${sv(surp(r.epsAct,r.epsEst))}${sv(surp(r.revAct,r.revEst))}${sv(typeof r.revYoy==='number'?r.revYoy:null)}<span class="ew"${eyG(r)?' title="לפי EPS חשבונאי (GAAP) מדיווח ה-SEC"':''}>${sv(eyo(r))}${eyG(r)?'<sup class="eyg">G</sup>':''}</span><span class="n ew flat">${eps(r.epsEst)} · <b>${eps(r.epsAct)}</b></span><span class="n ew flat">${typeof r.revEst==='number'?mny(r.revEst):'—'} · <b>${typeof r.revAct==='number'?mny(r.revAct):'—'}</b></span><span class="n ew ${gc}">${r.guide&&r.guide!=='none'?g[0]+' '+esc(g[1].replace('התחזית ','')):'—'}</span></div>${op?`<div class="ecard">${card(r)}</div>`:''}`; }).join('') || '<div class="empty">לא נמצאו דוחות שמתאימים לחיפוש.</div>')+(list.length>earnLim?`<button class="ewmore" id="earnMore" style="display:block;margin:12px auto">הצג עוד (${list.length-earnLim})</button>`:'');
+        const mny=x=>r.revCur?money(x).replace('$','')+' '+esc(r.revCur):money(x), epf=x=>r.revCur?eps(x).replace('$',''):eps(x);   /* a company that reports in another currency: no dollar sign */
+        return `<div class="erw${op?' open':''}" data-er="${esc(r.id)}"><div class="nm2"><b><bdi>${esc(r.t)}</bdi> <span class="eco">${esc(r.co)}</span></b><small>${dm(r.date)} · ${esc(r.q||'')}${r.guide&&r.guide!=='none'?` · <span class="${gc} egm" title="${esc(g[1])}">${g[0]} <i>${esc(g[1].replace('התחזית ','תחזית '))}</i></span>`:''}</small></div>${sv(surp(r.epsAct,r.epsEst))}${sv(surp(r.revAct,r.revEst))}${sv(typeof r.revYoy==='number'?r.revYoy:null)}<span class="ew"${eyG(r)?' title="לפי EPS חשבונאי (GAAP) מדיווח ה-SEC"':''}>${sv(eyo(r))}${eyG(r)?'<sup class="eyg">G</sup>':''}</span><span class="n ew flat">${epf(r.epsEst)} · <b>${epf(r.epsAct)}</b></span><span class="n ew flat">${typeof r.revEst==='number'?mny(r.revEst):'—'} · <b>${typeof r.revAct==='number'?mny(r.revAct):'—'}</b></span><span class="n ew ${gc}">${r.guide&&r.guide!=='none'?g[0]+' '+esc(g[1].replace('התחזית ','')):'—'}</span></div>${op?`<div class="ecard">${card(r)}</div>`:''}`; }).join('') || '<div class="empty">לא נמצאו דוחות שמתאימים לחיפוש.</div>')+(list.length>earnLim?`<button class="ewmore" id="earnMore" style="display:block;margin:12px auto">הצג עוד (${list.length-earnLim})</button>`:'');
   } else
   $('earnGrid').innerHTML = (list.slice(0,earnLim).map(card).join('') || '<div class="empty">לא נמצאו דוחות שמתאימים לחיפוש.</div>')+(list.length>earnLim?`<button class="ewmore" id="earnMore" style="grid-column:1/-1;justify-self:center">הצג עוד (${list.length-earnLim})</button>`:'');
   }
@@ -5253,13 +5257,13 @@ function ehBlock(det){
     return `<tr class="${k?'':'last'}">${cell(pe,pq,0)}${cell(typeof cur==='number'?eps(cur)+gs:'—',r.q,1)}<td class="ehc">${ch(r.ay,r.g)}</td>${cell(pr,pq,0,1)}${cell(typeof r.r==='number'?money(r.r):'—',r.q,1)}<td class="ehc">${ch(r.ry)}</td></tr>`; }).join('');
   return `<h3 class="sph3">${H.length} הרבעונים האחרונים</h3><div class="eh2"><table><colgroup><col style="width:17%"><col style="width:17%"><col style="width:14%"><col style="width:19%"><col style="width:19%"><col style="width:14%"></colgroup>
     <thead><tr><th colspan="3">רווח למניה (EPS)</th><th colspan="3" class="br">מכירות</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="legend">כל שורה: רבעון מול אותו רבעון שנה קודם, לפי שנת הכספים של החברה. רווח למניה מתואם: Finnhub. מכירות: הדוחות הרשמיים ל-SEC. ${anyG?' * רווח חשבונאי (GAAP) בשני הרבעונים, כי הרווח המתואם של השנה הקודמת לא זמין.':''}</p>`;
+    <p class="legend">כל שורה: רבעון מול אותו רבעון שנה קודם, לפי שנת הכספים של החברה. רווח למניה: Finnhub, לרוב הרווח המתואם. בחלק מהחברות זהו הרווח החשבונאי (GAAP), ולכן ייתכן הבדל מכרטיס הדוח. מכירות: הדוחות הרשמיים ל-SEC. ${anyG?' * רווח חשבונאי (GAAP) בשני הרבעונים, כי הרווח המתואם של השנה הקודמת לא זמין.':''}</p>`;
 }
 /* ---------- reports tab: summary tiles (latest quarter, revenue, beat record, next report) ---------- */
 /* פיננסים: the latest report in one card (EPS and revenue vs estimates, guidance, next date, beat history) */
 function repCard(t,det,rep,reps){
   det=det||{}; const eh=det.eh||[], nx=(det.an||{}).next, today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
-  const L=eh[0]||(rep&&typeof rep.epsAct==='number'?{q:rep.q,a:rep.epsAct,e:typeof rep.epsEst==='number'?rep.epsEst:null,ay:typeof rep.epsYoy==='number'?Math.round(rep.epsYoy):null,r:typeof rep.revAct==='number'?rep.revAct:null,ry:typeof rep.revYoy==='number'?Math.round(rep.revYoy):null}:null);
+  const L=(eh[0]&&typeof eh[0].a==='number'?eh[0]:null)||(rep&&typeof rep.epsAct==='number'?{q:rep.q,a:rep.epsAct,e:typeof rep.epsEst==='number'?rep.epsEst:null,ay:typeof rep.epsYoy==='number'?Math.round(rep.epsYoy):null,r:typeof rep.revAct==='number'?rep.revAct:null,ry:typeof rep.revYoy==='number'?Math.round(rep.revYoy):null}:null);
   if(!L) return '';
   const same=rep&&(!L.q||!rep.q||String(rep.q).replace(/\s|FY/g,'').slice(-4)===String(L.q).replace(/\s|FY/g,'').slice(-4)||eh.length===0);
   const res=rep&&same?resultOf(rep):(typeof L.e==='number'?(L.a>L.e?'beat':L.a<L.e?'miss':'mix'):null);
@@ -5282,7 +5286,7 @@ function repCard(t,det,rep,reps){
 document.addEventListener('click',e=>{ const a=e.target.closest&&e.target.closest('[data-rcfull]'); if(!a) return; e.preventDefault(); const d=document.querySelector('.sptab[data-st="rp"] details.mdet'); if(d){ d.open=true; d.scrollIntoView({behavior:'smooth',block:'start'}); } });
 function repTiles(det,rep,reps){
   det=det||{}; const eh=det.eh||[], nx=(det.an||{}).next, today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
-  const L=eh[0]||(rep&&typeof rep.epsAct==='number'?{q:rep.q,a:rep.epsAct,e:typeof rep.epsEst==='number'?rep.epsEst:null,ay:typeof rep.epsYoy==='number'?Math.round(rep.epsYoy):null,r:typeof rep.revAct==='number'?rep.revAct:null,ry:typeof rep.revYoy==='number'?Math.round(rep.revYoy):null,cur:rep.revCur}:null);
+  const L=(eh[0]&&typeof eh[0].a==='number'?eh[0]:null)||(rep&&typeof rep.epsAct==='number'?{q:rep.q,a:rep.epsAct,e:typeof rep.epsEst==='number'?rep.epsEst:null,ay:typeof rep.epsYoy==='number'?Math.round(rep.epsYoy):null,r:typeof rep.revAct==='number'?rep.revAct:null,ry:typeof rep.revYoy==='number'?Math.round(rep.revYoy):null,cur:rep.revCur}:null);
   const cmp=eh.length?eh.filter(r=>typeof r.e==='number'):(reps||[]).filter(r=>typeof r.epsAct==='number'&&typeof r.epsEst==='number').slice(0,8).map(r=>({a:r.epsAct,e:r.epsEst})), bt=cmp.filter(r=>r.a>r.e).length;
   const T=(l,v,sub,c)=>`<div class="mt"><small>${l}</small><b class="${c||''}">${v}</b>${sub.filter(Boolean).map(x=>`<i>${x}</i>`).join('')}</div>`, sg=(v,d)=>`<span class="num ${v>0?'up':v<0?'down':'flat'}">${pct(v,d)}</span>`;
   const out=[];
