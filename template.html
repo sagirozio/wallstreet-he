@@ -810,7 +810,7 @@ button.sxeRw{cursor:pointer}button.sxeRw:hover{background:var(--panel2)}.sxeRw.o
   .ocls select{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:12px;padding:5px 6px}
   .ocls .lsb{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin}
   .ocls .lsb button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;background:none;border:0;border-radius:5px;color:var(--text);font:500 12.5px "JetBrains Mono",monospace;padding:5px 8px;cursor:pointer}
-  .ocls .lsb button:hover{background:var(--panel2)}.ocls .lsb button.on{background:rgba(91,140,255,.18);color:var(--hl)}.ocls .lsb span{font-size:12px}
+  .ocls .lsb button:hover{background:var(--panel2)}.ocls .lsb button.on{background:rgba(91,140,255,.18);color:var(--hl)}.ocls .lsb button.no{opacity:.38}.ocls .lsb span{font-size:12px}
   .ocls .lsk{flex:none;padding:6px 0 0;text-align:center;color:var(--muted);font-size:11px}}
 /* full-screen chart: its ancestors rise above the desktop shell */
 html.ocfull .ocup{z-index:2000!important}
@@ -3593,17 +3593,20 @@ function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; c
   const cur=S.find(x=>x[0]===box._ls)||S.find(x=>x[0]===OCLS.src)||S[0]; box._ls=cur[0]; box._lsL=cur[2]; let ix={}; try{ ix=stockIndex()||{}; }catch(e){}
   el.innerHTML=`<div class="lsw"><div class="lsh"><select data-oclss aria-label="בחירת רשימה" dir="rtl">${S.map(x=>`<option value="${esc(x[0])}"${x===cur?' selected':''}>${esc(x[1])} (${x[2].length})</option>`).join('')}</select></div><div class="lsb" role="listbox" aria-label="מניות ברשימה">${cur[2].map(t=>{ let d=null; try{ const L=liveQ(t); d=L?L[1]:((ix[t]||{}).r||{}).d; }catch(e){}
     return `<button type="button" role="option" data-ocls="${esc(t)}" class="${t===box._t?'on':''}" aria-selected="${t===box._t}" title="${esc((ix[t]||{}).co||'')}"><b>${esc(t)}</b><span class="${d==null?'':d>=0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(2)+'%'}</span></button>`; }).join('')}</div><small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
-  ocLsNear(box);
+  ocLsNear(box); ocLsDim(box);
   const b=el.querySelector('.lsb'), c=b.querySelector('.on'); if(box._lsY!=null) b.scrollTop=box._lsY; if(c){ const y=c.offsetTop; if(y<b.scrollTop||y+c.offsetHeight>b.scrollTop+b.clientHeight) b.scrollTop=Math.max(0,y-b.clientHeight/2); } }
 function ocLsMark(box,sy){ const lb=box.querySelector('.ocls .lsb'); if(!lb) return; let c=null; lb.querySelectorAll('button').forEach(b=>{ const on=b.dataset.ocls===sy; b.classList.toggle('on',on); b.setAttribute('aria-selected',on); if(on) c=b; });
   if(c){ const y=c.offsetTop, hh=c.offsetHeight; if(y<lb.scrollTop) lb.scrollTop=Math.max(0,y-hh*2); else if(y+hh>lb.scrollTop+lb.clientHeight) lb.scrollTop=y+hh*3-lb.clientHeight; } }
-function ocLsNear(box){ const L=box._lsL; if(!L) return; const i=L.indexOf(box._t); if(i<0) return; [i+1,i+2,i+3,i-1,i-2].forEach(k=>{ if(L[k]) try{ ocEnsure(L[k]); }catch(e){} }); }   /* the next and previous stocks load ahead, so an arrow press draws at once */
-function ocLsGo(box,sym){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocSwap(box,sym); }
-document.addEventListener('click',e=>{ const r=e.target.closest&&e.target.closest('[data-ocls]'); if(r){ const box=r.closest('.ocbox'); if(box) ocLsGo(box,r.dataset.ocls); return; }
+function ocLsNear(box){ const L=box._lsL; if(!L) return; const i=L.indexOf(box._t); if(i<0) return; [i+1,i+2,i+3,i-1,i-2].forEach(k=>{ const t=L[k]; if(t&&!OCNO.has(t)) try{ ocEnsure(t).then(j=>{ if(!j){ OCNO.add(t); ocLsDim(box); } }); }catch(e){} }); }
+const ocLsDim=box=>box.querySelectorAll('.ocls .lsb button').forEach(b=>{ const no=OCNO.has(b.dataset.ocls); b.classList.toggle('no',no); if(no) b.title='אין נתוני גרף למניה הזו'; });
+/* the next index in a list in one direction, past the symbols that have no chart; -1 at the end */
+function ocLsStep(L,i,dir){ for(let k=i+dir;k>=0&&k<L.length;k+=dir) if(!OCNO.has(L[k])) return k; return -1; }   /* the next and previous stocks load ahead, so an arrow press draws at once */
+function ocLsGo(box,sym,dir){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocSwap(box,sym,dir); }
+document.addEventListener('click',e=>{ const r=e.target.closest&&e.target.closest('[data-ocls]'); if(r){ const box=r.closest('.ocbox'); if(box){ OCNO.delete(r.dataset.ocls); ocLsGo(box,r.dataset.ocls); } return; }   /* a click tries again, also on a dimmed row */
   const bt=e.target.closest&&e.target.closest('[data-oclst]'); if(bt){ const box=bt.closest('.ocbox'); if(!box) return; OCLS.on=OCLS.on?0:1; ocLsStore(); ocLsRender(box); if(box._g) ocDraw(box); } });
 document.addEventListener('change',e=>{ const sl=e.target&&e.target.matches&&e.target.matches('[data-oclss]')?e.target:null; if(!sl) return; const box=sl.closest('.ocbox'); if(!box) return; box._ls=sl.value; OCLS.src=sl.value; ocLsStore(); box._lsY=0; sl.blur(); ocLsRender(box); });
 document.addEventListener('keydown',e=>{ if((e.key!=='ArrowDown'&&e.key!=='ArrowUp')||e.altKey||e.ctrlKey||e.metaKey) return; const tg=e.target; if(tg&&/^(INPUT|SELECT|TEXTAREA)$/.test(tg.tagName)) return;
-  const fb=document.querySelector('.ocbox.full.lson'); if(!fb||!fb._lsL) return; const L=fb._lsL, i=L.indexOf(fb._want||fb._t), j=i<0?0:Math.max(0,Math.min(L.length-1,i+(e.key==='ArrowDown'?1:-1))); e.preventDefault(); if(L[j]&&L[j]!==(fb._want||fb._t)) ocLsGo(fb,L[j]); });
+  const fb=document.querySelector('.ocbox.full.lson'); if(!fb||!fb._lsL) return; const L=fb._lsL, dir=e.key==='ArrowDown'?1:-1, i=L.indexOf(fb._want||fb._t), j=i<0?ocLsStep(L,-1,1):ocLsStep(L,i,dir); e.preventDefault(); if(j>=0&&L[j]!==(fb._want||fb._t)) ocLsGo(fb,L[j],dir); });
 /* ocMount(container, symbol, {clock:false, label}) */
 function ocMount(box,t,opt){ if(!box) return; opt=opt||{}; setTimeout(()=>{ try{ ocFullSync(); }catch(e){} },0); ocKinStop(box); box._ms=null; if(!opt.keep){ box._home=null; if(box._full) ocBig(box,false); box._big=false; }   /* keep: the symbol was typed inside the full-screen chart, which stays open */ box.classList.add('ocbox'); box._want=null; box._t=t; box._opt=opt; box._id=box._id||('oc'+(++OCSEQ)); box._g=null; box._off=0; box._y=null; box._tf=OC_TF[OCPREF.tf]?OCPREF.tf:'D'; box._tool=''; box._sel=null; box._pend=null; box._hv=null; box._ss='';
   box.innerHTML='<div class="ocd"><div class="sk ocsk" role="status" aria-label="טוען גרף"></div></div>';
@@ -3980,10 +3983,14 @@ function ocSyList(box){ const el=box.querySelector('.ocsy'); if(!el) return; con
   el.querySelector('.l').innerHTML=R.map((x,i)=>`<button role="option" data-ocsyt="${esc(x.t)}" class="${i?'':'on'}"><b>${esc(x.t)}</b><span>${esc(x.co||'')}</span></button>`).join(''); }
 /* swapping the symbol of a mounted chart keeps its frame: only the symbol, the figures line and the drawing change, with the same zoom and bar size
    (no rebuild, no loading flash). The list marks the new stock at once; a slower answer for an earlier key press is dropped; the neighbours are fetched ahead */
-function ocSwap(box,sym){ const sy=String(sym||'').trim().toUpperCase(), el=box.querySelector('.ocsy'); if(!sy||sy===(box._want||box._t)){ if(el) el.remove(); return; }
+const OCNO=new Set();   /* symbols that have no chart data: dimmed in the list beside the chart and skipped by the arrows */
+function ocSwap(box,sym,dir){ const sy=String(sym||'').trim().toUpperCase(), el=box.querySelector('.ocsy'); if(!sy||sy===(box._want||box._t)){ if(el) el.remove(); return; }
   box._want=sy; ocLsMark(box,sy);
   ocEnsure(sy).then(j=>{ if(box._want!==sy||!document.body.contains(box)) return; box._want=null;
-    if(!j){ const sm=el&&el.querySelector('small'); if(sm) sm.textContent=`אין נתוני גרף ל-${sy}`; else try{ ocToast(`אין נתוני גרף ל-${esc(sy)}`); }catch(e){} ocLsMark(box,box._t); return; }
+    if(!j){ OCNO.add(sy); ocLsDim(box); const sm=el&&el.querySelector('small'), L=box._lsL;
+      if(dir&&L){ const k=ocLsStep(L,L.indexOf(sy),dir); if(k>=0&&L[k]!==box._t){ ocSwap(box,L[k],dir); return; } }   /* stepping with the arrows: go on to the next stock that has a chart */
+      if(sm) sm.textContent=`אין נתוני גרף ל-${sy}`; else if(!dir&&!document.querySelector('.octs.nod')) try{ ocToast(`אין נתוני גרף ל-${esc(sy)}`); const ts=document.querySelectorAll('.octs'); if(ts.length) ts[ts.length-1].classList.add('nod'); }catch(e){}
+      ocLsMark(box,box._t); return; }
     const home=box._home||box._t, o0=box._opt0||box._opt||{}, sv=box.querySelector('.ocS');
     if(box._g&&sv){ ocKinStop(box); const x=box.querySelector('.octx'); if(x) x.remove(); if(el) el.remove();
       box._t=sy; box._opt={...o0,label:'',keep:1}; box._off=0; box._y=null; box._tool=''; box._sel=null; box._pend=null; box._hv=null; box._ms=null; box._pop='';
