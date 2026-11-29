@@ -5255,7 +5255,7 @@ function ehBlock(det){
   const cell=(v,q,cur,br)=>`<td class="ehv${cur?' cur':''}${br?' br':''}"><b class="num" dir="ltr">${v}</b><i dir="ltr">${esc(q)}</i></td>`;
   const anyG=H.some(r=>r.g);
   const rows=H.map((r,k)=>{ const pq=py(r.q);
-    const cur=r.g&&typeof r.ga==='number'?r.ga:r.a, gs='';
+    const cur=r.g&&typeof r.ga==='number'?r.ga:r.a, gs=r.g&&typeof r.ga==='number'?'*':'';   /* a GAAP figure carries the same mark as its growth */
     const pe=typeof r.pa==='number'?eps(r.pa)+gs:typeof r.a==='number'&&typeof r.ay==='number'&&!r.g&&r.ay>-100?eps(r.a/(1+r.ay/100)):'—';
     const pr=typeof r.pr==='number'?money(r.pr):typeof r.r==='number'&&typeof r.ry==='number'&&r.ry>-100?money(r.r/(1+r.ry/100)):'—';
     return `<tr class="${k?'':'last'}">${cell(pe,pq,0)}${cell(typeof cur==='number'?eps(cur)+gs:'—',r.q,1)}<td class="ehc">${ch(r.ay,r.g)}</td>${cell(pr,pq,0,1)}${cell(typeof r.r==='number'?money(r.r):'—',r.q,1)}<td class="ehc">${ch(r.ry)}</td></tr>`; }).join('');
@@ -5277,7 +5277,7 @@ function repCard(t,det,rep,reps){
   const dmy=d=>{ const p=String(d||'').split('-'); return p.length===3?`${+p[2]}.${+p[1]}.${p[0]}`:''; };
   const meta=[rep&&same&&rep.date?`פורסם ${dmy(rep.date)}`:'', nx&&nx.d>=today?`הדוח הבא ${dmy(nx.d)}${nx.h==='bmo'?' (לפני הפתיחה)':nx.h==='amc'?' (אחרי הסגירה)':''}`:''].filter(Boolean).join(' · ');
   const box=(l,v,e,sub)=>`<div class="rcb"><small>${l}</small><div><b class="num">${v}</b>${e?` <span class="rce">צפי <span class="num">${e}</span></span>`:''}</div>${sub?`<div class="rcs">${sub}</div>`:''}</div>`;
-  const epsSub=[sp!=null?`${sg(sp,Math.abs(sp)<10?1:0)} ${sp>=0?'מעל ה':'מתחת ל'}צפי`:'', typeof L.ay==='number'&&L.a>0?`${sg(L.ay,0)} משנה שעברה`:''].filter(Boolean).join(' · ');
+  const epsSub=[sp!=null?`${sg(sp,Math.abs(sp)<10?1:0)} ${sp>=0?'מעל ה':'מתחת ל'}צפי`:'', typeof L.ay==='number'&&L.a>0?(L.g?`רווח חשבונאי (GAAP) ${sg(L.ay,0)} משנה שעברה`:`${sg(L.ay,0)} משנה שעברה`):''].filter(Boolean).join(' · ');   /* growth on a GAAP basis is said so: it does not belong to the adjusted EPS above it */
   const revSub=[revE&&revA?`${sg((revA/revE-1)*100,1)} ${revA>=revE?'מעל ה':'מתחת ל'}צפי`:'', typeof L.ry==='number'?`${sg(L.ry,0)} משנה שעברה`:''].filter(Boolean).join(' · ');
   const g=rep&&same&&rep.guide&&GUIDE[rep.guide]&&rep.guide!=='none'?GUIDE[rep.guide][1]+'.':'';
   const cmp=eh.length?eh.filter(r=>typeof r.e==='number').slice(0,8):(reps||[]).filter(r=>typeof r.epsAct==='number'&&typeof r.epsEst==='number').slice(0,8).map(r=>({a:r.epsAct,e:r.epsEst,q:r.q}));

@@ -336,6 +336,16 @@ def earn_hist(t):
             for c in cards[:1]:
                 if isinstance(c.get("epsAct"), (int, float)) and abs(c["epsAct"] - a) <= max(0.02, abs(a) * 0.02) and isinstance(c.get("epsYoy"), (int, float)):
                     x["ay"] = round(c["epsYoy"])
+        # newest quarter, growth shown on a GAAP basis (no adjusted figure for last year) while our card of this quarter has the
+        # adjusted year-over-year: the card's figure is used, so the growth matches the adjusted EPS it stands next to
+        if k == 0 and x.get("g") and cards and isinstance(a, (int, float)):
+            c = cards[0]
+            try: fresh = abs((D(str(c.get("date"))[:10]) - day).days) <= 100
+            except Exception: fresh = False
+            if fresh and isinstance(c.get("epsAct"), (int, float)) and abs(c["epsAct"] - a) <= max(0.02, abs(a) * 0.02) and isinstance(c.get("epsYoy"), (int, float)) \
+               and abs(c["epsYoy"]) <= 999 and c.get("epsBasis") != "GAAP" and not c.get("revCur"):
+                x["ay"] = round(c["epsYoy"])
+                for kk in ("g", "ga", "pa"): x.pop(kk, None)
         # newest quarter: check Finnhub's EPS against our report card of the same quarter. Finnhub's figure is sometimes GAAP,
         # sometimes simply wrong (sign, share class). A card written by hand from the company's release replaces it;
         # when the card is automatic too and the two are far apart (opposite sign or 3x), neither EPS is shown.
