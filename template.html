@@ -2690,8 +2690,9 @@ function qvOpen(t,list,etf){
   qvShow(); p.classList.add('on'); $('qvBg').classList.add('on'); document.body.classList.add('qvon');
 }
 function qvFrom(el,sel,tk){   /* the list around the clicked stock (its table / list / section) becomes the ‹ › sequence */
-  const scope=el.closest('#hubTable, .ethw, table, .hxt, ul, ol, section')||document;
+  const scope=el.closest('.mlc, #hubTable, .ethw, table, .hxt, ul, ol, section')||document;   /* .mlc: one industry's symbols in the "highs by industry" list, so the sequence is that group only */
   { const sec=el.closest('section'), h=sec&&sec.querySelector('h2'), et=el.closest('.ethw'), er=et&&et.previousElementSibling; QV.name=(er&&er.dataset.et?er.dataset.et+' · אחזקות':'')||(h?h.textContent.trim():'רשימה'); }
+  { const mc=el.closest('.mlc'), row=mc&&(mc.closest('tr')||mc.parentElement&&mc.parentElement.parentElement), ia=row&&row.querySelector('a[href^="#ind/"]'); if(ia) QV.name=ia.textContent.trim(); }
   const list=[...new Set([...scope.querySelectorAll(sel)].map(tk).filter(Boolean))];
   qvOpen(tk(el),list);
 }
