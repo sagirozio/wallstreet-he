@@ -22,6 +22,9 @@ try:
     import re as _re
     EXTRA += _re.findall(r'\("([A-Z]{2,5})", "', (root / "scripts" / "etfs.py").read_text(encoding="utf-8").split("ETFS = [")[1].split("]")[0])
 except Exception as e: print("extra list", type(e).__name__, e, flush=True)
+try:   # S&P 500 members that are not in the site's universe (thin volume): only for the S5FI series (s5fi.py), which counts every member
+    EXTRA += [t for l in ((json.loads((root / "data.json").read_text(encoding="utf-8")).get("sectors") or {}).get("mem") or {}).values() for t in l]
+except Exception as e: print("members list", type(e).__name__, e, flush=True)
 EXTRA = sorted(set(EXTRA) - set(uni))
 ny = dt.datetime.now(ZoneInfo("America/New_York"))
 open_today = ny.strftime("%Y-%m-%d") if ny.weekday() < 5 and ny.hour * 60 + ny.minute < 16 * 60 + 10 else None   # today's session is not finished yet
@@ -62,6 +65,12 @@ try:
     import leaders
     leaders.write(out)
 except Exception as e: print("leaders step failed", type(e).__name__, str(e)[:160], flush=True)
+# S5FI (share of the S&P 500 members above their 50-day average), a file like any symbol's: the page #stock/S5FI draws it
+try:
+    import s5fi
+    _s = s5fi.build(out)
+    if _s: out["S5FI"] = _s; print("S5FI:", len(_s["d"]), "sessions, last", _s["d"][-1], _s["c"][-1], "of", _s["n"], "members", flush=True)
+except Exception as e: print("S5FI step failed", type(e).__name__, str(e)[:160], flush=True)
 
 with tempfile.TemporaryDirectory() as d:
     tp = pathlib.Path(d) / "w"
@@ -69,7 +78,7 @@ with tempfile.TemporaryDirectory() as d:
     old = subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", "ohlc", URL, str(tp)], capture_output=True)   # previous files (kept for stocks that failed now)
     if old.returncode != 0: tp.mkdir(parents=True, exist_ok=True)
     else: subprocess.run(["rm", "-rf", str(tp / ".git")])
-    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta"}
+    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta", "S5FI"}
     for f in tp.glob("*.json"):
         if f.stem not in keep: f.unlink()          # left the site
     for t, j in out.items(): (tp / f"{t}.json").write_text(json.dumps(j, separators=(",", ":")), encoding="utf-8")
