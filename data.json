@@ -45180,15 +45180,6 @@
       "a": 1,
       "eps": 0.39,
       "rev": 0.33
-     },
-     {
-      "t": "PVH",
-      "co": "PVH Corp.",
-      "time": "amc",
-      "star": false,
-      "a": 1,
-      "eps": 2.68,
-      "rev": 2.28
      }
     ],
     "econ": ""
@@ -45224,6 +45215,14 @@
       "rev": 0.83
      },
      {
+      "t": "M",
+      "co": "Macy's Inc",
+      "star": false,
+      "time": "bmo",
+      "eps": -0.18,
+      "rev": 4.78
+     },
+     {
       "t": "CRM",
       "co": "Salesforce, Inc.",
       "time": "amc",
@@ -45240,15 +45239,6 @@
       "a": 1,
       "eps": 0.61,
       "rev": 1.69
-     },
-     {
-      "t": "COO",
-      "co": "The Cooper Companies, Inc.",
-      "time": "amc",
-      "star": false,
-      "a": 1,
-      "eps": 1.08,
-      "rev": 1.08
      },
      {
       "t": "FIVE",
@@ -45347,6 +45337,14 @@
       "rev": 1.64
      },
      {
+      "t": "PVH",
+      "co": "PVH Corp.",
+      "time": "bmo",
+      "star": false,
+      "eps": 2.68,
+      "rev": 2.28
+     },
+     {
       "t": "VEEV",
       "co": "Veeva Systems Inc.",
       "time": "amc",
@@ -45408,6 +45406,14 @@
       "a": 1,
       "eps": 0.27,
       "rev": 0.29
+     },
+     {
+      "t": "COO",
+      "co": "The Cooper Companies, Inc.",
+      "time": "amc",
+      "star": false,
+      "eps": 1.08,
+      "rev": 1.08
      }
     ],
     "econ": ""

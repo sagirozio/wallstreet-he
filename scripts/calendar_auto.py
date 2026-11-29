@@ -6,7 +6,7 @@ import json, os, re, pathlib, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 KEY = os.environ.get("FINNHUB_KEY", "").strip()
 if not KEY: raise SystemExit("FINNHUB_KEY missing")
-PER_DAY = 12
+PER_DAY = 18
 IL = {"TEVA", "CHKP", "NICE", "WIX", "MNDY", "CYBR", "GLBE", "ESLT", "INMD", "SEDG", "ORA", "NVMI", "CAMT", "TSEM", "FVRR", "SPNS", "KRNT", "PAYO", "OUST", "ICL", "LMND", "ZIM", "TARO", "CLBT", "SMWB", "ITRN", "HOLO", "ODD", "NNOX", "RDWR", "SLGN"}
 root = pathlib.Path(__file__).resolve().parent.parent
 p = root / "data.json"; d = json.loads(p.read_text(encoding="utf-8"))
@@ -29,7 +29,14 @@ rows = []
 for sym, rs in by.items():
     rs.sort(key=lambda r: r.get("date") or "")
     y = str((ED.get((sym or "").replace(".", "-")) or {}).get("d") or "")[:10]
-    rows.append(next((r for r in rs if r.get("date") == y), rs[0]))
+    r = next((r for r in rs if r.get("date") == y), rs[0])
+    # Yahoo's date, when it is not an estimate and is 1-3 days from Finnhub's, wins (checked against company announcements:
+    # PVH, Cooper and Macy's in the week of 30.11.2026 were all on Yahoo's day, not Finnhub's)
+    try:
+        ye = ED.get((sym or "").replace(".", "-")) or {}
+        if y and not ye.get("est") and r.get("date") and 0 < abs((dt.date.fromisoformat(y) - dt.date.fromisoformat(r["date"])).days) <= 3: r = {**r, "date": y}
+    except Exception: pass
+    rows.append(r)
 week = f"{mon.day}–{fri.day}.{fri.month}.{fri.year}" if mon.month == fri.month else f"{mon.day}.{mon.month}–{fri.day}.{fri.month}.{fri.year}"
 old = d.get("calendar") or {}
 same = old.get("week") == week

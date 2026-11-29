@@ -93,6 +93,33 @@ for ind, lst in stocks.items():
         universe[s[0]] = (s[1], s[2], ind)
 
 # ---------- core (inlined + polled) ----------
+# companies whose SEC "revenue" series is not their total revenue (banks, some REITs and lenders: the tag that is filed is one line of income).
+# Found two ways: a year of net profit above revenue, or a report card whose revenue is 1.5x away from the SEC figure of the same quarter.
+# For these the revenue-based figures (P/S, net margin, growth, the revenue columns) are not shown.
+def _bad_rev():
+    bad = set(); import datetime as _d0
+    Dd = _d0.date.fromisoformat; cards = {}
+    for r in reports:
+        if r.get("t") and not r.get("revCur") and isinstance(r.get("revAct"), (int, float)) and r["revAct"] > 0: cards.setdefault(r["t"], []).append(r)
+    for lst in ((data.get("themes") or {}).get("stocks") or {}).values():
+        for s_ in lst:
+            t = s_[0]
+            try: f = json.loads((root / "fund" / f"{t}.json").read_text())
+            except Exception: continue
+            q, rv, ni = f.get("q") or [], f.get("rev") or [], f.get("ni") or []
+            r4 = [v for v in rv[-4:] if v]; n4 = [v for v in ni[-4:] if v is not None]
+            if len(r4) == 4 and len(n4) == 4 and sum(r4) > 0 and sum(n4) > sum(r4): bad.add(t); continue
+            for c in cards.get(t, []):
+                try: day = Dd(str(c["date"])[:10])
+                except Exception: continue
+                for i, x in enumerate(q):
+                    if i < len(rv) and rv[i] and 3 <= (day - Dd(x)).days <= 80:
+                        k = c["revAct"] * 1e9 / rv[i]
+                        if k > 1.5 or k < 0.67: bad.add(t)
+    return bad
+try: _BADREV = _bad_rev()
+except Exception as _e: _BADREV = set(); print("bad revenue check failed", _e)
+data["rvx"] = sorted(_BADREV); print("revenue series not usable:", len(_BADREV))
 # weekly calendar: a company that already reported in the last 35 days (it has a report card) is not "reporting this week"
 # (the calendar source can keep an old announced date after an early release)
 try:
@@ -221,6 +248,7 @@ for _ind, _lst in stocks.items():
         try:
             _f = json.loads((root / "fund" / f"{_t}.json").read_text())
             _q, _rv, _ni = _f.get("q") or [], _f.get("rev") or [], _f.get("ni") or []
+            if _t in _BADREV: _rv = [None] * len(_rv)   # the SEC revenue line is not the company's total revenue: no P/S, margin or growth
             if len(_q) >= 4 and (_dts.date.today() - _dts.date.fromisoformat(_q[-1])).days < 200:
                 _c = _capn(_s[2]); _r4 = [v for v in _rv[-4:] if v]; _n4 = [v for v in _ni[-4:] if v is not None]
                 if len(_r4) == 4 and sum(_r4) > 0 and _c: _x["ps"] = round(_c / sum(_r4), 1)
@@ -263,6 +291,7 @@ def earn_hist(t):
     try: f = json.loads((root / "fund" / f"{t}.json").read_text())
     except Exception: f = {}
     fq, frv, fe = f.get("q") or [], f.get("rev") or [], f.get("eps") or []
+    if t in _BADREV: frv = []   # the SEC revenue line is not the company's total revenue
     _fyo = f.get("fyo") or 0   # Finnhub names the fiscal year by the year it ends in; use the company's own naming (from its 10-K)
     def near(day, lst, lo, hi):   # index of the date in lst whose distance from day is within [lo, hi] days, closest to the middle
         best = None
@@ -315,7 +344,8 @@ def earn_hist(t):
             try: fresh = abs((D(str(c.get("date"))[:10]) - day).days) <= 100
             except Exception: fresh = False
             if fresh and isinstance(ca, (int, float)) and abs(ca - a) > max(0.03, abs(a) * 0.05) and "פיצול" not in str(c.get("epsBasis") or "") and not c.get("revCur"):
-                if not c.get("auto"):
+                _fg = i is not None and i < len(fe) and fe[i] is not None and abs(fe[i] - a) <= max(0.03, abs(a) * 0.03)   # Finnhub's figure is the GAAP EPS of the SEC file
+                if not c.get("auto") or (_fg and c.get("epsBasis") != "GAAP"):   # ... while the card holds the adjusted EPS and its estimate: the card's pair is used
                     x["a"] = ca
                     for kk in ("e", "ay", "pa", "g", "ga"): x.pop(kk, None)
                     if isinstance(c.get("epsEst"), (int, float)): x["e"] = c["epsEst"]
@@ -331,6 +361,12 @@ def earn_hist(t):
 # the next report date comes from Yahoo; when Finnhub's calendar puts it more than 3 days away, the date is shown as an estimate
 def _next_date(t):
     e = earn.get(t)
+    try:   # a "last report" date that is out of date: a newer report card gives the date; a date older than 200 days is dropped
+        if isinstance(e, dict) and e.get("d") and str(e["d"])[:10] < _dts.date.today().isoformat():
+            newer = max([str(c.get("date"))[:10] for c in _rep_by.get(t, []) if c.get("date")], default="")
+            if newer > str(e["d"])[:10]: return {"d": newer, "est": False}
+            if (_dts.date.today() - _dts.date.fromisoformat(str(e["d"])[:10])).days > 200: return None
+    except Exception: pass
     try:
         n = (_nx.get(t) or {}).get("d")
         if isinstance(e, dict) and e.get("d") and n and not e.get("est") and str(e["d"])[:10] >= _dts.date.today().isoformat():

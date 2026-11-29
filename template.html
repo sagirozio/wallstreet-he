@@ -1700,6 +1700,10 @@ html.light header{background:linear-gradient(180deg,#f5f5f6,#f7f7f8)}html.light 
 const FALLBACK = __DATA__;
 let CORE_V=(typeof CORE_V0==='string'&&CORE_V0.length===10)?CORE_V0:'';   /* fingerprint of the inlined data (build.py writes CORE_V0 next to FALLBACK); corev.json says when core.json has something newer */
 let REPORTS = FALLBACK.reports, SECTORS = FALLBACK.sectors;
+/* companies whose SEC "revenue" line is not their total revenue (banks, some REITs and lenders; the list comes from the build):
+   the revenue series of their fundamentals file is blanked, so no table, chart or ratio shows a wrong number */
+const RVX=new Set(FALLBACK.rvx||[]);
+function fundFix(t,f){ try{ if(f&&RVX.has(t)&&Array.isArray(f.rev)) f.rev=f.rev.map(()=>null); }catch(e){} return f; }
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -2565,7 +2569,7 @@ const QV={L:[],i:0,tab:'ch'};
 function qvClose(){ const p=$('qv'); if(p) p.classList.remove('on'); const b=$('qvBg'); if(b) b.classList.remove('on'); document.body.classList.remove('qvon'); }
 /* the stock card's financials: the last report, the last 4 quarters as a small table (each with its change from the same quarter a year before), the growth chart, and a link to everything */
 async function qvFund(t,el,hasRc,det){ let f=FUNDC[t]; let eh=''; try{ eh=ehBlock(det)||''; }catch(_){}
-  if(!f) try{ const r=await fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}); if(r.ok){ f=await r.json(); FUNDC[t]=f; } }catch(_){}
+  if(!f) try{ const r=await fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}); if(r.ok){ f=await r.json(); FUNDC[t]=fundFix(t,f); } }catch(_){}
   if(!el.isConnected) return;
   if(!f||!f.q||!f.q.length){ el.innerHTML=eh+(eh?`<a class="q2fl" href="#stock/${encodeURIComponent(t)}">כל הדוחות והגרפים בדף המניה ←</a>`:hasRc?'':'<div class="empty">אין עדיין נתוני דוחות.</div>'); return; }
   const q=f.q, n=q.length, I=[...Array(Math.min(4,n)).keys()].map(k=>n-1-k), yo=(A,i)=>A&&A[i]!=null&&A[i-4]!=null&&A[i-4]!==0?(A[i]-A[i-4])/Math.abs(A[i-4])*100:null;
@@ -3356,7 +3360,7 @@ function pxRep(d){ const c=d.closest('.pxc'), r=(PXER[c.dataset.px]||[])[+d.data
     c.querySelector('#pxInfo').innerHTML=`<b>דוח ${esc(r.q||'')}</b> · ${pxD(r.d)}${typeof r.a==='number'?` · EPS <span class="num">${eps(r.a)}</span>`:''}${typeof r.e==='number'?` מול צפי <span class="num">${eps(r.e)}</span>`:''}${r.ay!=null?` · צמיחה <span class="num ${r.ay>=0?'up':'down'}">${pct(r.ay,0)}</span>`:''}${r.acc!=null?` · <span class="${r.acc>=0?'up':'down'}">${r.acc>=0?'האצה':'האטה'} של ${Math.abs(r.acc)} נק׳</span>`:''}`; }
 /* ---------- stock snapshot card: the key numbers in one box (facts only) ---------- */
 const FUNDC={};
-function snapFund(t){ if(t in FUNDC) return Promise.resolve(FUNDC[t]); return fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(f=>(FUNDC[t]=f)); }
+function snapFund(t){ if(t in FUNDC) return Promise.resolve(FUNDC[t]); return fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(f=>(FUNDC[t]=fundFix(t,f))); }
 async function renderStkSnap(t){
   const box=$('spSnap'); if(!box) return;
   await Promise.all([loadScr(), snapFund(t), loadPxDates().then(()=>loadPx(t))].map(p=>Promise.resolve(p).catch(()=>null)));
@@ -4205,7 +4209,7 @@ function briefShotBlob(){ return new Promise((res,rej)=>{ try{
 /* a stock as a picture: header (logo, site, date), the company with its price, "about the company" (text + head office, employees, site), the overview price line in the range chosen on the page, and two quarterly bar charts side by side (EPS and revenue; the last 4 quarters) */
 function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   const s=stockIndex()[t]; if(!s) throw new Error('stock');
-  await Promise.all([loadPxDates(), loadPx(t), (PXR==='5Y'||PXR==='10Y')&&!OC[t]?ocEnsure(t):null, FUNDC[t]?null:fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(f=>{ if(f&&f.q) FUNDC[t]=f; }).catch(()=>{})]);
+  await Promise.all([loadPxDates(), loadPx(t), (PXR==='5Y'||PXR==='10Y')&&!OC[t]?ocEnsure(t):null, FUNDC[t]?null:fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(f=>{ if(f&&f.q) FUNDC[t]=fundFix(t,f); }).catch(()=>{})]);
   const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444';
   const F='Heebo, Arial, Helvetica, sans-serif', W=600, P=24;
   const {a0,D}=pxSeries(t), pts=(a0||[]).map((v,i)=>[i,v]).filter(z=>z[1]!=null), hasPx=pts.length>2;
@@ -4895,7 +4899,7 @@ async function loadFund(t,el){   /* el: another container (the quick view) inste
   const box=el||$('spFund'); if(!box) return;
   try{
     const r=await fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}); if(!r.ok) return;
-    const f=await r.json(); FUNDC[t]=f; if(el){ if(!el.isConnected) return; } else if(location.hash!=='#stock/'+t && decodeURIComponent(location.hash.slice(7)).toUpperCase()!==t) return;
+    const f=await r.json(); FUNDC[t]=fundFix(t,f); if(el){ if(!el.isConnected) return; } else if(location.hash!=='#stock/'+t && decodeURIComponent(location.hash.slice(7)).toUpperCase()!==t) return;
     const q=f.q;
     const ch=[
       fundChart('הכנסות ורווח תפעולי',q,[{n:'הכנסות',c:'#5b8cff',v:f.rev},{n:'רווח תפעולי',c:'#f59e0b',v:f.op}],false,'F_REVOP'),
