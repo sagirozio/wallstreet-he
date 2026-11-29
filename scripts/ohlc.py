@@ -52,8 +52,8 @@ for i, chunk in enumerate(chunks):
             break
         except Exception as e:
             print("batch", i, "failed", type(e).__name__, str(e)[:120], flush=True); time.sleep(10)
-# the two index pages (#stock/SPX, #stock/NDX): Yahoo's index symbols, saved under the plain names
-INDEX = {k: v for k, v in {"^GSPC": "SPX", "^NDX": "NDX"}.items() if v not in uni}
+# the index pages (#stock/SPX, #stock/NDX, #stock/DXY): Yahoo's index symbols, saved under the plain names
+INDEX = {k: v for k, v in {"^GSPC": "SPX", "^NDX": "NDX", "DX-Y.NYB": "DXY"}.items() if v not in uni}
 for sym, name in INDEX.items():
     try: take(name, yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False))
     except Exception as e: print(sym, "failed", type(e).__name__, str(e)[:120], flush=True)
