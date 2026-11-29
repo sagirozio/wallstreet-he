@@ -3593,15 +3593,19 @@ function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; c
   const cur=S.find(x=>x[0]===box._ls)||S.find(x=>x[0]===OCLS.src)||S[0]; box._ls=cur[0]; box._lsL=cur[2]; let ix={}; try{ ix=stockIndex()||{}; }catch(e){}
   el.innerHTML=`<div class="lsw"><div class="lsh"><select data-oclss aria-label="בחירת רשימה" dir="rtl">${S.map(x=>`<option value="${esc(x[0])}"${x===cur?' selected':''}>${esc(x[1])} (${x[2].length})</option>`).join('')}</select></div><div class="lsb" role="listbox" aria-label="מניות ברשימה">${cur[2].map(t=>{ let d=null; try{ const L=liveQ(t); d=L?L[1]:((ix[t]||{}).r||{}).d; }catch(e){}
     return `<button type="button" role="option" data-ocls="${esc(t)}" class="${t===box._t?'on':''}" aria-selected="${t===box._t}" title="${esc((ix[t]||{}).co||'')}"><b>${esc(t)}</b><span class="${d==null?'':d>=0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(2)+'%'}</span></button>`; }).join('')}</div><small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
+  ocLsNear(box);
   const b=el.querySelector('.lsb'), c=b.querySelector('.on'); if(box._lsY!=null) b.scrollTop=box._lsY; if(c){ const y=c.offsetTop; if(y<b.scrollTop||y+c.offsetHeight>b.scrollTop+b.clientHeight) b.scrollTop=Math.max(0,y-b.clientHeight/2); } }
+function ocLsMark(box,sy){ const lb=box.querySelector('.ocls .lsb'); if(!lb) return; let c=null; lb.querySelectorAll('button').forEach(b=>{ const on=b.dataset.ocls===sy; b.classList.toggle('on',on); b.setAttribute('aria-selected',on); if(on) c=b; });
+  if(c){ const y=c.offsetTop, hh=c.offsetHeight; if(y<lb.scrollTop) lb.scrollTop=Math.max(0,y-hh*2); else if(y+hh>lb.scrollTop+lb.clientHeight) lb.scrollTop=y+hh*3-lb.clientHeight; } }
+function ocLsNear(box){ const L=box._lsL; if(!L) return; const i=L.indexOf(box._t); if(i<0) return; [i+1,i+2,i+3,i-1,i-2].forEach(k=>{ if(L[k]) try{ ocEnsure(L[k]); }catch(e){} }); }   /* the next and previous stocks load ahead, so an arrow press draws at once */
 function ocLsGo(box,sym){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocSwap(box,sym); }
 document.addEventListener('click',e=>{ const r=e.target.closest&&e.target.closest('[data-ocls]'); if(r){ const box=r.closest('.ocbox'); if(box) ocLsGo(box,r.dataset.ocls); return; }
   const bt=e.target.closest&&e.target.closest('[data-oclst]'); if(bt){ const box=bt.closest('.ocbox'); if(!box) return; OCLS.on=OCLS.on?0:1; ocLsStore(); ocLsRender(box); if(box._g) ocDraw(box); } });
 document.addEventListener('change',e=>{ const sl=e.target&&e.target.matches&&e.target.matches('[data-oclss]')?e.target:null; if(!sl) return; const box=sl.closest('.ocbox'); if(!box) return; box._ls=sl.value; OCLS.src=sl.value; ocLsStore(); box._lsY=0; sl.blur(); ocLsRender(box); });
 document.addEventListener('keydown',e=>{ if((e.key!=='ArrowDown'&&e.key!=='ArrowUp')||e.altKey||e.ctrlKey||e.metaKey) return; const tg=e.target; if(tg&&/^(INPUT|SELECT|TEXTAREA)$/.test(tg.tagName)) return;
-  const fb=document.querySelector('.ocbox.full.lson'); if(!fb||!fb._lsL) return; const L=fb._lsL, i=L.indexOf(fb._t), j=i<0?0:Math.max(0,Math.min(L.length-1,i+(e.key==='ArrowDown'?1:-1))); e.preventDefault(); if(L[j]&&L[j]!==fb._t) ocLsGo(fb,L[j]); });
+  const fb=document.querySelector('.ocbox.full.lson'); if(!fb||!fb._lsL) return; const L=fb._lsL, i=L.indexOf(fb._want||fb._t), j=i<0?0:Math.max(0,Math.min(L.length-1,i+(e.key==='ArrowDown'?1:-1))); e.preventDefault(); if(L[j]&&L[j]!==(fb._want||fb._t)) ocLsGo(fb,L[j]); });
 /* ocMount(container, symbol, {clock:false, label}) */
-function ocMount(box,t,opt){ if(!box) return; opt=opt||{}; setTimeout(()=>{ try{ ocFullSync(); }catch(e){} },0); ocKinStop(box); box._ms=null; if(!opt.keep){ box._home=null; if(box._full) ocBig(box,false); box._big=false; }   /* keep: the symbol was typed inside the full-screen chart, which stays open */ box.classList.add('ocbox'); box._t=t; box._opt=opt; box._id=box._id||('oc'+(++OCSEQ)); box._g=null; box._off=0; box._y=null; box._tf=OC_TF[OCPREF.tf]?OCPREF.tf:'D'; box._tool=''; box._sel=null; box._pend=null; box._hv=null; box._ss='';
+function ocMount(box,t,opt){ if(!box) return; opt=opt||{}; setTimeout(()=>{ try{ ocFullSync(); }catch(e){} },0); ocKinStop(box); box._ms=null; if(!opt.keep){ box._home=null; if(box._full) ocBig(box,false); box._big=false; }   /* keep: the symbol was typed inside the full-screen chart, which stays open */ box.classList.add('ocbox'); box._want=null; box._t=t; box._opt=opt; box._id=box._id||('oc'+(++OCSEQ)); box._g=null; box._off=0; box._y=null; box._tf=OC_TF[OCPREF.tf]?OCPREF.tf:'D'; box._tool=''; box._sel=null; box._pend=null; box._hv=null; box._ss='';
   box.innerHTML='<div class="ocd"><div class="sk ocsk" role="status" aria-label="טוען גרף"></div></div>';
   ocEnsure(t).then(j=>{ if(box._t!==t||!document.body.contains(box)) return;
     if(!j){ box.innerHTML='<div class="ocd"><div class="ocld">אין כרגע נתוני גרף לסימול הזה.</div></div>'; return; }
@@ -3974,8 +3978,19 @@ const OC_HEK={'ק':'e','ר':'r','א':'t','ט':'y','ו':'u','ן':'i','ם':'o','פ
 function ocSyList(box){ const el=box.querySelector('.ocsy'); if(!el) return; const q=el.querySelector('input').value.trim(), lat=q.replace(/[\u05d0-\u05ea]/g,c=>OC_HEK[c]||''), mix=/[a-zA-Z]/.test(q)&&lat!==q; let R=[]; const find=x=>{ try{ return x?searchStocks(x).filter(y=>!y.crypto).slice(0,6):[]; }catch(e){ return []; } };
   R=find(mix?lat:q); if(!R.length&&lat!==q) R=find(mix?q:lat);
   el.querySelector('.l').innerHTML=R.map((x,i)=>`<button role="option" data-ocsyt="${esc(x.t)}" class="${i?'':'on'}"><b>${esc(x.t)}</b><span>${esc(x.co||'')}</span></button>`).join(''); }
-function ocSwap(box,sym){ const sy=String(sym||'').trim().toUpperCase(), el=box.querySelector('.ocsy'); if(!sy||sy===box._t){ if(el) el.remove(); return; }
-  ocEnsure(sy).then(j=>{ if(!j){ const sm=el&&el.querySelector('small'); if(sm) sm.textContent=`אין נתוני גרף ל-${sy}`; return; } const home=box._home||box._t, o0=box._opt0||box._opt||{}; ocMount(box,sy,{...o0,label:'',keep:1}); box._home=home; box._opt0=o0; }); }
+/* swapping the symbol of a mounted chart keeps its frame: only the symbol, the figures line and the drawing change, with the same zoom and bar size
+   (no rebuild, no loading flash). The list marks the new stock at once; a slower answer for an earlier key press is dropped; the neighbours are fetched ahead */
+function ocSwap(box,sym){ const sy=String(sym||'').trim().toUpperCase(), el=box.querySelector('.ocsy'); if(!sy||sy===(box._want||box._t)){ if(el) el.remove(); return; }
+  box._want=sy; ocLsMark(box,sy);
+  ocEnsure(sy).then(j=>{ if(box._want!==sy||!document.body.contains(box)) return; box._want=null;
+    if(!j){ const sm=el&&el.querySelector('small'); if(sm) sm.textContent=`אין נתוני גרף ל-${sy}`; else try{ ocToast(`אין נתוני גרף ל-${esc(sy)}`); }catch(e){} ocLsMark(box,box._t); return; }
+    const home=box._home||box._t, o0=box._opt0||box._opt||{}, sv=box.querySelector('.ocS');
+    if(box._g&&sv){ ocKinStop(box); const x=box.querySelector('.octx'); if(x) x.remove(); if(el) el.remove();
+      box._t=sy; box._opt={...o0,label:'',keep:1}; box._off=0; box._y=null; box._tool=''; box._sel=null; box._pend=null; box._hv=null; box._ms=null; box._pop='';
+      const lb=box.querySelector('.oh>b'); if(lb) lb.textContent=sy; const fx=box.querySelector('.ocfx'); if(fx) fx.innerHTML=ocFx(sy); sv.setAttribute('aria-label','גרף מחיר של '+sy);
+      box.querySelectorAll('.map').forEach(m=>{ m.hidden=true; }); try{ ocMaChips(box); }catch(e){} ocDraw(box); }
+    else ocMount(box,sy,{...o0,label:'',keep:1});
+    box._home=home; box._opt0=o0; ocLsMark(box,sy); ocLsNear(box); }); }
 /* the look panel: background, watermark (off / thin / normal / heavy + brightness), horizontal and vertical grid lines (off / sparse / normal / dense) */
 function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; const P=OCPREF, cur=String(P.bg||'').toLowerCase(), cust=cur&&!OC_BGS.includes(cur);
   /* a compact settings sheet: sections (symbol, background and grid, watermark), one row per setting: the name on the right, the control on the left */
