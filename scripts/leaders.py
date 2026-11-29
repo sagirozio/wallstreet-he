@@ -13,7 +13,7 @@ The lists
   groups industries with the most stocks at a new 52-week high in the last 5 sessions
   climb  RS rating up 15 points or more in 20 sessions, now 70 or higher
   gap    up 8% or more on 1.5x average volume right after a report (last 90 days), and no close below that day's low since
-  ind    the stock with the highest RS rating in each industry
+  ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
   accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
          figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
   accum  last 25 sessions: up days on above-average volume minus down days on above-average volume
@@ -153,8 +153,10 @@ def build(C):
         mem = [s[0] for s in lst if s[0] in RS]
         if len(mem) < 4: continue
         t = max(mem, key=lambda x: (RS[x], dist[x] or -999)); sg = sales(t)
-        rows.append([ind, t, RS[t], dist[t], sg[0] if sg else None, len(mem)])
-    rows.sort(key=lambda r: (-r[2], -(r[3] or -999)))
+        v = sorted(RS[x] for x in mem); m = len(v) // 2
+        med = v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2          # the industry's strength: the median RS rating of its stocks
+        rows.append([ind, t, RS[t], dist[t], sg[0] if sg else None, len(mem), round(med)])
+    rows.sort(key=lambda r: (-r[6], -r[2], -(r[3] or -999)))        # the strongest industry first
     L["ind"] = rows[:40]
 
     # ---- accel: last quarter's EPS and sales both up 25%+ from a year before ----
