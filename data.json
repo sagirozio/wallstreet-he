@@ -138173,6 +138173,39 @@
  },
  "news": [
   {
+   "id": "2026-11-30-software-anthropic-inhouse",
+   "date": "2026-11-30",
+   "t": [
+    "NOW",
+    "CRM",
+    "WDAY",
+    "ADBE",
+    "ANT"
+   ],
+   "tag": "תוכנה",
+   "tone": "neg",
+   "title": "מניות התוכנה יורדות אחרי ש-Anthropic כתבה שהיא מחליפה תוכנות צד שלישי בכלים פנימיים",
+   "body": "במאמר שפרסם היום דריו אמודיי, מנכ״ל Anthropic, נכתב שהחברה פועלת להחליף כמה שיותר תלויות בתוכנות צד שלישי בתוכנה שפותחה בתוכה, בין אמצעי האבטחה שלה. לפי HuggingNews, Workday ירדה ב-4.9%, Adobe ב-3.3%, ServiceNow ב-2.9% ו-Salesforce ב-1.9%; Anthropic לא פירטה אם הכוונה גם לתוכנות CRM ומשאבי אנוש.",
+   "src": "OfficeChai",
+   "url": "https://officechai.com/ai/software-stocks-fall-after-anthropic-says-its-trying-to-replace-as-much-3rd-party-dependencies-as-possible-with-internal-versions/",
+   "time": "18:15"
+  },
+  {
+   "id": "2026-11-30-now-software-drop",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "NOW"
+   ],
+   "tag": "תוכנה",
+   "tone": "neg",
+   "title": "ServiceNow יורדת בכ-3% עם ענף התוכנה",
+   "body": "מניית ServiceNow ירדה ב-2.97% ל-$90.05 במסחר הבוקר, בזמן שה-S&P 500 עלה ב-0.22%, על רקע ירידה במניות התוכנה.",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/130606/html",
+   "time": "17:30"
+  },
+  {
    "id": "2026-11-30-panw-rebound",
    "date": "2026-11-30",
    "k": "stock",
