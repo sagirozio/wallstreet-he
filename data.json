@@ -44889,7 +44889,7 @@
   }
  ],
  "overview": {
-  "asOf": "30.11.2026 · 21:05",
+  "asOf": "30.11.2026 · 21:40",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -44949,12 +44949,12 @@
   "brief": [
    {
     "h": "וול סטריט עולה, השבבים והאחסון מובילים",
-    "t": "Seagate ו-Western Digital עולות בכ-10%, TeraWulf ו-Cipher Digital בכ-10%–11%, ו-Nvidia מפגרת לפני עדויות הואנג בקונגרס השבוע; מניות התוכנה יורדות אחרי הפוסט של Anthropic על החלפת תוכנות צד שלישי.",
+    "t": "Seagate ו-Western Digital עולות בכ-10%, Alphabet בכ-6%, ו-Nvidia מפגרת לפני עדויות הואנג בקונגרס השבוע; מניות התוכנה יורדות אחרי הפוסט של Anthropic על החלפת תוכנות צד שלישי.",
     "tone": "pos"
    },
    {
-    "h": "Summit, Lindblad, Palo Alto ו-Viasat מזנקות",
-    "t": "Summit Therapeutics עולה בכ-86% אחרי ש-ivonescimab עמדה ביעד העיקרי בניסוי HARMONi-3, Lindblad בכ-25% אחרי הסכם מכירה ל-Advance ב-$41 למניה, Viasat בכ-14% אחרי העלאת המלצה של Barclays, ו-Palo Alto Networks בכ-11.5%.",
+    "h": "זינוק בסייבר על שמועת RSA-2048",
+    "t": "Palo Alto Networks ו-Cloudflare עולות בכ-11% ו-CrowdStrike ו-Okta בכ-7% על רקע שמועה לא מאומתת על פיצוח RSA-2048; לפי Reuters, Anthropic צפויה לפרסם הודעה על אבטחת הצפנה פוסט-קוונטית. Summit Therapeutics מזנקת בכ-86% אחרי ניסוי HARMONi-3.",
     "tone": "pos"
    },
    {
@@ -45042,7 +45042,7 @@
    "from": 19.3,
    "note": "לפי The Company Chronicle, המדד ירד ב-4.28 נקודות ל-24.01, אחרי 28.29 ביום רביעי ו-35.89 ב-20.11."
   },
-  "rev": 202611302105,
+  "rev": 202611302140,
   "market": {
    "note": "סגירה ביום שישי, 27.11.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל). לפי AP, ה-S&P 500 עלה ב-114.71 נקודות והדאו ב-591.99 נקודות, ובשבוע כולו עלו המדדים ב-5.5% עד 6.7%. מניות הזיכרון והאופטיקה הובילו: Sandisk עלתה ב-15.87% ו-Coherent ב-13.09% (PANews), Tesla עלתה ב-5.2% ו-Amazon ב-4.0% (The Company Chronicle). הברנט ירד ב-1.2% ל-$95.44 לפני פגישת OPEC+ ביום ראשון (Reuters). מתחילת נובמבר ה-S&P 500 עדיין בירידה של 3.7%; יום המסחר האחרון של החודש ביום שני.",
    "idx": [
@@ -138172,6 +138172,84 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-11-30-cyber-rally-rsa-anthropic-pqc",
+   "date": "2026-11-30",
+   "t": [
+    "PANW",
+    "NET",
+    "CRWD",
+    "OKTA",
+    "ANT"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "מניות הסייבר מזנקות על רקע שמועה על פיצוח RSA-2048; Reuters: Anthropic תפרסם הודעה על אבטחת הצפנה פוסט-קוונטית",
+   "body": "Palo Alto Networks ו-Cloudflare עולות בכ-11%, ו-CrowdStrike ו-Okta בכ-7%, אחרי שמועה ב-X שמעבדת AI פיצחה את הצפנת RSA-2048, שאין לה אימות פומבי; אילון מאסק הגיב שהוא \"שמע את זה מכמה אנשים\". לפי Reuters, שציטטה שלושה מקורות, Anthropic צפויה לפרסם בקרוב, אולי כבר היום, הודעה על \"אבטחת ההצפנה הפוסט-קוונטית\"; Anthropic לא הגיבה.",
+   "src": "Reuters / Investing.com",
+   "url": "https://bdnews24.com/technology/y1ongtbsib",
+   "time": "19:26"
+  },
+  {
+   "id": "2026-11-30-googl-up-6",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "GOOGL"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Alphabet עולה בכ-6% עם ההתאוששות בטכנולוגיה",
+   "body": "המניה נסחרת סביב $291. ברקע: Morgan Stanley הוסיפה אותה לרשימת הקנייה, Business Insider דיווח על תוכנית להפוך את החיפוש ל\"סוכן ידע אישי\", ומאסק אמר בסוף השבוע ש-Google מעוניינת בכוח מחשוב נוסף מ-SpaceX, בנוסף לעסקה של $920 מיליון בחודש.",
+   "src": "Yahoo Finance",
+   "url": "https://www.aol.com/articles/google-stock-jumps-amid-plan-171646000.html",
+   "time": "19:16"
+  },
+  {
+   "id": "2026-11-30-net-cyber",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "NET"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Cloudflare עולה בכ-11% עם מניות הסייבר",
+   "body": "המניה נסחרת סביב $330 בזינוק משותף של ענף הסייבר, על רקע השמועה על פיצוח הצפנת RSA-2048 ודיווח Reuters על הודעה צפויה של Anthropic בנושא הצפנה פוסט-קוונטית. אין חדשות ספציפיות מהחברה.",
+   "src": "Startup Fortune / Reuters",
+   "url": "https://startupfortune.com/palo-alto-and-cloudflare-jump-11-while-an-rsa-rumor-remains-unproven",
+   "time": "21:16"
+  },
+  {
+   "id": "2026-11-30-vsxy-black-friday",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "VSXY"
+   ],
+   "tag": "צריכה",
+   "tone": "pos",
+   "title": "Victoria's Secret עולה בכ-9.4% עם מניות הקמעונאות אחרי נתוני בלאק פריידיי",
+   "body": "המכירות הקמעונאיות בבלאק פריידיי, ללא דלק ורכב, עלו ב-5.8% לעומת אשתקד, וההוצאה המקוונת הגיעה לשיא של $13.1 מיליארד. Signet Jewelers עולה בכ-6.9%. אין חדשות ספציפיות מהחברה.",
+   "src": "StockStory",
+   "url": "https://stockstory.org/us/stocks/nyse/vsxy/news/why-up-down/victorias-secret-and-signet-jewelers-shares-are-soaring-what-you-need-to-know",
+   "time": "20:10"
+  },
+  {
+   "id": "2026-11-30-amzn-aws-quick-docs",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "תוכנה",
+   "tone": "neu",
+   "title": "AWS משיקה Docs, Sheets ו-Slides מבוססי AI מול Microsoft 365 ו-Google",
+   "body": "Quick Docs ייכנס לגרסת ניסיון בדצמבר, ו-Quick Sheets ו-Quick Slides בינואר 2027; הם כלולים במחיר הקיים של AWS Quick, $20–$40 למשתמש בחודש. ההכרזה לפני כנס re:Invent.",
+   "src": "GeekWire",
+   "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+   "time": "10:04"
+  },
   {
    "id": "2026-11-30-dt-cfo-mulroy",
    "date": "2026-11-30",
