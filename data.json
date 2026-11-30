@@ -138173,6 +138173,21 @@
  },
  "news": [
   {
+   "id": "2026-11-30-nvda-export-compliance",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "Nvidia מרחיבה את תוכניות הציות לייצוא ולביטחון לאומי, יומיים לפני עדויות הואנג",
+   "body": "Nvidia תחייב ספקי ענן שאינם אמריקאים להשתמש בכלי Fleet Intelligence לאימות זהות ומיקום השבבים (מכסה כיום יותר מ-100 אלף מעבדים גרפיים), תיישם בכל העולם את כללי הגישה מרחוק החדשים של משרד המסחר ותמנה מנהל ציות ראשי, מנהל אבטחה ראשי וסגן נשיא לביטחון לאומי. החברה מסרה שתעבוד עם הקונגרס והממשל על מגבלות הייצוא ל״מדינות מדאיגות״ ועל מניעת הברחות.",
+   "src": "Nvidia",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
+   "time": "16:00"
+  },
+  {
    "id": "2026-11-30-wall-street-open",
    "date": "2026-11-30",
    "t": [
