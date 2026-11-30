@@ -138173,6 +138173,33 @@
  },
  "news": [
   {
+   "id": "2026-11-30-bessent-iran-rial",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בסנט: ארה״ב תמשיך לנתק את ״קווי החיים הפיננסיים״ של איראן; הריאל בשפל שיא",
+   "body": "שר האוצר סקוט בסנט כתב ב-X שארה״ב תמשיך למנוע מטהרן משאבים, במסגרת מבצע האכיפה Economic Outcast שהושק באוגוסט. לפי Fox Business, הריאל האיראני צנח בסוף השבוע לשפל שיא, קרוב ל-3 מיליון ריאל לדולר.",
+   "src": "Fox Business",
+   "url": "https://www.foxbusiness.com/politics/bessent-vows-us-keep-severing-irans-financial-lifelines-rial-plunges-record-low",
+   "time": "14:23"
+  },
+  {
+   "id": "2026-11-30-crwd-cloud-arr",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "CRWD"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "CrowdStrike עולה בכ-6%: הכנסות ה-ARR של אבטחת הענן עברו $1 מיליארד",
+   "body": "CrowdStrike הודיעה שה-ARR של פעילות אבטחת הענן עבר $1 מיליארד ברבעון השלישי של שנת הכספים 2027, והציגה כלים חדשים לאבטחת AI בענן בכנס AWS re:Invent. המניה עלתה בכ-6% במסחר.",
+   "src": "Business Wire / Unusual Whales",
+   "url": "https://www.businesswire.com/news/home/20261129129757/en/CrowdStrike-Cloud-Security-Surpasses-%241-Billion-Ending-ARR-Introduces-New-Innovations-to-Secure-AI-Across-the-Cloud",
+   "time": "20:30"
+  },
+  {
    "id": "2026-11-30-dallas-fed-mfg-nov",
    "date": "2026-11-30",
    "t": [],
