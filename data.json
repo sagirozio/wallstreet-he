@@ -44889,7 +44889,7 @@
   }
  ],
  "overview": {
-  "asOf": "29.11.2026 · 21:46",
+  "asOf": "30.11.2026 · 10:55",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45042,7 +45042,7 @@
    "from": 19.3,
    "note": "לפי The Company Chronicle, המדד ירד ב-4.28 נקודות ל-24.01, אחרי 28.29 ביום רביעי ו-35.89 ב-20.11."
   },
-  "rev": 202611292146,
+  "rev": 202611301055,
   "market": {
    "note": "סגירה ביום שישי, 27.11.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל). לפי AP, ה-S&P 500 עלה ב-114.71 נקודות והדאו ב-591.99 נקודות, ובשבוע כולו עלו המדדים ב-5.5% עד 6.7%. מניות הזיכרון והאופטיקה הובילו: Sandisk עלתה ב-15.87% ו-Coherent ב-13.09% (PANews), Tesla עלתה ב-5.2% ו-Amazon ב-4.0% (The Company Chronicle). הברנט ירד ב-1.2% ל-$95.44 לפני פגישת OPEC+ ביום ראשון (Reuters). מתחילת נובמבר ה-S&P 500 עדיין בירידה של 3.7%; יום המסחר האחרון של החודש ביום שני.",
    "idx": [
@@ -126527,6 +126527,442 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-11-30-futures-monday-ai",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "וול סטריט",
+   "tone": "pos",
+   "title": "החוזים עולים ביום המסחר האחרון של נובמבר; הנאסד״ק 100 מוביל",
+   "body": "החוזים על הדאו עלו בבוקר ב-170 נקודות (0.33%), על ה-S&P 500 ב-0.56% ועל הנאסד״ק 100 ב-0.86%. לפי CNBC, מתחילת נובמבר הנאסד״ק יורד בכ-5%, ה-S&P 500 בכ-4% והדאו בכ-2%, למרות העליות החדות בשבוע שעבר. השבוע: ISM ו-JOLTS ביום שלישי ודוח התעסוקה ביום שישי.",
+   "src": "SSBCrack / CNBC",
+   "url": "https://news.ssbcrack.com/stock-futures-rise-as-investors-brace-for-jensen-huangs-capitol-hill-testimony-and-key-economic-data/",
+   "time": "10:22"
+  },
+  {
+   "id": "2026-11-30-kospi-621-fund",
+   "date": "2026-11-30",
+   "t": [
+    "SKHY",
+    "TSM"
+   ],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "הקוספי זינק ב-6.21% על רקע קרן הייצוב; הניקיי סגר מעל 60,000",
+   "body": "לפי Yonhap, הקוספי נסגר בעלייה של 6.21% ל-5,221.17 נקודות, אחרי שחברות הסכימו להזרים את ההון שהתחייבו לקרן ייצוב השוק (כ-11 טריליון וון, כ-$8.2 מיליארד); SK hynix זינקה ב-11.44% ו-Samsung ב-7.04%. הניקיי עלה בכ-2.3% לכ-60,070 נקודות, ו-TSMC עלתה בטייוואן ב-4.59%. בסין, מדד מנהלי הרכש הרשמי לתעשייה ירד ל-49.4 בנובמבר.",
+   "src": "TECHi / Yonhap / Saxo",
+   "url": "https://www.techi.com/kospi-jumps-korea-market-stabilization-fund-sk-hynix-samsung-skhy/",
+   "time": "10:08"
+  },
+  {
+   "id": "2026-11-30-europe-stoxx-648-spain",
+   "date": "2026-11-30",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה עולה: STOXX 600 מוסיף 0.6%, ספרד מזנקת אחרי הבחירות",
+   "body": "לפי Reuters, ה-STOXX 600 עלה בבוקר ב-0.6% ל-648 נקודות, אחרי שבוע של כ-3%, הטוב מאז אמצע מאי. הבורסה בספרד עלתה ב-1.5% אחרי ש-PP ו-Vox זכו ברוב מוחלט בבחירות; הבנקים עלו ב-1.3%, הכרייה ב-2.3% והטכנולוגיה ב-1.2%.",
+   "src": "Reuters",
+   "url": "https://www.1049thewolf.com/2026/11/30/european-shares-gain-on-tech-boost-spain-election-optimism/",
+   "time": "10:04"
+  },
+  {
+   "id": "2026-11-30-oil-november-20pct-drop",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט בדרך לירידה חודשית של כ-20%, הראשונה מאז יוני",
+   "body": "לפי Reuters, הברנט עלה בבוקר ב-0.8% ל-$96.20 לחבית (חוזה ינואר, שפוקע היום; חוזה פברואר ב-$91.71) וה-WTI ב-1.07% ל-$83.97. שני החוזים בדרך לירידה של כ-20% בנובמבר. לפי Kpler, יצוא הנפט מהמפרץ עמד בספטמבר ובאוקטובר על כ-15 מיליון חביות ביום, הגבוה מאז פברואר.",
+   "src": "Reuters / CNA",
+   "url": "https://www.wol.com/2026/11/30/oil-heads-first-monthly-loss-in-five-middle-east-exports-6591711/",
+   "time": "06:03"
+  },
+  {
+   "id": "2026-11-30-gold-3700-copper",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "סחורות",
+   "tone": "pos",
+   "title": "הזהב עולה עד 1.4% לסביבת $3,700; הנחושת ירדה כ-17% בנובמבר",
+   "body": "לפי Saxo, הזהב עלה הבוקר בעד 1.4% לסביבת $3,700 לאונקיה והכסף עבר את $44. הנחושת בבורסת לונדון ירדה בכ-17% בנובמבר. מדד הדולר עמד על 104.08 והדולר על 159.61 ין.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-30-november-2026-30112026",
+   "time": "06:00"
+  },
+  {
+   "id": "2026-11-30-cyber-monday-adobe-151",
+   "date": "2026-11-30",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "צריכה",
+   "tone": "pos",
+   "title": "Adobe: ההוצאה המקוונת ב-Cyber Monday צפויה לשיא של $15.1 מיליארד",
+   "body": "Adobe Analytics צופה הוצאה מקוונת של $15.1 מיליארד בארה״ב ב-Cyber Monday, עלייה של 6.2% לעומת $14.25 מיליארד אשתקד. ב-Black Friday נרשמו $13.1 מיליארד (עלייה של 11.1%), מעל התחזית; לכל העונה (1.11–31.12) Adobe צופה $275.1 מיליארד, עלייה של 6.7%.",
+   "src": "Adobe Analytics / The Boston Report",
+   "url": "https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion/",
+   "time": "01:04"
+  },
+  {
+   "id": "2026-11-30-wsj-spacex-tesla-merger",
+   "date": "2026-11-30",
+   "t": [
+    "TSLA",
+    "SPCX"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "WSJ: SpaceX ו-Tesla מתקרבות למיזוג במניות; הסכם אפשרי עד סוף השנה",
+   "body": "לפי The Wall Street Journal, SpaceX ו-Tesla עשויות להגיע להסכם מיזוג במניות בלבד עד סוף השנה או זמן קצר אחריה, אך השיחות עשויות להימשך. השאלה הפתוחה העיקרית היא יחס ההמרה. שווי SpaceX כ-$1.8 טריליון ו-Tesla כ-$1.6 טריליון; השיחות הרשמיות החלו באוקטובר.",
+   "src": "WSJ / Cointelegraph",
+   "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
+   "time": "05:00"
+  },
+  {
+   "id": "2026-11-29-trump-starlink-iran-possible",
+   "date": "2026-11-29",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ״ייתכן״ שאיראן השתמשה ב-Starlink בתקיפות נגד כוחות ארה״ב",
+   "body": "טראמפ אמר ביום ראשון לכתבים מחוץ לבית הלבן שזה ״אפשרי״ שאיראן השתמשה ב-Starlink, בעקבות דיווח ב-Washington Post, אך לא אישר את הדיווח. SpaceX כינתה את הכתבה ״שקרית לחלוטין״ ודרשה תיקון; לפי דובר הפנטגון, אין בידי המשרד תיעוד שדוח כזה הגיע ללשכת שר ההגנה.",
+   "src": "Jerusalem Post / TechCrunch",
+   "url": "https://www.jpost.com/international/article-916533",
+   "time": "23:54"
+  },
+  {
+   "id": "2026-11-29-trump-huang-babe-ruth",
+   "date": "2026-11-29",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ מגן על ג׳נסן הואנג לפני העדויות בקונגרס: ״אנחנו רוצים את בייב רות בצד שלנו״",
+   "body": "טראמפ אמר ביום ראשון לכתבים שהוא תומך במנכ״ל Nvidia ג׳נסן הואנג, שיעיד השבוע בדלתיים סגורות מול ועדות בבית הנבחרים וביום חמישי בפני ועדת הבנקאות של הסנאט. באותה הזדמנות כינה טראמפ את הפסד ראש ממשלת ספרד סנצ׳ס ״חדשות נהדרות״.",
+   "src": "Jerusalem Post",
+   "url": "https://www.jpost.com/international/article-916533",
+   "time": "23:54"
+  },
+  {
+   "id": "2026-11-29-hassett-face-nation-nvidia-ai",
+   "date": "2026-11-29",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "Hassett: החזרת הואנג ״החלטה של המגזר הפרטי״; AI ״שונה מאוד״ מבועת הדוט-קום",
+   "body": "יועץ הכלכלה של הבית הלבן Kevin Hassett אמר ב-Face the Nation של CBS שהחזרת הואנג ל-Nvidia הייתה החלטת הדירקטוריון, ושמדובר ב״סוגיה של ביטחון לאומי״. לדבריו, חברות ה-AI ״מדפיסות כסף״ והמצב שונה מאוד מתקופת הדוט-קום. לפי Newsquawk, Hassett אמר שמגבלות הייצוא על שבבים מתקדמים יוחמרו אם יאומתו הדיווחים על שבבים שהגיעו לסין.",
+   "src": "CBS News / Newsquawk",
+   "url": "https://cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026",
+   "time": "21:02"
+  },
+  {
+   "id": "2026-11-30-ash-clariant-74",
+   "date": "2026-11-30",
+   "t": [
+    "ASH"
+   ],
+   "tag": "מיזוגים",
+   "tone": "pos",
+   "title": "Clariant תרכוש את Ashland ב-$74 למניה במזומן, שווי של $4.7 מיליארד",
+   "body": "Ashland הודיעה על מכירתה ל-Clariant השווייצרית תמורת $74 למניה במזומן, פרמיה של כ-29% על מחיר המניה הבלתי מושפע ב-8 ביוני ($57.46); שווי העסקה כ-$4.7 מיליארד. ההשלמה צפויה לקראת סוף 2027, בכפוף לאישור בעלי המניות ורגולטורים.",
+   "src": "Ashland (GlobeNewswire)",
+   "url": "https://www.stocktitan.net/news/ASH/ashland-agrees-to-sale-to-clariant-in-all-cash-transaction-valued-at-glvr0kcva6qa.html",
+   "time": "08:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-mtx-clariant-adsorbents",
+   "date": "2026-11-30",
+   "t": [
+    "MTX"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "Minerals Technologies תרכוש את חטיבת האדסורבנטים של Clariant ב-$957 מיליון",
+   "body": "Minerals Technologies תרכוש את חטיבת האדסורבנטים של Clariant בכ-$957 מיליון, במימון חוב חדש. לחטיבה מכירות של כ-$625 מיליון ו-EBITDA של כ-$90 מיליון ב-2026; החברה צופה סינרגיות של $25 מיליון לפחות והשלמה במחצית השנייה של 2027.",
+   "src": "Minerals Technologies (GlobeNewswire)",
+   "url": "https://www.stocktitan.net/news/MTX/minerals-technologies-inc-to-acquire-clariant-s-adsorbents-business-vauyujlq6ymw.html",
+   "time": "08:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-mchp-pmc-spinoff",
+   "date": "2026-11-30",
+   "t": [
+    "MCHP"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Microchip תפצל את פעילות מרכזי הנתונים לחברה בשם PMC Solutions ומעלה תחזית",
+   "body": "Microchip תפריד את יחידת Data Center Solutions לחברה עצמאית, PMC Solutions, שתפעל מ-1 באפריל 2027, ומתכננת הנפקה בתוך 12–18 חודשים תוך שמירה על 80% לפחות. החברה צופה כעת הכנסות במחצית העליונה של טווח התחזית ($1.573–1.638 מיליארד) לרבעון הנוכחי. המניה עלתה ב-1.4% במסחר הלילי ל-$61.20.",
+   "src": "RTTNews",
+   "url": "https://www.rttnews.com/3718816/microchip-to-spin-off-data-center-solutions-unit-lifts-q3-sales-outlook.aspx",
+   "time": "03:06",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-syf-redburn-sell",
+   "date": "2026-11-30",
+   "t": [
+    "SYF"
+   ],
+   "tag": "פיננסים",
+   "tone": "neg",
+   "title": "Rothschild Redburn מורידה את Synchrony ל״מכירה״; מחיר יעד $63",
+   "body": "Rothschild Redburn הורידה את ההמלצה על Synchrony Financial מ״נייטרלי״ ל״מכירה״ וחתכה את מחיר היעד ל-$63 מ-$78, בנימוק של לחץ מבני על שוק כרטיסי האשראי המותגים: חלופות BNPL וסוכני AI שעשויים להעביר יתרות לאשראי זול יותר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/rothschild-redburn-cuts-synchrony-financial-stock-rating-to-sell-on-bnpl-ai-agent-threats-93CH-5055106",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-msm-baird-upgrade",
+   "date": "2026-11-30",
+   "t": [
+    "MSM"
+   ],
+   "tag": "תעשייה",
+   "tone": "pos",
+   "title": "Baird מעלה את MSC Industrial ל״תשואת יתר״; מחיר יעד $137",
+   "body": "Baird העלתה את ההמלצה על MSC Industrial ל״תשואת יתר״ מ״נייטרלי״ והעלתה את מחיר היעד ל-$137 מ-$130. לפי הבית, הסיכון מירידת מחירי הטונגסטן מוגבל, ומחירי המחירון של הספקים ממשיכים לעלות. המניה נמצאת כ-18% מתחת לשיא.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/msc-industrial-stock-rating-upgraded-by-baird-on-limited-deflation-risk-price-target-raised-to-137-from-130-93CH-5055054",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-pgr-ms-underweight",
+   "date": "2026-11-30",
+   "t": [
+    "PGR"
+   ],
+   "tag": "ביטוח",
+   "tone": "neg",
+   "title": "Morgan Stanley מורידה את Progressive ל״משקל חסר״; מחיר יעד $200",
+   "body": "Morgan Stanley הורידה את ההמלצה על Progressive מ״משקל שוק״ ל״משקל חסר״ וחתכה את מחיר היעד ל-$200 מ-$235, בנימוק של האטה בצמיחה ותחרות גוברת בביטוח הרכב, שלהערכתה תימשך אל 2027. המניה נסחרה סביב $239.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/progressive-stock-rating-downgraded-by-morgan-stanley-on-slowing-growth-93CH-5055100",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-kim-stifel-hold",
+   "date": "2026-11-30",
+   "t": [
+    "KIM"
+   ],
+   "tag": "נדל״ן",
+   "tone": "neg",
+   "title": "Stifel מורידה את Kimco Realty ל״החזק״ אחרי עלייה של כ-33% השנה",
+   "body": "Stifel הורידה את ההמלצה על Kimco Realty מ״קנייה״ ל״החזק״ עם מחיר יעד של $27.25, בנימוק של תמחור מתוח אחרי תשואה של כ-33% מתחילת השנה וצמיחת FFO צפויה נמוכה מזו של המתחרות. המניה סמוך לשיא השנתי של $26.64.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/stifel-downgrades-kimco-stock-rating-to-hold-on-stretched-valuation-93CH-5055042",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-akzoy-db-buy",
+   "date": "2026-11-30",
+   "t": [
+    "AKZOY"
+   ],
+   "tag": "כימיה",
+   "tone": "pos",
+   "title": "Deutsche Bank מעלה את Akzo Nobel ל״קנייה״ בזכות המיזוג עם Axalta",
+   "body": "Deutsche Bank העלתה את ההמלצה על Akzo Nobel מ״החזק״ ל״קנייה״ והעלתה את מחיר היעד ל-€70 מ-€60. לפי הבית, המיזוג המוצע עם Axalta מוביל כעת את התזה, האינפלציה נראית מרוסנת יותר והתמחור אטרקטיבי.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/akzo-nobel-stock-rating-upgraded-by-deutsche-bank-on-merger-optimism-93CH-5055087",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-28-tsla-norway-fund-pay",
+   "date": "2026-11-28",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "קרן העושר של נורבגיה תצביע נגד חבילת השכר של מאסק לשנת 2025",
+   "body": "NBIM, המנהלת את קרן העושר של נורבגיה, תצביע באסיפה של Tesla ב-3 בדצמבר נגד אישור שכר הבכירים לשנת 2025 (הצבעה מייעצת), שבה תוגמל מאסק ב-$158.4 מיליארד לפי דוח ההצבעה. הקרן תתמוך בבחירה מחדש של מאסק, היו״ר רובין דנהולם וג׳יי.בי. סטראובל.",
+   "src": "TeslaNorth / NBIM",
+   "url": "https://teslanorth.com/2026/11/28/norway-wealth-fund-tesla-executive-pay-vote-2026/",
+   "time": "15:54",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-29-spcx-denies-wapo-starlink",
+   "date": "2026-11-29",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "חלל",
+   "tone": "neg",
+   "title": "SpaceX דוחה את דיווח ה-Washington Post על שימוש איראני ב-Starlink",
+   "body": "SpaceX כתבה ב-X שהדיווח, לפיו איראן השתמשה ב-Starlink לניהול תקיפות רחפנים נגד כוחות ארה״ב, ״שקרי לחלוטין״, ושאין לה ראיות לכך ״לא מבפנים ולא מהפנטגון״. החברה דרשה מהעיתון לחזור בו ולהתנצל; דובר הפנטגון אמר שאינו מכיר דוח כזה.",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "time": "21:46",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-29-nvda-mccaul-abc",
+   "date": "2026-11-29",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "חבר הקונגרס מקול: התערבות טראמפ בהחזרת הואנג ״לא הייתה ראויה״",
+   "body": "חבר בית הנבחרים הרפובליקני מייקל מקול אמר ב-ABC שהתערבות טראמפ בהחזרת ג׳נסן הואנג לתפקיד מנכ״ל Nvidia הייתה ״חסרת תקדים״ ו״לא ראויה״, וכינה את מעשי הואנג ״כמעט ריגול״ ו״סיכון לביטחון הלאומי״. הואנג צפוי להעיד השבוע בפני ועדות בקונגרס.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+   "time": "18:23",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-skhy-seoul-1144",
+   "date": "2026-11-30",
+   "t": [
+    "SKHY"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "SK hynix זינקה ב-11.44% בסיאול עם קרן הייצוב",
+   "body": "מניית SK hynix נסגרה בסיאול בעלייה של 11.44% ל-1,237,000 וון, ביום שבו הקוספי זינק ב-6.21% אחרי ההסכמה להזרים כסף לקרן ייצוב השוק (Yonhap). לפי bloomingbit, משקל החברה במדד MSCI לשווקים מתעוררים עולה ל-4.61% מ-1 בדצמבר.",
+   "src": "TECHi / Yonhap",
+   "url": "https://www.techi.com/kospi-jumps-korea-market-stabilization-fund-sk-hynix-samsung-skhy/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-tsm-taiwan-459",
+   "date": "2026-11-30",
+   "t": [
+    "TSM"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "TSMC עלתה ב-4.59% בטייוואן",
+   "body": "מניית TSMC עלתה בבורסת טייוואן ב-4.59% ל-2,280 דולר טייוואני, ביום של עליות חדות במניות השבבים באסיה.",
+   "src": "TECHi",
+   "url": "https://www.techi.com/kospi-jumps-korea-market-stabilization-fund-sk-hynix-samsung-skhy/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-mstr-msci-exit",
+   "date": "2026-11-30",
+   "t": [
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Strategy יוצאת היום ממדדי MSCI",
+   "body": "MSCI תוציא את Strategy ממדד MSCI USA, ולכן גם מ-MSCI World ו-ACWI, בסגירת המסחר היום, במסגרת מבחן חדש לחברות שרוב נכסיהן אינם תפעוליים. לפי Bitcoin Magazine, קרנות שעוקבות אחר מדדי MSCI הגלובליים מחזיקות כ-3.1% ממניות החברה. גם Metaplanet מוצאת מהמדדים.",
+   "src": "Bitcoin Magazine / KuCoin",
+   "url": "https://bitcoinmagazine.com/markets/msci-removes-strategy-mstr-usa-index",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-djt-notes-put-window",
+   "date": "2026-11-30",
+   "t": [
+    "DJT"
+   ],
+   "tag": "מדיה",
+   "tone": "neu",
+   "title": "Trump Media: חלון הפדיון במזומן של אג״ח להמרה נפתח היום",
+   "body": "לפי KuCoin, כ-$880 מיליון של אג״ח להמרה של Trump Media נכנסים היום לחלון שבו המחזיקים רשאים לדרוש פדיון במזומן. החברה רכשה בחזרה ב-17 בנובמבר אג״ח בהיקף $100 מיליון, והחוב שנותר עומד על כ-$883 מיליון.",
+   "src": "KuCoin / Trump Media 8-K",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-asml-europe-tech-up",
+   "date": "2026-11-30",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "ASML עולה באירופה עם מניות השבבים",
+   "body": "לפי Reuters, ASML, Soitec, Infineon ו-Aixtron עלו בבוקר ב-3% עד 4.6% והובילו את ענף הטכנולוגיה באירופה, שעלה ב-1.2%.",
+   "src": "Reuters",
+   "url": "https://www.1049thewolf.com/2026/11/30/european-shares-gain-on-tech-boost-spain-election-optimism/",
+   "time": "10:04",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-ifnny-europe-chips",
+   "date": "2026-11-30",
+   "t": [
+    "IFNNY"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Infineon בין המובילות באירופה עם ענף השבבים",
+   "body": "לפי Reuters, Infineon עלתה בבוקר יחד עם ASML, Soitec ו-Aixtron, בטווח של 3% עד 4.6%, כשה-STOXX 600 הוסיף 0.6%.",
+   "src": "Reuters",
+   "url": "https://www.1049thewolf.com/2026/11/30/european-shares-gain-on-tech-boost-spain-election-optimism/",
+   "time": "10:04",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-29-dboey-allfunds-eu",
+   "date": "2026-11-29",
+   "t": [
+    "DBOEY"
+   ],
+   "tag": "בורסות",
+   "tone": "pos",
+   "title": "Deutsche Börse קיבלה אישור אירופי ללא תנאים לרכישת Allfunds",
+   "body": "לפי Reuters, הנציבות האירופית אישרה ללא תנאים את רכישת Allfunds על ידי Deutsche Börse ב-€5.35 מיליארד ($5.87 מיליארד), הרכישה הגדולה בתולדות החברה. ההשלמה צפויה ברבעון הראשון של 2027, בכפוף לאישורים נוספים.",
+   "src": "Reuters / EuropeSays",
+   "url": "https://www.europesays.com/europe/193010/",
+   "time": "19:07",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-ateyy-tokyo-6pct",
+   "date": "2026-11-30",
+   "t": [
+    "ATEYY"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Advantest עלתה ב-6% בטוקיו עם מניות השבבים",
+   "body": "Advantest עלתה בבורסת טוקיו ב-6%, כשמניות השבבים וה-AI הובילו את הניקיי לשיא של שבועיים; Kioxia עלתה ב-12.38%.",
+   "src": "rallies.ai",
+   "url": "https://rallies.ai/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally-b5a6aa12257824cc",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-toely-tokyo-6pct",
+   "date": "2026-11-30",
+   "t": [
+    "TOELY"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Tokyo Electron עלתה ב-6% בטוקיו",
+   "body": "Tokyo Electron עלתה בבורסת טוקיו ב-6% עם מניות השבבים; Fujikura עלתה ב-9.2% ו-Furukawa Electric ב-11.58%.",
+   "src": "rallies.ai",
+   "url": "https://rallies.ai/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally-b5a6aa12257824cc",
+   "time": "10:55",
+   "k": "stock"
+  },
   {
    "id": "2026-11-29-opec-q1-2027-hold",
    "date": "2026-11-29",
