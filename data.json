@@ -44889,7 +44889,7 @@
   }
  ],
  "overview": {
-  "asOf": "30.11.2026 · 14:05",
+  "asOf": "30.11.2026 · 14:35",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -44963,8 +44963,8 @@
     "tone": "neg"
    },
    {
-    "h": "הנפט מתאושש בסוף חודש חלש",
-    "t": "ברנט עולה ל-$96.72 ו-WTI ל-$84.27 על רקע התקיפות במצר הורמוז; בנובמבר ירד הנפט בכ-20%, לפי Reuters.",
+    "h": "הנפט עולה, OPEC+ ללא שינוי",
+    "t": "ברנט ו-WTI עולים בכ-1.2%–1.3% אחרי ש-OPEC+ השאירה את מכסות הרבעון הראשון ללא שינוי; טראמפ אמר ל-Axios שישראל צריכה להמתין עם תקיפה באיראן עד שתוקם ממשלה.",
     "tone": "neu"
    },
    {
@@ -45042,7 +45042,7 @@
    "from": 19.3,
    "note": "לפי The Company Chronicle, המדד ירד ב-4.28 נקודות ל-24.01, אחרי 28.29 ביום רביעי ו-35.89 ב-20.11."
   },
-  "rev": 202611301405,
+  "rev": 202611301435,
   "market": {
    "note": "סגירה ביום שישי, 27.11.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל). לפי AP, ה-S&P 500 עלה ב-114.71 נקודות והדאו ב-591.99 נקודות, ובשבוע כולו עלו המדדים ב-5.5% עד 6.7%. מניות הזיכרון והאופטיקה הובילו: Sandisk עלתה ב-15.87% ו-Coherent ב-13.09% (PANews), Tesla עלתה ב-5.2% ו-Amazon ב-4.0% (The Company Chronicle). הברנט ירד ב-1.2% ל-$95.44 לפני פגישת OPEC+ ביום ראשון (Reuters). מתחילת נובמבר ה-S&P 500 עדיין בירידה של 3.7%; יום המסחר האחרון של החודש ביום שני.",
    "idx": [
@@ -138172,6 +138172,86 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-11-30-trump-israel-iran-wait",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ל-Axios: ישראל צריכה להמתין עם תקיפה באיראן עד שתוקם ממשלה חדשה",
+   "body": "בראיון קצר ל-Axios ביום שני אמר טראמפ: \"צריך לברר מי הממשלה לפני שיוצאים לתקיפה נגד איראן\", והשיב בשלילה לשאלה אם נתן לנתניהו אור ירוק לתקיפות חדשות. לדבריו, נתניהו טוען שאיראן מנסה לפתח נשק כימי, אך הביע ספק לגבי מידת הדחיפות של האיום.",
+   "src": "Israel Hayom / Axios",
+   "url": "https://www.israelhayom.com/2026/11/30/trump-israel-hold-off-iran-strike-netanyahu-eisenkot-government/",
+   "time": "13:23"
+  },
+  {
+   "id": "2026-11-30-trump-iran-starlink",
+   "date": "2026-11-30",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ייתכן שלאיראן הייתה גישה ל-Starlink במהלך המלחמה; SpaceX מכחישה",
+   "body": "טראמפ אמר שייתכן שאיראן השתמשה ב-Starlink במהלך המלחמה. לפי דיווח, מסמך מסווג שהוגש לשר ההגנה הגסת׳ פירט את השימוש האיראני ברשת; SpaceX הגדירה את הדיווח \"שקרי לחלוטין\", לפי Newsquawk.",
+   "src": "Newsquawk",
+   "url": "https://newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-11-30-opec-q1-quotas",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "OPEC+ השאירה את מכסות הרבעון הראשון של 2027 ללא שינוי",
+   "body": "הקרטל האריך את בחינת כושר הייצור אל תוך 2027, עם החלטה על הייצור עד יוני. WTI עלה ב-1.3% וברנט ב-1.2%, לפי Newsquawk.",
+   "src": "Newsquawk",
+   "url": "https://newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-11-30-china-banks-deposit-cut",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "סין",
+   "tone": "neu",
+   "title": "Reuters: הבנקים הגדולים בסין יורידו את ריבית הפיקדונות הבין-בנקאיים ל-1.25%",
+   "body": "לפי מקורות של Reuters, הבנקים הגדולים יורידו את ריבית הייחוס לפיקדונות לפי דרישה בשוק הבין-בנקאי ל-1.25% מ-1.40%, החל ממחר. מדד מנהלי הרכש התעשייתי הרשמי עמד בנובמבר על 49.4, בהתאם לתחזית.",
+   "src": "Newsquawk / Reuters",
+   "url": "https://newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-11-30-mu-premarket",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "MU"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Micron עולה ב-4.1% במסחר המקדים עם מניות הזיכרון",
+   "body": "המניה נסחרה ב-$673.35 במסחר המקדים, בהמשך להתאוששות החדה של מניות הזיכרון; בסיאול זינקו SK hynix ו-Samsung.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+   "time": "12:22"
+  },
+  {
+   "id": "2026-11-30-sndk-premarket",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Sandisk עולה ב-6.1% במסחר המקדים",
+   "body": "המניה נסחרה ב-$90.55 במסחר המקדים, יחד עם Micron, בהמשך להתאוששות החדה של מניות הזיכרון, לפי Forbes.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+   "time": "12:22"
+  },
   {
    "id": "2026-11-30-lind-advance",
    "date": "2026-11-30",
