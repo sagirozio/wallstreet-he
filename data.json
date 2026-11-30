@@ -44889,7 +44889,7 @@
   }
  ],
  "overview": {
-  "asOf": "30.11.2026 · 15:05",
+  "asOf": "30.11.2026 · 15:40",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -44949,7 +44949,7 @@
   "brief": [
    {
     "h": "החוזים עולים, השבבים מובילים",
-    "t": "במסחר המקדים Marvell עולה בכ-6.9% לפני הדוח השבוע ו-Tesla בכ-2% על דיווח המיזוג עם SpaceX, בעוד Nvidia מפגרת לפני עדויות הואנג בקונגרס.",
+    "t": "במסחר המקדים Micron עולה בכ-4% ו-Marvell בכ-3.6% לפני הדוח מחר, Tesla עולה על דיווח המיזוג עם SpaceX ו-Nvidia מפגרת לפני עדויות הואנג בקונגרס.",
     "tone": "pos"
    },
    {
@@ -44958,14 +44958,14 @@
     "tone": "pos"
    },
    {
+    "h": "Targa קונה את Kinetik ב-$13.3 מיליארד",
+    "t": "Targa Resources תשלם $26.25 במזומן ו-0.1042 מניות לכל מניה של Kinetik (שווי $56), כולל חוב נטו של כ-$4.1 מיליארד; Kinetik יורדת בכ-6.7% במסחר המקדים.",
+    "tone": "neu"
+   },
+   {
     "h": "השווקים מתמחרים העלאת ריבית",
     "t": "תשואת ה-10 שנים עלתה לסביבת 4.94% ושוקי הכסף מתמחרים במלואה העלאה של 0.25% בהחלטת הפד ב-9 בדצמבר, לפי LSEG.",
     "tone": "neg"
-   },
-   {
-    "h": "הנפט עולה, OPEC+ ללא שינוי",
-    "t": "ברנט ו-WTI עולים בכ-1.2%–1.3% אחרי ש-OPEC+ השאירה את מכסות הרבעון הראשון ללא שינוי; טראמפ אמר ל-Axios שישראל צריכה להמתין עם תקיפה באיראן עד שתוקם ממשלה.",
-    "tone": "neu"
    },
    {
     "h": "שבוע התעסוקה והואנג בקונגרס",
@@ -45042,7 +45042,7 @@
    "from": 19.3,
    "note": "לפי The Company Chronicle, המדד ירד ב-4.28 נקודות ל-24.01, אחרי 28.29 ביום רביעי ו-35.89 ב-20.11."
   },
-  "rev": 202611301505,
+  "rev": 202611301540,
   "market": {
    "note": "סגירה ביום שישי, 27.11.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל). לפי AP, ה-S&P 500 עלה ב-114.71 נקודות והדאו ב-591.99 נקודות, ובשבוע כולו עלו המדדים ב-5.5% עד 6.7%. מניות הזיכרון והאופטיקה הובילו: Sandisk עלתה ב-15.87% ו-Coherent ב-13.09% (PANews), Tesla עלתה ב-5.2% ו-Amazon ב-4.0% (The Company Chronicle). הברנט ירד ב-1.2% ל-$95.44 לפני פגישת OPEC+ ביום ראשון (Reuters). מתחילת נובמבר ה-S&P 500 עדיין בירידה של 3.7%; יום המסחר האחרון של החודש ביום שני.",
    "idx": [
@@ -138172,6 +138172,574 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-11-30-trgp-kntk-deal",
+   "date": "2026-11-30",
+   "t": [
+    "TRGP",
+    "KNTK"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "Targa Resources תרכוש את Kinetik בעסקה של $13.3 מיליארד",
+   "body": "לפי הודעת החברות, בעלי מניות Kinetik יקבלו $26.25 במזומן ועוד 0.1042 מניות Targa לכל מניה, שווי של $56 לפי מחיר הסגירה ב-25 בנובמבר; העסקה כוללת חוב נטו של כ-$4.1 מיליארד. כושר העיבוד של Targa באגן הפרמיאן יגדל בכ-25% לכ-14 Bcf ביום, והשלמה צפויה ברבעון הראשון של 2027.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411751/14074/en/targa-resources-corp-to-acquire-kinetik-holdings-inc-in-an-immediately-accretive-transaction.html",
+   "time": "13:00"
+  },
+  {
+   "id": "2026-11-30-global-stocks-monthly-drop",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "שווקים",
+   "tone": "neg",
+   "title": "המניות בעולם בדרך לירידה חודשית של 3.5%, הגדולה מאז מרץ",
+   "body": "לפי Reuters, מדד MSCI העולמי עולה היום ב-0.5% אך בדרך לירידה של כ-3.5% בנובמבר. האירו יורד ל-$1.09, קרוב לשפל של 20 חודשים, והזהב יורד ב-0.25% לכ-$3,661 לאונקיה בדרך לירידה חודשית שלישית ברציפות.",
+   "src": "Reuters",
+   "url": "https://lufkindailynews.com/news_reuters/business/stocks-rally-in-risk-heavy-week-nvidia-back-in-spotlight/article_c399e52d-9f14-5520-b3f2-ec6d1bd6460d.html",
+   "time": "14:42"
+  },
+  {
+   "id": "2026-11-30-skhy-ohio-dram-fab",
+   "date": "2026-11-30",
+   "t": [
+    "SKHY",
+    "INTC"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "דיווח: SK hynix מתכננת מפעל DRAM ראשון בארה״ב באתר של Intel באוהיו",
+   "body": "לפי Maeil Business Newspaper, כפי שדווח ב-Stocktwits, SK hynix מתכננת להתחיל לבנות עד סוף 2026 מפעל DRAM בקמפוס של Intel בניו אלבני, ונמצאת במגעים מפורטים עם הממשל; התזמון קשור לזיכוי מס של 35% לייצור שבבים. ADR של SK hynix עלה בכ-7% במסחר המקדים ו-Intel בכ-2%.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-plans-ohio-chip-fab-potentially-putting-intel-delayed-campus-to-use/cNR4gmFR9FF",
+   "time": "14:20"
+  },
+  {
+   "id": "2026-11-30-trump-nvidia-blackwell-obsolete",
+   "date": "2026-11-30",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: Nvidia תחשוף בקרוב שני מוצרים שיהפכו את Blackwell למיושן",
+   "body": "בשיחה עם כתבים בוושינגטון ביום ראשון אמר טראמפ שג׳נסן הואנג ישיק בקרוב שבב מתקדם בהרבה מ-Blackwell ו״שני מוצרים חדשים״ שיהפכו אותו למיושן, לפי BigGo Finance ו-CoinCentral. הוא לא פירט שמות מוצרים או מועדים.",
+   "src": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/81ba42f3-4375-4f2b-a940-b60697861cb0",
+   "time": "00:55"
+  },
+  {
+   "id": "2026-11-30-arete-spacex-telecom",
+   "date": "2026-11-30",
+   "t": [
+    "VZ",
+    "T",
+    "TMUS"
+   ],
+   "tag": "תקשורת",
+   "tone": "neg",
+   "title": "Arete מורידה את Verizon ו-AT&T: SpaceX עשויה להפוך למפעילה רביעית",
+   "body": "Arete הורידה את AT&T ל״מכירה״ (יעד $19) ואת Verizon ל״נייטרלי״ (יעד $50), בהערכה ש-SpaceX תיכנס לשוק הסלולר בסוף 2028 ותיקח 8% מהצטרפויות המנויים עד 2030, לפי Stocktwits. Arete ציינה גם את T-Mobile כיעד רכישה אפשרי ל-SpaceX.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/telecom-stocks-face-space-x-threat-arete-sees-new-entrant-taking-8-of-us-postpaid-phone-gross-adds-by-2030/cNR4gH4R9Fq",
+   "time": "14:30"
+  },
+  {
+   "id": "2026-11-30-anthropic-lockup-dec15",
+   "date": "2026-11-30",
+   "t": [
+    "ANT"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Anthropic: כ-300 מיליון מניות ישתחררו מחסימה ב-15 בדצמבר",
+   "body": "לפי Stocktwits, שחרור החסימה הראשון לאחר ההנפקה יחול על כ-300 מיליון מניות ב-15 בדצמבר, והמניה תצטרף לנאסד״ק 100 ב-21 בדצמבר. המניה הונפקה ב-$83, נפתחה בכ-$115 ב-19 בנובמבר וירדה עד $73.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-hearings-anthropic-ipo-bitcoin-record-losing-streak-wall-street-s-rebound-faces-3-tests-this-week/cNR4Q4WR9FZ",
+   "time": "13:33"
+  },
+  {
+   "id": "2026-11-30-redburn-initiates-banks",
+   "date": "2026-11-30",
+   "t": [
+    "JPM",
+    "C",
+    "BAC",
+    "WFC"
+   ],
+   "tag": "בנקים",
+   "tone": "neu",
+   "title": "Rothschild Redburn מתחילה סיקור של הבנקים הגדולים",
+   "body": "לפי StockNow, Rothschild Redburn פתחה סיקור על JPMorgan בהמלצת ״קנייה״ (יעד $390) ועל Citigroup ב״קנייה״ (יעד $150), ועל Bank of America ו-Wells Fargo בהמלצת ״נייטרלי״ (יעדים $54 ו-$79).",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-kntk-premarket-deal",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "KNTK"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neg",
+   "title": "Kinetik יורדת בכ-6.7% במסחר המקדים אחרי הסכם הרכישה עם Targa",
+   "body": "לפי Stocktwits, המניה יורדת אחרי שהוכרזה העסקה בשווי של $56 למניה (במזומן ובמניות Targa); Kinetik זינקה בשבוע שעבר על הדיווחים הראשונים על המגעים. Targa נסחרת בירידה קלה.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/targa-strikes-13-3-b-deal-for-kinetik-here-s-what-shareholders-get/cNR4WJ1R9Fr",
+   "time": "14:46"
+  },
+  {
+   "id": "2026-11-30-rblx-davidson-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "RBLX"
+   ],
+   "tag": "גיימינג",
+   "tone": "pos",
+   "title": "DA Davidson מעלה את Roblox ל״קנייה״; מחיר יעד $70",
+   "body": "DA Davidson העלתה את ההמלצה מ״נייטרלי״ והעלתה את היעד מ-$48 ל-$70, בנימוק שכלי היצירה מבוססי AI יגדילו את המעורבות ושהחשש מ-GTA VI כבר מגולם. המניה עולה בכ-3% במסחר המקדים, לפי Stocktwits.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/rblx-stock-upgraded-da-davidson-says-gta-vi-concerns-feel-well-understood-sees-ai-driven-growth-ahead/cNR4Wc9R9FA",
+   "time": "14:39"
+  },
+  {
+   "id": "2026-11-30-tsla-clsa-outperform",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "pos",
+   "title": "CLSA מעלה את Tesla ל״תשואת יתר״; מחיר יעד $520",
+   "body": "לפי StockNow, CLSA העלתה את ההמלצה על Tesla מ״החזק״ ל״תשואת יתר״ עם מחיר יעד של $520.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-gs-ubs-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "GS"
+   ],
+   "tag": "בנקים",
+   "tone": "pos",
+   "title": "UBS מעלה את Goldman Sachs ל״קנייה״; מחיר יעד $1,010",
+   "body": "לפי StockNow, UBS העלתה את ההמלצה על Goldman Sachs מ״נייטרלי״ ל״קנייה״ עם מחיר יעד של $1,010.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-evr-ubs-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "EVR"
+   ],
+   "tag": "בנקים",
+   "tone": "pos",
+   "title": "UBS מעלה את Evercore ל״קנייה״; מחיר יעד $360",
+   "body": "לפי StockNow, UBS העלתה את ההמלצה על בנק ההשקעות Evercore מ״נייטרלי״ ל״קנייה״ עם מחיר יעד של $360.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-pg-cowen-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "PG"
+   ],
+   "tag": "צריכה",
+   "tone": "pos",
+   "title": "TD Cowen מעלה את Procter & Gamble ל״קנייה״; מחיר יעד $193",
+   "body": "לפי StockNow, TD Cowen העלתה את ההמלצה על Procter & Gamble מ״החזק״ ל״קנייה״ עם מחיר יעד של $193.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-afrm-ubs-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "AFRM"
+   ],
+   "tag": "פינטק",
+   "tone": "pos",
+   "title": "UBS מעלה את Affirm ל״קנייה״; מחיר יעד $90",
+   "body": "לפי StockNow, UBS העלתה את ההמלצה על Affirm מ״נייטרלי״ ל״קנייה״ עם מחיר יעד של $90.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-coin-jefferies-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Jefferies מתחילה סיקור על Coinbase בהמלצת ״קנייה״; יעד $151",
+   "body": "לפי StockNow, Jefferies פתחה סיקור על Coinbase בהמלצת ״קנייה״ ומחיר יעד של $151, ביום שבו הביטקוין נסחר סביב $59-60 אלף.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-crcl-jefferies-hold",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "CRCL"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "Jefferies מתחילה סיקור על Circle בהמלצת ״החזק״; Circle עולה ב-0.7%",
+   "body": "Jefferies פתחה סיקור על Circle Internet Group בהמלצת ״החזק״ ומחיר יעד של $54, מעל מחיר המניה. המניה עלתה ב-0.7% במסחר המקדים, לפי Investing.com.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-microchip-circle-and-globus-medical-gain-5055546",
+   "time": "14:21"
+  },
+  {
+   "id": "2026-11-30-anf-jefferies-hold",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "ANF"
+   ],
+   "tag": "קמעונאות",
+   "tone": "neg",
+   "title": "Jefferies מורידה את Abercrombie & Fitch ל״החזק״",
+   "body": "Jefferies הורידה את ההמלצה על Abercrombie & Fitch מ״קנייה״ ל״החזק״ עם מחיר יעד של $185, לפי StockNow; לפי Seeking Alpha, האנליסטים מעריכים שיחס הסיכוי-סיכון מאוזן יותר כעת.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-logi-jpm-underweight",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "LOGI"
+   ],
+   "tag": "חומרה",
+   "tone": "neg",
+   "title": "JPMorgan מורידה את Logitech ל״משקל חסר״; מחיר יעד $79",
+   "body": "לפי StockNow, JPMorgan הורידה את ההמלצה על Logitech מ״נייטרלי״ ל״משקל חסר״ עם מחיר יעד של $79.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-pbr-jpm-neutral",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "PBR"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neg",
+   "title": "JPMorgan מורידה את Petrobras ל״נייטרלי״; מחיר יעד $18",
+   "body": "לפי StockNow, JPMorgan הורידה את ההמלצה על Petrobras מ״משקל יתר״ ל״נייטרלי״ עם מחיר יעד של $18.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-psa-scotia-perform",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "PSA"
+   ],
+   "tag": "נדל״ן",
+   "tone": "neg",
+   "title": "Scotiabank מורידה את Public Storage ל״ביצועי שוק״; יעד $343",
+   "body": "לפי StockNow, Scotiabank הורידה את ההמלצה על Public Storage מ״תשואת יתר״ ל״ביצועי שוק״ עם מחיר יעד של $343.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-maa-bofa-neutral",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "MAA"
+   ],
+   "tag": "נדל״ן",
+   "tone": "neg",
+   "title": "BofA מורידה את Mid-America Apartment ל״נייטרלי״; יעד $135",
+   "body": "לפי StockNow, BofA Securities הורידה את ההמלצה על קרן הדירות Mid-America Apartment Communities מ״קנייה״ ל״נייטרלי״ עם מחיר יעד של $135.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-dy-bofa-underperform",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "DY"
+   ],
+   "tag": "תשתיות",
+   "tone": "neg",
+   "title": "BofA מורידה את Dycom בשתי דרגות ל״תשואת חסר״; יעד $180",
+   "body": "לפי StockNow, BofA Securities הורידה את ההמלצה על Dycom Industries מ״קנייה״ ישירות ל״תשואת חסר״ עם מחיר יעד של $180.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-irdm-barclays-ew",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "IRDM"
+   ],
+   "tag": "תקשורת",
+   "tone": "neg",
+   "title": "Barclays מורידה את Iridium ל״משקל שוק״; יעד $46",
+   "body": "לפי StockNow, Barclays הורידה את ההמלצה על Iridium Communications מ״משקל יתר״ ל״משקל שוק״ עם מחיר יעד של $46, באותו יום שבו העלתה את AST SpaceMobile ואת Viasat.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-asts-barclays-ew",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "ASTS"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "Barclays מעלה את AST SpaceMobile ל״משקל שוק״; יעד $30",
+   "body": "לפי StockNow, Barclays העלתה את ההמלצה על AST SpaceMobile מ״משקל חסר״ ל״משקל שוק״ עם מחיר יעד של $30.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-vsat-barclays-ow",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "VSAT"
+   ],
+   "tag": "תקשורת",
+   "tone": "pos",
+   "title": "Barclays מעלה את Viasat ל״משקל יתר״; מחיר יעד $100",
+   "body": "לפי StockNow, Barclays העלתה את ההמלצה על Viasat מ״משקל שוק״ ל״משקל יתר״ עם מחיר יעד של $100.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-axta-db-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "AXTA"
+   ],
+   "tag": "כימיה",
+   "tone": "pos",
+   "title": "Deutsche Bank מעלה את Axalta ל״קנייה״; מחיר יעד $46",
+   "body": "לפי StockNow, Deutsche Bank העלתה את ההמלצה על Axalta Coating Systems מ״החזק״ ל״קנייה״ עם מחיר יעד של $46, במקביל להעלאת Akzo Nobel, שותפתה למיזוג.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-gmed-btig-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "GMED"
+   ],
+   "tag": "מכשור רפואי",
+   "tone": "pos",
+   "title": "BTIG מעלה את Globus Medical ל״קנייה״; המניה עולה ב-1.8%",
+   "body": "BTIG העלתה את ההמלצה על Globus Medical מ״נייטרלי״ ל״קנייה״ עם מחיר יעד של $85, לפי StockNow. המניה עלתה ב-1.8% ל-$74.19 במסחר המקדים, לפי Investing.com.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-nvo-scotia-outperform",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "NVO"
+   ],
+   "tag": "פארמה",
+   "tone": "pos",
+   "title": "Scotiabank מתחילה סיקור על Novo Nordisk ב״תשואת יתר״; יעד $50",
+   "body": "לפי StockNow, Scotiabank פתחה סיקור על Novo Nordisk בהמלצת ״תשואת יתר״ ומחיר יעד של $50.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-se-gs-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "SE"
+   ],
+   "tag": "אינטרנט",
+   "tone": "pos",
+   "title": "Goldman Sachs מתחילה סיקור על Sea בהמלצת ״קנייה״; יעד $99",
+   "body": "לפי StockNow, Goldman Sachs פתחה סיקור על Sea Limited בהמלצת ״קנייה״ ומחיר יעד של $99; באותו יום פתחה סיקור גם על Grab ב״קנייה״.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-casy-ms-ew",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "CASY"
+   ],
+   "tag": "קמעונאות",
+   "tone": "neu",
+   "title": "Morgan Stanley מתחילה סיקור על Casey's ב״משקל שוק״; יעד $780",
+   "body": "לפי StockNow, Morgan Stanley פתחה סיקור על רשת תחנות הדלק והנוחות Casey's General Stores בהמלצת ״משקל שוק״ ומחיר יעד של $780.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-incy-citi-neutral",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "INCY"
+   ],
+   "tag": "ביוטק",
+   "tone": "neu",
+   "title": "Citi מתחילה סיקור על Incyte בהמלצת ״נייטרלי״; יעד $152",
+   "body": "לפי StockNow, Citi פתחה סיקור על Incyte בהמלצת ״נייטרלי״ ומחיר יעד של $152.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-vg-jefferies-hold",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "VG"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "Jefferies מתחילה סיקור על Venture Global ב״החזק״; יעד $13",
+   "body": "לפי StockNow, Jefferies פתחה סיקור על יצרנית ה-LNG Venture Global בהמלצת ״החזק״ ומחיר יעד של $13.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-ltm-bofa-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "LTM"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "BofA מתחילה סיקור על LATAM Airlines בהמלצת ״קנייה״; יעד $57",
+   "body": "לפי StockNow, BofA Securities פתחה סיקור על LATAM Airlines בהמלצת ״קנייה״ ומחיר יעד של $57.",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-five-freedom-buy",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "FIVE"
+   ],
+   "tag": "קמעונאות",
+   "tone": "pos",
+   "title": "Freedom Broker מתחילה סיקור על Five Below ב״קנייה״; יעד $346",
+   "body": "לפי StockNow, Freedom Broker פתחה סיקור על Five Below בהמלצת ״קנייה״ ומחיר יעד של $346, ועל Ollie's בהמלצת ״החזק״ (יעד $98).",
+   "src": "StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/ziahoadb86rq0kj3vsibhp2k/us-broker-moves-tsla-upgraded-at-clsa-syf-downgraded-at-rothschild-redburn",
+   "time": "15:02"
+  },
+  {
+   "id": "2026-11-30-kr-preview-q3",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "KR"
+   ],
+   "tag": "קמעונאות",
+   "tone": "neu",
+   "title": "Kroger עולה ב-0.7% במסחר המקדים לקראת הדוח ביום רביעי",
+   "body": "לפי Investing.com, Kroger תדווח לפני הפתיחה ב-3 בדצמבר; הצפי הוא לרווח של $1.16 למניה (כ-10.5% יותר משנה שעברה) ולהכנסות של כ-$34.58 מיליארד.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-microchip-circle-and-globus-medical-gain-5055546",
+   "time": "14:21"
+  },
+  {
+   "id": "2026-11-30-mrvl-preview-q3",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "MRVL"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Marvell עולה בכ-3.6% במסחר המקדים לפני הדוח מחר",
+   "body": "לפי Stocktwits, Marvell תדווח ביום שלישי אחרי הסגירה; לפי Koyfin, הצפי להכנסות של $3.15 מיליארד (52%+) ולרווח מתואם של $1.10 למניה. העסקה המוצעת עם Lumentum במוקד.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-rise-as-tech-stocks-extend-gains-nvda-skhy-mrvl-sndk-in-focus/cNR4aSiR9FL",
+   "time": "12:27"
+  },
+  {
+   "id": "2026-11-30-rbrk-reports-today",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "RBRK"
+   ],
+   "tag": "תוכנה",
+   "tone": "neu",
+   "title": "Rubrik מדווחת היום אחרי הסגירה",
+   "body": "Rubrik תפרסם את תוצאות הרבעון השלישי של שנת הכספים 2027 היום אחרי הסגירה; לפי Finnhub, הצפי לרווח של $0.08 למניה ולהכנסות של כ-$440 מיליון.",
+   "src": "Finviz",
+   "url": "https://finviz.com/news/420947/rubrik-to-report-third-quarter-fiscal-2027-financial-results-on-november-30-2026",
+   "time": "15:30"
+  },
+  {
+   "id": "2026-11-30-kkr-coco-ichibanya",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "KKR"
+   ],
+   "tag": "השקעות",
+   "tone": "neu",
+   "title": "KKR תציע לרכוש את רשת הקארי היפנית CoCo Ichibanya",
+   "body": "קרנות בניהול KKR יציעו ¥1,250 למניה בהצעת רכש ל-Ichibanya (CoCo Ichibanya), פרמיה של 39.35% על ממוצע ששת החודשים עד 28 באוגוסט. הדירקטוריון ו-House Foods, המחזיקה בכ-51%, תומכים בהצעה.",
+   "src": "Business Wire / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kkr-announces-tender-offer-acquire-102100471.html",
+   "time": "12:21"
+  },
   {
    "id": "2026-11-30-smmt-harmoni3",
    "date": "2026-11-30",
