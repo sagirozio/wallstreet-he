@@ -44889,7 +44889,7 @@
   }
  ],
  "overview": {
-  "asOf": "30.11.2026 · 12:05",
+  "asOf": "30.11.2026 · 13:10",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -44949,7 +44949,7 @@
   "brief": [
    {
     "h": "החוזים עולים, השבבים מובילים",
-    "t": "במסחר המקדים עלו Micron ב-3.9%, Marvell ו-TSMC ב-3.5% ו-Broadcom ב-2%, אחרי זינוק של 11.44% ב-SK hynix בסיאול; Nvidia ירדה ב-0.9%, לפי TECHi.",
+    "t": "במסחר המקדים עלו Sandisk ב-6.1%, Micron ב-4.1% ו-AMD ב-2.1%, ו-Tesla ב-1.6% על דיווח המיזוג עם SpaceX; Nvidia ירדה בכ-1%, לפי Forbes.",
     "tone": "pos"
    },
    {
@@ -44958,8 +44958,8 @@
     "tone": "neg"
    },
    {
-    "h": "OPEC+ לא שינתה את התפוקה",
-    "t": "לפי Reuters, OPEC+ הסכימה עקרונית להשאיר את היעדים לרבעון הראשון של 2027 ודחתה את קביעת המכסות ליוני, על רקע תקיפות החות׳ים ומוקשים ליד הורמוז.",
+    "h": "הנפט מתאושש בסוף חודש חלש",
+    "t": "ברנט עולה ל-$96.72 ו-WTI ל-$84.27 על רקע התקיפות במצר הורמוז, אחרי ש-OPEC+ השאירה את היעדים לרבעון הראשון ללא שינוי; בנובמבר ירד הנפט בכ-20%.",
     "tone": "neu"
    },
    {
@@ -44968,8 +44968,8 @@
     "tone": "neu"
    },
    {
-    "h": "Nvidia בקונגרס, דוחות Marvell ו-Salesforce",
-    "t": "ג׳נסן הואנג ייפגש ב-1 בדצמבר עם שלוש ועדות בבית הנבחרים במהלך GTC בוושינגטון; Marvell מדווחת בשלישי, Salesforce ו-Snowflake ברביעי, Kroger ו-Dollar General בחמישי.",
+    "h": "הואנג בקונגרס, הנאסד״ק 100 מתעדכן",
+    "t": "ג׳נסן הואנג ייפגש בשלישי עם שלוש ועדות בבית הנבחרים ויעיד בחמישי בסנאט; דירוג העדכון השנתי של הנאסד״ק 100 ננעל היום, ו-Marvell מדווחת בשלישי.",
     "tone": "neu"
    }
   ],
@@ -45042,7 +45042,7 @@
    "from": 19.3,
    "note": "לפי The Company Chronicle, המדד ירד ב-4.28 נקודות ל-24.01, אחרי 28.29 ביום רביעי ו-35.89 ב-20.11."
   },
-  "rev": 202611301205,
+  "rev": 202611301310,
   "market": {
    "note": "סגירה ביום שישי, 27.11.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל). לפי AP, ה-S&P 500 עלה ב-114.71 נקודות והדאו ב-591.99 נקודות, ובשבוע כולו עלו המדדים ב-5.5% עד 6.7%. מניות הזיכרון והאופטיקה הובילו: Sandisk עלתה ב-15.87% ו-Coherent ב-13.09% (PANews), Tesla עלתה ב-5.2% ו-Amazon ב-4.0% (The Company Chronicle). הברנט ירד ב-1.2% ל-$95.44 לפני פגישת OPEC+ ביום ראשון (Reuters). מתחילת נובמבר ה-S&P 500 עדיין בירידה של 3.7%; יום המסחר האחרון של החודש ביום שני.",
    "idx": [
@@ -138172,6 +138172,90 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-11-30-ndx-reconstitution-cutoff",
+   "date": "2026-11-30",
+   "t": [
+    "NBIS",
+    "CRWV"
+   ],
+   "tag": "מדדים",
+   "tone": "neu",
+   "title": "דירוג השווי לעדכון השנתי של הנאסד״ק 100 ננעל היום בסגירה; Nebius ו-CoreWeave סמוכות לסף",
+   "body": "לפי TipRanks, חברה צריכה להיות בין 125 הגדולות בשווי כדי לשמור על מקומה במדד, והדירוג ייקבע לפי מחירי הסגירה של היום. Nasdaq תודיע על השינויים ב-11 בדצמבר והם ייכנסו לתוקף ב-21 בדצמבר; Nebius ירדה כ-40% בנובמבר ו-CoreWeave כ-20%.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/nebius-nbis-and-coreweave-crwv-are-rising-pre-market-but-nasdaq-100-exit-risk-looms-heres-what-to-watch",
+   "time": "12:18"
+  },
+  {
+   "id": "2026-11-30-oil-rebound-monday",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט עולה ב-1.5% ביום האחרון של חודש של ירידות",
+   "body": "לפי TipRanks, ברנט עלה ב-1.34% ל-$96.72 לחבית ו-WTI ב-1.49% ל-$84.27, על רקע התקיפות על מכליות במצר הורמוז ועל מתקני אנרגיה בסעודיה. שני החוזים בדרך לירידה של כ-20% בנובמבר, לפי Reuters.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+   "time": "12:38"
+  },
+  {
+   "id": "2026-11-30-asia-tariffs-vietnam-deal",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "סחר",
+   "tone": "neu",
+   "title": "אסיה מתעלמת מהמכסים החדשים; וייטנאם: המשא ומתן עם ארה״ב ״הסתיים למעשה״",
+   "body": "לפי Fortune, ראש ממשלת וייטנאם אמר ב-27 בנובמבר שהצדדים משלימים פרטים טכניים לחתימה על הסכם, שיכול להוריד את המכס המוצע מ-35% ל-20%. ה-USTR קבע את 5 בינואר כמועד אחרון להערות על המכסים המוצעים על 14 שותפות סחר.",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/11/30/asia-markets-trump-tariffs-vietnam-china/",
+   "time": "12:20"
+  },
+  {
+   "id": "2026-11-30-nvda-premarket-huang-hearings",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Nvidia יורדת בכ-1% במסחר המקדים לפני עדויות הואנג",
+   "body": "לפי Forbes, המניה ירדה ל-$149.03 בעוד מניות ה-AI האחרות עולות. ג׳נסן הואנג ייפגש ביום שלישי בדלתיים סגורות עם שלוש ועדות בבית הנבחרים, וביום חמישי יופיע בשימוע פומבי בוועדת הבנקאות של הסנאט.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+   "time": "12:22"
+  },
+  {
+   "id": "2026-11-30-ant-premarket",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Anthropic עולה ב-2.9% במסחר המקדים אחרי זינוק של כ-11% ביום שישי",
+   "body": "לפי Forbes, המניה עלתה ל-$94.52 במסחר המקדים, מעל מחיר ההנפקה של $83.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+   "time": "12:22"
+  },
+  {
+   "id": "2026-11-30-tsla-premarket-merger",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "pos",
+   "title": "Tesla עולה ב-1.6% במסחר המקדים בעקבות דיווח המיזוג עם SpaceX",
+   "body": "לפי Forbes, Tesla עלתה ל-$406.25 ו-SpaceX ירדה בכ-1% ל-$132.30, אחרי דיווח ה-WSJ שהחברות מתקרבות למיזוג במניות. שווי SpaceX כ-$1.8 טריליון ו-Tesla כ-$1.6 טריליון.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+   "time": "12:22"
+  },
   {
    "id": "2026-11-30-boj-ueda-december",
    "date": "2026-11-30",
