@@ -138173,6 +138173,77 @@
  },
  "news": [
   {
+   "id": "2026-11-30-iran-israel-strike-semafor",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "Semafor: בכירים בממשל חוששים שישראל תתקוף באיראן באופן עצמאי בשבועות הקרובים",
+   "body": "לפי Semafor, שצוטט ב-Newsquawk, בכירים בממשל טראמפ מודאגים שישראל עלולה לתקוף באיראן לבד בשבועות הקרובים. במקביל, CENTCOM תקף ביום ראשון כלי שיט איראני בלתי מאויש שהניח מוקשים במצר הורמוז; הנפט מסוג WTI עלה הבוקר ב-1.3%.",
+   "src": "Newsquawk / Semafor",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-11-30-democrats-grat-loophole",
+   "date": "2026-11-30",
+   "t": [
+    "NVDA",
+    "TSLA",
+    "MSFT",
+    "AMD"
+   ],
+   "tag": "מיסים",
+   "tone": "neu",
+   "title": "FT: הדמוקרטים מתכננים לסגור את פרצת ה-GRAT שבה משתמשים הואנג, מאסק, נאדלה וסו",
+   "body": "לפי Financial Times, שצוטט ב-Newsquawk, הדמוקרטים, שזכו ברוב בשני בתי הקונגרס, מתכננים לפעול נגד מבנה הנאמנות GRAT, שמשמש מנכ״לים כמו ג׳נסן הואנג, אילון מאסק, סאטיה נאדלה וליסה סו להעברת מניות בפטור ממס עיזבון.",
+   "src": "Newsquawk / FT",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-11-30-sp-france-outlook-negative",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "S&P הורידה את תחזית הדירוג של צרפת לשלילית; הדירוג נשאר A+",
+   "body": "סוכנות S&P שינתה את התחזית לדירוג האשראי של צרפת מ״יציבה״ ל״שלילית״ ואישררה את הדירוג A+. מרווח התשואות בין האג״ח הצרפתיות לגרמניות ל-10 שנים עומד על 138 נקודות בסיס, לפי Newsquawk.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-11-30-cha-q3-results",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "CHA"
+   ],
+   "tag": "צריכה",
+   "tone": "pos",
+   "title": "Chagee עולה בכ-9% במסחר המקדים ביום פרסום הדוח: הכנסות +25%, מנכ״ל חדש ומדיניות דיבידנד",
+   "body": "ההכנסות ברבעון השלישי עלו ב-25.1% ל-4.01 מיליארד יואן ($598.6 מיליון), והרווח הנקי עלה ב-21.9% ל-484.9 מיליון יואן; ה-GMV במכירות בחו״ל זינק ב-105%. החברה הודיעה על חלוקת לפחות 50% מהרווח הנקי כדיבידנד בכל אחת משלוש השנים הבאות, החל מ-2027, ועל מינוי ה-COO דנגפנג יין למנכ״ל.",
+   "src": "Chagee (GlobeNewswire)",
+   "url": "https://www.stocktitan.net/news/CHA/chagee-announces-third-quarter-2026-unaudited-financial-bacy0hfr49du.html",
+   "time": "13:00"
+  },
+  {
+   "id": "2026-11-30-uuuu-rare-earth-thailand",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "UUUU"
+   ],
+   "tag": "מתכות",
+   "tone": "pos",
+   "title": "Energy Fuels עולה ב-3.4% במסחר המקדים עם מניות העפרות הנדירות",
+   "body": "לפי Stocktwits, Energy Fuels ומניות עפרות נדירות אמריקאיות נוספות עלו במסחר המקדים לאחר שראש ממשלת תאילנד אמר בשבת שהיום יוכרז איסור על ייצוא כימיקלים לכרייה למיאנמר.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-rise-as-tech-stocks-extend-gains-nvda-skhy-mrvl-sndk-in-focus/cNR4aSiR9FL",
+   "time": "12:27"
+  },
+  {
    "id": "2026-11-30-ndx-reconstitution-cutoff",
    "date": "2026-11-30",
    "t": [
