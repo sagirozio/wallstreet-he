@@ -4228,6 +4228,33 @@
  },
  "reports": [
   {
+   "id": "RBRK-2026-11",
+   "t": "RBRK",
+   "co": "Rubrik",
+   "sector": "תוכנה",
+   "date": "2026-11-30",
+   "q": "Q3 FY27",
+   "epsAct": 0.27,
+   "epsEst": 0.08,
+   "epsYoy": 0.1,
+   "epsBasis": "מתואם",
+   "revAct": 0.4615,
+   "revEst": 0.4305,
+   "revYoy": 31.8,
+   "guide": "raised",
+   "guideText": "לרבעון הרביעי: הכנסות של $456–458 מיליון ורווח מתואם של $0.07–0.09 למניה. לשנה כולה: הכנסות של $1.732–1.734 מיליארד (לעומת $1.685–1.693 מיליארד קודם), ARR מנויים של $1.900–1.904 מיליארד, רווח מתואם של $0.70–0.72 למניה ותזרים חופשי של $332–342 מיליון.",
+   "note": "ARR המנויים עלה ב-32% ל-$1.78 מיליארד ו-ARR הענן ב-36% ל-$1.59 מיליארד. 3,206 לקוחות עם ARR של מעל $100 אלף (+22%). תזרים מזומנים חופשי של $96.3 מיליון (21% מההכנסות). הפסד GAAP של $0.23 למניה לעומת $0.32 אשתקד. הצפי לפי 24/7 Wall St.",
+   "react": "המניה ירדה ב-7.9% במסחר המאוחר (StockTitan), אחרי עלייה של 3.4% במסחר הרגיל.",
+   "ir": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+   "hook": "הכנסות ורווח מעל הצפי והעלאת תחזית, אבל המניה יורדת במסחר המאוחר",
+   "call": [
+    "המנכ״ל ביפול סינהא: ארגונים בוחרים ב-Rubrik יותר ויותר ככל שאימוץ ה-AI מואץ; תוקפים מבוססי AI וסוכני AI ״סוררים״ מוצגים כהזדמנות לפלטפורמה.",
+    "סמנכ״ל הכספים קירן צ׳ודרי: החברה מעלה את התחזית לשנה כולה; שולי התרומה של ARR המנויים התרחבו ביותר מ-600 נקודות בסיס.",
+    "בין גורמי הסיכון בהודעה: חילופי הנהגה בארגון המכירות הגלובלי ושילוב רכישות."
+   ],
+   "delta": "החברה העלתה את כל יעדי התחזית השנתית; תחזית ההכנסות עלתה לכ-$1.733 מיליארד מ-$1.685–1.693 מיליארד."
+  },
+  {
    "id": "CHA-2026-11",
    "t": "CHA",
    "co": "Chagee Holdings Limited",
@@ -44924,7 +44951,7 @@
   }
  ],
  "overview": {
-  "asOf": "30.11.2026 · 23:00",
+  "asOf": "01.12.2026 · 00:10",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -44983,29 +45010,29 @@
   ],
   "brief": [
    {
-    "h": "הנאסד״ק מוביל, השבבים והאחסון מתאוששים",
-    "t": "Western Digital ו-Seagate עולות בכ-10%, Alphabet בכ-6% ו-Tesla בכ-3.4% על דיווח המיזוג עם SpaceX; Nvidia צמצמה את הירידות לסביבת האפס, ומניות התוכנה יורדות אחרי הפוסט של Anthropic.",
+    "h": "הטכנולוגיה מצמצמת את ירידות נובמבר",
+    "t": "הנאסד״ק עלה ב-349.71 נקודות ל-24,479.21 והדאו נסגר כמעט ללא שינוי; בנובמבר כולו ירד ה-S&P 500 ב-3.1% והנאסד״ק ב-3.8%, לפי Kiplinger.",
     "tone": "pos"
    },
    {
-    "h": "זינוק בסייבר על שמועת RSA-2048",
-    "t": "Palo Alto Networks ו-Cloudflare עולות בכ-11% ו-CrowdStrike ו-Okta בכ-7% על רקע שמועה לא מאומתת על פיצוח RSA-2048; לפי Reuters, Anthropic צפויה לפרסם הודעה על אבטחת הצפנה פוסט-קוונטית. Summit Therapeutics מזנקת בכ-86% אחרי ניסוי HARMONi-3.",
+    "h": "סייבר, זיכרון ו-Anthropic מובילים",
+    "t": "Cloudflare עלתה ב-11.8%, Palo Alto ב-10.1%, Seagate ב-10.6% ו-Western Digital ב-10.1%; Anthropic עלתה ב-15.9% ו-Summit Therapeutics זינקה ב-92% אחרי ניסוי HARMONi-3.",
     "tone": "pos"
    },
    {
-    "h": "Anthropic בדרך לסגירת שיא",
-    "t": "המניה עולה בכ-11%–14% לסביבת $105 אחרי שאמודיי הודיע על דחיית האימון המקדים של המודל הבא בשישה שבועות לפחות; לפי Yahoo Finance היא בדרך לסגירה הגבוהה ביותר מאז ההנפקה ב-$83.",
-    "tone": "pos"
-   },
-   {
-    "h": "מניות ענן ה-AI והכורים עולות",
-    "t": "IREN, TeraWulf ו-Cipher Digital עולות בכ-11%–13%, ו-Nebius ו-CoreWeave עלו בבוקר בכ-6%, ביום שבו נקבע דירוג השווי לעדכון השנתי של הנאסד״ק 100.",
-    "tone": "pos"
-   },
-   {
-    "h": "תשואות גבוהות, נתוני תעשייה מעורבים",
-    "t": "תשואת ה-10 שנים סביב 4.97% והעלאת ריבית ב-9 בדצמבר מתומחרת במלואה; מדד שיקגו עלה ל-57.4 מול צפי של 55.0, אך מדד הפד בדאלאס ירד ל-6.8 מ-13.4. הביטקוין סביב $59 אלף.",
+    "h": "אזהרה אמריקאית לעסקים בסין",
+    "t": "מחלקת המדינה, ביטחון המולדת ונציגות הסחר הזהירו שש תקנות חדשות של בייג׳ין מעלות את הסיכון להחרמת נכסים ולאיסורי יציאה, לפי AP.",
     "tone": "neg"
+   },
+   {
+    "h": "Rubrik יורדת אחרי הדוח",
+    "t": "ההכנסות עלו ב-32% ל-$461.5 מיליון והתחזית השנתית הועלתה, אך המניה ירדה ב-7.9% במסחר המאוחר; מחר: Marvell, Okta, MongoDB ונתוני ISM.",
+    "tone": "neu"
+   },
+   {
+    "h": "VIX יורד, התשואות גבוהות",
+    "t": "ה-VIX ירד ב-8.77% ל-21.72 ותשואת ה-10 שנים 4.923%; הנפט ירד ל-$82.73 והביטקוין סביב $58.5 אלף, לפי Vista Partners.",
+    "tone": "neu"
    }
   ],
   "macro": {
@@ -45071,35 +45098,35 @@
    ]
   },
   "vix": {
-   "v": 24.01,
-   "c": -15.1,
+   "v": 21.72,
+   "c": -8.77,
    "week": 22.1,
    "from": 19.3,
-   "note": "לפי The Company Chronicle, המדד ירד ב-4.28 נקודות ל-24.01, אחרי 28.29 ביום רביעי ו-35.89 ב-20.11."
+   "note": "לפי Vista Partners, המדד ירד ב-2.09 נקודות (8.77%) ל-21.72 בסגירה ביום שני."
   },
-  "rev": 202611302300,
+  "rev": 202612010010,
   "market": {
-   "note": "סגירה ביום שישי, 27.11.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל). לפי AP, ה-S&P 500 עלה ב-114.71 נקודות והדאו ב-591.99 נקודות, ובשבוע כולו עלו המדדים ב-5.5% עד 6.7%. מניות הזיכרון והאופטיקה הובילו: Sandisk עלתה ב-15.87% ו-Coherent ב-13.09% (PANews), Tesla עלתה ב-5.2% ו-Amazon ב-4.0% (The Company Chronicle). הברנט ירד ב-1.2% ל-$95.44 לפני פגישת OPEC+ ביום ראשון (Reuters). מתחילת נובמבר ה-S&P 500 עדיין בירידה של 3.7%; יום המסחר האחרון של החודש ביום שני.",
+   "note": "סגירה ביום שני, 30.11.2026, יום המסחר האחרון של נובמבר. לפי AP, הטכנולוגיה הובילה: Micron עלתה ב-6.7% ו-Broadcom ב-4.6%, ו-Summit Therapeutics זינקה אחרי נתוני ניסוי בסרטן ריאה. מניות הסייבר עלו על רקע שמועה לא מאומתת על פיצוח הצפנה (Kiplinger). לפי Kiplinger, בנובמבר ירדו ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%. אחרי הסגירה ירדה Rubrik ב-7.9% למרות העלאת תחזית (StockTitan).",
    "idx": [
     {
      "k": "S&P 500",
-     "v": "7,297.49",
-     "d": 1.6
+     "v": "7,344.73",
+     "d": 0.65
     },
     {
      "k": "נאסד״ק",
-     "v": "24,129.50",
-     "d": 2.3
+     "v": "24,479.21",
+     "d": 1.45
     },
     {
      "k": "דאו ג׳ונס",
-     "v": "50,774.94",
-     "d": 1.18
+     "v": "50,823.73",
+     "d": 0.1
     },
     {
      "k": "ראסל 2000",
-     "v": "2,750.30",
-     "d": 1.71
+     "v": "2,751.26",
+     "d": 0.03
     }
    ]
   }
@@ -137705,6 +137732,299 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-11-30-close-nasdaq-trims-november",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "וול סטריט",
+   "tone": "pos",
+   "title": "הנאסד״ק עלה ב-1.4% בסגירה וצמצם את ירידות נובמבר",
+   "body": "לפי AP, ה-S&P 500 עלה ב-47.24 נקודות (0.6%) ל-7,344.73, הנאסד״ק ב-349.71 נקודות ל-24,479.21, הדאו ב-48.79 נקודות ל-50,823.73 והראסל 2000 כמעט לא השתנה. לפי Kiplinger, שציטט את Dow Jones Market Data, בנובמבר כולו ירד ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%; זה היה החודש התנודתי ביותר מאז אפריל 2025.",
+   "src": "AP",
+   "url": "https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/",
+   "time": "23:28"
+  },
+  {
+   "id": "2026-11-30-us-china-business-advisory",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "מחלקת המדינה, ביטחון המולדת ונציגות הסחר: עסקים בסין חשופים לסיכונים גבוהים יותר",
+   "body": "לפי AP, שלוש הסוכנויות פרסמו ביום שני הודעה משותפת שלפיה שש תקנות חדשות של בייג׳ין מאפשרות לעצור העברת שרשראות אספקה מסין, להחרים נכסים של חברות זרות שמצייתות לסנקציות ולפיקוח היצוא האמריקאי, להטיל איסורי כניסה ויציאה על מנהלים ולבטל הגנות קניין רוחני על תכנוני שבבים. לפי הדיווח, טראמפ צפוי לארח את שי ג׳ינפינג בדוראל שבמיאמי באמצע דצמבר.",
+   "src": "AP",
+   "url": "https://www.clickorlando.com/business/2026/11/30/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/",
+   "time": "22:03"
+  },
+  {
+   "id": "2026-11-30-vix-yields-oil-close",
+   "date": "2026-11-30",
+   "t": [],
+   "tag": "שווקים",
+   "tone": "neu",
+   "title": "ה-VIX ירד ל-21.72; תשואת ה-10 שנים ב-4.92%",
+   "body": "לפי Vista Partners, מדד הפחד VIX ירד ב-8.77% ל-21.72 בסגירה, תשואת האג״ח ל-10 שנים ירדה מעט ל-4.923%, הנפט (חוזה ינואר) ירד ב-0.42% ל-$82.73, הזהב ב-0.23% ל-$3,660.20 והביטקוין ב-1.5% לכ-$58,537.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+   "time": "23:30"
+  },
+  {
+   "id": "2026-11-30-retail-cyber-monday-mixed",
+   "date": "2026-11-30",
+   "t": [
+    "WMT",
+    "LULU",
+    "NKE",
+    "URBN"
+   ],
+   "tag": "צריכה",
+   "tone": "neg",
+   "title": "מניות האופנה והמזון יורדות ביום ה-Cyber Monday",
+   "body": "לפי AP, Amazon עלתה ב-1.4% ו-Macy's ב-1.1%, ו-Walmart ירדה ב-1.6%. ענף רשתות האופנה ירד ב-3.1% (Urban Outfitters ‎-8.6%, Lululemon ‎-6.4%) ורשתות המזון ב-3.3% (Albertsons ‎-4.8%, Kroger ‎-3.3%), לפי נתוני הסגירה באתר; לפי Yahoo Finance, מבצעי הנחות אגרסיביים ותנועה חלשה בחנויות בבלאק פריידיי הכבידו על מניות מותגי הספורט.",
+   "src": "AP / Yahoo Finance",
+   "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/",
+   "time": "23:30"
+  },
+  {
+   "id": "2026-11-30-rbrk-q3-after-hours",
+   "date": "2026-11-30",
+   "t": [
+    "RBRK"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Rubrik מעלה תחזית, אבל יורדת בכ-8% במסחר המאוחר",
+   "body": "ההכנסות ברבעון השלישי עלו ב-32% ל-$461.5 מיליון והרווח המתואם הגיע ל-$0.27 למניה, מעל צפי של כ-$430 מיליון ו-$0.08 לפי 24/7 Wall St. ה-ARR של המנויים עלה ב-32% ל-$1.78 מיליארד, ותחזית ההכנסות השנתית הועלתה ל-$1.732–1.734 מיליארד. לפי StockTitan, המניה ירדה ב-7.9% אחרי הסגירה.",
+   "src": "Rubrik / StockTitan",
+   "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+   "time": "23:34",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-be-jumps-18",
+   "date": "2026-11-30",
+   "t": [
+    "BE"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Bloom Energy זינקה ב-18%, העלייה הגדולה בין המניות הגדולות",
+   "body": "לפי StockTitan, המניה סגרה בעלייה של 18.0% ולא צוינה סיבה ספציפית. Bloom Energy נכללה הבוקר ברשימת 10 המניות שפרסמו האסטרטגים של Morgan Stanley.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-mrvl-ahead-earnings",
+   "date": "2026-11-30",
+   "t": [
+    "MRVL"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Marvell עולה בכ-7% לפני הדוח מחר",
+   "body": "לפי Vista Partners, המניה עלתה בכ-7% לקראת פרסום הדוח הרבעוני ביום שלישי אחרי הסגירה. לפי Finnhub, הצפי הוא לרווח של $1.11 למניה והכנסות של $3.22 מיליארד.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+   "time": "23:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-nflx-film-label",
+   "date": "2026-11-30",
+   "t": [
+    "NFLX"
+   ],
+   "tag": "מדיה",
+   "tone": "pos",
+   "title": "Netflix מגייסת את פאם אבדי ומייק דה לוקה לחברת סרטים חדשה",
+   "body": "לפי Vista Partners, מנהלי Warner Bros. לשעבר יעמדו בראש לייבל קולנוע חדש שיפיק חמישה סרטים בשנה. המניה עלתה בכ-1%, והיא עדיין בירידה של כ-34% מתחילת 2026.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+   "time": "23:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-coin-jefferies-buy",
+   "date": "2026-11-30",
+   "t": [
+    "COIN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Jefferies: ״קנייה״ ל-Coinbase עם מחיר יעד $151",
+   "body": "לפי Investing.com, Jefferies קבעה ל-Coinbase דירוג ״קנייה״ ומחיר יעד של $151, וציינה את נפחי המסחר באוקטובר ובנובמבר כסימן לכך שהפעילות בקריפטו מגיעה לתחתית.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=0deb99b72ea57590f14797ad704f57334870e403d8f5277d0b63a63d6e0f95d0",
+   "time": "21:14",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-xyz-fitch-bbb",
+   "date": "2026-11-30",
+   "t": [
+    "XYZ"
+   ],
+   "tag": "דירוג אשראי",
+   "tone": "pos",
+   "title": "Fitch מעלה את דירוג האשראי של Block ל-BBB",
+   "body": "Fitch העלתה את דירוג המנפיק לטווח ארוך של Block ל-BBB מ-BBB- עם תחזית יציבה, בזכות שיפור ברווחים וירידה במינוף על פני חוב פרופורמה של יותר מ-$10 מיליארד, לפי Investing.com.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=8e32cfc6ba155bc793e2b819a8dbd01c4d3510691be9fd8e93f4829794475838",
+   "time": "18:39",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-crh-karreman",
+   "date": "2026-11-30",
+   "t": [
+    "CRH"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "CRH רוכשת את Karreman Quarries באוסטרליה",
+   "body": "CRH הודיעה שחתמה על הסכם לרכישת Karreman Quarries, יצרנית אגרגטים בבריסביין ובדרום-מזרח קווינסלנד. החברה לא פרסמה את סכום העסקה בהודעה.",
+   "src": "CRH (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=21417439b37be05e2e56b7d1db3045fee412a77eca23f5efc1218be243681061",
+   "time": "15:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-d-nee-virginia",
+   "date": "2026-11-30",
+   "t": [
+    "D"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "Dominion ו-NextEra הציגו לרגולטור בווירג׳יניה את הטיעונים האחרונים למיזוג",
+   "body": "לפי Yahoo Finance, מנכ״ל Dominion בוב בלו אמר שהחברות הסכימו ל-50 מתוך 57 התנאים שהציע צוות הרגולטור (SCC), אך דוחות את הדרישה לדירקטוריון עם רוב של חברים בלתי תלויים, ש״מחטיאה את המטרה״ לדבריו.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=05cea4e72ed50ed080d1158ed6414acc7f2e2895932aefe0ee19f777314a94a9",
+   "time": "18:37",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-shop-down-black-friday",
+   "date": "2026-11-30",
+   "t": [
+    "SHOP"
+   ],
+   "tag": "מסחר מקוון",
+   "tone": "neg",
+   "title": "Shopify יורדת למרות בלאק פריידיי שיא של $7.6 מיליארד",
+   "body": "לפי Yahoo Finance, המניה ירדה אף שסוחרי הפלטפורמה מכרו בבלאק פריידיי בהיקף שיא של $7.6 מיליארד.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=d2505e259d7e8a0b88e8625f6e6d31eb66813f506d2fdcb528c1e9dc0369b3fd",
+   "time": "20:18",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-nke-black-friday-traffic",
+   "date": "2026-11-30",
+   "t": [
+    "NKE"
+   ],
+   "tag": "צריכה",
+   "tone": "neg",
+   "title": "Nike יורדת על רקע תנועה חלשה בחנויות בבלאק פריידיי",
+   "body": "לפי Yahoo Finance, הנחות אגרסיביות לחגים ושינוי בהעדפות הצרכנים הורידו את התנועה בחנויות ואת מניות מותגי הספורט הגדולים ביום שני.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=025eb949312239d57b68202dae33d4c7be48278798d5c449f04e908c6e0cd75b",
+   "time": "21:07",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-lulu-down-6",
+   "date": "2026-11-30",
+   "t": [
+    "LULU"
+   ],
+   "tag": "צריכה",
+   "tone": "neg",
+   "title": "Lululemon יורדת ב-6.4%; חרם בתאילנד על דברי המייסד",
+   "body": "המניה ירדה ב-6.4% לפי נתוני הסגירה, ביום שבו Yahoo Finance דיווח על תנועה חלשה בחנויות מותגי הספורט בבלאק פריידיי ועל קריאה לחרם על החברה בתאילנד בעקבות התבטאויות של המייסד.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=b67827af3ae8249b9c000c89fb6529c019da51320f0913193bac671b235b26c0",
+   "time": "21:07",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-t-arete-spacex",
+   "date": "2026-11-30",
+   "t": [
+    "T"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Arete מורידה את המלצת AT&T בגלל האיום של SpaceX",
+   "body": "לפי Yahoo Finance, Arete הורידה את הדירוג של AT&T ו-Verizon, ולהערכתה SpaceX תושק כמפעילה סלולרית רביעית בארה״ב בסוף 2028.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=1762698d4cfeddbd7a01d610351bba0f24bdf0bbd573d7b4bee5a8fac91d579e",
+   "time": "16:49",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-vz-arete-spacex",
+   "date": "2026-11-30",
+   "t": [
+    "VZ"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Arete מורידה את Verizon: SpaceX עשויה להפוך למפעילה רביעית",
+   "body": "לפי Yahoo Finance, Arete הורידה את הדירוג של Verizon יחד עם AT&T, בהערכה ש-SpaceX תיכנס לשוק הסלולר האמריקאי כמפעילה רביעית בסוף 2028.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=1762698d4cfeddbd7a01d610351bba0f24bdf0bbd573d7b4bee5a8fac91d579e",
+   "time": "16:49",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-ko-ceo-sale-filing",
+   "date": "2026-11-30",
+   "t": [
+    "KO"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "המנכ״ל החדש של Coca-Cola הגיש בקשה למכור מניות בכ-$9 מיליון",
+   "body": "לפי Yahoo Finance, הדיווח הוגש כשהמניה נסחרת מעט מתחת לשיא כל הזמנים שלה.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=a4ab29c81f822467b1cea6c7bfcb33bb765d2fc2321b2c70618b9f8f2a2bea22",
+   "time": "21:22",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-jnj-varipulse-pro",
+   "date": "2026-11-30",
+   "t": [
+    "JNJ"
+   ],
+   "tag": "מכשור רפואי",
+   "tone": "pos",
+   "title": "J&J קיבלה אישור FDA ל-Varipulse Pro",
+   "body": "לפי Yahoo Finance, האישור מרחיב את סל מוצרי האבלציה בשדה פועם (PFA) של החברה, שוק שבו מתחרות כמה חברות מכשור רפואי.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=719fde344fa97f24cbda759c60c9dfc4042d9ab15883830e364e64b4439a9472",
+   "time": "18:07",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-aapl-siri-news",
+   "date": "2026-11-30",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Apple משתפת פעולה עם CNN, BBC ו-AP לשדרוג Siri",
+   "body": "לפי Yahoo Finance, Apple מרחיבה את יכולות עוזרת ה-AI שלה עם תוכן חדשותי מהגופים, ובוחנת אפשרויות מונטיזציה בעתיד.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=b4f6b211aea8eb72fe5269cde82111f4bb1b275468af41464463e7e3fe585f04",
+   "time": "19:56",
+   "k": "stock"
+  },
   {
    "id": "2026-11-30-fidelity-24h-trading",
    "date": "2026-11-30",
