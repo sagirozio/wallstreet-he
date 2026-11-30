@@ -138173,6 +138173,21 @@
  },
  "news": [
   {
+   "id": "2026-11-30-crcl-jefferies",
+   "date": "2026-11-30",
+   "k": "stock",
+   "t": [
+    "CRCL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Jefferies פותחת סיקור על Circle בהמלצת ״החזק״ ומחיר יעד $54",
+   "body": "Jefferies התחילה לסקר את Circle Internet Group, מנפיקת המטבע היציב USDC, בהמלצת ״החזק״ ומחיר יעד של $54. המניה עלתה בכ-0.7% במסחר המקדים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-microchip-circle-and-globus-medical-gain-5055546",
+   "time": "14:21"
+  },
+  {
    "id": "2026-11-30-trump-huang-blackwell",
    "date": "2026-11-30",
    "t": [
