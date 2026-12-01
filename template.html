@@ -3999,7 +3999,8 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
       [s1,s1*2].forEach(v=>{ const y=H-pb-v*m/mv*vh; if(y<H-pb-vh-2||y>H-pb-8) return; vax+=`<text x="${W-pr+6}" y="${R(y+3.5)}" font-size="10" fill="${TX}" opacity=".85">${vf(v)}</text>`; }); }
     o=o.replace('<!--VAX-->',vax); }
   let pu='',pd='',wu='',wd='',vu='',vd='',vuh='',vdh='',lp1=''; const va=cv&&OCPREF.vx!==0?ocVma(A,50):null;   /* unusual volume: a bar with at least twice its 50-bar average is drawn at full strength */
-  G.forEach(x=>{ const cx=X(x.k), up=x.c>=x.o, xl=Math.round((cx+ox)*DPR-WD/2), wx=xl/DPR-ox, bx=(xl-(BD-WD)/2)/DPR-ox;   /* wx / bx = the left edge of the wick / of the body */
+  const PCC=!!OCPREF.pcc;   /* setting: a bar's colour by the previous bar's close (as in TradingView), not by its own open */
+  G.forEach((x,j)=>{ const pc0=PCC?(j?G[j-1].c:((A[(x.bs?x.bs[0].a:x.a)-1]||{}).c)):null, cx=X(x.k), up=pc0!=null?x.c>=pc0:x.c>=x.o, xl=Math.round((cx+ox)*DPR-WD/2), wx=xl/DPR-ox, bx=(xl-(BD-WD)/2)/DPR-ox;   /* wx / bx = the left edge of the wick / of the body */
     if(cv&&x.v){ const yb=SY(H-pb), yt=Math.min(yb-1/DPR,SY(H-pb-x.v/mv*vh)), q2=`M${F(bx)} ${F(yb)}V${F(yt)}h${F(bw)}V${F(yb)}z`, big=va&&(x.bs||[x]).some(b=>va[b.a]>0&&b.v>=2*va[b.a]); if(big){ if(up) vuh+=q2; else vdh+=q2; } else if(up) vu+=q2; else vd+=q2; }
     if(!line){ let w2='', b2='';   /* a merged candle keeps each bar's own range (same column, one colour), so a price gap between two of its bars stays empty */
       (x.bs||[x]).forEach(q3=>{ const yo=Y(q3.o), yc=Y(q3.c), yh=SY(Y(q3.h)), yl=Math.max(yh+MINH,SY(Y(q3.l)));
@@ -4139,6 +4140,7 @@ function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; c
     row('רקע',`<span class="s2b">${OC_BGS.map(c=>`<button data-ocbg="${c}" class="${c===cur?'on':''}" style="background:${c||'#121418'}" title="${c||'רקע האתר'}" aria-label="רקע ${c||'האתר'}"></button>`).join('')}<label class="s2p${cust?' on':''}" title="צבע אחר" aria-label="צבע רקע אחר"${cust?` style="background:${cur}"`:''}>+<input type="color" data-ocbgin value="${/^#[0-9a-f]{6}$/.test(cur)?cur:'#121418'}"></label></span>`)+
     row('קווים אופקיים',sel('gh',P.gh?(+P.ghn||2):0,['כבוי','דליל','רגיל','צפוף'],'קווים אופקיים'))+
     row('קווים אנכיים',sel('gv',P.gv?(+P.gvn||2):0,['כבוי','דליל','רגיל','צפוף'],'קווים אנכיים'))+
+    (P.ty==='l'?'':row('צבע לפי',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="pcc"${P.pcc?' checked':''}> סגירה של היום הקודם</label>`))+
     row('ווליום חריג',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="vx"${P.vx!==0?' checked':''}> הדגשה (פי 2 מהממוצע)</label>`)+
     `<div class="s2g">סימן מים</div>`+
     row('סגנון',sel('wm',P.wm?(+P.wmw||2):0,['כבוי','דק','רגיל','עבה'],'סימן מים'))+
