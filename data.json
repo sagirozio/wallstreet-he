@@ -44951,7 +44951,7 @@
   }
  ],
  "overview": {
-  "asOf": "01.12.2026 · 12:10",
+  "asOf": "01.12.2026 · 12:58",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45010,13 +45010,13 @@
   ],
   "brief": [
    {
-    "h": "החוזים עולים קלות לפני ISM ו-JOLTS",
-    "t": "החוזים על המדדים המרכזיים נסחרים בעליות קלות בפתיחת דצמבר; היום יתפרסמו מדד ISM לתעשייה ונתוני המשרות הפנויות (JOLTS).",
+    "h": "החוזים עולים, מניות ה-AI מתאוששות",
+    "t": "החוזים על המדדים עולים קלות עם המשך ההתאוששות במניות ה-AI (Broadcom ‎+2.2%); היום יתפרסמו ISM לתעשייה ו-JOLTS, ו-FedWatch מתמחר כ-95% להעלאת ריבית בדצמבר.",
     "tone": "pos"
    },
    {
-    "h": "Vaxcyte מזנקת במסחר המקדים",
-    "t": "המניה עולה בכ-20% לפני הצגת נתוני ניסוי שלב 2 של חיסון VAX-31 בתינוקות היום ב-15:00; אמש עלתה ב-16% במסחר המאוחר ל-$75.49.",
+    "h": "Vaxcyte, Cerebras ו-Strategy מזנקות במסחר המקדים",
+    "t": "Vaxcyte עולה לפני נתוני VAX-31 בתינוקות היום ב-15:00; Cerebras עולה ביותר מ-9% על שיתוף פעולה רב-שנתי עם Nvidia, ו-Strategy בכ-8.9% עם חזרת הביטקוין מעל $61,000.",
     "tone": "pos"
    },
    {
@@ -45104,7 +45104,7 @@
    "from": 19.3,
    "note": "לפי Vista Partners, המדד ירד ב-2.09 נקודות (8.77%) ל-21.72 בסגירה ביום שני."
   },
-  "rev": 202612011210,
+  "rev": 202612011258,
   "market": {
    "note": "סגירה ביום שני, 30.11.2026, יום המסחר האחרון של נובמבר. לפי AP, הטכנולוגיה הובילה: Micron עלתה ב-6.7% ו-Broadcom ב-4.6%, ו-Summit Therapeutics זינקה אחרי נתוני ניסוי בסרטן ריאה. מניות הסייבר עלו על רקע שמועה לא מאומתת על פיצוח הצפנה (Kiplinger). לפי Kiplinger, בנובמבר ירדו ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%. אחרי הסגירה ירדה Rubrik ב-7.9% למרות העלאת תחזית (StockTitan).",
    "idx": [
@@ -137855,6 +137855,83 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-01-cbrs-nvidia-collab",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "CBRS"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Cerebras עולה ביותר מ-9% במסחר המקדים על שיתוף פעולה רב-שנתי עם Nvidia",
+   "body": "Cerebras ו-Nvidia הודיעו על שיתוף פעולה אסטרטגי רב-שנתי בהסקה (inference) לסוכני AI: מערכות GB300 NVL72 של Nvidia יעבדו את הפרומפט ומערכות CS-3 של Cerebras ייצרו את הטוקנים. ב-2027 התכנון יורחב ל-Vera Rubin ול-CS-4 ו-CS-5; לא פורסמו תנאים כספיים.",
+   "src": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+   "time": "12:42"
+  },
+  {
+   "id": "2026-12-01-mstr-crypto-rebound",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Strategy עולה בכ-8.9% במסחר המקדים עם התאוששות הביטקוין",
+   "body": "לפי Reuters, מניות הקשורות לביטקוין עולות יחד עם המטבע: Strategy בכ-8.9%, Coinbase בכ-6.8% ו-Robinhood בכ-7.2%. הביטקוין עלה ב-2.5% לכ-$61,100, אחרי ירידה של 23.1% בנובמבר.",
+   "src": "Reuters / Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856",
+   "time": "12:22"
+  },
+  {
+   "id": "2026-12-01-be-spacex",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "BE"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Bloom Energy עולה בכ-4.8% על דיווח ש-SpaceX תשתמש בתאי הדלק שלה",
+   "body": "לפי Reuters, המניה עולה במסחר המקדים אחרי דיווח ש-SpaceX מתכננת להציב את טכנולוגיית תאי הדלק של Bloom במרכז נתונים ל-AI בטקסס. אמש עלתה המניה ב-18%.",
+   "src": "Reuters / Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856",
+   "time": "12:22"
+  },
+  {
+   "id": "2026-12-01-btc-61k",
+   "date": "2026-12-01",
+   "t": [
+    "MSTR",
+    "COIN",
+    "HOOD"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "הביטקוין חזר מעל $61,000 אחרי החודש הגרוע מאז יוני 2022",
+   "body": "הביטקוין עלה ב-2.5% ל-$61,105 בבוקר (שיא שבועי), אחרי שסיים את נובמבר בירידה של 23.1% – הסגירה החודשית הראשונה מתחת ל-$60,000 מאז יולי. מניות הקריפטו עולות במסחר המקדים.",
+   "src": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022",
+   "time": "12:40"
+  },
+  {
+   "id": "2026-12-01-ai-recovery-openai",
+   "date": "2026-12-01",
+   "t": [
+    "NVDA",
+    "AVGO",
+    "AMD"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Reuters: מניות ה-AI ממשיכות להתאושש; FT: OpenAI מתקשה לסגור סבב של $20 מיליארד",
+   "body": "Broadcom עולה ב-2.2% ו-AMD ב-1.3% במסחר המקדים, ו-Nvidia עולה מעט. לפי ה-FT, OpenAI מתקשה להשלים סבב גיוס של $20 מיליארד. ג׳נסן הואנג ייפגש היום עם מחוקקים בדלתיים סגורות ויעיד ביום חמישי בוועדת הבנקאות של הסנאט; FedWatch מתמחר כ-95% להעלאת ריבית ברבע אחוז בדצמבר.",
+   "src": "Reuters / Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856",
+   "time": "12:22"
+  },
   {
    "id": "2026-12-01-ez-inflation-nov",
    "date": "2026-12-01",
