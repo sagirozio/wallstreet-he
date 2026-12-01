@@ -71,6 +71,12 @@ try:
     _s = s5fi.build(out)
     if _s: out["S5FI"] = _s; print("S5FI:", len(_s["d"]), "sessions, last", _s["d"][-1], _s["c"][-1], "of", _s["n"], "members", flush=True)
 except Exception as e: print("S5FI step failed", type(e).__name__, str(e)[:160], flush=True)
+# the market monitor of the breadth page (counts of 4% days and of 25% / 50% moves), MMON.json next to the candles
+try:
+    import mmon
+    _m = mmon.build(out, uni)
+    if _m: out["MMON"] = _m; print("MMON:", len(_m["rows"]), "sessions, last", _m["rows"][0], flush=True)
+except Exception as e: print("MMON step failed", type(e).__name__, str(e)[:160], flush=True)
 
 with tempfile.TemporaryDirectory() as d:
     tp = pathlib.Path(d) / "w"
@@ -78,11 +84,11 @@ with tempfile.TemporaryDirectory() as d:
     old = subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", "ohlc", URL, str(tp)], capture_output=True)   # previous files (kept for stocks that failed now)
     if old.returncode != 0: tp.mkdir(parents=True, exist_ok=True)
     else: subprocess.run(["rm", "-rf", str(tp / ".git")])
-    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta", "S5FI"}
+    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta", "S5FI", "MMON"}
     for f in tp.glob("*.json"):
         if f.stem not in keep: f.unlink()          # left the site
     for t, j in out.items(): (tp / f"{t}.json").write_text(json.dumps(j, separators=(",", ":")), encoding="utf-8")
-    last = max((j["d"][-1] for t, j in out.items() if t in keep and not t.endswith("-USD")), default="")   # crypto also has weekend rows
+    last = max((j["d"][-1] for t, j in out.items() if t in keep and "d" in j and not t.endswith("-USD")), default="")   # crypto also has weekend rows
     (tp / "_meta.json").write_text(json.dumps({"asOf": last, "n": len(list(tp.glob('*.json')))}), encoding="utf-8")
     g("init", "-q"); g("checkout", "-q", "--orphan", "ohlc"); g("add", "-A"); g("commit", "-qm", "daily OHLC for the candlestick chart")
     g("push", "-fq", URL, "ohlc")
