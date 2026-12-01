@@ -13,7 +13,7 @@ The lists
   groups industries with the most stocks at a new 52-week high in the last 5 sessions
   climb  RS rating up 15 points or more in 20 sessions, now 70 or higher
   gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 30 days (a report or not; 7th field 1 = the day of
-         or after a report; 8th / 9th = that day's low / close), and since then the price never traded below that day's close (intraday lows included); the newest such day of each stock
+         or after a report, and never the session just before one; 8th / 9th = that day's low / close), and since then the price never traded below that day's close (intraday lows included); the newest such day of each stock
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
   accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
          figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
@@ -124,16 +124,26 @@ def build(C):
 
     # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day of the last month, a report or not) ----
     ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=30)).isoformat(); rows = []
+    # every known report date per stock: Yahoo's past dates, our report cards, and the next date of the calendar
+    _dj = _load("data.json", {}); RP = {}
+    for t_, L_ in ed.items(): RP.setdefault(t_, set()).update(L_ or [])
+    for c_ in _dj.get("reports") or []:
+        if c_.get("t") and c_.get("date"): RP.setdefault(c_["t"], set()).add(str(c_["date"])[:10])
+    for t_, e_ in (_dj.get("earnDates") or {}).items():
+        if isinstance(e_, dict) and e_.get("d") and not e_.get("est"): RP.setdefault(t_, set()).add(e_["d"])
+    _nx = lambda d0: (lambda x: x + dt.timedelta(days=3 if x.weekday() == 4 else 1))(dt.date.fromisoformat(d0)).isoformat()   # the next weekday
     for t in uni:
         D, c, l, v = C[t]["d"], C[t]["c"], C[t]["l"], C[t]["v"]
-        rd = set()
-        for rep in ed.get(t) or []:                       # the report day and the next session (reports after the close)
+        rd = set(); RT = sorted(RP.get(t) or [])
+        for rep in RT:                                    # the report day and the next session (reports after the close)
             i0 = bisect.bisect_left(D, rep); rd.update(D[k] for k in (i0, i0 + 1) if 0 <= k < len(D))
+        # a jump the session before a report is a run-up, not a reaction: skipped (the report falls after that day, up to the next session)
+        pre = lambda i: D[i] not in rd and any(D[i] < r_ <= (D[i + 1] if i + 1 < len(D) else _nx(D[i])) for r_ in RT)
         i = len(D) - 1
         while i >= 51 and D[i] >= lim:
             if c[i - 1] > 0:
                 ch = (c[i] / c[i - 1] - 1) * 100; av = sum(v[i - 50:i]) / 50
-                if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(l) and min(l[i + 1:]) < c[i]):   # held: since then no low (not even intraday) below that day's close
+                if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(l) and min(l[i + 1:]) < c[i]) and not pre(i):   # held: since then no low (not even intraday) below that day's close
                     rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0, round(l[i], 4), round(c[i], 4)]); break   # + the jump day's low and close, for the live check on the page
             i -= 1
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
