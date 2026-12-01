@@ -44951,7 +44951,7 @@
   }
  ],
  "overview": {
-  "asOf": "01.12.2026 · 12:58",
+  "asOf": "01.12.2026 · 13:32",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45015,8 +45015,8 @@
     "tone": "pos"
    },
    {
-    "h": "Vaxcyte, Cerebras ו-Strategy מזנקות במסחר המקדים",
-    "t": "Vaxcyte עולה לפני נתוני VAX-31 בתינוקות היום ב-15:00; Cerebras עולה ביותר מ-9% על שיתוף פעולה רב-שנתי עם Nvidia, ו-Strategy בכ-8.9% עם חזרת הביטקוין מעל $61,000.",
+    "h": "Vaxcyte, Cerebras ו-Infleqtion מזנקות במסחר המקדים",
+    "t": "Vaxcyte עולה לפני נתוני VAX-31 בתינוקות היום ב-15:00; Cerebras עולה על שיתוף פעולה רב-שנתי עם Nvidia, Infleqtion בכ-12% אחרי הודעה על התקנת מחשב קוונטי במרכז של Nvidia, ו-Strategy עם חזרת הביטקוין מעל $61,000.",
     "tone": "pos"
    },
    {
@@ -45104,7 +45104,7 @@
    "from": 19.3,
    "note": "לפי Vista Partners, המדד ירד ב-2.09 נקודות (8.77%) ל-21.72 בסגירה ביום שני."
   },
-  "rev": 202612011258,
+  "rev": 202612011332,
   "market": {
    "note": "סגירה ביום שני, 30.11.2026, יום המסחר האחרון של נובמבר. לפי AP, הטכנולוגיה הובילה: Micron עלתה ב-6.7% ו-Broadcom ב-4.6%, ו-Summit Therapeutics זינקה אחרי נתוני ניסוי בסרטן ריאה. מניות הסייבר עלו על רקע שמועה לא מאומתת על פיצוח הצפנה (Kiplinger). לפי Kiplinger, בנובמבר ירדו ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%. אחרי הסגירה ירדה Rubrik ב-7.9% למרות העלאת תחזית (StockTitan).",
    "idx": [
@@ -137855,6 +137855,33 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-01-infq-nvidia-quantum",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "INFQ"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "Infleqtion עולה בכ-12% במסחר המקדים אחרי הודעה על התקנת מחשב קוונטי במרכז המחקר של Nvidia",
+   "body": "החברה הודיעה הבוקר שתתקין את מחשב האטומים הניטרליים Sqale במרכז המחקר הקוונטי של Nvidia (NVAQC) ותחבר אותו למחשב-על GB200 NVL72 עם 576 מעבדי Blackwell, לטובת פיתוח תיקון שגיאות קוונטי. לא נמסרו פרטים כספיים.",
+   "src": "Business Wire",
+   "url": "https://markets.financialcontent.com/wral/article/bizwire-2026-12-1-infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center-to-advance-quantum-supercomputing",
+   "time": "12:00"
+  },
+  {
+   "id": "2026-12-01-china-robot-export-controls",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "סין תגביל את יצוא הרובוטים ההומנואידים והטכנולוגיות שלהם החל מ-29 בדצמבר",
+   "body": "משרד המסחר הסיני ומנהל המכס הודיעו שרובוטים בעלי רגליים מעל ספי משקל, מהירות וטווח, מפרקים עם מומנט של יותר מ-200 ניוטון-מטר, תוכנות ו-10 קטגוריות טכנולוגיה יחייבו רישיון יצוא. ביולי הוסיפה ה-FCC האמריקאית ציוד רובוטי מתקדם מתוצרת חוץ לרשימה המוגבלת שלה.",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports",
+   "time": "11:30"
+  },
   {
    "id": "2026-12-01-cbrs-nvidia-collab",
    "date": "2026-12-01",
