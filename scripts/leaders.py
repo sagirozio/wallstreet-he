@@ -128,6 +128,7 @@ def build(C):
     # Yahoo's dates are the reaction day (the session that trades on the report); a card's date is the release day, which for a report
     # after the close is the session before the reaction: a card date counts only when Yahoo has no date within 4 days of it
     _dj = _load("data.json", {}); RP = {}; CD = {}
+    SECD = ((C.get("REPD") or {}).get("d") or {})   # scripts/repdates.py
     for t_, L_ in ed.items(): RP.setdefault(t_, set()).update(L_ or [])
     for c_ in _dj.get("reports") or []:
         if c_.get("t") and c_.get("date"): CD.setdefault(c_["t"], set()).add(str(c_["date"])[:10])
@@ -141,7 +142,12 @@ def build(C):
     for t in uni:
         D, c, l, v = C[t]["d"], C[t]["c"], C[t]["l"], C[t]["v"]
         rd = set(); RT = sorted(RP.get(t) or []); Y = set(ed.get(t) or [])
-        for rep in RT:                                    # the reaction day: Yahoo's date as it is; a card's date and the next session (time of day unknown)
+        SR = (SECD.get(t) or [])
+        if SR:   # SEC's results 8-K with its time of day: the exact reaction session; other sources only for dates SEC does not have
+            import repdates
+            rd = repdates.reaction_days(SR, D); sd = [dt.date.fromisoformat(x[0]) for x in SR]
+            RT = sorted(set(x[0] for x in SR) | {r_ for r_ in RT if not any(abs((dt.date.fromisoformat(r_) - y).days) <= 4 for y in sd)})
+        for rep in (RT if not SR else [r_ for r_ in RT if r_ not in {x[0] for x in SR}]):   # the reaction day: Yahoo's date as it is; a card's date and the next session (time of day unknown)
             i0 = bisect.bisect_left(D, rep); rd.update(D[k] for k in ((i0,) if rep in Y else (i0, i0 + 1)) if 0 <= k < len(D))
         # a jump the session before a report's reaction day is a run-up, not a reaction: skipped
         pre = lambda i: D[i] not in rd and ((D[i + 1] in rd) if i + 1 < len(D) else any(D[i] < r_ <= _nx(D[i]) for r_ in RT))
@@ -152,6 +158,18 @@ def build(C):
                 if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(l) and min(l[i + 1:]) < l[i]) and not pre(i):   # held: since then no low (not even intraday) below that day's low
                     rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0, round(l[i], 4), round(c[i], 4)])   # every jump that holds (a stock can have more than one); + that day's low and close, for the live check on the page
             i -= 1
+    # a jump without a report: the site's own news item about the stock from that day or the next (10th field: [title, url])
+    NWB = {}
+    for n_ in _dj.get("news") or []:
+        for t_ in n_.get("t") or []:
+            if n_.get("url") and n_.get("date"): NWB.setdefault(t_, []).append(n_)
+    for r in rows:
+        if r[6]: continue
+        d0 = dt.date.fromisoformat(r[1])
+        m_ = [n_ for n_ in NWB.get(r[0], []) if 0 <= (dt.date.fromisoformat(str(n_["date"])[:10]) - d0).days <= 1 or (d0 - dt.date.fromisoformat(str(n_["date"])[:10])).days == 1]
+        if m_:
+            m_.sort(key=lambda n_: (abs((dt.date.fromisoformat(str(n_["date"])[:10]) - d0).days), str(n_.get("time", ""))))
+            r.append([m_[0].get("title", "")[:140], m_[0]["url"]])
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
     L["gap"] = rows[:600]
 

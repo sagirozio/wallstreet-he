@@ -60,6 +60,12 @@ for sym, name in INDEX.items():
 print("ohlc:", len(out), "of", len(uni), "stocks +", len(EXTRA), "ETFs", flush=True)
 if not out: raise SystemExit("nothing downloaded, the ohlc branch stays as it is")
 
+# report dates with the time of day from SEC (the results 8-K), for the jumps-on-volume list: REPD.json next to the candles
+try:
+    import repdates
+    _r = repdates.build(out, uni, REPO)
+    if _r: out["REPD"] = _r
+except Exception as e: print("REPD step failed", type(e).__name__, str(e)[:160], flush=True)
 # the market-leadership lists of the research page are built from the same candles (leaders.json, committed with the nightly data)
 try:
     import leaders
@@ -84,11 +90,11 @@ with tempfile.TemporaryDirectory() as d:
     old = subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", "ohlc", URL, str(tp)], capture_output=True)   # previous files (kept for stocks that failed now)
     if old.returncode != 0: tp.mkdir(parents=True, exist_ok=True)
     else: subprocess.run(["rm", "-rf", str(tp / ".git")])
-    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta", "S5FI", "MMON"}
+    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta", "S5FI", "MMON", "REPD"}
     for f in tp.glob("*.json"):
         if f.stem not in keep: f.unlink()          # left the site
     for t, j in out.items(): (tp / f"{t}.json").write_text(json.dumps(j, separators=(",", ":")), encoding="utf-8")
-    last = max((j["d"][-1] for t, j in out.items() if t in keep and "d" in j and not t.endswith("-USD")), default="")   # crypto also has weekend rows
+    last = max((j["d"][-1] for t, j in out.items() if t in keep and isinstance(j.get("d"), list) and not t.endswith("-USD")), default="")   # crypto also has weekend rows
     (tp / "_meta.json").write_text(json.dumps({"asOf": last, "n": len(list(tp.glob('*.json')))}), encoding="utf-8")
     g("init", "-q"); g("checkout", "-q", "--orphan", "ohlc"); g("add", "-A"); g("commit", "-qm", "daily OHLC for the candlestick chart")
     g("push", "-fq", URL, "ohlc")
