@@ -20,7 +20,7 @@ The lists
   accum  last 25 sessions: up days on above-average volume minus down days on above-average volume
   quiet  within 5% of the 52-week high, with a narrower daily range and lower volume in the last 10 sessions than in the last 50
 """
-import bisect, datetime as dt, json, pathlib, sys
+import bisect, datetime as dt, json, pathlib, re, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
 TOP = 30
@@ -158,8 +158,8 @@ def build(C):
                 if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(l) and min(l[i + 1:]) < l[i]) and not pre(i):   # held: since then no low (not even intraday) below that day's low
                     rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0, round(l[i], 4), round(c[i], 4)])   # every jump that holds (a stock can have more than one); + that day's low and close, for the live check on the page
             i -= 1
-    # a jump without a report: the site's own news item about the stock from that day or the next (10th field: [title, url])
-    NWB = {}
+    # a jump without a report: the site's own news item about the stock from that day or the next (10th field: [title, url, body])
+    NWB, NMS = {}, {x[0]: x[1] for g_ in stocks.values() for x in g_ if isinstance(x, list) and len(x) > 1}
     for n_ in _dj.get("news") or []:
         for t_ in n_.get("t") or []:
             if n_.get("url") and n_.get("date"): NWB.setdefault(t_, []).append(n_)
@@ -168,8 +168,13 @@ def build(C):
         d0 = dt.date.fromisoformat(r[1])
         m_ = [n_ for n_ in NWB.get(r[0], []) if 0 <= (dt.date.fromisoformat(str(n_["date"])[:10]) - d0).days <= 1 or (d0 - dt.date.fromisoformat(str(n_["date"])[:10])).days == 1]
         if m_:
-            m_.sort(key=lambda n_: (abs((dt.date.fromisoformat(str(n_["date"])[:10]) - d0).days), str(n_.get("time", ""))))
-            r.append([m_[0].get("title", "")[:140], m_[0]["url"]])
+            # the item about the stock itself first (its name or symbol opens or is in the headline, as on the home movers), then the nearest day
+            w_ = re.split(r"[\s,.]+", NMS.get(r[0], ""))[0]; keys = [k.lower() for k in (r[0], w_ if len(w_) >= 3 else "") if k]
+            def sc(n_):
+                h_ = re.sub(r"^[a-z]{2,10}:\s*", "", str(n_.get("title", "")).lower())
+                return 3 if any(h_.startswith(k) for k in keys) else 2 if any(k in h_ for k in keys) else 1 if n_.get("k") == "stock" else 0
+            m_.sort(key=lambda n_: (-sc(n_), abs((dt.date.fromisoformat(str(n_["date"])[:10]) - d0).days), str(n_.get("time", ""))))
+            r.append([m_[0].get("title", "")[:140], m_[0]["url"], (lambda b_: b_[:277].rstrip() + "…" if len(b_) > 280 else b_)(str(m_[0].get("body", "")))])
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
     L["gap"] = rows[:600]
 
