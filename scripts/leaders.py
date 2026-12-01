@@ -175,6 +175,10 @@ def build(C):
                 return 3 if any(h_.startswith(k) for k in keys) else 2 if any(k in h_ for k in keys) else 1 if n_.get("k") == "stock" else 0
             m_.sort(key=lambda n_: (-sc(n_), abs((dt.date.fromisoformat(str(n_["date"])[:10]) - d0).days), str(n_.get("time", ""))))
             r.append([m_[0].get("title", "")[:140], m_[0]["url"], (lambda b_: b_[:277].rstrip() + "…" if len(b_) > 280 else b_)(str(m_[0].get("body", "")))])
+    WHY = _load("gapwhy.json", {})   # hand-checked reasons, for jumps with no report and no site news item
+    for r in rows:
+        w_ = WHY.get(r[0] + "|" + r[1])
+        if not r[6] and len(r) < 10 and isinstance(w_, dict) and w_.get("url"): r.append([w_.get("title", ""), w_["url"], w_.get("body", "")])
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
     L["gap"] = rows[:600]
 
