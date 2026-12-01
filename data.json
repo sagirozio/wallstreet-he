@@ -137942,6 +137942,20 @@
  },
  "news": [
   {
+   "id": "2026-12-01-trump-huang-two-chips",
+   "date": "2026-12-01",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: הואנג אמר לי שיש לו שני שבבים ״מדהימים״ שיהפכו את Blackwell למיושן",
+   "body": "בחדר הסגלגל, לצד נשיא אזרבייג׳ן, אמר הנשיא טראמפ שמנכ״ל Nvidia ג׳נסן הואנג סיפר לו על שני שבבים חדשים, שבעקבותיהם Blackwell ״יהיה מיושן במידה מסוימת״; הוא לא ציין את שמות השבבים או מועד השקה. לפי MarketSpeaker, מניית Nvidia עלתה בכ-3.3% ל-$157.57 בשעה 11:54 (ניו יורק).",
+   "src": "MarketSpeaker",
+   "url": "https://marketspeaker.com/nvidia-stock-huang-trump-two-unbelievable-chips/",
+   "time": "19:06"
+  },
+  {
    "id": "2026-12-01-wall-street-midday",
    "date": "2026-12-01",
    "t": [
