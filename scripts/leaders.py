@@ -137,7 +137,7 @@ def build(C):
                     rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0]); break
             i -= 1
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
-    L["gap"] = rows[:TOP * 3]
+    L["gap"] = rows[:TOP * 6]
 
     # ---- sales and EPS growth by quarter (year over year, newest first), from the stock files ----
     def growth(t):
