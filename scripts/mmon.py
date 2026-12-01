@@ -2,7 +2,7 @@
 Counts only, no names. Built from the daily candles ohlc.py has just downloaded, so it costs no extra request; saved as
 MMON.json on the ohlc branch next to the candles.
 
-Rules (the universe = today's S&P 500 members, data.json sectors.mem, as for the rest of the breadth table):
+Rules (the universe = the site's stocks: market cap above $1B, average volume 500k+):
   u4 / d4   up / down 4% or more on the day, on volume above the previous session's
   r5 / r10  the sum of u4 over the last 5 / 10 sessions divided by the sum of d4 over the same sessions
   uq / dq   the close 25%+ above the lowest close / 25%+ below the highest close of the last 65 sessions (a quarter)
@@ -13,12 +13,7 @@ import json, pathlib, sys
 
 KEEP = 40   # sessions in the table
 
-def mem():
-    root = pathlib.Path(__file__).resolve().parent.parent
-    return sorted({t for l in ((json.loads((root / "data.json").read_text(encoding="utf-8")).get("sectors") or {}).get("mem") or {}).values() for t in l})
-
-def build(C, uni=None):
-    uni = mem()
+def build(C, uni):
     ref = C.get("SPX") or C.get("SPY")
     if not ref: return None
     days = ref["d"][-(KEEP + 10):]; pos = {d: i for i, d in enumerate(days)}; n = len(days)
@@ -43,7 +38,7 @@ def build(C, uni=None):
             if hm and c[i] / hm <= .5: cnt["dm50"][k] += 1
     rows = []
     for k, dd in enumerate(days):
-        if tot[k] < 400: continue   # a day needs most of the index
+        if tot[k] < 500: continue   # a day needs most of the universe
         r = {"d": dd, "n": tot[k], **{x: cnt[x][k] for x in K}}
         for w in (5, 10):
             if k >= w - 1:
@@ -57,5 +52,7 @@ if __name__ == "__main__":
     d = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
     if not d or not d.is_dir(): raise SystemExit("usage: mmon.py <dir with the ohlc files>")
     C = {f.stem: json.loads(f.read_text()) for f in d.glob("*.json") if not f.stem.startswith("_")}
-    j = build(C)
+    root = pathlib.Path(__file__).resolve().parent.parent
+    uni = sorted({s[0] for lst in json.loads((root / "stocks.json").read_text(encoding="utf-8"))["stocks"].values() for s in lst})
+    j = build(C, uni)
     for r in j["rows"][:12]: print(r)

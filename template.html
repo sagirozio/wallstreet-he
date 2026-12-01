@@ -5847,7 +5847,7 @@ function renderBreadth(){ if(!MMON) mmLoad();
   const ud2=(a,b)=>a==null&&b==null?'<td class="flat">—</td>':`<td class="ud"><span class="up${a>b?' b':''}">${a??'—'}</span> / <span class="down${b>a?' b':''}">${b??'—'}</span></td>`;
   const rt=v=>v==null?'<td class="flat">—</td>':`<td class="num ${v>=1?'up':'down'}">${(+v).toFixed(2)}</td>`;
   const td=h=>`<td>${h}</td>`, ncol=13, shown=keys.slice(0,brAll?keys.length:5);
-  $('brTable').innerHTML = `<div class="brtw"><table class="brt"><thead><tr class="g"><th rowspan="2" class="dt">תאריך</th><th colspan="12" class="gs">מניות S&amp;P 500</th></tr>`+
+  $('brTable').innerHTML = `<div class="brtw"><table class="brt"><thead><tr class="g"><th rowspan="2" class="dt">תאריך</th><th colspan="6" class="gs">מניות S&amp;P 500</th><th colspan="6" class="gm">כל מניות האתר</th></tr>`+
     `<tr><th>S&amp;P 500</th><th>עלו / ירדו</th><th>מעל ממוצע 50</th><th>מעל ממוצע 200</th><th>שיא / שפל</th><th>10%+ בחודש</th><th class="y">4%+ היום</th><th class="y">יחס 5 ימים</th><th class="y">יחס 10 ימים</th><th>25%+ ברבעון</th><th>25%+ בחודש</th><th>50%+ בחודש</th></tr></thead><tbody>`+
     shown.map((k,n)=>{ const i=BB[k], r=i==null?null:rows[i], m=MB[k], H=r&&has(r), o=H&&brOpen.has(r.d);
       const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'—';
@@ -5857,7 +5857,7 @@ function renderBreadth(){ if(!MMON) mmLoad();
         (o?`<tr class="brxr"><td colspan="${ncol}"><div class="brx"><div class="bg4">${LK.map(([kk,h,c])=>grp(i,kk,h,c)).join('')}</div></div></td></tr>`:''); }).join('')+`</tbody></table></div>`+
     (keys.length>5?`<button type="button" class="brall" data-brall>${brAll?'הצג פחות ↑':`עוד ${keys.length-5} ימים ↓`}</button>`:'')+
     (Object.keys(BL).length?`<div class="blg"><span><i class="bnw"></i> חדש ברשימה באותו יום</span><span><span class="bst">5 ימים</span> = ימי מסחר ברציפות ברשימה</span><span>לחיצה על שורה עם ▾ פותחת את המניות</span></div>`:'')+
-    `<p class="legend keep">כל הנתונים על מניות S&amp;P 500 (ההרכב של היום): כמה עלו וירדו, האחוז מעל הממוצעים, שיא ושפל של 52 שבועות, ומי זז 10%+ בחודש. 4%+ היום = שינוי של 4% ומעלה מהסגירה הקודמת בווליום גבוה מזה של היום הקודם. יחס 5 / 10 ימים = סך העולות 4%+ חלקי סך היורדות 4%+ באותם ימים (מעל 1 = יותר עליות). 25%+ ברבעון = הסגירה 25% ומעלה מעל הנמוכה (או מתחת לגבוהה) ב-65 ימי המסחר האחרונים; בחודש = ב-20 ימי מסחר. הנתון הגדול בכל זוג מודגש.</p>`;
+    `<p class="legend keep">מניות S&amp;P 500: כמה מ-500 המניות עלו וירדו, האחוז מעל הממוצעים, שיא ושפל של 52 שבועות, ומי זז 10%+ בחודש. כל מניות האתר${MR[0]?` (${MR[0].n.toLocaleString('en-US')} מניות: שווי מעל מיליארד דולר, מחזור ממוצע מעל 500 אלף)`:''}: 4%+ היום = שינוי של 4% ומעלה מהסגירה הקודמת בווליום גבוה מזה של היום הקודם. יחס 5 / 10 ימים = סך העולות 4%+ חלקי סך היורדות 4%+ באותם ימים (מעל 1 = יותר עליות). 25%+ ברבעון = הסגירה 25% ומעלה מעל הנמוכה (או מתחת לגבוהה) ב-65 ימי המסחר האחרונים; בחודש = ב-20 ימי מסחר. הנתון הגדול בכל זוג מודגש.</p>`;
   { const w=$('brTable').clientWidth; $('brTable').querySelectorAll('.brxr .brx').forEach(x=>{ x.style.width=w+'px'; }); }   /* the open lists stay the width of the screen, not of the wide table */
   if(!brL) loadBrL();
   $('brSub').textContent = `רוחב השוק בתוך ה-S&P 500, נכון ל${b.asOf}. כמה מתוך 500 המניות באמת משתתפות בתנועה: המדד יכול לעלות בזכות כמה ענקיות בזמן שרוב המניות יורדות.`;
