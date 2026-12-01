@@ -45037,7 +45037,7 @@
   }
  ],
  "overview": {
-  "asOf": "01.12.2026 · 21:05",
+  "asOf": "01.12.2026 · 21:38",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45116,8 +45116,8 @@
     "tone": "neu"
    },
    {
-    "h": "טראמפ מגבה את הואנג; באומן על הון הבנקים",
-    "t": "הנשיא טראמפ אמר שהצהרת מנכ״ל Nvidia לקונגרס נשמעה ״אמינה מאוד״; באומן מהפד אמרה שכללי באזל 3 ותוספת ההון לבנקים הגדולים יסוכמו בקרוב. הערב ידווחו Marvell, Okta ו-MongoDB.",
+    "h": "טראמפ על איראן וטורקיה; Marvell בערב",
+    "t": "הנשיא טראמפ אמר שארה״ב ״לא מחפשת הסכם״ עם איראן ושטורקיה הסכימה לוותר על ה-S-400 ותקבל מטוסי F-35; לפי The Information, OpenAI צופה שריפת מזומנים של כ-$45 מיליארד השנה. הערב ידווחו Marvell, Okta ו-MongoDB.",
     "tone": "neu"
    }
   ],
@@ -45190,7 +45190,7 @@
    "from": 19.3,
    "note": "לפי Vista Partners, המדד ירד ב-2.09 נקודות (8.77%) ל-21.72 בסגירה ביום שני."
   },
-  "rev": 202612012105,
+  "rev": 202612012138,
   "market": {
    "note": "סגירה ביום שני, 30.11.2026, יום המסחר האחרון של נובמבר. לפי AP, הטכנולוגיה הובילה: Micron עלתה ב-6.7% ו-Broadcom ב-4.6%, ו-Summit Therapeutics זינקה אחרי נתוני ניסוי בסרטן ריאה. מניות הסייבר עלו על רקע שמועה לא מאומתת על פיצוח הצפנה (Kiplinger). לפי Kiplinger, בנובמבר ירדו ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%. אחרי הסגירה ירדה Rubrik ב-7.9% למרות העלאת תחזית (StockTitan).",
    "idx": [
@@ -137941,6 +137941,72 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-01-trump-iran-no-agreement",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ארה״ב ״לא מחפשת הסכם״ עם איראן",
+   "body": "בדברים לכתבים בבית הלבן לצד נשיא אזרבייג׳ן אמר הנשיא טראמפ שהוא לא מחפש הסכם עם איראן ״בשום צורה״ ורוצה סיום ארוך-טווח של המלחמה ולא פתרון קצר-טווח. הוא הוסיף שאינו מבקש חילופי שלטון באיראן, אך לא יתנגד אם יקרו. הדברים נאמרו ביום שבו הנפט עלה בחדות על רקע התקיפות במצר הורמוז.",
+   "src": "Reuters",
+   "url": "https://www.businessday.co.za/world/2026-12-01-trump-says-us-is-not-looking-for-an-agreement-with-iran/",
+   "time": "21:35"
+  },
+  {
+   "id": "2026-12-01-trump-turkey-f35",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: טורקיה הסכימה לוותר על ה-S-400 ותקבל מטוסי F-35",
+   "body": "בחדר הסגלגל אמר הנשיא טראמפ שטורקיה הסכימה להיפטר ממערכת ההגנה האווירית הרוסית S-400, וש״אנחנו הולכים לתת לטורקיה את ה-F-35״. שר ההגנה הגסת׳ אמר שאנקרה מחפשת מדינה שלישית שאליה יועברו המערכות.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/news/us/2026/12/01/trump-turkey-f-35-russia/",
+   "time": "21:15"
+  },
+  {
+   "id": "2026-12-01-openai-cash-burn-information",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "The Information: שריפת המזומנים של OpenAI השנה צפויה להגיע לכ-$45 מיליארד",
+   "body": "לפי דיווח ב-The Information, OpenAI צופה שריפת מזומנים של כ-$45 מיליארד השנה, כ-80% מעל התחזית הקודמת שלה, והכנסות של כ-$105 מיליארד ב-2027.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html",
+   "time": "21:00"
+  },
+  {
+   "id": "2026-12-01-rgti-riverlane",
+   "k": "stock",
+   "date": "2026-12-01",
+   "t": [
+    "RGTI"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "Rigetti עולה בכ-10% אחרי השקעה של $15 מיליון ב-Riverlane",
+   "body": "Rigetti Computing השקיעה $15 מיליון בסבב Series D של חברת תיקון השגיאות הקוונטיות Riverlane ותקבל אחזקת מיעוט; החברות ישלבו את מערכת Deltaflow של Riverlane עם מערכת Cepheus-1-108Q של Rigetti.",
+   "src": "StockStory",
+   "url": "https://www.tradingview.com/news/stockstory:da2aab83f094b:0-why-are-rigetti-computing-shares-soaring-today/",
+   "time": "21:35"
+  },
+  {
+   "id": "2026-12-01-amzn-trainium3sr",
+   "k": "stock",
+   "date": "2026-12-01",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "AWS חשפה את Trainium3SR; Amazon עברה לעלייה",
+   "body": "AWS הציגה את Trainium3SR, חבילת שבב שנועדה לזרז תגובות של מודלי AI, ומניית Amazon עברה לעלייה אחרי שנסחרה בירידה מוקדם יותר היום.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html",
+   "time": "20:10"
+  },
   {
    "id": "2026-12-01-bowman-basel-gsib",
    "date": "2026-12-01",
