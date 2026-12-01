@@ -4157,9 +4157,13 @@ function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; c
 /* screenshot: the chart as a PNG with a header (right: the site's logo and name; left: the symbol and, small, who took it). Copied to the clipboard at once where the browser allows it;
    a preview offers copy, share (the phone's share sheet: save to photos, WhatsApp ...) and download */
 function ocShotBlob(box){ return new Promise((res,rej)=>{ try{
-    const svg=box.querySelector('.ocS'), g=box._g, sel=box._sel, hv=box._hv; box._sel=null; box._hv=null; ocDraw(box); const c=svg.cloneNode(true); box._sel=sel; box._hv=hv; ocDraw(box);
+    const svg=box.querySelector('.ocS'), g=box._g, sel=box._sel, hv=box._hv; box._sel=null; box._hv=null; ocDraw(box); const c=svg.cloneNode(true);
+    /* the two text lines above the chart, as they read with no pointer on it (last bar, averages, pre / after hours; market cap, ADR, RS, off high), each piece in its own colour */
+    const ln=sel0=>{ const el=box.querySelector(sel0); return el?[...el.children].filter(e=>e.offsetParent!==null||e.textContent).map(e=>({t:e.textContent.replace(/\s+/g,' ').trim(),c:getComputedStyle(e).color,b:e.tagName==='B'})).filter(o=>o.t):[]; }, L1=ln('.ocI'), L2=[]; { const fx=box.querySelector('.ocfx'); if(fx) [...fx.children].forEach(sp=>{ const v=sp.querySelector('b'), sm=sp.querySelector('small'), lb=[...sp.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim();   /* label muted, value bold */
+      L2.push({t:lb+(sm?' '+sm.textContent:''),c:getComputedStyle(sp).color,g:1}); if(v) L2.push({t:v.textContent.trim(),c:'',b:1}); }); }
+    box._sel=sel; box._hv=hv; ocDraw(box);
     const cr=c.querySelector('.ocC'); if(cr) cr.remove(); c.removeAttribute('style'); c.removeAttribute('class'); c.setAttribute('xmlns','http://www.w3.org/2000/svg'); c.setAttribute('width',g.W); c.setAttribute('height',g.H); c.setAttribute('font-family','Arial, Helvetica, sans-serif');
-    const BG=OCPREF.bg||(document.documentElement.classList.contains('light')?'#ffffff':'#121418'), dark=ocLum(BG)<.55, INK=dark?'#e6edf3':'#111827', MUT=dark?'#8b949e':'#5b6470', HD=54, W=g.W; let S=Math.max(2,Math.min(8,Math.ceil(2700/W))); while(S>2&&(W*S)*((g.H+HD)*S)>15.5e6) S--;   /* at least ~2700px wide (above the size chat apps treat as standard, so their HD option is on), within the canvas limit of phones */
+    const BG=OCPREF.bg||(document.documentElement.classList.contains('light')?'#ffffff':'#121418'), dark=ocLum(BG)<.55, INK=dark?'#e6edf3':'#111827', MUT=dark?'#8b949e':'#5b6470', HD=54+(L1.length?20:0)+(L2.length?18:0), W=g.W; let S=Math.max(2,Math.min(8,Math.ceil(2700/W))); while(S>2&&(W*S)*((g.H+HD)*S)>15.5e6) S--;   /* at least ~2700px wide (above the size chat apps treat as standard, so their HD option is on), within the canvas limit of phones */
     const load=src=>new Promise(r=>{ const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src=src; }), uri=el=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(el));
     const lg=document.querySelector('.logo .lgi'), lc=lg?lg.cloneNode(true):null; if(lc){ lc.setAttribute('width',64); lc.setAttribute('height',64); lc.removeAttribute('class'); }
     Promise.all([load(uri(c)),lc?load(uri(lc)):null]).then(([img,logo])=>{ if(!img) return rej(new Error('img'));
@@ -4171,6 +4175,9 @@ function ocShotBlob(box){ return new Promise((res,rej)=>{ try{
       const A=box._A, last=A&&A[A.length-1]; x.textAlign='left'; x.fillStyle=INK; x.font='700 16px '+F; const t1=box._t+' · 1'+(box._tf||'D'); x.fillText(t1,12,28);
       if(last){ const w1=x.measureText(t1).width, pv=A.length>1?A[A.length-2].c:last.o, pc=(last.c/pv-1)*100; x.font='13px '+F; x.fillStyle=INK; const t2=ocP(last.c); x.fillText(t2,12+w1+10,28); x.fillStyle=pc>=0?'#2ea463':'#ef4444'; x.fillText((pc>=0?'+':'')+pc.toFixed(2)+'%',12+w1+16+x.measureText(t2).width,28); }
       x.fillStyle=MUT; x.font='11px '+F; const dt=last?ocDate(box,last.d):''; if(dt) x.fillText(dt,12,42);   /* only the date of the last bar (no "taken by" name) */
+      /* the figures lines: pieces side by side from the left, wrapped if a line is too long for the width */
+      let yy=62; const row=(L,fs)=>{ if(!L.length) return; let xx=12; x.textAlign='left'; L.forEach(o=>{ x.font=(o.b?'700 ':'')+fs+'px '+F; const w=x.measureText(o.t).width; if(xx+w>W-12) return; x.fillStyle=o.c&&!/rgba?\(0, 0, 0, 0\)/.test(o.c)?o.c:INK; x.fillText(o.t,xx,yy); xx+=w+(o.g?5:12); }); yy+=fs+6; };
+      row(L1,12.5); row(L2,12);
       x.drawImage(img,0,HD,W,g.H); cv.toBlob(b=>b?res(b):rej(new Error('blob')),'image/png'); }).catch(rej);
   }catch(e){ rej(e); } }); }
 /* "the market in 30 seconds" as a picture (same frame as the chart screenshot: logo and site name on the right, date on the left): title, the index line, the three items with their colour dots */
