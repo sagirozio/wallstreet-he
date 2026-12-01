@@ -829,6 +829,14 @@ html.ocspc .ocS{cursor:grab!important}html.ocspc .ocS:active{cursor:grabbing!imp
 .brt .dt{position:sticky;right:0;background:var(--panel,#121418);z-index:1;color:var(--muted);text-align:right}.brt td.spx{direction:ltr}.brt td.spx small{display:block;font-size:11px}.brt tr.has{cursor:pointer}.brt tr.has:hover td{background:rgba(127,127,127,.06)}.brt tr.open td{background:var(--panel2)}.brt tr.today td{font-weight:500}
 .brt .car{font-size:9px}
 #brTable>.legend{padding:0 12px 12px}.brU{padding-top:10px}
+.brcs{display:none}
+.brcd{border-top:1px solid var(--line);padding:10px 12px}.brcd.has{cursor:pointer}.brcd.open{background:var(--panel2)}
+.bdh{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}.bdh>b{font-size:15px}.bdh .bds{color:var(--muted);font-size:12.5px;direction:ltr;unicode-bidi:isolate}.bdh .bds small{display:inline;margin-inline-start:4px}.bdh .car{margin-inline-start:auto;font-size:10px;color:var(--muted)}
+.bdg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;padding:6px 0}.bdg+.bdg{border-top:1px dashed var(--line)}
+.bdl{grid-column:1/-1;font-size:11px;font-weight:600;color:var(--muted)}.bdg.m .bdl{color:var(--green,#2ea463)}
+.bdv small{display:block;font-size:10.5px;color:var(--muted);line-height:1.2}.bdv b{font-size:13.5px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}.bdv .b{font-weight:700}.bdv .up{color:var(--green,#2ea463)}.bdv .down{color:var(--red,#ef4444)}
+.brcd .brx{margin:8px -12px -10px;width:auto!important}
+@media(max-width:640px){ .brtw{display:none}.brcs{display:block} }
 @media(max-width:640px){   /* phone: a denser table (the % change instead of the S&P 500 level), the date column stays while the rest scrolls */
   .brt{min-width:760px;font-size:12px}.brt th{font-size:10.5px;padding:6px 4px}.brt td{padding:7px 4px}.brt tr.g th{font-size:11px}
   .brt td.spx{font-size:0}.brt td.spx small{font-size:12px;display:inline}.brt .dt{min-width:44px;padding-inline:6px}
@@ -5818,7 +5826,7 @@ async function loadBrL(force){ if(brLoading) return; brLoading=true;
 document.addEventListener('click',e=>{ const g=e.target.closest('[data-evgo]'); if(g){ e.preventDefault(); const c=$('ev-'+g.dataset.evgo); if(c){ c.scrollIntoView({behavior:'smooth',block:'start'}); c.classList.add('evhl'); setTimeout(()=>c.classList.remove('evhl'),1400); } } });
 document.addEventListener('click',e=>{ const m=e.target.closest('#brTable .bmo'); if(m){ brMore.add(m.dataset.k); renderBreadth(); return; }
   if(e.target.closest('#brTable [data-brall]')){ brAll=!brAll; renderBreadth(); return; }
-  const r=e.target.closest('#brTable tr.has'); if(r){ brTouched=true; const d=r.dataset.d; brOpen.has(d)?brOpen.delete(d):brOpen.add(d); renderBreadth(); } });
+  const r=e.target.closest('#brTable tr.has,#brTable .brcd.has'); if(r){ if(e.target.closest('.brx')) return; brTouched=true; const d=r.dataset.d; brOpen.has(d)?brOpen.delete(d):brOpen.add(d); renderBreadth(); } });
 const BRCOLS = [
  {k:'up',h:'עלו<br>היום',ty:'up'},{k:'dn',h:'ירדו<br>היום',ty:'dn'},
  {k:'ma50',h:'מעל ממוצע<br>50 יום (S5FI)',ty:'pct'},{k:'ma200',h:'מעל ממוצע<br>200 יום (S5TH)',ty:'pct'},
@@ -5872,6 +5880,14 @@ function renderBreadth(){ if(!MMON) mmLoad();
         (r?ud2(r.up,r.dn)+td(r.ma50==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma50))+td(r.ma200==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma200))+ud2(r.hi,r.lo)+ud2(r.up10,r.dn10):'<td class="flat">—</td>'.repeat(5))+
         (m?ud2(m.u4,m.d4)+rt(m.r5)+rt(m.r10)+ud2(m.uq,m.dq)+ud2(m.um,m.dm)+ud2(m.um50,m.dm50):'<td class="flat">—</td>'.repeat(6))+`</tr>`+
         (o?`<tr class="brxr"><td colspan="${ncol}"><div class="brx"><div class="bg4">${LK.map(([kk,h,c])=>grp(i,kk,h,c)).join('')}</div></div></td></tr>`:''); }).join('')+`</tbody></table></div>`+
+    /* phone: one card per day instead of the wide table */
+    `<div class="brcs">`+shown.map((k,n)=>{ const i=BB[k], m=MB[k], r=i==null?(m&&m.s?{d:k,...m.s}:null):rows[i], H=i!=null&&has(r), o=H&&brOpen.has(r.d);
+      const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'';
+      const c=(l,v)=>`<div class="bdv"><small>${l}</small><b>${v}</b></div>`, pr=(a,b2)=>a==null&&b2==null?'<span class="flat">—</span>':`<span class="up${a>b2?' b':''}">${a??'—'}</span> / <span class="down${b2>a?' b':''}">${b2??'—'}</span>`, rv=v=>v==null?'<span class="flat">—</span>':`<span class="${v>=1?'up':'down'}">${(+v).toFixed(2)}</span>`;
+      return `<div class="brcd${H?' has':''}${o?' open':''}" data-d="${esc(k)}"><div class="bdh"><b>${esc(k)}</b><span class="bds">S&amp;P 500 ${S}</span>${H?'<span class="car">▾</span>':''}</div>`+
+        (r?`<div class="bdg"><span class="bdl">S&amp;P 500</span>${c('עלו / ירדו',pr(r.up,r.dn))+c('מעל ממוצע 50',r.ma50==null?'<span class="flat">—</span>':pc2(r.ma50))+c('מעל ממוצע 200',r.ma200==null?'<span class="flat">—</span>':pc2(r.ma200))+c('שיא / שפל',pr(r.hi,r.lo))+c('10%+ בחודש',pr(r.up10,r.dn10))}</div>`:'')+
+        (m?`<div class="bdg m"><span class="bdl">כל מניות האתר</span>${c('4%+ היום',pr(m.u4,m.d4))+c('יחס 5 ימים',rv(m.r5))+c('יחס 10 ימים',rv(m.r10))+c('25%+ ברבעון',pr(m.uq,m.dq))+c('25%+ בחודש',pr(m.um,m.dm))+c('50%+ בחודש',pr(m.um50,m.dm50))}</div>`:'')+
+        (o?`<div class="brx"><div class="bg4">${LK.map(([kk,h,c2])=>grp(i,kk,h,c2)).join('')}</div></div>`:'')+`</div>`; }).join('')+`</div>`+
     (keys.length>5?`<button type="button" class="brall" data-brall>${brAll?'הצג פחות ↑':`עוד ${keys.length-5} ימים ↓`}</button>`:'')+
     (Object.keys(BL).length?`<div class="blg"><span><i class="bnw"></i> חדש ברשימה באותו יום</span><span><span class="bst">5 ימים</span> = ימי מסחר ברציפות ברשימה</span><span>לחיצה על שורה עם ▾ פותחת את המניות</span></div>`:'')+
     `<p class="legend keep">מניות S&amp;P 500: כמה מ-500 המניות עלו וירדו, האחוז מעל הממוצעים, שיא ושפל של 52 שבועות, ומי זז 10%+ בחודש. כל מניות האתר${MR[0]?` (${MR[0].n.toLocaleString('en-US')} מניות: שווי מעל מיליארד דולר, מחזור ממוצע מעל 500 אלף)`:''}: 4%+ היום = שינוי של 4% ומעלה מהסגירה הקודמת בווליום גבוה מזה של היום הקודם. יחס 5 / 10 ימים = סך העולות 4%+ חלקי סך היורדות 4%+ באותם ימים (מעל 1 = יותר עליות). 25%+ ברבעון = הסגירה 25% ומעלה מעל הנמוכה (או מתחת לגבוהה) ב-65 ימי המסחר האחרונים; בחודש = ב-20 ימי מסחר. הנתון הגדול בכל זוג מודגש.</p>`;
