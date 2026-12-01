@@ -12,7 +12,7 @@ The lists
   rsline RS line (close / SPY close) at a 52-week high while the price is still 3% or more below its own 52-week high
   groups industries with the most stocks at a new 52-week high in the last 5 sessions
   climb  RS rating up 15 points or more in 20 sessions, now 70 or higher
-  gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 30 days (a report or not; 7th field 1 = the day of
+  gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 2 months (61 days) (a report or not; 7th field 1 = the day of
          or after a report, and never the session just before one; 8th / 9th = that day's low / close), and since then the price never traded below that day's low (intraday lows included); the newest such day of each stock
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
   accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
@@ -122,8 +122,8 @@ def build(C):
     rows.sort(key=lambda r: (-(r[2] - r[1]), -r[2]))
     L["climb"] = rows[:TOP]
 
-    # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day of the last month, a report or not) ----
-    ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=30)).isoformat(); rows = []
+    # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day of the last two months, a report or not) ----
+    ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=61)).isoformat(); rows = []
     # every known report date per stock: Yahoo's past dates, our report cards, and the next date of the calendar
     # Yahoo's dates are the reaction day (the session that trades on the report); a card's date is the release day, which for a report
     # after the close is the session before the reaction: a card date counts only when Yahoo has no date within 4 days of it
@@ -153,7 +153,7 @@ def build(C):
                     rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0, round(l[i], 4), round(c[i], 4)]); break   # + the jump day's low and close, for the live check on the page
             i -= 1
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
-    L["gap"] = rows[:TOP * 6]
+    L["gap"] = rows[:300]
 
     # ---- sales and EPS growth by quarter (year over year, newest first), from the stock files ----
     def growth(t):
