@@ -284,6 +284,10 @@ def _yoy(a, b):
     if a is None or b is None or b <= 0: return None
     g = (a / b - 1) * 100
     return round(g) if -99 <= g <= 999 else None
+def _cq(s):   # "Q3 FY27" / "Q3 27" / "Q3 2027" -> (3, 27); None when it does not read as a quarter
+    m = re.search(r"Q([1-4])\D{0,4}?(?:FY)?\s*'?(\d{2,4})\b", str(s or ""))
+    return (int(m.group(1)), int(m.group(2)) % 100) if m else None
+
 def earn_hist(t):
     rows = _ehh.get(t) or []
     if not rows: return None
@@ -308,6 +312,11 @@ def earn_hist(t):
     for k, r in enumerate(rows[:4]):
         p, y, q, a, e = r; day = D(p)
         x = {"q": (f"Q{q} {str(y + _fyo)[-2:]}" if q and y else p[:7]), "a": a}
+        # the newest report card is used for this row only when it is the same quarter: by the quarter names when both read,
+        # otherwise by the date. A card of a newer quarter (Finnhub has not added it yet) becomes its own row after the loop
+        _cc = _cq(cards[0].get("q")) if cards else None; _xc = _cq(x["q"])
+        _same = (_cc == _xc) if (k == 0 and _cc and _xc) else None
+        _cards1 = [] if _same is False else cards[:1]
         if e is not None: x["e"] = e
         j = near(day, per, 335, 395)                      # same quarter a year earlier, adjusted (Finnhub)
         if j is not None:
@@ -327,18 +336,18 @@ def earn_hist(t):
                 x["ry"] = _yoy(frv[i], frv[j2])
                 if x["ry"] is not None and frv[j2]: x["pr"] = round(frv[j2] / 1e9, 3)
         elif k == 0 and len(fq) >= 4:                                      # newest quarter not in the SEC file yet: revenue from the report card (same EPS = same quarter)
-            for c in cards[:1]:
+            for c in _cards1:
                 if isinstance(c.get("epsAct"), (int, float)) and abs(c["epsAct"] - a) <= max(0.02, abs(a) * 0.02):
                     ok += 1
                     if isinstance(c.get("revAct"), (int, float)): x["r"] = c["revAct"]
                     if isinstance(c.get("revYoy"), (int, float)) and abs(c["revYoy"]) < 1000: x["ry"] = round(c["revYoy"])
         if k == 0 and x.get("ay") is None and len(fq) >= 4:   # newest quarter: EPS year-over-year from our report card, when it has one
-            for c in cards[:1]:
+            for c in _cards1:
                 if isinstance(c.get("epsAct"), (int, float)) and abs(c["epsAct"] - a) <= max(0.02, abs(a) * 0.02) and isinstance(c.get("epsYoy"), (int, float)):
                     x["ay"] = round(c["epsYoy"])
         # newest quarter, growth shown on a GAAP basis (no adjusted figure for last year) while our card of this quarter has the
         # adjusted year-over-year: the card's figure is used, so the growth matches the adjusted EPS it stands next to
-        if k == 0 and x.get("g") and cards and isinstance(a, (int, float)):
+        if k == 0 and x.get("g") and _cards1 and isinstance(a, (int, float)):
             c = cards[0]
             try: fresh = abs((D(str(c.get("date"))[:10]) - day).days) <= 100
             except Exception: fresh = False
@@ -349,7 +358,7 @@ def earn_hist(t):
         # newest quarter: check Finnhub's EPS against our report card of the same quarter. Finnhub's figure is sometimes GAAP,
         # sometimes simply wrong (sign, share class). A card written by hand from the company's release replaces it;
         # when the card is automatic too and the two are far apart (opposite sign or 3x), neither EPS is shown.
-        if k == 0 and cards and isinstance(a, (int, float)):
+        if k == 0 and _cards1 and isinstance(a, (int, float)):
             c = cards[0]; ca = c.get("epsAct")
             try: fresh = abs((D(str(c.get("date"))[:10]) - day).days) <= 100
             except Exception: fresh = False
@@ -366,6 +375,23 @@ def earn_hist(t):
     # companies that do not file quarterly with the SEC (foreign filers): Finnhub may give EPS in the local currency,
     # so the table is shown only when the quarters are matched to the SEC file
     if not ok: return None
+    # a report card of a quarter newer than Finnhub's newest: its own row on top, the year-over-year from the same quarter a year earlier
+    try:
+        c = cards[0] if cards else None; cc = _cq(c.get("q")) if c else None
+        if out and c and cc and _cq(out[0]["q"]) and cc != _cq(out[0]["q"]) and str(c.get("date", ""))[:10] > rows[0][0] \
+           and isinstance(c.get("epsAct"), (int, float)) and c.get("epsBasis") != "GAAP" and not c.get("revCur") \
+           and (_dts.date.today() - D(str(c["date"])[:10])).days <= 120:
+            nx = {"q": f"Q{cc[0]} {cc[1]:02d}", "a": c["epsAct"]}
+            if isinstance(c.get("epsEst"), (int, float)): nx["e"] = c["epsEst"]
+            pr = next((o for o in out if _cq(o["q"]) == (cc[0], cc[1] - 1) and not o.get("g")), None)   # same quarter, a year earlier
+            if pr and isinstance(pr.get("a"), (int, float)):
+                g_ = _yoy(c["epsAct"], pr["a"])
+                if g_ is not None: nx["ay"] = g_; nx["pa"] = pr["a"]
+            if isinstance(c.get("revAct"), (int, float)): nx["r"] = c["revAct"]
+            if isinstance(c.get("revYoy"), (int, float)) and abs(c["revYoy"]) < 1000: nx["ry"] = round(c["revYoy"])
+            if pr and pr.get("r"): nx["pr"] = pr["r"]
+            out = [nx] + out[:3]
+    except Exception as e_: print("earn_hist newer card", t, e_)
     return out if out else None
 
 # the next report date comes from Yahoo; when Finnhub's calendar puts it more than 3 days away, the date is shown as an estimate
