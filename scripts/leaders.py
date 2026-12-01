@@ -13,7 +13,7 @@ The lists
   groups industries with the most stocks at a new 52-week high in the last 5 sessions
   climb  RS rating up 15 points or more in 20 sessions, now 70 or higher
   gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 30 days (a report or not; 7th field 1 = the day of
-         or after a report; 8th / 9th = that day's low / close), and no close below that day's low since; the newest such day of each stock
+         or after a report; 8th / 9th = that day's low / close), and since then the price never traded below that day's close (intraday lows included); the newest such day of each stock
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
   accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
          figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
@@ -133,7 +133,7 @@ def build(C):
         while i >= 51 and D[i] >= lim:
             if c[i - 1] > 0:
                 ch = (c[i] / c[i - 1] - 1) * 100; av = sum(v[i - 50:i]) / 50
-                if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(c) and min(c[i + 1:]) < l[i]):
+                if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(l) and min(l[i + 1:]) < c[i]):   # held: since then no low (not even intraday) below that day's close
                     rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0, round(l[i], 4), round(c[i], 4)]); break   # + the jump day's low and close, for the live check on the page
             i -= 1
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
