@@ -43,7 +43,7 @@ jobs:
       - run: timeout 120 python scripts/crypto.py || true
       - run: timeout 300 python scripts/evidence.py || true
       - run: timeout 300 python scripts/etfs.py || true
-      - env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+      - env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}", SEC_UA: "${{ secrets.SEC_UA }}" }
         run: timeout 1200 python scripts/ohlc.py || true
       - run: python scripts/build.py
       - name: Commit

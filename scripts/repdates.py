@@ -40,6 +40,7 @@ def build(C, uni, repo, budget=900):
     """C: the candles of this run (to find the stocks that jumped). Returns the REPD dict (old entries kept)."""
     old = _get(RAW.format(repo=repo)) or {}
     AT, D = dict(old.get("at") or {}), dict(old.get("d") or {})
+    if not os.environ.get("SEC_UA"): print("repdates: no SEC_UA (SEC refuses a generic User-Agent), kept", len(D), flush=True); return old or None
     m = _get("https://www.sec.gov/files/company_tickers.json")
     if not m: print("repdates: no CIK map, kept", len(D), flush=True); return old or None
     cik = {v["ticker"].upper(): v["cik_str"] for v in m.values()}
