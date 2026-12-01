@@ -137856,6 +137856,18 @@
  },
  "news": [
   {
+   "id": "2026-12-01-ez-inflation-nov",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neu",
+   "title": "האינפלציה בגוש האירו ירדה ל-3.7% בנובמבר, מתחת לתחזית",
+   "body": "לפי האומדן המוקדם, האינפלציה השנתית בגוש האירו ירדה ל-3.7% מ-4.0% באוקטובר, לעומת תחזית של 3.9%; אינפלציית הליבה ירדה ל-2.4% מ-2.6%, והשירותים ל-3.1%. לפי Reuters, העלאת ריבית של ה-ECB בפגישה ב-17 בדצמבר עדיין צפויה.",
+   "src": "Reuters",
+   "url": "https://www.globalbankingandfinance.com/euro-zone-inflation-eases-december-rate-hike-still-likely/",
+   "time": "12:11"
+  },
+  {
    "id": "2026-12-01-pcvx-premarket-infant-data",
    "date": "2026-12-01",
    "k": "stock",
