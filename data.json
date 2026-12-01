@@ -45014,7 +45014,7 @@
   }
  ],
  "overview": {
-  "asOf": "01.12.2026 · 17:35",
+  "asOf": "01.12.2026 · 18:12",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45078,13 +45078,13 @@
     "tone": "pos"
    },
    {
-    "h": "Cerebras ו-Bloom Energy מזנקות",
-    "t": "Cerebras עולה בכ-23% על שיתוף פעולה רב-שנתי עם Nvidia, ו-Bloom Energy בכ-18% ביום השני ברציפות על בקשת היתר של SpaceX ל-4.3 ג׳יגה-וואט של תאי דלק; Vicor ו-Hut 8 עולות ב-13%–14%.",
+    "h": "Cerebras, Bloom ו-Hut 8 מזנקות",
+    "t": "Cerebras עולה בכ-26% על שיתוף פעולה רב-שנתי עם Nvidia, Bloom Energy בכ-16% על בקשת היתר של SpaceX לתאי דלק, ו-Hut 8 בכ-15% על חוזה השכרה של $7.2 מיליארד; Nebius עולה בכ-12% אחרי הרחבת מכירת ענן ה-AI דרך CDW ו-TD SYNNEX.",
     "tone": "pos"
    },
    {
     "h": "Vaxcyte ו-Rubrik צונחות",
-    "t": "Vaxcyte יורדת בכ-16% אחרי נתוני VAX-31 בתינוקות שעמדו ברף ב-16 מתוך 20 הסרוטיפים המשותפים ל-Prevnar 20; Rubrik יורדת בכ-14% בגלל תחזית חלשה לרבעון הרביעי.",
+    "t": "Vaxcyte יורדת בכ-23% אחרי נתוני VAX-31 בתינוקות שעמדו ברף ב-16 מתוך 20 הסרוטיפים המשותפים ל-Prevnar 20; Rubrik יורדת בכ-12% בגלל תחזית חלשה לרבעון הרביעי.",
     "tone": "neg"
    },
    {
@@ -45093,9 +45093,9 @@
     "tone": "neg"
    },
    {
-    "h": "הערב: Marvell, Okta ו-MongoDB",
-    "t": "אחרי הנעילה ידווחו Marvell, Okta ו-MongoDB; משרד החוץ ההודי אומר שהסכם הסחר עם ארה״ב ״בשלב מתקדם״ וייתכן שיוכרז בפסגת ה-G20.",
-    "tone": "neu"
+    "h": "סין: אזהרה אמריקאית לחברות",
+    "t": "משרד החוץ, DHS ו-USTR הזהירו חברות אמריקאיות מ״הידרדרות משמעותית״ בסביבה העסקית בסין, שבועיים לפני פסגת טראמפ–שי; הערב ידווחו Marvell, Okta ו-MongoDB.",
+    "tone": "neg"
    }
   ],
   "macro": {
@@ -45167,7 +45167,7 @@
    "from": 19.3,
    "note": "לפי Vista Partners, המדד ירד ב-2.09 נקודות (8.77%) ל-21.72 בסגירה ביום שני."
   },
-  "rev": 202612011735,
+  "rev": 202612011812,
   "market": {
    "note": "סגירה ביום שני, 30.11.2026, יום המסחר האחרון של נובמבר. לפי AP, הטכנולוגיה הובילה: Micron עלתה ב-6.7% ו-Broadcom ב-4.6%, ו-Summit Therapeutics זינקה אחרי נתוני ניסוי בסרטן ריאה. מניות הסייבר עלו על רקע שמועה לא מאומתת על פיצוח הצפנה (Kiplinger). לפי Kiplinger, בנובמבר ירדו ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%. אחרי הסגירה ירדה Rubrik ב-7.9% למרות העלאת תחזית (StockTitan).",
    "idx": [
@@ -137918,6 +137918,90 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-01-us-china-business-advisory",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "ממשל טראמפ מזהיר חברות אמריקאיות מ״הידרדרות משמעותית״ בסביבה העסקית בסין",
+   "body": "לפי Reuters, משרד החוץ, המשרד לביטחון המולדת ונציג הסחר (USTR) פרסמו ביום שני אזהרה לחברות, הנשענת על שש תקנות שסין פרסמה מאז אפריל, ומונה סיכונים כמו העמדה לדין, תפיסת נכסים ואיסורי כניסה ויציאה למנהלים. האזהרה פורסמה שבועיים לפני הפסגה המתוכננת של טראמפ ושי במיאמי; משרד החוץ הסיני הביע היום ״התנגדות נחרצת״.",
+   "src": "Reuters / BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/us-issues-advisory-saying-china-is-riskier-for-business/",
+   "time": "14:59"
+  },
+  {
+   "id": "2026-12-01-boj-ueda-december",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "נגיד בנק יפן: החלטת הריבית תתקבל בכל ישיבה, כולל בדצמבר",
+   "body": "נגיד בנק יפן קאזואו אואדה אמר שהריבית תיקבע בכל ישיבה, כולל ישיבת 17–18 בדצמבר. לפי Saxo, שוק ה-OIS מתמחר כ-80% להעלאת ריבית בדצמבר; הדולר-ין נסחר מעט מתחת ל-160.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026",
+   "time": "06:00"
+  },
+  {
+   "id": "2026-12-01-nbis-partner-network",
+   "date": "2026-12-01",
+   "t": [
+    "NBIS"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Nebius עולה אחרי הרחבת מכירת ענן ה-AI שלה דרך CDW ו-TD SYNNEX",
+   "body": "Nebius הודיעה שעסקים יוכלו לרכוש את ענן ה-AI שלה דרך משווקים כמו CDW, World Wide Technology ו-TD SYNNEX, וסיפרה על חברת השקעות שחתמה דרכם על הסכם רב-שנתי לקיבולת Nvidia HGX B300. המניה עלתה במסחר המקדים ב-4.85% ל-$99.95 לפי Benzinga, אחרי ירידה של כמעט 40% בנובמבר.",
+   "src": "Stocktwits / Benzinga",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nebius-expands-enterprise-ai-cloud-access-secures-multiyear-gpu-capacity-deal-through-partners/cNP69xtR9o1",
+   "time": "14:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-smmt-targets-harmoni3",
+   "date": "2026-12-01",
+   "t": [
+    "SMMT"
+   ],
+   "tag": "ביוטק",
+   "tone": "pos",
+   "title": "Summit ממשיכה לעלות אחרי זינוק של 92%; Barclays ו-Leerink מעלות מחירי יעד",
+   "body": "המניה זינקה אתמול ב-92% אחרי שבניסוי HARMONi-3 ivonescimab עם כימותרפיה הפחית ב-30% את הסיכון להתקדמות המחלה או מוות והאריך את ההישרדות החציונית ללא התקדמות ב-4 חודשים מול Keytruda עם כימותרפיה. היום Barclays העלתה את מחיר היעד ל-$22 מ-$18 (״משקל שוק״) ו-Leerink ל-$13 מ-$11.",
+   "src": "Trefis / Benzinga",
+   "url": "https://www.trefis.com/stock/smmt/articles/629985/own-merck-stock-it-rose-as-summit-beat-keytruda/2026-12-01",
+   "time": "10:03",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-iren-bitcoin-rebound",
+   "date": "2026-12-01",
+   "t": [
+    "IREN"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "IREN עולה עם התאוששות הביטקוין ומניות הקריפטו",
+   "body": "לפי Bitcoin Magazine, הביטקוין חזר לכ-$61,216, עלייה של יותר מ-3%, ומניות הקריפטו הובילו את המסחר המקדים: IREN עלתה בו ב-5.98%, Strategy ב-9.29% ו-Coinbase ב-7.04%.",
+   "src": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-purr-hype-index",
+   "date": "2026-12-01",
+   "t": [
+    "PURR"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Hyperliquid Strategies עולה בכ-9% עם זינוק במטבע HYPE",
+   "body": "לפי Tickeron, מטבע HYPE עלה בכ-10.8% ב-24 שעות לכ-$70 אחרי שנכלל במדד CF Institutional Digital Asset Index החל מהיום. בנוסף, דיווח 13G מ-30 בנובמבר הראה שקרנות הקשורות ל-Paradigm מחזיקות כ-20.1 מיליון מניות (7.3%).",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-hyperliquid-strategies-inc-purr-stock-up-8-79-today-51931/",
+   "time": "18:10",
+   "k": "stock"
+  },
   {
    "id": "2026-12-01-ism-manufacturing-nov",
    "date": "2026-12-01",
