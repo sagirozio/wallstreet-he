@@ -12,7 +12,8 @@ The lists
   rsline RS line (close / SPY close) at a 52-week high while the price is still 3% or more below its own 52-week high
   groups industries with the most stocks at a new 52-week high in the last 5 sessions
   climb  RS rating up 15 points or more in 20 sessions, now 70 or higher
-  gap    up 8% or more on 1.5x average volume right after a report (last 90 days), and no close below that day's low since
+  gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 90 days (a report or not; 7th field 1 = the day of
+         or after a report), and no close below that day's low since; the newest such day of each stock
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
   accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
          figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
@@ -121,24 +122,22 @@ def build(C):
     rows.sort(key=lambda r: (-(r[2] - r[1]), -r[2]))
     L["climb"] = rows[:TOP]
 
-    # ---- gap: a jump on a report that has held ----
+    # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day, a report or not) ----
     ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=90)).isoformat(); rows = []
     for t in uni:
         D, c, l, v = C[t]["d"], C[t]["c"], C[t]["l"], C[t]["v"]
-        for rep in ed.get(t) or []:
-            if not (lim <= rep <= last): continue
-            i0 = bisect.bisect_left(D, rep); best = None
-            for i in (i0, i0 + 1):                       # the report day, or the next session (reports after the close)
-                if 51 <= i < len(D) and c[i - 1] > 0:
-                    ch = (c[i] / c[i - 1] - 1) * 100
-                    if best is None or ch > best[1]: best = (i, ch)
-            if not best or best[1] < 8: continue
-            i = best[0]; av = sum(v[i - 50:i]) / 50
-            if av <= 0 or v[i] < 1.5 * av: continue
-            if i + 1 < len(c) and min(c[i + 1:]) < l[i]: continue
-            rows.append([t, D[i], round(best[1], 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t)]); break
+        rd = set()
+        for rep in ed.get(t) or []:                       # the report day and the next session (reports after the close)
+            i0 = bisect.bisect_left(D, rep); rd.update(D[k] for k in (i0, i0 + 1) if 0 <= k < len(D))
+        i = len(D) - 1
+        while i >= 51 and D[i] >= lim:
+            if c[i - 1] > 0:
+                ch = (c[i] / c[i - 1] - 1) * 100; av = sum(v[i - 50:i]) / 50
+                if ch >= 8 and av > 0 and v[i] >= 1.5 * av and not (i + 1 < len(c) and min(c[i + 1:]) < l[i]):
+                    rows.append([t, D[i], round(ch, 1), round(v[i] / av, 1), round((c[-1] / c[i] - 1) * 100, 1), RS.get(t), 1 if D[i] in rd else 0]); break
+            i -= 1
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
-    L["gap"] = rows[:TOP]
+    L["gap"] = rows[:TOP * 3]
 
     # ---- sales and EPS growth by quarter (year over year, newest first), from the stock files ----
     def growth(t):
