@@ -5849,7 +5849,7 @@ function renderBreadth(){ if(!MMON) mmLoad();
   const td=h=>`<td>${h}</td>`, ncol=13, shown=keys.slice(0,brAll?keys.length:5);
   $('brTable').innerHTML = `<div class="brtw"><table class="brt"><thead><tr class="g"><th rowspan="2" class="dt">תאריך</th><th colspan="6" class="gs">מניות S&amp;P 500</th><th colspan="6" class="gm">כל מניות האתר</th></tr>`+
     `<tr><th>S&amp;P 500</th><th>עלו / ירדו</th><th>מעל ממוצע 50</th><th>מעל ממוצע 200</th><th>שיא / שפל</th><th>10%+ בחודש</th><th class="y">4%+ היום</th><th class="y">יחס 5 ימים</th><th class="y">יחס 10 ימים</th><th>25%+ ברבעון</th><th>25%+ בחודש</th><th>50%+ בחודש</th></tr></thead><tbody>`+
-    shown.map((k,n)=>{ const i=BB[k], r=i==null?null:rows[i], m=MB[k], H=r&&has(r), o=H&&brOpen.has(r.d);
+    shown.map((k,n)=>{ const i=BB[k], m=MB[k], r=i==null?(m&&m.s?{d:k,...m.s}:null):rows[i], H=i!=null&&has(r), o=H&&brOpen.has(r.d);   /* older days: the S&P 500 part from the candles (MMON s), without the lists of names */
       const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'—';
       return `<tr class="${H?'has':''}${o?' open':''}${n?'':' today'}" data-d="${esc(k)}"><td class="dt">${esc(k)}${H?' <span class="car">▾</span>':''}</td><td class="spx">${S}</td>`+
         (r?ud2(r.up,r.dn)+td(r.ma50==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma50))+td(r.ma200==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma200))+ud2(r.hi,r.lo)+ud2(r.up10,r.dn10):'<td class="flat">—</td>'.repeat(5))+

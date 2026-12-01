@@ -8,10 +8,14 @@ Rules (the universe = the site's stocks: market cap above $1B, average volume 50
   uq / dq   the close 25%+ above the lowest close / 25%+ below the highest close of the last 65 sessions (a quarter)
   um / dm   the same over the last 20 sessions (a month)
   um50 / dm50  50%+ above the lowest / 50%+ below the highest close of the last 20 sessions
+Each row also carries "s": the S&P 500 breadth of that day for today's members (data.json sectors.mem), with the definitions
+of update.py / breadth_backfill.py (up / dn on the day, % above the 50 / 200-day average, new 52-week high / low by the day's
+high / low against the previous 251 sessions, 10%+ over 21 sessions, and the index close). The page uses it for the days
+that data.json's 20-day breadth table no longer holds.
 `python scripts/mmon.py <dir with the ohlc files>` prints the rows from saved files."""
 import json, pathlib, sys
 
-KEEP = 40   # sessions in the table
+KEEP = 45   # sessions in the table (back to early October)
 
 def build(C, uni):
     ref = C.get("SPX") or C.get("SPY")
@@ -36,10 +40,38 @@ def build(C, uni):
             if hm and c[i] / hm <= .75: cnt["dm"][k] += 1
             if lm and c[i] / lm >= 1.5: cnt["um50"][k] += 1
             if hm and c[i] / hm <= .5: cnt["dm50"][k] += 1
+    # the S&P 500 part, per day
+    root = pathlib.Path(__file__).resolve().parent.parent
+    mem = sorted({t for l in ((json.loads((root / "data.json").read_text(encoding="utf-8")).get("sectors") or {}).get("mem") or {}).values() for t in l})
+    SK = ("up", "dn", "a50", "n50", "a200", "n200", "hi", "lo", "up10", "dn10"); sc = {x: [0] * n for x in SK}
+    for t in mem:
+        j = C.get(t)
+        if not j or len(j["c"]) < 210: continue
+        c, h, l, d = j["c"], j["h"], j["l"], j["d"]
+        for i in range(max(201, len(d) - n - 5), len(d)):
+            k = pos.get(d[i])
+            if k is None or not c[i - 1]: continue
+            if c[i] > c[i - 1]: sc["up"][k] += 1
+            elif c[i] < c[i - 1]: sc["dn"][k] += 1
+            m50 = sum(c[i - 49:i + 1]) / 50; m200 = sum(c[i - 199:i + 1]) / 200
+            sc["n50"][k] += 1; sc["n200"][k] += 1; sc["a50"][k] += c[i] > m50; sc["a200"][k] += c[i] > m200
+            ph, pl = h[max(0, i - 251):i], l[max(0, i - 251):i]
+            if len(ph) >= 200:
+                if h[i] >= max(ph): sc["hi"][k] += 1
+                if l[i] <= min(pl): sc["lo"][k] += 1
+            if i >= 21 and c[i - 21]:
+                r = c[i] / c[i - 21] - 1
+                if r >= .1: sc["up10"][k] += 1
+                if r <= -.1: sc["dn10"][k] += 1
+    rc = ref["c"][-(KEEP + 10):]; rc0 = ref["c"][-(KEEP + 11)] if len(ref["c"]) > KEEP + 10 else None
     rows = []
     for k, dd in enumerate(days):
         if tot[k] < 500: continue   # a day needs most of the universe
         r = {"d": dd, "n": tot[k], **{x: cnt[x][k] for x in K}}
+        if sc["n50"][k] >= 400:
+            pv = rc[k - 1] if k else rc0
+            r["s"] = {"up": sc["up"][k], "dn": sc["dn"][k], "ma50": round(100 * sc["a50"][k] / sc["n50"][k], 1), "ma200": round(100 * sc["a200"][k] / sc["n200"][k], 1),
+                      "hi": sc["hi"][k], "lo": sc["lo"][k], "up10": sc["up10"][k], "dn10": sc["dn10"][k], "sp": round(rc[k], 2), "spd": round((rc[k] / pv - 1) * 100, 2) if pv else None}
         for w in (5, 10):
             if k >= w - 1:
                 u = sum(cnt["u4"][k - w + 1:k + 1]); dn = sum(cnt["d4"][k - w + 1:k + 1])
