@@ -3727,8 +3727,9 @@ function ocAddRange(box,a,b){ box._pend=null; if(a.p===b.p) return; const A=box.
   const d=ocSty({id:ocId(),k:'r',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,a.i,b.p),c:OC_DRC[0],w:1},'r'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
 /* curve (k:'v'): a smooth arc from a to b through m (m = the point in the middle of the arc; the Bezier control point is worked out from it on the screen) */
 function ocAddCurve(box,a,b){ box._pend=null; if(a.i===b.i&&a.p===b.p) return; const A=box._A, g=box._g, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
-  const ya=ocYv(g,a.p), yb=ocYv(g,b.p), xa=a.i*g.cw, xb=b.i*g.cw, len=Math.hypot(xb-xa,yb-ya)||1, my=Math.max(ya,yb)+Math.max(18,len*.22);   /* the default bend: a rounded bottom under the two points */
+  const ya=ocYv(g,a.p), yb=ocYv(g,b.p), my=ocCrvY(a.i*g.cw,ya,b.i*g.cw,yb);
   const d=ocSty({id:ocId(),k:'v',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),m:ocIdxPt(A,tfd,Math.round((a.i+b.i)/2),ocVy(g,Math.min(g.pt+g.ph,my))),c:OC_DRC[0],w:2},'v'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
+const ocCrvY=(xa,ya,xb,yb)=>Math.max(ya,yb)+Math.max(10,Math.hypot(xb-xa,yb-ya)*.16);   /* the default bend: the middle of the arc a little under the lower end (a rounded bottom), as the preview shows it */
 const ocCrv=(xa,ya,xm,ym,xb,yb)=>({cx:2*xm-(xa+xb)/2,cy:2*ym-(ya+yb)/2});
 /* rectangle (k:'q'): a box between two corners, a thin border and a faint fill in the same colour */
 function ocAddRect(box,a,b){ box._pend=null; if(a.i===b.i||a.p===b.p) return; const A=box._A, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
@@ -4055,7 +4056,9 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
     const lw=Math.max(l1.length,l2.length)*6.6+18, lx=Math.max(pl+2,Math.min(W-pr-lw-2,(xa+xb)/2-lw/2)); let ly=up?y0-42:y0+mh+6; ly=Math.max(pt+2,Math.min(pt+ph-38,ly));
     o+=`<g class="ms"><rect x="${R(x0)}" y="${R(y0)}" width="${R(mw)}" height="${R(mh)}" fill="${mc}" opacity=".16"/><path d="M${R((xa+xb)/2)} ${R(ya)}V${R(yb)}M${R(xa)} ${R((ya+yb)/2)}H${R(xb)}" stroke="${mc}" stroke-width="1" fill="none"/><rect x="${R(lx)}" y="${R(ly)}" width="${R(lw)}" height="36" rx="5" fill="${mc}"/><text x="${R(lx+lw/2)}" y="${R(ly+15)}" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">${l1}</text><text x="${R(lx+lw/2)}" y="${R(ly+29)}" font-size="11" fill="#fff" opacity=".9" text-anchor="middle">${l2}</text></g>`; }
   if(box._pend&&box._tool!=='m'){ const p=box._pend, xa=Xi(p.a.i), ya=Y(p.a.p); if(box._tool==='r'&&p.a.p>0){ const v=(p.cur.p/p.a.p-1)*100, yc=Y(p.cur.p); o+=`<text x="${R(xa+8)}" y="${R(yc+(v>=0?-6:14))}" font-size="12" font-weight="600" fill="${OC_DRC[0]}">${v>0?'+':''}${v.toFixed(2)}%</text>`; }
-    if(box._tool==='q'){ const xc=Xi(p.cur.i), yc=Y(p.cur.p); o+=`<rect x="${R(Math.min(xa,xc))}" y="${R(Math.min(ya,yc))}" width="${R(Math.abs(xc-xa))}" height="${R(Math.abs(yc-ya))}" fill="${OC_DRC[0]}" fill-opacity=".14" stroke="${OC_DRC[0]}" stroke-width="1.2"/>`+hdl(xa,ya,OC_DRC[0]); }
+    if(box._tool==='v'){ const xc=Xi(p.cur.i), yc=Y(p.cur.p), xm=(xa+xc)/2, ym=ocCrvY(xa,ya,xc,yc), C=ocCrv(xa,ya,xm,ym,xc,yc);   /* the arc is curved while the second point is chosen */
+      o+=`<path d="M${R(xa)} ${R(ya)}Q${R(C.cx)} ${R(C.cy)} ${R(xc)} ${R(yc)}" fill="none" stroke="${OC_DRC[0]}" stroke-width="1.6"/>`+hdl(xa,ya,OC_DRC[0])+hdl(xc,yc,OC_DRC[0]); }
+    else if(box._tool==='q'){ const xc=Xi(p.cur.i), yc=Y(p.cur.p); o+=`<rect x="${R(Math.min(xa,xc))}" y="${R(Math.min(ya,yc))}" width="${R(Math.abs(xc-xa))}" height="${R(Math.abs(yc-ya))}" fill="${OC_DRC[0]}" fill-opacity=".14" stroke="${OC_DRC[0]}" stroke-width="1.2"/>`+hdl(xa,ya,OC_DRC[0]); }
     else o+=`<line x1="${R(xa)}" y1="${R(ya)}" x2="${R(box._tool==='r'?xa:Xi(p.cur.i))}" y2="${R(Y(p.cur.p))}" stroke="${OC_DRC[0]}" stroke-width="1.6"/>`+hdl(xa,ya,OC_DRC[0]); }
   o+='</g>';
   const ly=SN(Y(lp),oy,N1), lc=lup?UP:DN, lin=lp>=lo&&lp<=hi;   /* the latest price stays on the axis even when the chart is panned away; hidden when outside the visible price range */
