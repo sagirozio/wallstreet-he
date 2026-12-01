@@ -137942,6 +137942,78 @@
  },
  "news": [
   {
+   "id": "2026-12-01-trump-azerbaijan-pact",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ חתם על אמנת שותפות אסטרטגית עם אזרבייג׳ן והסיר הגבלה על סיוע ביטחוני",
+   "body": "בפגישה עם נשיא אזרבייג׳ן עלייב בבית הלבן חתם טראמפ על אמנה להרחבת שיתוף הפעולה המדיני, הביטחוני והכלכלי, ועל קביעה לקונגרס שמבטלת את הצורך בוויתור שנתי לסיוע ביטחוני לאזרבייג׳ן; נחתמו גם הסכמי שיתוף פעולה ב-AI, מינרלים קריטיים וגרעין אזרחי. טראמפ אמר שהמדינות הגיעו ל״עסקת סחר גדולה״ ולעסקאות של ״מיליארדי דולרים״, בלי פרטים, ושהמכסים ״הופכים את ארה״ב לעשירה״.",
+   "src": "TNND / AP",
+   "url": "https://abc45.com/news/nation-world/trump-moves-to-lift-us-restrictions-azerbaijan-white-house-meeting-aliyev-defense-security-trade-assistance-armenia-war-conflict-peace",
+   "time": "21:05"
+  },
+  {
+   "id": "2026-12-01-mtz-infra-rally",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "MTZ"
+   ],
+   "tag": "תשתיות",
+   "tone": "pos",
+   "title": "MasTec עולה בכ-13% עם ראלי במניות הקבלנות והתשתיות",
+   "body": "לפי GuruFocus, העלייה מגיעה עם עליות במניות הענף ולא בעקבות הודעה של החברה: Quanta Services עלתה בכ-7.9% ו-Comfort Systems בכ-5.4%. היום תמחרה MasTec הנפקת אג״ח של $1.5 מיליארד למחזור הלוואה, ובבית הנבחרים התקדם חוק הרישוי לפרויקטי אנרגיה ותשתיות.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9233237/mastec-mtz-stock-is-up-89-today-rises-with-quanta-and-construction-peers",
+   "time": "21:45"
+  },
+  {
+   "id": "2026-12-01-prim-infra-rally",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "PRIM"
+   ],
+   "tag": "תשתיות",
+   "tone": "pos",
+   "title": "Primoris עולה בכ-13% עם מניות הקבלנות והתשתיות",
+   "body": "לפי GuruFocus, אין הודעה, דיווח או פעולת אנליסט של החברה שמסבירים את העלייה, והיא מגיעה עם ראלי בענף: Quanta Services עלתה בכ-7.6% ומגזר התעשייה בכ-1.8%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9233221/primoris-prim-stock-is-up-94-today-as-infrastructure-peers-rally",
+   "time": "21:30"
+  },
+  {
+   "id": "2026-12-01-fn-optics-maxlinear",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "FN"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Fabrinet עולה בכ-12% אחרי דברי MaxLinear על הביקוש לאופטיקה",
+   "body": "סמנכ״ל הכספים של MaxLinear אמר שהזמנות רכיבי האופטיקה למרכזי נתונים נמשכות עד 2028 ושהביקוש למוצרי 1.6T לא מראה סימני האטה. Fabrinet, יצרנית בקבלנות של רכיבים אופטיים, עולה יחד עם מניות האופטיקה וה-AI, בהן Coherent.",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/130982/html",
+   "time": "17:37"
+  },
+  {
+   "id": "2026-12-01-docn-neocloud-rebound",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "DOCN"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "DigitalOcean עולה בכ-12% עם התאוששות מניות ענן ה-AI",
+   "body": "לפי Tickeron, אין הודעה של החברה שמסבירה את העלייה, והיא מגיעה עם עליות במניות תשתיות ה-AI וה-neocloud, בהן Nebius ו-CoreWeave. דירקטור בחברה דיווח אמש על קניית 1,410 מניות ב-$70.54 למניה.",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-digitalocean-holdings-docn-stock-up-6-24-today-51879/",
+   "time": "18:55"
+  },
+  {
    "id": "2026-12-01-house-permitting-bill",
    "date": "2026-12-01",
    "t": [],
