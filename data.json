@@ -44951,7 +44951,7 @@
   }
  ],
  "overview": {
-  "asOf": "01.12.2026 · 14:35",
+  "asOf": "01.12.2026 · 15:10",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45010,28 +45010,28 @@
   ],
   "brief": [
    {
-    "h": "החוזים עולים, הואנג מול הקונגרס",
-    "t": "החוזים על המדדים עולים עם המשך ההתאוששות במניות ה-AI; מנכ״ל Nvidia נחקר היום בדלתיים סגורות בבית הנבחרים, ובהמשך יתפרסמו ISM לתעשייה ו-JOLTS.",
+    "h": "החוזים עולים, Nvidia מובילה",
+    "t": "החוזים על המדדים עולים עם המשך ההתאוששות במניות ה-AI; Nvidia עולה בכ-4.7% במסחר המקדים על דיווח בנוגע לאחזקה ממשלתית אפשרית, ומנכ״ל החברה נחקר היום בבית הנבחרים. בהמשך: ISM לתעשייה ו-JOLTS.",
     "tone": "pos"
    },
    {
-    "h": "Cerebras, Infleqtion, Vicor ו-Hut 8 מזנקות במסחר המקדים",
-    "t": "Cerebras עולה על שיתוף פעולה רב-שנתי עם Nvidia ו-Infleqtion על התקנת מחשב קוונטי במרכז של Nvidia; Vicor עולה אחרי רישיון פטנטים להייפרסקיילר, Hut 8 על חוזה השכרה של $7.2 מיליארד למרכז נתונים ל-AI, ו-Strategy עם חזרת הביטקוין מעל $61,000.",
+    "h": "Cerebras, Infleqtion, Vicor ו-Aehr מזנקות",
+    "t": "Cerebras עולה על שיתוף פעולה עם Nvidia ו-Infleqtion על מחשב קוונטי במרכז של Nvidia; Vicor על רישיון פטנטים להייפרסקיילר, Aehr בכ-11% על הזמנת ייצור מ-OpenLight, ו-Hut 8 על חוזה של $7.2 מיליארד למרכז נתונים.",
     "tone": "pos"
    },
    {
-    "h": "מתיחות בהורמוז, הנפט עולה",
-    "t": "התקיפות על כלי שיט במצר הורמוז מעלות את הנפט: ברנט עלה ב-1.1% ל-$91.42 ו-WTI ב-1% ל-$83.20.",
+    "h": "הביטקוין מעל $61,000, מניות הקריפטו עולות",
+    "t": "Strategy עולה בכ-8.9%, Robinhood בכ-7.2% ו-Coinbase בכ-6.8% במסחר המקדים עם התאוששות הביטקוין.",
+    "tone": "pos"
+   },
+   {
+    "h": "נפט ותשואות גבוהים",
+    "t": "התקיפות בהורמוז מעלות את הנפט (ברנט סביב $91.6); תשואת ה-10 שנים עד 4.98% והעלאת ריבית ב-9 בדצמבר כמעט ודאית לפי FedWatch.",
     "tone": "neg"
    },
    {
-    "h": "התשואות והדולר גבוהים",
-    "t": "תשואת ה-10 שנים עלתה ל-4.97% והדולר קרוב לשיא של 20 חודשים, עם העלאת ריבית בדצמבר מתומחרת במלואה.",
-    "tone": "neg"
-   },
-   {
-    "h": "הערב: Marvell, Okta ו-MongoDB",
-    "t": "אחרי הנעילה ידווחו Marvell, Okta ו-MongoDB; אמש ירדה Rubrik ב-7.9% במסחר המאוחר למרות צמיחה של 32% בהכנסות.",
+    "h": "Rubrik צונחת; הערב Marvell, Okta ו-MongoDB",
+    "t": "Rubrik יורדת בכ-20% במסחר המקדים בגלל תחזית חלשה לרבעון הרביעי; אחרי הנעילה ידווחו Marvell, Okta ו-MongoDB.",
     "tone": "neu"
    }
   ],
@@ -45104,7 +45104,7 @@
    "from": 19.3,
    "note": "לפי Vista Partners, המדד ירד ב-2.09 נקודות (8.77%) ל-21.72 בסגירה ביום שני."
   },
-  "rev": 202612011435,
+  "rev": 202612011510,
   "market": {
    "note": "סגירה ביום שני, 30.11.2026, יום המסחר האחרון של נובמבר. לפי AP, הטכנולוגיה הובילה: Micron עלתה ב-6.7% ו-Broadcom ב-4.6%, ו-Summit Therapeutics זינקה אחרי נתוני ניסוי בסרטן ריאה. מניות הסייבר עלו על רקע שמועה לא מאומתת על פיצוח הצפנה (Kiplinger). לפי Kiplinger, בנובמבר ירדו ה-S&P 500 ב-3.1%, הנאסד״ק ב-3.8% והדאו ב-1.8%. אחרי הסגירה ירדה Rubrik ב-7.9% למרות העלאת תחזית (StockTitan).",
    "idx": [
@@ -137855,6 +137855,77 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-01-trump-nvda-stake-semafor",
+   "date": "2026-12-01",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "Nvidia עולה בכ-4.7% במסחר המקדים על דיווח בנוגע לאחזקה ממשלתית אפשרית",
+   "body": "לפי Reuters, Semafor דיווח שיש להתייחס ברצינות לדברי הנשיא טראמפ על אפשרות שהממשל ייקח אחזקה ב-Nvidia. טראמפ אמר בראיון ל-New York Post בחודש שעבר שהוא ״חשב על״ כך. המניה עלתה בכ-4.7% במסחר המקדים, ביום שבו מנכ״ל החברה נחקר בבית הנבחרים.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214",
+   "time": "14:07"
+  },
+  {
+   "id": "2026-12-01-dollar-fed-hike-odds",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "הדולר נסוג מעט מהשיא; העלאת ריבית ב-9 בדצמבר כמעט ודאית לפי FedWatch",
+   "body": "לפי Reuters, מדד הדולר ירד ב-0.2% ל-104.19, מעט מתחת לשיא של 20 חודשים ביום שני, והין נסחר סביב 159.80 לדולר. תשואת השנתיים עלתה ל-4.77% וה-10 שנים עד 4.98%; לפי CME FedWatch העלאת ריבית בהחלטה הבאה כמעט ודאית, עם סיכוי של כ-5.7% לחצי נקודה.",
+   "src": "Reuters (MarketScreener)",
+   "url": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621",
+   "time": "11:26"
+  },
+  {
+   "id": "2026-12-01-aehr-openlight-order",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "AEHR"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Aehr Test Systems עולה בכ-11% במסחר המקדים על הזמנת ייצור ראשונה מ-OpenLight Photonics",
+   "body": "החברה הודיעה על הזמנת הייצור הראשונה של OpenLight Photonics למערכת FOX-XP לבדיקה וצריבה ברמת הפרוסה של שבבי פוטוניקה מסיליקון לחיבורים אופטיים ב-AI, כולל ערכת WaferPak מלאה. היקף ההזמנה לא פורסם; ההתקנה מתוכננת לרבעון השני של 2027.",
+   "src": "Business Wire",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics",
+   "time": "14:30"
+  },
+  {
+   "id": "2026-12-01-rbrk-premarket-20",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "RBRK"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Rubrik צונחת בכ-20% במסחר המקדים בגלל תחזית הרבעון הרביעי",
+   "body": "לפי Reuters, הרווח המתואם למניה ברבעון השלישי היה $0.27 מול צפי של $0.08 וההכנסות $461.5 מיליון, אבל התחזית להכנסות ברבעון הרביעי, $456–458 מיליון, נמוכה מהרבעון השלישי.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214",
+   "time": "14:07"
+  },
+  {
+   "id": "2026-12-01-hood-premarket-btc",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Robinhood עולה בכ-7.2% במסחר המקדים עם עליית הביטקוין",
+   "body": "לפי Reuters, מניות הקשורות לביטקוין עולות עם התאוששות המטבע; Coinbase עולה בכ-6.8% ו-Strategy בכ-8.9%.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214",
+   "time": "14:07"
+  },
   {
    "id": "2026-12-01-hut-ai-lease-7-2b",
    "date": "2026-12-01",
