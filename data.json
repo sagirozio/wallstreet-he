@@ -137733,6 +137733,582 @@
  },
  "news": [
   {
+   "id": "2026-12-01-futures-edge-higher",
+   "date": "2026-12-01",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "וול סטריט",
+   "tone": "pos",
+   "title": "החוזים העתידיים בוול סטריט עולים קלות בפתיחת דצמבר",
+   "body": "לפי Reuters, החוזים על ה-S&P 500 עלו ב-0.27%, על הדאו ב-0.29% ועל הנאסד״ק 100 ב-0.15%, אחרי נובמבר שבו ה-S&P 500 והנאסד״ק ירדו ב-3%–4%. בפוקוס השבוע: עדויות מנכ״ל Nvidia ג׳נסן הואנג בקונגרס ודוח התעסוקה ביום שישי.",
+   "src": "Reuters / Investing.com",
+   "url": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467",
+   "time": "02:34"
+  },
+  {
+   "id": "2026-12-01-asia-close-kospi-nikkei",
+   "date": "2026-12-01",
+   "t": [
+    "MU"
+   ],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה: הקוספי עלה ב-1.2% אחרי זינוק של כמעט 3%; הונג קונג יורדת",
+   "body": "הקוספי נסגר בעלייה של 1.21% ל-5,284.58, הניקיי עלה ב-0.47% ל-60,355.85 והטאייקס ב-1.02%. ה-Hang Seng ירד בכ-0.8% ומדד הטכנולוגיה שלו ב-2.5%, אחרי שסין הודיעה שתדרוש רישיון יצוא לסוגים מסוימים של רובוטים מ-29 בדצמבר; Unitree ירדה ב-4.6% ו-UBTech ב-3%.",
+   "src": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/kospi-closes-up-1-2-after-fading-from-3-jump-as-chip-stocks-retrench",
+   "time": "09:23"
+  },
+  {
+   "id": "2026-12-01-korea-chip-exports-record",
+   "date": "2026-12-01",
+   "t": [
+    "MU",
+    "SNDK"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "יצוא השבבים של קוריאה זינק ב-265% בנובמבר",
+   "body": "היצוא של דרום קוריאה הגיע בנובמבר לשיא של $121.64 מיליארד, עלייה של 100.2% משנה קודמת. יצוא השבבים הסתכם ב-$62.98 מיליארד (+264.9%), 51.8% מכלל היצוא, בהובלת ביקוש לזיכרון HBM ולכונני SSD למרכזי נתונים.",
+   "src": "VLSI.kr",
+   "url": "https://www.vlsi.kr/en/korea-exports-november-2026-en/",
+   "time": "02:50"
+  },
+  {
+   "id": "2026-12-01-europe-open-week-high",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה נפתחה בשיא של יותר משבוע לפני נתוני האינפלציה",
+   "body": "ה-Stoxx 600 עלה בכ-0.6% בפתיחה, ה-DAX ב-0.7% וה-CAC וה-FTSE ב-0.6%, בהובלת הטכנולוגיה. מדד המחירים לצרכן המוקדם של גוש היורו מתפרסם ב-12:00 (שעון ישראל); הצפי 3.8% בשנה לעומת 4.0%, לפי Investing.com.",
+   "src": "Investing.com",
+   "url": "https://uk.investing.com/news/stock-market-news/european-shares-kick-off-dec-at-over-oneweek-highs--ahead-of-cpi-5010237",
+   "time": "10:10"
+  },
+  {
+   "id": "2026-12-01-yields-dollar-oil-morning",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neu",
+   "title": "תשואת ה-10 שנים עלתה ל-4.97%; הדולר קרוב לשיא של 20 חודשים",
+   "body": "לפי Reuters, תשואת ה-10 שנים הגיעה ל-4.9655% (עוד 3 נקודות בסיס אחרי כ-9 ביום שני) ותשואת השנתיים ל-4.768%. מדד הדולר עמד על 104.39, הזהב ירד ב-0.6% לכ-$3,605, הברנט ב-$90.76, ה-WTI ב-$82.61 והביטקוין סביב $59.3 אלף.",
+   "src": "Reuters / Business Standard",
+   "url": "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html",
+   "time": "05:00"
+  },
+  {
+   "id": "2026-12-01-today-ism-jolts-earnings",
+   "date": "2026-12-01",
+   "t": [
+    "MRVL",
+    "OKTA",
+    "MDB",
+    "CRDO",
+    "NTAP"
+   ],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "היום: ISM תעשייה ו-JOLTS; Marvell, Okta ו-MongoDB מדווחות בערב",
+   "body": "ב-17:00 (שעון ישראל) יתפרסמו מדד ISM לתעשייה לנובמבר ונתוני המשרות הפנויות JOLTS לאוקטובר, ולפניהם ב-16:45 מדד מנהלי הרכש של S&P Global. אחרי הסגירה מדווחות בין היתר Marvell, Okta, MongoDB, Credo, GitLab ו-NetApp.",
+   "src": "Saxo / TipRanks",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026",
+   "time": "10:30"
+  },
+  {
+   "id": "2026-12-01-democrats-tariff-clawback",
+   "date": "2026-12-01",
+   "t": [],
+   "tag": "מכסים",
+   "tone": "neu",
+   "title": "Bloomberg: הדמוקרטים בסנאט בוחנים חקיקה לביטול חלק ממכסי טראמפ",
+   "body": "לפי Bloomberg, הדמוקרטים בסנאט מתכננים להגיש בינואר הצעת חוק לביטול מכסי סעיף 338 על קנדה ומדינות נוספות, אך מסמנים שמכסי הביטחון הלאומי על פלדה, אלומיניום, רכב ושבבים עשויים להישאר לפחות בחלקם. העברת חוק כזה מול וטו נשיאותי מחייבת רוב של שני שלישים בשני הבתים.",
+   "src": "Bloomberg (דרך Bloomingbit)",
+   "url": "https://en.bloomingbit.io/feed/news/125585",
+   "time": "07:44"
+  },
+  {
+   "id": "2026-12-01-huang-ballroom-questions",
+   "date": "2026-12-01",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "Fortune: חברי קונגרס דמוקרטים ישאלו את הואנג על תרומת Nvidia לאולם הנשפים של טראמפ",
+   "body": "לפי Fortune, הדמוקרטים מתכוונים לשאול את ג׳נסן הואנג על תרומה של $25 מיליון של Nvidia לאולם הנשפים בבית הלבן; הסנאטור כריס ואן הולן כינה אותה ״מקרה של שחיתות בממשל טראמפ״. טראמפ אמר שהוא שכנע את דירקטוריון Nvidia להחזיר את הואנג לתפקידו 11 ימים אחרי שהתפטר. היועץ המשפטי של החברה, טים טטר, יתראיין בבית הנבחרים ביום רביעי.",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/",
+   "time": "09:59"
+  },
+  {
+   "id": "2026-12-01-gics-revision-fintech",
+   "date": "2026-12-01",
+   "t": [
+    "SPGI",
+    "MSCI"
+   ],
+   "tag": "מדדים",
+   "tone": "neu",
+   "title": "S&P ו-MSCI משנות את סיווג הענפים: פינטק עובר לפיננסים, קטגוריה חדשה למודלי AI",
+   "body": "בעדכון GICS, חברות הפינטק יעברו מתוכנה לתת-ענף חדש בענף הפיננסים, וכורי הקריפטו יעברו לתשתיות אינטרנט. נוספים תת-ענפים חדשים למודלי יסוד (foundation models), לשירותי ייצור שבבים ולציוד סולארי. השינוי ייכנס לתוקף ב-31 בינואר 2028, ורשימת החברות המושפעות תפורסם בינואר 2027.",
+   "src": "MSCI",
+   "url": "https://ir.msci.com/news-releases/news-release-details/sp-dow-jones-indices-and-msci-announce-revisions-global-industry",
+   "time": "00:39"
+  },
+  {
+   "id": "2026-12-01-hd-new-ceo",
+   "date": "2026-12-01",
+   "t": [
+    "HD"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Home Depot ממנה את ריצ׳רד מקפייל למנכ״ל",
+   "body": "סמנכ״ל הכספים ריצ׳רד מקפייל ימונה למנכ״ל, ג׳ורדן ברוגי יהיה סמנכ״ל הכספים ואן-מארי קמפבל תכהן כנשיאה וכמנהלת התפעול.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-232015629.html",
+   "time": "01:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-lng-sabine-pass-fid",
+   "date": "2026-12-01",
+   "t": [
+    "LNG"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Cheniere מאשרת השקעה בשלב הראשון של הרחבת Sabine Pass",
+   "body": "השלב הראשון יוסיף כ-6.5–7 מיליון טון בשנה ויעלה את קיבולת Sabine Pass לכ-36–38 מיליון טון. חוזה ההקמה עם Bechtel הוא כ-$4.7 מיליארד וההשלמה מובטחת ברבעון הראשון של 2031; Cheniere העלתה את המזומן הזמין להקצאה עד 2030 ליותר מ-$30 מיליארד.",
+   "src": "Trend and Ticker",
+   "url": "https://trendandticker.com/news/markets/energy/2026-11-30/cheniere-lng-sabine-pass-train-7-fid-cash-outlook",
+   "time": "01:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-evr-ubs-upgrade",
+   "date": "2026-12-01",
+   "t": [
+    "EVR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS מעלה את Evercore ל״קנייה״ עם מחיר יעד $360",
+   "body": "לפי UBS, צבר העסקאות של Evercore ״נבנה מחדש״ ותומך ברווחי שיא. הבנק מציין שהמניה נסחרת לפי 13.8 פעמים הרווח הצפוי ל-2027, לעומת ממוצע של 15.4 בשלוש השנים האחרונות.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/evercore-stock-rating-upgraded-to-buy-by-ubs-on-pipeline-strength-earnings-outlook-93CH-5055381",
+   "time": "10:35",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-jpm-rothschild-initiates",
+   "date": "2026-12-01",
+   "t": [
+    "JPM"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Rothschild & Co Redburn פותחת סיקור על JPMorgan ב״קנייה״, יעד $390",
+   "body": "הבית מגדיר את JPMorgan כ״מנצחת המבנית שממוצבת הכי טוב״ מהשינוי הטכנולוגי בבנקאות האמריקאית, ומציין תשואה על ההון של כ-19% וצמיחת הכנסות של כ-14% ב-12 החודשים האחרונים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/jpmorgan-stock-gets-buy-rating-390-target-from-rothschild-redburn-93CH-5055088",
+   "time": "10:36",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-mtz-notes-pricing",
+   "date": "2026-12-01",
+   "t": [
+    "MTZ"
+   ],
+   "tag": "אג״ח",
+   "tone": "neu",
+   "title": "MasTec מגייסת $1.5 מיליארד באג״ח",
+   "body": "החברה תמחרה $750 מיליון באג״ח בריבית 5.88% לפדיון ב-2030 ו-$750 מיליון בריבית 6.25% לפדיון ב-2034. התמורה תשמש לפירעון הלוואה של $1.25 מיליארד, וההשלמה צפויה ב-7 בדצמבר.",
+   "src": "rallies.ai",
+   "url": "https://rallies.ai/news/mastec-prices-15-billion-senior-unsecured-notes-offering-79107b0d891c54f1",
+   "time": "02:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-noc-aeronautics-president",
+   "date": "2026-12-01",
+   "t": [
+    "NOC"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Northrop Grumman: בן דייוויס ינהל את חטיבת מערכות התעופה",
+   "body": "דייוויס ימונה לנשיא Aeronautics Systems מ-1 בינואר 2027 במקום טום ג׳ונס, שיפרוש ב-19 בפברואר 2027. מחליפו בחטיבת Defense Systems ייקבע בהמשך.",
+   "src": "Northrop Grumman / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001133421/000162828026076247/noc-form8xk113026xex991.htm",
+   "time": "01:48",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-hood-weekend-trading",
+   "date": "2026-11-30",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "ברוקרים",
+   "tone": "pos",
+   "title": "WSJ: Robinhood מכוונת להשקת מסחר במניות בסופי שבוע בינואר",
+   "body": "המסחר יפעל ברצף משישי ב-20:00 (שעון ניו יורק) עד שני ב-04:00, בתחילה במניות ו-ETF נבחרים ובהוראות לימיט בלבד, דרך מערכת המסחר Bruce Markets.",
+   "src": "Investing.com / WSJ",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-targets-january-launch-weekend-211709439.html",
+   "time": "23:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-rgld-royalties-265m",
+   "date": "2026-12-01",
+   "t": [
+    "RGLD"
+   ],
+   "tag": "כרייה",
+   "tone": "neu",
+   "title": "Royal Gold רוכשת תמלוגים על שני פרויקטים מ-Pan American ב-$265 מיליון",
+   "body": "העסקה כוללת תמלוג של 0.75% על נחושת בחלק Agua Rica של פרויקט MARA בארגנטינה ותמלוג של 1.5% על זהב ב-La Arena II בפרו. היא ממומנת ממזומנים, וההשלמה צפויה ברבעון הרביעי.",
+   "src": "Business Wire / Yahoo",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html",
+   "time": "02:18",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-ts-bay-city-580m",
+   "date": "2026-12-01",
+   "t": [
+    "TS"
+   ],
+   "tag": "תעשייה",
+   "tone": "neu",
+   "title": "Tenaris תשקיע $580 מיליון בהרחבת המפעל בטקסס",
+   "body": "ההשקעה במפעל ב-Bay City תממן קו חדש לטיפול תרמי וגימור צנרת בקיבולת 300 אלף טון בשנה. הבנייה תתחיל בתחילת 2027 והפעילות צפויה ב-2029.",
+   "src": "Tenaris / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001190723/000117184326007793/f6k_113026.htm",
+   "time": "01:09",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-xpev-november-deliveries",
+   "date": "2026-12-01",
+   "t": [
+    "XPEV"
+   ],
+   "tag": "רכב חשמלי",
+   "tone": "pos",
+   "title": "XPeng מסרה שיא של 60,041 רכבים בנובמבר",
+   "body": "המסירות עלו ב-63.5% משנה קודמת וב-19.5% מאוקטובר. מתחילת השנה מסרה החברה 394,645 רכבים, עלייה של 0.7%.",
+   "src": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026/",
+   "time": "02:51",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-li-november-deliveries",
+   "date": "2026-12-01",
+   "t": [
+    "LI"
+   ],
+   "tag": "רכב חשמלי",
+   "tone": "pos",
+   "title": "Li Auto מסרה 45,250 רכבים בנובמבר, עלייה של 36%",
+   "body": "המסירות עלו ב-36.4% משנה קודמת וב-55.9% מאוקטובר.",
+   "src": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china/",
+   "time": "08:18",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-nio-november-deliveries",
+   "date": "2026-12-01",
+   "t": [
+    "NIO"
+   ],
+   "tag": "רכב חשמלי",
+   "tone": "neg",
+   "title": "מסירות NIO ירדו ב-5.4% בנובמבר",
+   "body": "NIO מסרה 34,323 רכבים, ירידה של 5.4% משנה קודמת ועלייה של 0.2% מאוקטובר. החברה מפרסמת היום את הדוח הרבעוני.",
+   "src": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china/",
+   "time": "08:18",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-tjx-sp-upgrade",
+   "date": "2026-12-01",
+   "t": [
+    "TJX"
+   ],
+   "tag": "דירוג אשראי",
+   "tone": "pos",
+   "title": "S&P מעלה את דירוג האשראי של TJX ל-A+",
+   "body": "S&P מציינת חוב נמוך מפי 1 מה-EBITDA, $4.6 מיליארד במזומן ותזרים חופשי צפוי של $5.2 מיליארד בשנת הכספים 2027; התחזית יציבה.",
+   "src": "News Minimalist / Investing.com",
+   "url": "https://www.newsminimalist.com/articles/sandp-raises-tjx-companies-rating-to-a-on-low-debt-151a1b9f",
+   "time": "02:02",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-kdp-split-board",
+   "date": "2026-11-30",
+   "t": [
+    "KDP"
+   ],
+   "tag": "מזון ומשקאות",
+   "tone": "neg",
+   "title": "Keurig Dr Pepper ירדה ב-3.8% עם עדכון על הפיצול",
+   "body": "החברה צירפה ארבעה דירקטורים לקראת הפיצול לשתי חברות. לפי Seeking Alpha, המשקיעים בוחנים את התוכנית כשהרווחים ומבנה ההון של כל חברה עדיין לא פורסמו.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4677512-keurig-dr-pepper-falls-as-investors-eye-the-business-separation-plan",
+   "time": "23:07",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-fisv-guggenheim-neutral",
+   "date": "2026-12-01",
+   "t": [
+    "FISV"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Fiserv ירדה ב-4.7% אחרי ש-Guggenheim פתחה סיקור ב״ניטרלי״",
+   "body": "המניה ירדה ל-$58.59. האנליסט ג׳ונתן לי ציין ירידה בהכנסות לעומת השנה שעברה ותחלופת מנכ״לים: טאקיס גאורגקופולוס הוא המנכ״ל השלישי ביותר משנה.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/11/30/why-fiserv-stock-suffered-from-a-case-of-the-mondays/",
+   "time": "03:03",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-open-atm-offering",
+   "date": "2026-12-01",
+   "t": [
+    "OPEN"
+   ],
+   "tag": "נדל״ן",
+   "tone": "neg",
+   "title": "Opendoor ירדה בכ-9% על תוכנית למכירת מניות ב-$300 מיליון",
+   "body": "לפי דיווח שהוגש אחרי הסגירה ביום שישי, החברה עשויה למכור מניות בהיקף של עד $300 מיליון לאורך זמן, כרבע משוויה. המניה ירדה ב-8.98% ל-$1.17.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/11/30/why-opendoor-technologies-stock-swooned-on-monday/",
+   "time": "02:36",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-all-outage-second-week",
+   "date": "2026-12-01",
+   "t": [
+    "ALL"
+   ],
+   "tag": "ביטוח",
+   "tone": "neg",
+   "title": "התקלה הטכנולוגית ב-Allstate נכנסת לשבוע השני",
+   "body": "התקלה החלה ב-23 בנובמבר. כניסת הלקוחות לאתר חזרה, אבל מערכת הסוכנים עדיין מושבתת ואי אפשר להוציא הצעות או פוליסות. החברה לא מסרה את הסיבה, והלקוחות לא יחויבו בקנסות איחור.",
+   "src": "TheBrief",
+   "url": "https://www.thebrief.news/en/standard/article/48835/allstate-outage-enters-second-week-as-customer-logins-return-agent-software-stays-down",
+   "time": "01:52",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-pltr-bernstein-stifel",
+   "date": "2026-12-01",
+   "t": [
+    "PLTR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Bernstein ו-Stifel פותחות סיקור על Palantir בהמלצות קנייה",
+   "body": "Bernstein פתחה ב״תשואת יתר״ עם יעד $274 ומעריכה צמיחת הכנסות של 54% בשנה הבאה; Stifel פתחה ב״קנייה״ עם יעד $205, בין היתר בזכות AI ריבוני.",
+   "src": "Stocktwits / TradingView",
+   "url": "https://www.tradingview.com/news/stocktwits:fb87a32e9094b:0-palantir-gets-two-wall-street-buy-calls-bernstein-sees-100b-ai-opportunity-stifel-bets-on-sovereign-ai/",
+   "time": "02:23",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-cvna-best-since-chatgpt",
+   "date": "2026-12-01",
+   "t": [
+    "CVNA"
+   ],
+   "tag": "מסחר מקוון",
+   "tone": "neu",
+   "title": "Jefferies: Carvana היא המניה המצליחה ביותר מאז השקת ChatGPT",
+   "body": "לפי Jefferies, המניה עלתה ב-4,445% מ-30 בנובמבר 2022 עד 27 בנובמבר 2026, לעומת 84% ל-S&P 500. ביום שני עלתה ב-1.3% ל-$70.99.",
+   "src": "Oninvest",
+   "url": "https://en.oninvest.com/article/the-best-performing-stock-since-chatgpt-s-launch-has-been-one-outside-the-ai-sector-jefferies",
+   "time": "10:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-ogs-2027-guidance",
+   "date": "2026-12-01",
+   "t": [
+    "OGS"
+   ],
+   "tag": "תשתיות",
+   "tone": "pos",
+   "title": "ONE Gas מפרסמת תחזית ל-2027 ומעלה את יעד הצמיחה",
+   "body": "התחזית לרווח המתואם ב-2027 היא $5.06–5.18 למניה, עם השקעות של כ-$900 מיליון. יעד הצמיחה ארוך הטווח של הרווח למניה הועלה ל-6%–8% מ-5%–7%, ותחזית צמיחת הדיבידנד ל-2%–3% בשנה.",
+   "src": "ONE Gas / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001587732/000158773226000054/ogs2027guidancenr.htm",
+   "time": "01:29",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-duk-indiana-rate-request",
+   "date": "2026-12-01",
+   "t": [
+    "DUK"
+   ],
+   "tag": "תשתיות",
+   "tone": "neu",
+   "title": "Duke Energy מבקשת העלאת תעריפים של $431 מיליון באינדיאנה",
+   "body": "הבקשה היא להעלאה של 11% עד אפריל 2030, החל מאוקטובר 2027 לכל המוקדם; חשבונות הלקוחות הביתיים יעלו בכ-13% בארבעה שלבים. כ-930 אלף לקוחות מושפעים.",
+   "src": "WTHI",
+   "url": "https://www.wthitv.com/2026/11/30/duke-files-3-year-431m-electricity-rate-increase-indiana-customers/",
+   "time": "00:09",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-prgs-new-ceo",
+   "date": "2026-11-30",
+   "t": [
+    "PRGS"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Progress Software: לורן ג׳רט מחליפה את יוגש גופטה כמנכ״לית",
+   "body": "המינוי נכנס לתוקף היום. גופטה פורש אחרי עשר שנים בתפקיד.",
+   "src": "Progress Software",
+   "url": "https://news.apps.myallies.com/article/630619/progress-software-announces-ceo-succession-plan",
+   "time": "23:11",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-aes-last-trading-day",
+   "date": "2026-12-01",
+   "t": [
+    "AES"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "היום יום המסחר האחרון של AES בבורסה",
+   "body": "השלמת המיזוג עם Horizon Parent צפויה מחר, 2 בדצמבר, ולאחריה המניה תפסיק להיסחר. בעלי המניות במועד הקובע היום יקבלו דיבידנד חלקי של $0.06369 למניה ב-7 בדצמבר.",
+   "src": "AES / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000874761/000114036126044617/ny20085743x2_8k.htm",
+   "time": "10:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-dv-buyout-closed",
+   "date": "2026-12-01",
+   "t": [
+    "DV"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "רכישת DoubleVerify הושלמה ב-$13.60 למניה",
+   "body": "המיזוג עם Neptune BidCo הושלם ובעלי המניות יקבלו $13.60 במזומן למניה. החברה ביקשה מה-NYSE להשעות את המסחר במניה.",
+   "src": "DoubleVerify / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926132642/tm2630612d1_8k.htm",
+   "time": "10:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-11-30-bcpc-everwell-725m",
+   "date": "2026-11-30",
+   "t": [
+    "BCPC"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "Balchem תרכוש את Everwell Health ב-$725 מיליון",
+   "body": "העסקה במזומן כוללת עד $85 מיליון נוספים בהתאם להכנסות 2027. באותו יום השלימה החברה את רכישת פעילות רכיבי התזונה של Innophos בשווי $200 מיליון.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/company-announcements/balchem-announces-725-million-everwell-health-acquisition",
+   "time": "23:51",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-chrw-notes-rxo",
+   "date": "2026-12-01",
+   "t": [
+    "CHRW"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "C.H. Robinson מנפיקה אג״ח למימון רכישת RXO",
+   "body": "לפי התשקיף המקדמי, ההנפקה בארבע סדרות תממן חלק מהמזומן לרכישת RXO ואת מחזור החוב שלה. אם העסקה לא תושלם, האג״ח ייפדו ב-101%.",
+   "src": "C.H. Robinson / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001043277/000114036126045996/ny20086156x1_424b5.htm",
+   "time": "10:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-djt-converts-repurchased",
+   "date": "2026-12-01",
+   "t": [
+    "DJT"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "Trump Media רכשה בחזרה את כל האג״ח להמרה בהיקף $883.5 מיליון",
+   "body": "הרכישה מומנה בכ-$450 מיליון בהלוואה מגובה ביטקוין ובמזומנים, אחרי שלמחזיקים הייתה זכות לדרוש פדיון במזומן ב-30 בנובמבר. ההצבעה על המיזוג עם TAE Technologies תתקיים ב-14 בדצמבר.",
+   "src": "crypto.news",
+   "url": "https://crypto.news/trump-media-plans-bitcoin-sales-after-securing-450m-btc-backed-financing",
+   "time": "08:04",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-mara-long-ridge-closed",
+   "date": "2026-12-01",
+   "t": [
+    "MARA"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "MARA השלימה את רכישת Long Ridge ב-$1.5 מיליארד",
+   "body": "MARA רכשה מ-FTAI Infrastructure תחנת כוח בגז בהספק 505 מגה-ואט באוהיו, בלי להנפיק מניות חדשות. קיבולת הייצור שבבעלותה גדלה ביותר מ-300%.",
+   "src": "CryptoMeter",
+   "url": "https://www.cryptometer.io/news/mara-uses-bitcoin-sales-and-debt-to-close-1-5-billion-long-ridge-deal/",
+   "time": "09:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-xyz-notes-pricing",
+   "date": "2026-12-01",
+   "t": [
+    "XYZ"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "Block מגייסת $2 מיליארד באג״ח ו-$870 מיליון באג״ח להמרה",
+   "body": "האג״ח נושאות ריבית של 6.625% לפדיון ב-2031 ו-7.000% לפדיון ב-2034. האג״ח להמרה הן בריבית 0% לפדיון ב-2029, עם מחיר המרה של כ-$102.08.",
+   "src": "Block / Business Wire",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-block-inc-announces-pricing-of-20-billion-offering-of-senior-notes",
+   "time": "09:36",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-01-levi-board-glaser",
+   "date": "2026-12-01",
+   "t": [
+    "LEVI"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Levi Strauss מצרפת את תומאס גלייזר לדירקטוריון",
+   "body": "גלייזר כיהן כמנהל התפעול של Tapestry בשנים 2019–2022, ולפני כן בתפקידי שרשרת אספקה ב-VF. המינוי בתוקף מהיום.",
+   "src": "FashionUnited",
+   "url": "https://fashionunited.com/news/people/former-tapestry-coo-thomas-a-glaser-joins-levi-strauss-board/2026120176020",
+   "time": "07:18",
+   "k": "stock"
+  },
+  {
    "id": "2026-11-30-close-nasdaq-trims-november",
    "date": "2026-11-30",
    "t": [],
