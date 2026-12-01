@@ -821,6 +821,7 @@ html.ocfull .ocup{z-index:2000!important}
 .mlso{all:unset;cursor:pointer;color:inherit;font:inherit;white-space:nowrap}.mlso:hover,.mlso.on{color:var(--text)}.mlso:focus-visible{outline:2px solid var(--accent,#5b8cff);outline-offset:2px;border-radius:3px}
 html.ocspc .ocS{cursor:grab!important}html.ocspc .ocS:active{cursor:grabbing!important}
 .ocsel .pop .pnf{all:unset;cursor:pointer;font-size:12px;padding:4px 8px;border:1px solid var(--line);border-radius:6px;margin-inline-end:6px}.ocsel .pop .pnf.on{border-color:var(--accent,#5b8cff);color:var(--text)}
+.brU{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 8px;font-size:12.5px;color:var(--muted)}.brU b{color:var(--text);font-weight:600}
 .brtw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .brt{border-collapse:collapse;width:100%;min-width:980px;font-size:12.5px}.brt th{font-size:11.5px;font-weight:600;line-height:1.25;padding:7px 6px;text-align:center;color:var(--text);border-bottom:1px solid var(--line)}
 .brt tr.g th{font-size:12px}.brt th.gs{background:rgba(91,140,255,.12)}.brt th.gm{background:rgba(46,164,99,.14)}.brt th.y{background:rgba(245,185,66,.14)}
@@ -5847,7 +5848,8 @@ function renderBreadth(){ if(!MMON) mmLoad();
   const ud2=(a,b)=>a==null&&b==null?'<td class="flat">—</td>':`<td class="ud"><span class="up${a>b?' b':''}">${a??'—'}</span> / <span class="down${b>a?' b':''}">${b??'—'}</span></td>`;
   const rt=v=>v==null?'<td class="flat">—</td>':`<td class="num ${v>=1?'up':'down'}">${(+v).toFixed(2)}</td>`;
   const td=h=>`<td>${h}</td>`, ncol=13, shown=keys.slice(0,brAll?keys.length:5);
-  $('brTable').innerHTML = `<div class="brtw"><table class="brt"><thead><tr class="g"><th rowspan="2" class="dt">תאריך</th><th colspan="6" class="gs">מניות S&amp;P 500</th><th colspan="6" class="gm">כל מניות האתר</th></tr>`+
+  const nSP=new Set([].concat(...Object.values((FALLBACK.sectors||{}).mem||{}))).size, nAll=MR[0]?MR[0].n:null;
+  $('brTable').innerHTML = `<p class="brU"><span><b>מניות S&amp;P 500:</b> ${nSP?nSP.toLocaleString('en-US')+' מניות (500 חברות, לחלק יותר מסוג מניה אחד), ':''}לפי הרכב המדד היום.</span><span><b>כל מניות האתר:</b> ${nAll?nAll.toLocaleString('en-US')+' מניות, ':''}בשווי שוק מעל מיליארד דולר ובמחזור מסחר ממוצע מעל 500 אלף מניות ביום.</span></p><div class="brtw"><table class="brt"><thead><tr class="g"><th rowspan="2" class="dt">תאריך</th><th colspan="6" class="gs">מניות S&amp;P 500</th><th colspan="6" class="gm">כל מניות האתר</th></tr>`+
     `<tr><th>S&amp;P 500</th><th>עלו / ירדו</th><th>מעל ממוצע 50</th><th>מעל ממוצע 200</th><th>שיא / שפל</th><th>10%+ בחודש</th><th class="y">4%+ היום</th><th class="y">יחס 5 ימים</th><th class="y">יחס 10 ימים</th><th>25%+ ברבעון</th><th>25%+ בחודש</th><th>50%+ בחודש</th></tr></thead><tbody>`+
     shown.map((k,n)=>{ const i=BB[k], m=MB[k], r=i==null?(m&&m.s?{d:k,...m.s}:null):rows[i], H=i!=null&&has(r), o=H&&brOpen.has(r.d);   /* older days: the S&P 500 part from the candles (MMON s), without the lists of names */
       const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'—';
