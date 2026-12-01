@@ -16,7 +16,7 @@ URL = f"https://x-access-token:{TOKEN}@github.com/{REPO}.git" if TOKEN else f"ht
 
 uni = sorted({s[0] for lst in json.loads((root / "stocks.json").read_text(encoding="utf-8"))["stocks"].values() for s in lst})
 # besides the stocks: the ETFs that have a card on the site (thematic table, sector funds, index funds) 
-EXTRA = ["XLK", "XLC", "XLY", "XLP", "XLE", "XLF", "XLV", "XLI", "XLRE", "XLB", "XLU", "SPY", "QQQ", "DIA", "IWM"]
+EXTRA = ["XLK", "XLC", "XLY", "XLP", "XLE", "XLF", "XLV", "XLI", "XLRE", "XLB", "XLU", "SPY", "QQQ", "DIA", "IWM", "GLD"]
 try:
     EXTRA += [r["t"] for r in json.loads((root / "data.json").read_text(encoding="utf-8")).get("etfs", {}).get("rows", [])]
     import re as _re
@@ -53,7 +53,7 @@ for i, chunk in enumerate(chunks):
         except Exception as e:
             print("batch", i, "failed", type(e).__name__, str(e)[:120], flush=True); time.sleep(10)
 # the index pages (#stock/SPX, #stock/NDX, #stock/DXY): Yahoo's index symbols, saved under the plain names
-INDEX = {k: v for k, v in {"^GSPC": "SPX", "^NDX": "NDX", "DX-Y.NYB": "DXY"}.items() if v not in uni}
+INDEX = {k: v for k, v in {"^GSPC": "SPX", "^NDX": "NDX", "DX-Y.NYB": "DXY", "^IXIC": "IXIC", "^DJI": "DJI", "^RUT": "RUT", "CL=F": "USOIL", "GC=F": "XAU"}.items() if v not in uni}
 for sym, name in INDEX.items():
     try: take(name, yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False))
     except Exception as e: print(sym, "failed", type(e).__name__, str(e)[:120], flush=True)
