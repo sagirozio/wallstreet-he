@@ -12,7 +12,7 @@ The lists
   rsline RS line (close / SPY close) at a 52-week high while the price is still 3% or more below its own 52-week high
   groups industries with the most stocks at a new 52-week high in the last 5 sessions
   climb  RS rating up 15 points or more in 20 sessions, now 70 or higher
-  gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 90 days (a report or not; 7th field 1 = the day of
+  gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 30 days (a report or not; 7th field 1 = the day of
          or after a report), and no close below that day's low since; the newest such day of each stock
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
   accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
@@ -122,8 +122,8 @@ def build(C):
     rows.sort(key=lambda r: (-(r[2] - r[1]), -r[2]))
     L["climb"] = rows[:TOP]
 
-    # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day, a report or not) ----
-    ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=90)).isoformat(); rows = []
+    # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day of the last month, a report or not) ----
+    ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=30)).isoformat(); rows = []
     for t in uni:
         D, c, l, v = C[t]["d"], C[t]["c"], C[t]["l"], C[t]["v"]
         rd = set()
