@@ -355,6 +355,16 @@ def earn_hist(t):
                and abs(c["epsYoy"]) <= 999 and c.get("epsBasis") != "GAAP" and not c.get("revCur"):
                 x["ay"] = round(c["epsYoy"])
                 for kk in ("g", "ga", "pa"): x.pop(kk, None)
+        # newest quarter: a hand-written card of the same quarter (from the company's release) gives the year-over-year growth.
+        # Finnhub's "same quarter a year earlier" is sometimes another quarter (LOW, WMT) or on an old basis (INTU after a change in its non-GAAP)
+        if k == 0 and _cards1 and isinstance(a, (int, float)):
+            c = _cards1[0]
+            try: fresh = _same is True or abs((D(str(c.get("date"))[:10]) - day).days) <= 100   # the quarter names agree (Finnhub's dates can be off by a year)
+            except Exception: fresh = False
+            if fresh and not c.get("auto") and isinstance(c.get("epsAct"), (int, float)) and abs(c["epsAct"] - a) <= max(0.02, abs(a) * 0.02) \
+               and isinstance(c.get("epsYoy"), (int, float)) and abs(c["epsYoy"]) <= 999 and c.get("epsBasis") != "GAAP" and not c.get("revCur") and not x.get("g"):
+                x["ay"] = round(c["epsYoy"]); x.pop("pa", None)
+                if c["epsYoy"] > -100: x["pa"] = round(c["epsAct"] / (1 + c["epsYoy"] / 100), 2)   # last year's figure, from the card's growth
         # newest quarter: check Finnhub's EPS against our report card of the same quarter. Finnhub's figure is sometimes GAAP,
         # sometimes simply wrong (sign, share class). A card written by hand from the company's release replaces it;
         # when the card is automatic too and the two are far apart (opposite sign or 3x), neither EPS is shown.
