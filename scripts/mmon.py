@@ -78,7 +78,15 @@ def build(C, uni):
                 r["r%d" % w] = round(u / dn, 2) if dn else None
         rows.append(r)
     rows = [r for r in rows if "r10" in r][-KEEP:]
-    return {"rows": rows[::-1]} if rows else None   # newest first
+    # for the page's live count during the next session: each stock's lowest / highest close of the last 64 and 19 sessions
+    # (the quarter / month windows less today) and its last close
+    ref = {}
+    for t in uni:
+        j = C.get(t)
+        if not j or len(j["c"]) < 70 or j["d"][-1] != days[-1]: continue
+        c = j["c"]; q, m = c[-64:], c[-19:]
+        ref[t] = [min(q), max(q), min(m), max(m)]
+    return {"rows": rows[::-1], "ref": ref, "refD": days[-1]} if rows else None   # newest first
 
 if __name__ == "__main__":
     d = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
@@ -88,3 +96,4 @@ if __name__ == "__main__":
     uni = sorted({s[0] for lst in json.loads((root / "stocks.json").read_text(encoding="utf-8"))["stocks"].values() for s in lst})
     j = build(C, uni)
     for r in j["rows"][:12]: print(r)
+    print("ref", len(j["ref"]), j["refD"])

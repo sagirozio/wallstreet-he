@@ -828,6 +828,7 @@ html.ocspc .ocS{cursor:grab!important}html.ocspc .ocS:active{cursor:grabbing!imp
 .brt td{padding:7px 6px;text-align:center;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}.brt .b{font-weight:700}.brt td .up,.brt td.up{color:var(--green,#2ea463)}.brt td .down,.brt td.down{color:var(--red,#ef4444)}
 .brt .dt{position:sticky;right:0;background:var(--panel,#121418);z-index:1;color:var(--muted);text-align:right}.brt td.spx{direction:ltr}.brt td.spx small{display:block;font-size:11px}.brt tr.has{cursor:pointer}.brt tr.has:hover td{background:rgba(127,127,127,.06)}.brt tr.open td{background:var(--panel2)}.brt tr.today td{font-weight:500}
 .brt .car{font-size:9px}
+.brt td.lv::after{content:'*';color:var(--muted);font-size:.85em;margin-inline-start:1px}
 #brTable>.legend{padding:0 12px 12px}.brU{padding-top:10px}
 @media(max-width:640px){   /* phone: a denser table (the % change instead of the S&P 500 level), the date column stays while the rest scrolls */
   .brt{min-width:0;font-size:9.5px;letter-spacing:-.01em}.brt th{font-size:8.5px;padding:4px 2px;line-height:1.15;white-space:normal!important;word-break:normal;min-width:0}.brt td.ud{font-size:0;line-height:1.25}.brt td.ud span{display:block;font-size:9.5px}.brt td.num{font-size:9px;padding-inline:2px}.brt td .flat{font-size:8px;white-space:normal;line-height:1.1;display:inline-block}.brt td .brp{padding:1px 2px;font-size:8.5px;min-width:0;letter-spacing:-.04em}.brt td.spx small{font-size:9px!important}.brt th{padding:4px 1px!important}.brt td{padding:5px 1px}.brt tr.g th{font-size:9.5px}
@@ -3307,7 +3308,7 @@ async function loadLive(){
     try{ const t0=$('spBody').dataset.t; if(CURPG==='stock'&&t0&&$('spPerf')){ $('spPerf').innerHTML=perfTiles(stockIndex()[t0]); renderPx(t0); } }catch(e){}
     try{ if(CURPG==='compare'&&$('cmpChart')) cmpDraw(); }catch(e){}
     try{ if(CURPG==='group'&&/^#(sector|ind)\//.test(location.hash)) renderGroup(location.hash.startsWith('#sector/')?'sector':'ind', decodeURIComponent(location.hash.replace(/^#(sector|ind)\//,''))); }catch(e){} try{ renderWatch(); }catch(e){} try{ renderBriefSum(); }catch(e){}
-    try{ renderSec(); }catch(e){} try{ renderThemes(); }catch(e){}
+    try{ renderSec(); }catch(e){} try{ renderThemes(); }catch(e){} try{ if($('brTable')&&$('brTable').offsetParent) renderBreadth(); }catch(e){}
     const t=$('spBody').dataset.t; if(CURPG==='stock'&&t&&$('spDay')) $('spDay').innerHTML=spDayHtml(t,stockIndex()[t]);
     if(CURPG==='stock'&&t&&$('spWhy')){ const s0=stockIndex()[t]; if(s0) $('spWhy').outerHTML=whyBlock(t,s0,stockNews(t,s0)); }
     hubLazy();
@@ -5859,6 +5860,16 @@ function renderBreadth(){ if(!MMON) mmLoad();
     return `<div class="bgp"><div class="bgh"><span class="${cls}">●</span>${h} <span class="num ${cls}">${l.length}</span></div>${l.length?sh.map(chip).join('')+(l.length>sh.length?`<button class="bmo" data-k="${esc(key)}">+ עוד ${l.length-sh.length}</button>`:''):'<span class="sm flat">אין</span>'}</div>`; };
   /* one table: the S&P 500 breadth of each session (data.json breadth) and the market monitor of the site's stocks (MMON), joined by date */
   const MR=(MMON&&MMON.rows)||[], mk=d=>{ const m=String(d||'').match(/^\d{4}-(\d\d)-(\d\d)$/); return m?(+m[2])+'.'+m[1]:String(d||''); }, MB={}; MR.forEach(m=>{ MB[mk(m.d)]=m; });
+  /* today, during and after the session: the monitor counted live from the live quotes (live.json q) and each stock's windows (MMON ref).
+     The 4% count has no volume rule until the close (the day's volume is not complete); the ratios add today's live count to the previous days */
+  try{ const Q=LIVE&&LIVE.q, RF=MMON&&MMON.ref; if(Q&&RF&&LIVE.date&&LIVE.date>MMON.refD&&LIVE.state!=='PRE'){ const k=mk(LIVE.date);
+      if(!MB[k]){ const m={lv:1,n:0,u4:0,d4:0,uq:0,dq:0,um:0,dm:0,um50:0,dm50:0};
+        for(const t in RF){ const q=Q[t]; if(!q||q[0]==null) continue; const p=q[0], c=q[1], f=RF[t]; m.n++;
+          if(c>=4) m.u4++; if(c<=-4) m.d4++;
+          const lq=Math.min(f[0],p), hq=Math.max(f[1],p), lm=Math.min(f[2],p), hm=Math.max(f[3],p);
+          if(p/lq>=1.25) m.uq++; if(p/hq<=.75) m.dq++; if(p/lm>=1.25) m.um++; if(p/hm<=.75) m.dm++; if(p/lm>=1.5) m.um50++; if(p/hm<=.5) m.dm50++; }
+        if(m.n>500){ const sm=(n,f)=>MR.slice(0,n).reduce((a,r)=>a+(r[f]||0),0), u5=m.u4+sm(4,'u4'), d5=m.d4+sm(4,'d4'), u10=m.u4+sm(9,'u4'), d10=m.d4+sm(9,'d4');
+          m.r5=d5?+(u5/d5).toFixed(2):null; m.r10=d10?+(u10/d10).toFixed(2):null; MB[k]=m; } } } }catch(e){}
   const BB={}; rows.forEach((r,i)=>{ BB[r.d]=i; });
   const keys=[...rows.map(r=>r.d)]; MR.forEach(m=>{ const k=mk(m.d); if(!(k in BB)) keys.push(k); });
   const ud2=(a,b)=>a==null&&b==null?'<td class="flat">—</td>':`<td class="ud"><span class="up${a>b?' b':''}">${a??'—'}</span> / <span class="down${b>a?' b':''}">${b??'—'}</span></td>`;
@@ -5871,11 +5882,11 @@ function renderBreadth(){ if(!MMON) mmLoad();
       const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'—';
       return `<tr class="${H?'has':''}${o?' open':''}${n?'':' today'}" data-d="${esc(k)}"><td class="dt">${esc(k)}${H?' <span class="car">▾</span>':''}</td><td class="spx">${S}</td>`+
         (r?ud2(r.up,r.dn)+td(r.ma50==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma50))+td(r.ma200==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma200))+ud2(r.hi,r.lo)+ud2(r.up10,r.dn10):'<td class="flat">—</td>'.repeat(5))+
-        (m?ud2(m.u4,m.d4)+rt(m.r5)+rt(m.r10)+ud2(m.uq,m.dq)+ud2(m.um,m.dm)+ud2(m.um50,m.dm50):'<td class="flat">—</td>'.repeat(6))+`</tr>`+
+        (m?(m.lv?ud2(m.u4,m.d4).replace('<td class="ud"','<td class="ud lv" title="חי: בלי תנאי הווליום עד הסגירה"'):ud2(m.u4,m.d4))+rt(m.r5)+rt(m.r10)+ud2(m.uq,m.dq)+ud2(m.um,m.dm)+ud2(m.um50,m.dm50):'<td class="flat">—</td>'.repeat(6))+`</tr>`+
         (o?`<tr class="brxr"><td colspan="${ncol}"><div class="brx"><div class="bg4">${LK.map(([kk,h,c])=>grp(i,kk,h,c)).join('')}</div></div></td></tr>`:''); }).join('')+`</tbody></table></div>`+
     (keys.length>5?`<button type="button" class="brall" data-brall>${brAll?'הצג פחות ↑':`עוד ${keys.length-5} ימים ↓`}</button>`:'')+
     (Object.keys(BL).length?`<div class="blg"><span><i class="bnw"></i> חדש ברשימה באותו יום</span><span><span class="bst">5 ימים</span> = ימי מסחר ברציפות ברשימה</span><span>לחיצה על שורה עם ▾ פותחת את המניות</span></div>`:'')+
-    `<p class="legend keep">מניות S&amp;P 500: כמה מ-500 המניות עלו וירדו, האחוז מעל הממוצעים, שיא ושפל של 52 שבועות, ומי זז 10%+ בחודש. כל מניות האתר${MR[0]?` (${MR[0].n.toLocaleString('en-US')} מניות: שווי מעל מיליארד דולר, מחזור ממוצע מעל 500 אלף)`:''}: 4%+ היום = שינוי של 4% ומעלה מהסגירה הקודמת בווליום גבוה מזה של היום הקודם. יחס 5 / 10 ימים = סך העולות 4%+ חלקי סך היורדות 4%+ באותם ימים (מעל 1 = יותר עליות). 25%+ ברבעון = הסגירה 25% ומעלה מעל הנמוכה (או מתחת לגבוהה) ב-65 ימי המסחר האחרונים; בחודש = ב-20 ימי מסחר. הנתון הגדול בכל זוג מודגש.</p>`;
+    `<p class="legend keep">מניות S&amp;P 500: כמה מ-500 המניות עלו וירדו, האחוז מעל הממוצעים, שיא ושפל של 52 שבועות, ומי זז 10%+ בחודש. כל מניות האתר${MR[0]?` (${MR[0].n.toLocaleString('en-US')} מניות: שווי מעל מיליארד דולר, מחזור ממוצע מעל 500 אלף)`:''}: 4%+ היום = שינוי של 4% ומעלה מהסגירה הקודמת בווליום גבוה מזה של היום הקודם (בשורה של היום, בזמן המסחר, הספירה חיה ובלי תנאי הווליום, מסומנת *; אחרי הסגירה היא מתחלפת בחישוב המלא). יחס 5 / 10 ימים = סך העולות 4%+ חלקי סך היורדות 4%+ באותם ימים (מעל 1 = יותר עליות). 25%+ ברבעון = הסגירה 25% ומעלה מעל הנמוכה (או מתחת לגבוהה) ב-65 ימי המסחר האחרונים; בחודש = ב-20 ימי מסחר. הנתון הגדול בכל זוג מודגש.</p>`;
   { const w=$('brTable').clientWidth; $('brTable').querySelectorAll('.brxr .brx').forEach(x=>{ x.style.width=w+'px'; }); }   /* the open lists stay the width of the screen, not of the wide table */
   if(!brL) loadBrL();
   $('brSub').textContent = `רוחב השוק בתוך ה-S&P 500, נכון ל${b.asOf}. כמה מתוך 500 המניות באמת משתתפות בתנועה: המדד יכול לעלות בזכות כמה ענקיות בזמן שרוב המניות יורדות.`;
