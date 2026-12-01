@@ -2172,7 +2172,7 @@ function stockIndex(){
   return ix;
 }
 function capNum(c){ const m=String(c||'').match(/([\d.]+)\s*([TBMK])?/i); if(!m) return 0; return +m[1]*({T:1e12,B:1e9,M:1e6,K:1e3}[(m[2]||'').toUpperCase()]||1); }
-function heName(t){ return CRYPTO[t] ? CRYPTO[t].he : (HE[t]||'').split(' ')[0]; }
+function heName(t){ return CRYPTO[t] ? CRYPTO[t].he : ''; }   /* company names are shown in English only (owner's choice); HE stays for search */
 function secLine(t){ const s=stockIndex()[t]; if(!s) return ''; const sh=s.sec||''; const ih=s.ind||''; return (sh||ih)?`<small class="secl">${esc(sh)}${sh&&ih?' · ':''}${esc(ih)}</small>`:''; }
 
 /* ---------- global stock search (Hebrew names, tickers, English names) ---------- */
@@ -2806,7 +2806,7 @@ const f13Load=()=>F13L||(F13L=fetch('funds13f.json',{cache:'no-cache'}).then(r=>
 const f13Q=d=>`רבעון ${Math.ceil(+String(d).slice(5,7)/3)} ${String(d).slice(0,4)}`, f13D=d=>{ const q=String(d||'').split('-'); return q.length===3?`${+q[2]}.${+q[1]}.${q[0]}`:''; };
 const f13N=v=>v>=1e9?(v/1e9).toFixed(2)+'B':v>=1e6?(v/1e6).toFixed(v>=1e8?0:1)+'M':v>=1e4?Math.round(v/1e3)+'K':Math.round(v).toLocaleString('en-US');
 const f13Pc=w=>(w>=9.95?w.toFixed(1):w.toFixed(2))+'%', f13Cp=c=>c>=1000?'פי '+Math.round(c/100+1):(c>=100?Math.round(c):String(+c.toFixed(c<1?2:1)))+'%', f13Cn=n=>n===1?'קרן אחת':`<b>${n}</b> קרנות`;
-function f13Stk(r){ const s=r.t&&stockIndex()[r.t], nm=s?(HE[r.t]||s.co||r.n):r.n;
+function f13Stk(r){ const s=r.t&&stockIndex()[r.t], nm=s?(s.co||r.n):r.n;
   return s?`<a class="f13s" href="#stock/${encodeURIComponent(r.t)}"><b>${esc(r.t)}</b><span dir="auto">${esc(nm)}</span></a>`:`<span class="f13s">${r.t?`<b>${esc(r.t)}</b>`:''}<span dir="auto">${esc(nm)}</span></span>`; }   /* dir=auto: a long English name is cut at its end, not at its start */
 const f13Chg=r=>r.a==='new'?'<span class="f13b up">חדש</span>':r.a==='add'?`<span class="f13b up">הוגדל ${f13Cp(r.c)}</span>`:r.a==='cut'?`<span class="f13b dn">הוקטן ${f13Cp(-r.c)}</span>`:r.c==null?'<span class="f13b">אין דוח קודם</span>':'<span class="f13b">ללא שינוי</span>';
 /* the overview: tabs (bought / sold / held), one table: stock, how many funds (bar out of the funds that reported), breakdown; a row opens the funds */
@@ -4608,7 +4608,7 @@ async function cmpDraw(){
   ser.forEach(s=>{ const e=document.querySelector(`[data-cv="${s.k}"]`), l=s.r[s.r.length-1]; if(e){ e.textContent=pct(l,1); e.className='num '+(l>=0?'up':'down'); } });
   const ix=stockIndex(), SR=(THEMES||{}).secRs||{}, per=(CMP_PER.find(x=>x[0]===CMPP)||[])[1]||'';
   $('cmpTab').innerHTML=`<div class="cmpt"><div class="cmpr hd"><span>סימול</span><span>תשואה (${per})</span><span>מהשיא בתקופה</span><span>ירידה מרבית בתקופה</span><span>RS</span></div>${ser.map(s=>{ const last=s.r[s.r.length-1], kd=cmpKind(s.t), rs=s.t==='SPY'?null:kd==='etf'?SR[s.t]:((ix[s.t]||{}).r||{}).rs;
-    const sec=((SECTORS||{}).rows||[]).find(x=>x.t===s.t), nm=s.t==='SPY'?'מדד S&P 500':kd==='etf'?(sec||{}).name||'':(HE[s.t]||(ix[s.t]||{}).co||'');
+    const sec=((SECTORS||{}).rows||[]).find(x=>x.t===s.t), nm=s.t==='SPY'?'מדד S&P 500':kd==='etf'?(sec||{}).name||'':((ix[s.t]||{}).co||'');
     const href=s.t==='SPY'?'':kd==='etf'?'#sector/'+encodeURIComponent((Object.entries(SEC_HE).find(([e,h])=>h===(sec||{}).name)||[''])[0]):'#stock/'+encodeURIComponent(s.t);
     return `<div class="cmpr" data-ck="${s.k}"><span><i style="background:${s.c}"></i>${href?`<a href="${href}">`:'<span class="cmpnl">'}<bdi>${esc(s.t==='SPY'?'S&P 500':s.t)}</bdi>${href?'</a>':'</span>'}<small dir="auto">${esc(nm)}</small></span><span class="num ${last>=0?'up':'down'}">${pct(last,1)}</span><span class="num ${s.off<-0.05?'down':''}">${pct(s.off,1)}</span><span class="num ${s.dd<-0.05?'down':''}">${pct(s.dd,1)}</span><span class="num">${rs??'—'}</span></div>`; }).join('')}</div>
     <p class="legend">מהשיא בתקופה: המרחק של המחיר האחרון מהסגירה הגבוהה ביותר בתקופה. ירידה מרבית: הירידה הגדולה ביותר משיא לשפל בתוך התקופה. מידע בלבד, לא ייעוץ השקעות.</p>`;

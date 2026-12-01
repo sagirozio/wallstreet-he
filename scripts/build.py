@@ -549,7 +549,7 @@ def stock_page(tk):
     r = last_rep.get(tk)
     if not co and r: co = r.get("co")
     co = co or tk
-    heN = (he_names.get(tk) or "").split(" ")[0]
+    heN = ""   # company names in English only (owner's choice)
     prof = profiles.get(tk) or {}
     F = facts.get(tk) or {}
     sec = ind_sec.get(ind, "")
