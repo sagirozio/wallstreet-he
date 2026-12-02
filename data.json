@@ -137373,6 +137373,66 @@
  },
  "news": [
   {
+   "id": "2026-12-02-meta-google-tpu-crux-lease",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "META"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Bloomberg: Meta קרובה לעסקאות בעשרות מיליארדי דולרים לשכירת שבבי TPU של Google",
+   "body": "לפי Bloomberg, Meta מנהלת מגעים על חכירה לחמש שנים של כ-375 מגה-ואט של שבבי TPU מ-Crux AI, מיזם בגיבוי Blackstone ו-Alphabet, ועל עסקה נפרדת בהיקף דומה עם Google Cloud. התנאים עדיין במשא ומתן, והחברות סירבו להגיב.",
+   "src": "The Next Web (לפי Bloomberg)",
+   "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+   "time": "21:47"
+  },
+  {
+   "id": "2026-12-02-ctas-ftc-unifirst-suit",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "CTAS"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Bloomberg: ה-FTC מכינה תביעה לחסימת רכישת UniFirst על ידי Cintas",
+   "body": "לפי Bloomberg, רשות הסחר הפדרלית מכינה תביעה נגד עסקת הרכישה של UniFirst תמורת $5.5 מיליארד, וייתכן שתוגש כבר השבוע. ה-FTC, Cintas ו-UniFirst לא הגיבו.",
+   "src": "Transport Topics (לפי Bloomberg)",
+   "url": "https://www.ttnews.com/articles/ftc-challenge-cintas-unifirst",
+   "time": "20:31"
+  },
+  {
+   "id": "2026-12-02-enb-2027-guidance-dividend",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "ENB"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Enbridge מעלה את הדיבידנד ב-3.1% ומפרסמת תחזית ל-2027",
+   "body": "הדיבידנד השנתי יעלה מ-3.88 ל-4.00 דולר קנדי למניה (1.00 לרבעון) החל מהתשלום ב-1 במרץ 2027. התחזית ל-2027: EBITDA מתואם של 21.2–22.0 מיליארד דולר קנדי ותזרים DCF של 5.90–6.30 למניה.",
+   "src": "Enbridge",
+   "url": "https://www.enbridge.com/media-center/news/details?id=123897&lang=en",
+   "time": "00:58"
+  },
+  {
+   "id": "2026-12-02-zeta-acquires-tealium",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "ZETA"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Zeta Global תרכוש את Tealium תמורת עד $725 מיליון",
+   "body": "התמורה המיידית $525 מיליון ($175 מיליון במזומן ו-$350 מיליון במניות), ועוד עד $200 מיליון במניות לפי יעדי הכנסות ו-EBITDA בשנים 2027–2029. ההשלמה צפויה ברבעון הרביעי של 2026.",
+   "src": "Business Wire",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-2-zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era",
+   "time": "23:05"
+  },
+  {
    "id": "2026-12-02-close-dow-up-nasdaq-down-chips",
    "date": "2026-12-02",
    "t": [],
