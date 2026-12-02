@@ -137641,6 +137641,36 @@
  },
  "news": [
   {
+   "id": "2026-12-02-futures-0842",
+   "date": "2026-12-02",
+   "t": [
+    "NVDA",
+    "MRVL"
+   ],
+   "tag": "וול סטריט",
+   "tone": "neu",
+   "title": "החוזים מעורבים: הדאו עולה כ-0.6%, הנאסד״ק 100 יורד כ-0.3%",
+   "body": "לפי Investing.com, נכון ל-08:32 בניו יורק עלו החוזים על הדאו בכ-0.6% ועל ה-S&P 500 בכ-0.2%, והחוזים על הנאסד״ק 100 ירדו בכ-0.3%, בלחץ Nvidia ו-Marvell. תשואת ה-10 שנים מעל 5%, ונתוני התעסוקה הרשמיים יפורסמו בהמשך השבוע.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130",
+   "time": "15:42"
+  },
+  {
+   "id": "2026-12-02-box-q3",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "BOX"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Box עולה בכ-4% במסחר המקדים אחרי דוח והעלאת תחזית הרווח",
+   "body": "Box דיווחה על הכנסות של $333 מיליון ברבעון השלישי (+11%) ורווח מתואם של $0.44 למניה מול $0.31 לפני שנה; צבר ההתחייבויות (RPO) עלה ב-15% ל-$1.7 מיליארד. החברה צופה לשנה הכנסות של כ-$1.3 מיליארד ורווח מתואם של כ-$1.58 למניה, עלייה של 5 סנט מהציפיות הקודמות. לפי Yahoo Finance המניה עלתה בכ-4.1% לפני הפתיחה.",
+   "src": "Box / Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/box-reports-third-quarter-fiscal-210500879.html",
+   "time": "14:57"
+  },
+  {
    "id": "2026-12-02-nvidia-teter-house",
    "date": "2026-12-02",
    "t": [
