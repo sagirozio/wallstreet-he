@@ -43,7 +43,17 @@ def _selftest():
     assert _stop([10, 9, 8, 7], 1, 3) is None       # never closed at or above its average: not armed
 
 
-def build(C):
+def _jumps(D, o, h, l, c, v):
+    """The jump days: a close 8%+ above the previous close on 1.5x the average volume of the 50 sessions before -> [(bar, [])]."""
+    out = []; vs = sum(v[1:51])
+    for i in range(51, len(c)):
+        av = vs / 50; vs += v[i] - v[i - 50]
+        if c[i - 1] > 0 and av > 0 and c[i] / c[i - 1] >= 1.08 and v[i] >= 1.5 * av: out.append((i, []))
+    return out
+
+
+def build(C, find=_jumps, K=K, sub="gaps"):
+    """find(D, o, h, l, c, v) -> [(bar of the event, extra fields)]: the jump days here, the breakout days of a chart pattern in patarch.py. K = the row's fields, sub = the folder."""
     stocks = leaders._load("stocks.json", {}).get("stocks", {})
     uni = [s[0] for lst in stocks.values() for s in lst if s[0] in C and len(C[s[0]].get("c") or []) >= 60]
     ref = C.get("SPX") or C.get("SPY")
@@ -65,10 +75,11 @@ def build(C):
     for t in uni:
         D, o, c, h, l, v = C[t]["d"], C[t]["o"], C[t]["c"], C[t]["h"], C[t]["l"], C[t]["v"]; n = len(c)
         if n < 52: continue
-        first[t] = D[51]; rd, pre = rep_of(t, D); vs = sum(v[1:51]); r0 = min(rd) if rd else None   # before the oldest known report date: unknown
-        for i in range(51, n):
-            av = vs / 50; vs += v[i] - v[i - 50]     # the 50 sessions before bar i
-            if c[i - 1] <= 0 or av <= 0 or c[i] / c[i - 1] < 1.08 or v[i] < 1.5 * av or pre(i): continue
+        first[t] = D[51]; rd, pre = rep_of(t, D); r0 = min(rd) if rd else None   # before the oldest known report date: unknown
+        for i, ex in find(D, o, h, l, c, v):
+            if i < 51 or c[i - 1] <= 0 or pre(i): continue
+            av = sum(v[i - 50:i]) / 50               # the 50 sessions before bar i
+            if av <= 0: continue
             b = base.get(D[i]); s = leaders._rs_score(c, i)
             rs = max(1, min(99, round(bisect.bisect_left(b, s) / len(b) * 99))) if s is not None and b and len(b) >= 100 else None
             ret = lambda k: r1((c[i + k] / c[i] - 1) * 100) if i + k < n else None
@@ -78,10 +89,10 @@ def build(C):
             rows.append([t, D[i], r1((c[i] / c[i - 1] - 1) * 100), r1(v[i] / av), 1 if D[i] in rd else 0 if r0 and D[i] > r0 else None, round(c[i], 4), round(l[i], 4), rs,
                          ret(5), ret(10), ret(20), ret(60), r1((max(h[w]) / c[i] - 1) * 100) if i + 1 < n else None, r1((min(l[w]) / c[i] - 1) * 100) if i + 1 < n else None, brk]
                         + [y for x in st for y in ((round(x[0], 4), x[1]) if x else (None, None))]
-                        + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i])])
+                        + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i])] + ex)
     # rows saved before that the candles can no longer rebuild: kept as they are
     have = {(r[0], r[1]) for r in rows}
-    for f in (root / "gaps").glob("2*.json"):
+    for f in (root / sub).glob("2*.json"):
         try: old = json.loads(f.read_text(encoding="utf-8"))
         except Exception: continue
         if old.get("k") != K: continue
@@ -90,18 +101,18 @@ def build(C):
     return {"asOf": ref["d"][-1], "rows": rows, "cal": [d for d in ref["d"] if d >= rows[-1][1]] if rows else []}   # cal: every session since the first row, for the page's portfolio simulation
 
 
-def write(C):
+def write(C, find=_jumps, K=K, sub="gaps"):
     try:
-        _selftest(); out = build(C)
-        if not out or not out["rows"]: print("gaparch: no data", flush=True); return
-        g = root / "gaps"; g.mkdir(exist_ok=True); by = {}
+        _selftest(); out = build(C, find, K, sub)
+        if not out or not out["rows"]: print(sub + ": no data", flush=True); return
+        g = root / sub; g.mkdir(exist_ok=True); by = {}
         for r in out["rows"]: by.setdefault(r[1][:4], []).append(r)
         dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
         for y, R in by.items(): (g / f"{y}.json").write_text(dump({"k": K, "r": R}), encoding="utf-8")
         (g / "index.json").write_text(dump({"asOf": out["asOf"], "k": K, "years": {y: len(R) for y, R in sorted(by.items())}, "cal": out["cal"]}), encoding="utf-8")
-        print("gaparch:", out["asOf"], {y: len(R) for y, R in sorted(by.items())}, flush=True)
+        print(sub + ":", out["asOf"], {y: len(R) for y, R in sorted(by.items())}, flush=True)
     except Exception as e:
-        print("gaparch failed", type(e).__name__, str(e)[:200], flush=True)
+        print(sub + " failed", type(e).__name__, str(e)[:200], flush=True)
 
 
 if __name__ == "__main__":

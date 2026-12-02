@@ -72,6 +72,8 @@ try:
     leaders.write(out)
     import gaparch   # the jumps archive of the #gaps page (gaps/<year>.json), from the same candles
     gaparch.write(out)
+    import patarch   # the chart-pattern archives of the same page (flags/, cups/)
+    patarch.write(out)
 except Exception as e: print("leaders step failed", type(e).__name__, str(e)[:160], flush=True)
 # S5FI (share of the S&P 500 members above their 50-day average), a file like any symbol's: the page #stock/S5FI draws it
 try:
