@@ -137486,6 +137486,35 @@
  },
  "news": [
   {
+   "id": "2026-12-02-doj-subpoena-nvidia",
+   "date": "2026-12-02",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "Bloomberg: משרד המשפטים שלח זימונים ל-Nvidia בחקירות הברחת שבבים לסין",
+   "body": "לפי Bloomberg, שציטטה מקורות, משרד המשפטים שלח ל-Nvidia זימונים בשבועות האחרונים במסגרת חקירות על הברחת שבבים לסין; לפי הדיווח Nvidia אינה במוקד החקירות ונחשבת עדה. לפי Investing.com, החוזים על הנאסד״ק 100 ירדו בכ-0.8% ביום שלישי בלילה ומניית Nvidia ירדה בכ-1.8% במסחר המאוחר.",
+   "src": "Investing.com (Bloomberg)",
+   "url": "https://www.investing.com/news/stock-market-news/huang-testimony-the-start-of-robust-investigation-into-nvidia-lawmaker-says-5060295",
+   "time": "12:30"
+  },
+  {
+   "id": "2026-12-01-ng-donlin-nyse",
+   "date": "2026-12-01",
+   "k": "stock",
+   "t": [
+    "NG"
+   ],
+   "tag": "עסקה",
+   "tone": "pos",
+   "title": "NOVAGOLD השלימה את רכישת חלקה של Paulson ב-Donlin Gold ועוברת לבורסת NYSE",
+   "body": "NOVAGOLD רכשה בעסקת מניות את 40% מ-Donlin Gold שהיו בידי Paulson, וכעת מחזיקה ב-100% מהפרויקט באלסקה. המניה של חברת האם החדשה, הרשומה בארה״ב, נסחרת ב-NYSE תחת הסימול NG מ-2 בדצמבר, והמניה תימחק מבורסת טורונטו.",
+   "src": "GlobeNewswire",
+   "url": "https://www.stocktitan.net/news/NG/novagold-completes-acquisition-of-donlin-gold-consolidating-100-cgyvqfri1z2k.html",
+   "time": "16:00"
+  },
+  {
    "id": "2026-12-02-gtlb-premarket",
    "date": "2026-12-02",
    "t": [
