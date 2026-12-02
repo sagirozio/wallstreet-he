@@ -19,9 +19,8 @@ The lists
          figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
   accum  last 25 sessions: up days on above-average volume minus down days on above-average volume
   quiet  within 5% of the 52-week high, with a narrower daily range and lower volume in the last 10 sessions than in the last 50
-  trend  the 50 stocks with the highest RS score ($10+, $20M a day, worth $1B+) that are in a trend: close > 50 > 150 > 200-day
-         average, the 200-day average higher than 21 sessions ago, within 10% of the 52-week high; plus whether the S&P 500 is
-         over a rising 200-day average (the market condition the research tested the list under)
+  trend  of the 50 stocks with the highest RS score ($10+, $20M a day, worth $1B+), those that closed above their 50-day average;
+         with the session's low (the stop the research tested) and whether the S&P 500 is over a rising 200-day average
 """
 import bisect, datetime as dt, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -267,9 +266,9 @@ def build(C):
         if s_ is not None: lead.append((s_, t))
     lead.sort(reverse=True); rows = []
     for rank, (s_, t) in enumerate(lead[:50], 1):
-        c = C[t]["c"]; n = len(c); m50, m150, m200 = sma(c, 50, n), sma(c, 150, n), sma(c, 200, n)
-        if c[-1] > m50 > m150 > m200 and m200 > sma(c, 200, n - 21) and dist[t] is not None and dist[t] >= -10:
-            rows.append([t, rank, RS.get(t), dist[t], r1((c[-1] / c[-64] - 1) * 100), r1((c[-1] / m50 - 1) * 100)])
+        c, l = C[t]["c"], C[t]["l"]; n = len(c); m50 = sma(c, 50, n)
+        if c[-1] > m50:
+            rows.append([t, rank, RS.get(t), dist[t], r1((c[-1] / c[-64] - 1) * 100), r1((c[-1] / m50 - 1) * 100), round(l[-1], 2), r1((1 - l[-1] / c[-1]) * 100)])
     rc_ = ref["c"]; m = sma(rc_, 200, len(rc_)); m21 = sma(rc_, 200, len(rc_) - 20)
     L["trend"] = {"on": 1 if rc_[-1] > m and m > m21 else 0, "spx": r1((rc_[-1] / m - 1) * 100), "up": 1 if m > m21 else 0, "rows": rows}
 
