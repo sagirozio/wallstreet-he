@@ -1,0 +1,110 @@
+"""The jumps-on-volume archive (the #gaps page): every day a stock of the site rose 8%+ on 1.5x its 50-day average volume,
+kept for good, with what happened next. Same rule as the "jump on volume" list of leaders.py (the session before a report is
+not counted), but without its 35-day window and without the "has held since" condition.
+
+gaps/<year>.json = {"k": K, "r": [rows, newest first]} · gaps/index.json = {"asOf", "k", "years": {year: rows}}
+A row (K): t, d, ch = the day's rise %, vx = volume / the 50-day average, rep = 1 on a report's reaction day (None = before the oldest report date we know for the stock), c / l = that day's
+close / low, rs = the site's RS rating that day (S&P 500 base), r5 r10 r20 r60 = % from that close after N sessions,
+mx / dd = the highest high / lowest low of the next 60 sessions vs that close (%), brk = sessions until a low under that day's low,
+s10 s20 s50 = % from that close to the first close under the 10 / 20 / 50-day average (h10 h20 h50 = sessions held),
+op = bit 1 / 2 / 4: the 10 / 20 / 50 stop has not been hit yet (the figure is then the return so far).
+A stop is armed by the first close at or above its average (from the jump day on); None = never armed.
+
+Rebuilt from the candles after every session. Rows the candles can no longer rebuild (a stock that left the site, a day
+older than the candle history) are kept as they were saved."""
+import bisect, json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import leaders
+
+root = leaders.root
+K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "s10", "h10", "s20", "h20", "s50", "h50", "op"]
+r1 = lambda x: None if x is None else round(x, 1)
+
+
+def _stop(c, i, n):
+    """Entry at the close of bar i, exit at the first close under the n-bar average once armed -> (return %, bars held, still open) or None."""
+    s = sum(c[max(0, i - n + 1):i + 1]); armed = False
+    for j in range(i, len(c)):
+        if j > i: s += c[j] - (c[j - n] if j - n >= 0 else 0)
+        if j < n - 1: continue                      # the average needs n bars
+        ma = s / n
+        if not armed: armed = c[j] >= ma
+        elif c[j] < ma: return (c[j] / c[i] - 1) * 100, j - i, False
+    return ((c[-1] / c[i] - 1) * 100, len(c) - 1 - i, True) if armed else None
+
+
+def _selftest():
+    c = [10] * 10 + [12, 13, 14, 12, 9]             # the jump is bar 10; 12 is the first close under the 3-bar average (13)
+    assert _stop(c, 10, 3) == ((12 / 12 - 1) * 100, 3, False), _stop(c, 10, 3)
+    assert _stop(c[:13], 10, 3)[2] is True          # not hit yet: open, return so far
+    assert _stop([10, 9, 8, 7], 1, 3) is None       # never closed at or above its average: not armed
+
+
+def build(C):
+    stocks = leaders._load("stocks.json", {}).get("stocks", {})
+    uni = [s[0] for lst in stocks.values() for s in lst if s[0] in C and len(C[s[0]].get("c") or []) >= 60]
+    ref = C.get("SPX") or C.get("SPY")
+    if not ref or not uni: return None
+    spx = {t for l in ((leaders._load("data.json", {}).get("sectors") or {}).get("mem") or {}).values() for t in l}
+    rep_of = leaders.report_days(C)
+    # the RS rating of every stock on every session: its score against the sorted scores of the S&P 500 stocks that day
+    base = {}
+    for t in uni:
+        if t not in spx: continue
+        D, c = C[t]["d"], C[t]["c"]
+        for i in range(252, len(c)):
+            s = leaders._rs_score(c, i)
+            if s is not None: base.setdefault(D[i], []).append(s)
+    for d in base: base[d].sort()
+
+    rows = []; first = {}
+    for t in uni:
+        D, c, h, l, v = C[t]["d"], C[t]["c"], C[t]["h"], C[t]["l"], C[t]["v"]; n = len(c)
+        if n < 52: continue
+        first[t] = D[51]; rd, pre = rep_of(t, D); vs = sum(v[1:51]); r0 = min(rd) if rd else None   # before the oldest known report date: unknown
+        for i in range(51, n):
+            av = vs / 50; vs += v[i] - v[i - 50]     # the 50 sessions before bar i
+            if c[i - 1] <= 0 or av <= 0 or c[i] / c[i - 1] < 1.08 or v[i] < 1.5 * av or pre(i): continue
+            b = base.get(D[i]); s = leaders._rs_score(c, i)
+            rs = max(1, min(99, round(bisect.bisect_left(b, s) / len(b) * 99))) if s is not None and b and len(b) >= 100 else None
+            ret = lambda k: r1((c[i + k] / c[i] - 1) * 100) if i + k < n else None
+            w = slice(i + 1, i + 61)
+            brk = next((k for k in range(1, n - i) if l[i + k] < l[i]), None)
+            st = [_stop(c, i, m) for m in (10, 20, 50)]; op = sum(b_ for b_, x in zip((1, 2, 4), st) if x and x[2])
+            rows.append([t, D[i], r1((c[i] / c[i - 1] - 1) * 100), r1(v[i] / av), 1 if D[i] in rd else 0 if r0 and D[i] > r0 else None, round(c[i], 4), round(l[i], 4), rs,
+                         ret(5), ret(10), ret(20), ret(60), r1((max(h[w]) / c[i] - 1) * 100) if i + 1 < n else None, r1((min(l[w]) / c[i] - 1) * 100) if i + 1 < n else None, brk]
+                        + [y for x in st for y in ((r1(x[0]), x[1]) if x else (None, None))] + [op])
+    # rows saved before that the candles can no longer rebuild: kept as they are
+    have = {(r[0], r[1]) for r in rows}
+    for f in (root / "gaps").glob("2*.json"):
+        try: old = json.loads(f.read_text(encoding="utf-8"))
+        except Exception: continue
+        if old.get("k") != K: continue
+        rows += [r for r in old.get("r") or [] if (r[0], r[1]) not in have and (r[0] not in first or r[1] < first[r[0]])]
+    rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
+    return {"asOf": ref["d"][-1], "rows": rows}
+
+
+def write(C):
+    try:
+        _selftest(); out = build(C)
+        if not out or not out["rows"]: print("gaparch: no data", flush=True); return
+        g = root / "gaps"; g.mkdir(exist_ok=True); by = {}
+        for r in out["rows"]: by.setdefault(r[1][:4], []).append(r)
+        dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+        for y, R in by.items(): (g / f"{y}.json").write_text(dump({"k": K, "r": R}), encoding="utf-8")
+        (g / "index.json").write_text(dump({"asOf": out["asOf"], "k": K, "years": {y: len(R) for y, R in sorted(by.items())}}), encoding="utf-8")
+        print("gaparch:", out["asOf"], {y: len(R) for y, R in sorted(by.items())}, flush=True)
+    except Exception as e:
+        print("gaparch failed", type(e).__name__, str(e)[:200], flush=True)
+
+
+if __name__ == "__main__":
+    d = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
+    if not d or not d.is_dir(): raise SystemExit("usage: gaparch.py <dir with the ohlc files>")
+    C = {}
+    for f in d.glob("*.json"):
+        if f.stem.startswith("_"): continue
+        try: C[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+        except Exception: pass
+    write(C)

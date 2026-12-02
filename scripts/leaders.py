@@ -21,6 +21,8 @@ The lists
   quiet  within 5% of the 52-week high, with a narrower daily range and lower volume in the last 10 sessions than in the last 50
 """
 import bisect, datetime as dt, json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import repdates
 
 root = pathlib.Path(__file__).resolve().parent.parent
 TOP = 30
@@ -36,6 +38,38 @@ def _rs_score(c, i):
     if i < 252 or c[i - 252] <= 0 or c[i - 126] <= 0 or c[i - 63] <= 0: return None
     q = (c[i] / c[i - 63] - 1) * 100; h = (c[i] / c[i - 126] - 1) * 100; y = (c[i] / c[i - 252] - 1) * 100
     return 0.4 * q + 0.2 * h + 0.2 * (h + y) / 2 + 0.2 * y
+
+
+def report_days(C):
+    """of(t, D) -> (rd, pre): rd = the sessions that traded on a report of stock t; pre(i) = session i is the session before one."""
+    ed = (_load("earndates.json", {}).get("d") or {})
+    # every known report date per stock: Yahoo's past dates, our report cards, and the next date of the calendar
+    # Yahoo's dates are the reaction day (the session that trades on the report); a card's date is the release day, which for a report
+    # after the close is the session before the reaction: a card date counts only when Yahoo has no date within 4 days of it
+    _dj = _load("data.json", {}); RP = {}; CD = {}
+    SECD = ((C.get("REPD") or {}).get("d") or {})   # scripts/repdates.py
+    for t_, L_ in ed.items(): RP.setdefault(t_, set()).update(L_ or [])
+    for c_ in _dj.get("reports") or []:
+        if c_.get("t") and c_.get("date"): CD.setdefault(c_["t"], set()).add(str(c_["date"])[:10])
+    for t_, S_ in CD.items():
+        Y_ = [dt.date.fromisoformat(y) for y in RP.get(t_, ())]
+        for c0 in S_:
+            if not any(abs((dt.date.fromisoformat(c0) - y).days) <= 4 for y in Y_): RP.setdefault(t_, set()).add(c0)
+    for t_, e_ in (_dj.get("earnDates") or {}).items():
+        if isinstance(e_, dict) and e_.get("d") and not e_.get("est"): RP.setdefault(t_, set()).add(e_["d"])
+    _nx = lambda d0: (lambda x: x + dt.timedelta(days=3 if x.weekday() == 4 else 1))(dt.date.fromisoformat(d0)).isoformat()   # the next weekday
+    def of(t, D):
+        rd = set(); RT = sorted(RP.get(t) or []); Y = set(ed.get(t) or [])
+        SR = (SECD.get(t) or [])
+        if SR:   # SEC's results 8-K with its time of day: the exact reaction session; other sources only for dates SEC does not have
+            rd = repdates.reaction_days(SR, D); sd = [dt.date.fromisoformat(x[0]) for x in SR]
+            RT = sorted(set(x[0] for x in SR) | {r_ for r_ in RT if not any(abs((dt.date.fromisoformat(r_) - y).days) <= 4 for y in sd)})
+        for rep in (RT if not SR else [r_ for r_ in RT if r_ not in {x[0] for x in SR}]):   # the reaction day: Yahoo's date as it is; a card's date and the next session (time of day unknown)
+            i0 = bisect.bisect_left(D, rep); rd.update(D[k] for k in ((i0,) if rep in Y else (i0, i0 + 1)) if 0 <= k < len(D))
+        # a jump the session before a report's reaction day is a run-up, not a reaction: skipped
+        pre = lambda i: D[i] not in rd and ((D[i + 1] in rd) if i + 1 < len(D) else any(D[i] < r_ <= _nx(D[i]) for r_ in RT))
+        return rd, pre
+    return of
 
 
 def build(C):
@@ -123,34 +157,11 @@ def build(C):
     L["climb"] = rows[:TOP]
 
     # ---- gap: a jump of 8%+ on 1.5x volume that has held (any day of the last 35 days, a report or not) ----
-    ed = (_load("earndates.json", {}).get("d") or {}); lim = (dt.date.fromisoformat(last) - dt.timedelta(days=35)).isoformat(); rows = []
-    # every known report date per stock: Yahoo's past dates, our report cards, and the next date of the calendar
-    # Yahoo's dates are the reaction day (the session that trades on the report); a card's date is the release day, which for a report
-    # after the close is the session before the reaction: a card date counts only when Yahoo has no date within 4 days of it
-    _dj = _load("data.json", {}); RP = {}; CD = {}
-    SECD = ((C.get("REPD") or {}).get("d") or {})   # scripts/repdates.py
-    for t_, L_ in ed.items(): RP.setdefault(t_, set()).update(L_ or [])
-    for c_ in _dj.get("reports") or []:
-        if c_.get("t") and c_.get("date"): CD.setdefault(c_["t"], set()).add(str(c_["date"])[:10])
-    for t_, S_ in CD.items():
-        Y_ = [dt.date.fromisoformat(y) for y in RP.get(t_, ())]
-        for c0 in S_:
-            if not any(abs((dt.date.fromisoformat(c0) - y).days) <= 4 for y in Y_): RP.setdefault(t_, set()).add(c0)
-    for t_, e_ in (_dj.get("earnDates") or {}).items():
-        if isinstance(e_, dict) and e_.get("d") and not e_.get("est"): RP.setdefault(t_, set()).add(e_["d"])
-    _nx = lambda d0: (lambda x: x + dt.timedelta(days=3 if x.weekday() == 4 else 1))(dt.date.fromisoformat(d0)).isoformat()   # the next weekday
+    lim = (dt.date.fromisoformat(last) - dt.timedelta(days=35)).isoformat(); rows = []
+    _dj = _load("data.json", {}); rep_of = report_days(C)
     for t in uni:
         D, c, l, v = C[t]["d"], C[t]["c"], C[t]["l"], C[t]["v"]
-        rd = set(); RT = sorted(RP.get(t) or []); Y = set(ed.get(t) or [])
-        SR = (SECD.get(t) or [])
-        if SR:   # SEC's results 8-K with its time of day: the exact reaction session; other sources only for dates SEC does not have
-            import repdates
-            rd = repdates.reaction_days(SR, D); sd = [dt.date.fromisoformat(x[0]) for x in SR]
-            RT = sorted(set(x[0] for x in SR) | {r_ for r_ in RT if not any(abs((dt.date.fromisoformat(r_) - y).days) <= 4 for y in sd)})
-        for rep in (RT if not SR else [r_ for r_ in RT if r_ not in {x[0] for x in SR}]):   # the reaction day: Yahoo's date as it is; a card's date and the next session (time of day unknown)
-            i0 = bisect.bisect_left(D, rep); rd.update(D[k] for k in ((i0,) if rep in Y else (i0, i0 + 1)) if 0 <= k < len(D))
-        # a jump the session before a report's reaction day is a run-up, not a reaction: skipped
-        pre = lambda i: D[i] not in rd and ((D[i + 1] in rd) if i + 1 < len(D) else any(D[i] < r_ <= _nx(D[i]) for r_ in RT))
+        rd, pre = rep_of(t, D)
         i = len(D) - 1
         while i >= 51 and D[i] >= lim:
             if c[i - 1] > 0:

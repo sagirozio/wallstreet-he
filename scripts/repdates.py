@@ -44,7 +44,7 @@ def build(C, uni, repo, budget=900):
     m = _get("https://www.sec.gov/files/company_tickers.json")
     if not m: print("repdates: no CIK map, kept", len(D), flush=True); return old or None
     cik = {v["ticker"].upper(): v["cik_str"] for v in m.values()}
-    today = dt.date.today().isoformat(); lim = (dt.date.today() - dt.timedelta(days=730)).isoformat()
+    today = dt.date.today().isoformat(); lim = (dt.date.today() - dt.timedelta(days=3660)).isoformat()
     jumped = set()
     for t in uni:
         j = C.get(t)
@@ -65,7 +65,7 @@ def build(C, uni, repo, budget=900):
             if f not in ("8-K", "8-K/A") or "2.02" not in (items or ""): continue
             k = _kind(acc)
             if k and k[0] >= lim and k not in out: out.append(k)
-        if out: D[t] = out[:12]
+        if out: D[t] = out[:40]   # ten years: the jumps archive (gaparch.py) marks report days back to its first year
         AT[t] = today
     print("repdates:", n, "companies read,", len(D), "with SEC report dates,", len(jumped), "recent movers", flush=True)
     return {"at": AT, "d": D}
