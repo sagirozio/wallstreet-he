@@ -4265,6 +4265,27 @@
  },
  "reports": [
   {
+   "id": "NTSK-2026-12",
+   "t": "NTSK",
+   "co": "Netskope",
+   "sector": "טכנולוגיה",
+   "date": "2026-12-02",
+   "q": "Q3 FY27",
+   "epsAct": -0.01,
+   "epsEst": -0.03,
+   "epsYoy": null,
+   "epsBasis": "מתואם",
+   "revAct": 0.2333,
+   "revEst": 0.2283,
+   "revYoy": 27,
+   "guide": "given",
+   "guideText": "לרבעון הרביעי: הכנסות של $244–246 מיליון והפסד מתואם של $0.01 למניה. לשנה: הכנסות של $899–901 מיליון, הפסד מתואם של $0.11 למניה ושולי תזרים חופשי של כ-2%.",
+   "note": "ה-ARR עלה ב-27% ל-$960 מיליון. ההפסד המתואם הצטמצם ל-$0.01 למניה מ-$0.10 אשתקד, והפסד ה-GAAP ל-$0.37 מ-$1.85. התזרים החופשי עלה ל-$25.1 מיליון. Greg Kitchener מונה לסמנכ״ל הכספים במקום Drew Del Matto, שיישאר כיועץ עד סוף שנת הכספים.",
+   "react": "",
+   "hook": "הכנסות +27% ו-ARR של $960 מיליון.",
+   "ir": "https://www.globenewswire.com/news-release/2026/12/02/3414327/0/en/netskope-announces-strong-third-quarter-fiscal-2027-financial-results.html"
+  },
+  {
    "sector": "תעשייה",
    "date": "2026-12-02",
    "epsBasis": "מתואם",
@@ -4393,7 +4414,7 @@
    "epsEst": 3.45,
    "epsYoy": 27,
    "revAct": 11.63,
-   "revEst": null,
+   "revEst": 11.45,
    "revYoy": 13,
    "call": [
     "בניוף: האימוץ והצריכה של מוצרי ה-AI של החברה מואצים.",
@@ -137372,6 +137393,21 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-02-ntsk-q3-fy27-results",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "NTSK"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Netskope: ההכנסות עלו ב-27% ל-$233.3 מיליון, מעל הצפי",
+   "body": "ההכנסות ברבעון השלישי הגיעו ל-$233.3 מיליון מול צפי של כ-$228.3 מיליון, וההפסד המתואם היה $0.01 למניה מול צפי להפסד של $0.03. ה-ARR עלה ב-27% ל-$960 מיליון, והחברה צופה הכנסות של $899–901 מיליון בשנה כולה. במקביל מונה Greg Kitchener לסמנכ״ל הכספים.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414327/0/en/netskope-announces-strong-third-quarter-fiscal-2027-financial-results.html",
+   "time": "23:05"
+  },
   {
    "id": "2026-12-02-meta-google-tpu-crux-lease",
    "date": "2026-12-02",
