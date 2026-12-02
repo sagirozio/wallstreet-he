@@ -100,6 +100,7 @@
 <url><loc>https://wallstreeter.co.il/stock/AMLX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AMN.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AMP.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/AMPH.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AMPL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AMPX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AMRC.html</loc></url>
@@ -426,6 +427,7 @@
 <url><loc>https://wallstreeter.co.il/stock/CORZ.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/COST.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/COTY.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/COUR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CP.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CPB.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CPNG.html</loc></url>
@@ -450,6 +452,7 @@
 <url><loc>https://wallstreeter.co.il/stock/CRSR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CRTO.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CRUS.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/CRVS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CRWD.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CRWV.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/CSCO.html</loc></url>
@@ -502,7 +505,6 @@
 <url><loc>https://wallstreeter.co.il/stock/DEI.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/DELL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/DEO.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/DFH.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/DFTX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/DG.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/DGX.html</loc></url>
@@ -581,6 +583,7 @@
 <url><loc>https://wallstreeter.co.il/stock/EIX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/EL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ELAN.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/ELE.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ELF.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ELPC.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ELS.html</loc></url>
@@ -678,7 +681,6 @@
 <url><loc>https://wallstreeter.co.il/stock/FIX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FLEX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FLG.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/FLO.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FLR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FLS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FLUT.html</loc></url>
@@ -845,6 +847,7 @@
 <url><loc>https://wallstreeter.co.il/stock/HOS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/HP.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/HPE.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/HPK.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/HPQ.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/HQY.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/HR.html</loc></url>
@@ -933,6 +936,7 @@
 <url><loc>https://wallstreeter.co.il/stock/IRON.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IRT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IRTC.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/IRWD.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ISRG.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ITGR.html</loc></url>
@@ -1325,7 +1329,6 @@
 <url><loc>https://wallstreeter.co.il/stock/PAAS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PACS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PAGP.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/PAGS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PANW.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PAR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PARR.html</loc></url>
