@@ -15,6 +15,9 @@ mk = 1 when the S&P 500 closed at or above its 50-day average that day. The page
 cr = where the day closed in its own range, 0 (the low) to 100 (the high). bs = the day closed above the highest high of the 30
 sessions before it: the depth of those 30 sessions, % from their highest high to their lowest low (a tight base is a small number);
 None = it did not close above them.
+m3 = the stock's change % over the 63 sessions before the day (previous close against the close 63 sessions earlier).
+gs = the share of the day's rise that was the opening gap, % (100 = it opened where it closed, 0 = it opened flat; can pass 100 or be negative).
+a5 = the previous close against the 50-day average of that day, % (above 0 = the stock was over its average before the day).
 
 Rebuilt from the candles after every session. Rows the candles can no longer rebuild (a stock that left the site, a day
 older than the candle history) are kept as they were saved."""
@@ -23,7 +26,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import leaders
 
 root = leaders.root
-K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk", "cr", "bs"]
+K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk", "cr", "bs", "m3", "gs", "a5"]
 r1 = lambda x: None if x is None else round(x, 1)
 
 
@@ -44,9 +47,6 @@ def _selftest():
     assert _stop(c, 10, 3) == (12, 3, False), _stop(c, 10, 3)
     assert _stop(c[:13], 10, 3)[2] is True          # not hit yet: open, return so far
     assert _stop([10, 9, 8, 7], 1, 3) is None       # never closed at or above its average: not armed
-
-
-gaparch_K0 = lambda K: [k for k in K if k not in ("cr", "bs")] if K[-2:] == ["cr", "bs"] else None   # the jumps row as it was saved before those two fields
 
 
 def _jumps(D, o, h, l, c, v):
@@ -96,16 +96,18 @@ def build(C, find=_jumps, K=K, sub="gaps"):
                          ret(5), ret(10), ret(20), ret(60), r1((max(h[w]) / c[i] - 1) * 100) if i + 1 < n else None, r1((min(l[w]) / c[i] - 1) * 100) if i + 1 < n else None, brk]
                         + [y for x in st for y in ((round(x[0], 4), x[1]) if x else (None, None))]
                         + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i]),
-                           round((c[i] - l[i]) / (h[i] - l[i]) * 100) if h[i] > l[i] else None, r1((1 - min(l[i - 30:i]) / max(h[i - 30:i])) * 100) if c[i] > max(h[i - 30:i]) else None] + ex)
+                           round((c[i] - l[i]) / (h[i] - l[i]) * 100) if h[i] > l[i] else None, r1((1 - min(l[i - 30:i]) / max(h[i - 30:i])) * 100) if c[i] > max(h[i - 30:i]) else None,
+                           r1((c[i - 1] / c[i - 64] - 1) * 100) if i >= 64 and c[i - 64] > 0 else None, round((o[i] - c[i - 1]) / (c[i] - c[i - 1]) * 100) if o[i] and c[i] > c[i - 1] else None,
+                           r1((c[i - 1] / (sum(c[i - 50:i]) / 50) - 1) * 100)] + ex)
     # rows saved before that the candles can no longer rebuild: kept as they are
     have = {(r[0], r[1]) for r in rows}
     for f in (root / sub).glob("2*.json"):
         try: old = json.loads(f.read_text(encoding="utf-8"))
         except Exception: continue
         ok = old.get("k") or []
-        if ok != K and ok != gaparch_K0(K): continue             # rows saved before cr / bs were added: kept, the two fields unknown
-        pad = [None] * (len(K) - len(ok))
-        rows += [r + pad for r in old.get("r") or [] if (r[0], r[1]) not in have and (r[0] not in first or r[1] < first[r[0]])]
+        if not ok or set(ok) - set(K): continue                  # a file of some other shape
+        at = [ok.index(k) if k in ok else None for k in K]       # rows saved before a field was added: kept, that field unknown
+        rows += [[r[j] if j is not None else None for j in at] for r in old.get("r") or [] if (r[0], r[1]) not in have and (r[0] not in first or r[1] < first[r[0]])]
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
     return {"asOf": ref["d"][-1], "rows": rows, "cal": [d for d in ref["d"] if d >= rows[-1][1]] if rows else []}   # cal: every session since the first row, for the page's portfolio simulation
 
