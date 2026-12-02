@@ -76,6 +76,8 @@ except Exception as e: print("S5FI step failed", type(e).__name__, str(e)[:160],
 try:
     import leaders
     leaders.write(out)
+    import paper     # the forward paper portfolio of the leaders list (paper.json), one step per new session
+    paper.write(out)
     import gaparch   # the jumps archive of the #gaps page (gaps/<year>.json), from the same candles
     gaparch.write(out)
     import patarch   # the chart-pattern and episodic-pivot archives of the same page (flags/, eps/)
