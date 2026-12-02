@@ -45277,7 +45277,7 @@
   }
  ],
  "overview": {
-  "asOf": "02.12.2026 · 00:10",
+  "asOf": "02.12.2026 · 10:55",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45336,9 +45336,14 @@
   ],
   "brief": [
    {
-    "h": "עלייה שלישית ברציפות; הנאסד״ק מוביל",
-    "t": "מניות ה-AI הובילו: AMD עלתה ב-8.2%, Broadcom ב-6.6% ו-Nvidia ב-2.5% בזמן שג׳נסן הואנג נחקר בקונגרס; ה-VIX ירד בכ-12% ל-19.33.",
-    "tone": "pos"
+    "h": "החוזים על הנאסד״ק יורדים",
+    "t": "אחרי עלייה שלישית ברציפות, החוזים על הנאסד״ק יורדים בבוקר על רקע ירידת Marvell; הברנט ב-$95.5 ותשואת ה-10 שנים כ-5.07%.",
+    "tone": "neg"
+   },
+   {
+    "h": "וורן באפט הלך לעולמו בגיל 96",
+    "t": "Berkshire הודיעה על מותו אחרי הסגירה; מניית B נסחרה בלילה ב-$568.58, ירידה של כ-0.9%. Greg Abel מנכ״ל והווארד באפט יו״ר.",
+    "tone": "neu"
    },
    {
     "h": "נפט ותשואות עולים יחד",
@@ -45354,11 +45359,6 @@
     "h": "GitLab מזנקת; Okta ו-Credo יורדות",
     "t": "GitLab עלתה בכ-22% במסחר המאוחר אחרי דוח מעל הצפי והעלאת תחזית; Okta ירדה בכ-8%, Credo בכ-6% ו-MongoDB בכ-4% למרות תוצאות מעל התחזיות, ו-NetApp עלתה בכ-3%.",
     "tone": "neu"
-   },
-   {
-    "h": "Bloom, Cerebras ו-Hut 8 בין המזנקות",
-    "t": "Bloom Energy עלתה ב-18.1%, Cerebras ב-17.3% ו-Hut 8 ב-15.2%; Vaxcyte ירדה ב-23.1% ו-Rubrik ב-13.6%.",
-    "tone": "pos"
    }
   ],
   "macro": {
@@ -45430,7 +45430,7 @@
    "from": 26.36,
    "note": "לפי Yahoo Finance, המדד ירד ב-2.63 נקודות (11.99%) ל-19.33 בסגירה ביום שלישי; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612020130,
+  "rev": 202612021055,
   "market": {
    "note": "סגירה ביום שלישי, 1.12.2026: עלייה שלישית ברציפות. לפי AP, מניות ה-AI הובילו כשג׳נסן הואנג נחקר בקונגרס, ותשואת ה-10 שנים עלתה ל-5.05% מ-4.93%, מה שהכביד על מניות הבנייה. הברנט נסגר ב-$94.79 (+4.8%). אחרי הסגירה: Marvell ירדה בכ-4% למרות תחזית מעל הצפי, GitLab זינקה בכ-22%, ו-Okta ירדה בכ-8% (Investing.com).",
    "idx": [
@@ -137485,6 +137485,565 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-02-buffett-dies",
+   "date": "2026-12-02",
+   "t": [
+    "BRK-B"
+   ],
+   "tag": "וול סטריט",
+   "tone": "neu",
+   "title": "וורן באפט הלך לעולמו בגיל 96",
+   "body": "Berkshire Hathaway הודיעה אחרי סגירת המסחר ביום שלישי שבאפט נפטר ״בשלווה״ בגיל 96. המנכ״ל Greg Abel כתב ש״ההיסטוריה תזכור את וורן כמשקיע הגדול בכל הזמנים״; באפט פרש מתפקיד היו״ר בספטמבר ובנו הווארד באפט מכהן כיו״ר הדירקטוריון. לפי FinanceFeeds, מניית Berkshire מסוג B נסחרה בלילה ב-$568.58, ירידה של כ-0.9%.",
+   "src": "Business Standard (הודעת Berkshire); FinanceFeeds",
+   "url": "https://www.business-standard.com/world-news/buffett-dies-at-96-read-berkshire-s-full-statement-and-greg-abel-s-tribute-126120200130_1.html",
+   "time": "01:25"
+  },
+  {
+   "id": "2026-12-02-futures-midday",
+   "date": "2026-12-02",
+   "t": [
+    "MRVL"
+   ],
+   "tag": "וול סטריט",
+   "tone": "neg",
+   "title": "החוזים על הנאסד״ק יורדים בכ-0.9% אחרי עלייה שלישית ברציפות",
+   "body": "לפי TipRanks, בשעה 08:35 (שעון ישראל) ירדו החוזים על הנאסד״ק 100 בכ-0.97% והחוזים על ה-S&P 500 בכ-0.34%, והחוזים על הדאו נסחרו ללא שינוי. לפי FinanceFeeds, הירידה בחוזי הנאסד״ק באה אחרי ירידת Marvell על רקע התחזית שלה; הדאו נסגר ביום שלישי בעלייה שישית ברציפות.",
+   "src": "TipRanks; FinanceFeeds",
+   "url": "https://www.tipranks.com/news/markets-pause-after-strong-start-as-wall-street-mourns-warren-buffett",
+   "time": "08:53"
+  },
+  {
+   "id": "2026-12-02-asia-midday",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neu",
+   "title": "אסיה מעורבת: הקוספי עולה בכ-1%, הונג קונג יורדת",
+   "body": "לפי Saxo, הניקיי עלה בכ-0.5% והקוספי בכמעט 1%, בהובלת SK Hynix (כ-2%+) ו-Samsung Electronics (כ-1%+); ההאנג סנג ירד בכ-0.8%.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+   "time": "06:00"
+  },
+  {
+   "id": "2026-12-02-yields-yen-160",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neg",
+   "title": "תשואת ה-10 שנים כ-5.07%; הדולר מעל 160 ין לראשונה מאז ההתערבויות",
+   "body": "לפי Saxo, תשואת האג״ח ל-10 שנים עלתה עד הבוקר בכ-11 נקודות בסיס לכ-5.07% ותשואת השנתיים בכ-8 נקודות בסיס לכ-4.85%, אחרי נתוני ISM ו-JOLTS החזקים. הדולר עבר את רמת 160 ין לראשונה מאז גלי ההתערבות של יפן ונסחר סביב 160.83, והאירו ירד לשפל מחזורי של 1.0851 דולר.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+   "time": "06:05"
+  },
+  {
+   "id": "2026-12-02-oil-midday",
+   "date": "2026-12-02",
+   "t": [
+    "XOM",
+    "CVX"
+   ],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הברנט ב-$95.5 אחרי פגיעת המכליות; יירוטים מעל ריאד",
+   "body": "לפי TipRanks, הברנט עלה בבוקר בכ-0.8% ל-$95.54 לחבית וה-WTI בכ-0.9% ל-$87.25, אחרי שמשמרות המהפכה דיווחו ששלוש מכליות עלו על מוקשים ביציאה ממצר הורמוז. לפי Saxo, הקואליציה בהובלת סעודיה בתימן דיווחה על יירוט טילים וכטב״מים נוספים שכוונו לריאד ולמזרח סעודיה; הברנט עלה ביותר מ-5% מתחילת השבוע.",
+   "src": "TipRanks; Saxo",
+   "url": "https://www.tipranks.com/news/markets-pause-after-strong-start-as-wall-street-mourns-warren-buffett",
+   "time": "08:35"
+  },
+  {
+   "id": "2026-12-02-europe-inditex",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neu",
+   "title": "אירופה צפויה לפתוח בשקט; Inditex יורדת כ-2% למרות תוצאות מעל הצפי",
+   "body": "לפי Newsquawk, הבורסות באירופה צפויות לפתוח בשינויים קלים אחרי ארבעה ימי עליות. Inditex, בעלת Zara, דיווחה על מכירות ו-EBIT לתשעה חודשים מעט מעל הקונצנזוס וצופה מרווח גולמי יציב, אך ירדה בכ-2% לפני הפתיחה; SAP אישררה האטה בצמיחת צבר הענן ל-24% ברבעון הרביעי, ו-Aixtron הודיעה על רכישה עצמית של עד €100 מיליון.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/european-pre-market-summary---2nd-december-2026-european-bourses-set-for-a-subdued-open-itx-sm-reports-decent-9m-results-but-shares-dip-pre-market",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-02-today-adp-crm-snow",
+   "date": "2026-12-02",
+   "t": [
+    "CRM",
+    "SNOW",
+    "M"
+   ],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "היום: ADP ומלאי הנפט; Salesforce ו-Snowflake מדווחות בערב",
+   "body": "נתוני התעסוקה של ADP לנובמבר יפורסמו ב-15:15 (שעון ישראל); לפי TipRanks, הכלכלנים צופים תוספת של 75 אלף משרות. נתוני מלאי הנפט של ה-EIA יפורסמו ב-17:30. Macy's ו-Five Below מדווחות היום, ו-Salesforce ו-Snowflake אחרי הסגירה; דוח התעסוקה הרשמי יפורסם ביום שישי.",
+   "src": "Saxo; TipRanks; FinanceFeeds",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-02-lutnick-testimony",
+   "date": "2026-12-02",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "הבית הלבן: לוטניק יעיד בקונגרס על מכירות שבבי ה-AI",
+   "body": "לפי The Hill, הסנאטור הרפובליקני ג׳ון קנדי אמר ביום שלישי ששר המסחר הווארד לוטניק לא יעיד כמתוכנן בנושא מכירות שבבי AI. בהמשך אמר גורם בבית הלבן ל-CNN שלוטניק יקבע מועד חדש לעדות, ו-Semafor דיווח שהוא חזר בו לאחר הנחיה של הבית הלבן; מועד חדש לא פורסם.",
+   "src": "The Hill; CNN; Semafor",
+   "url": "https://www.semafor.com/article/12/01/2026/lutnick-reverses-will-testify-before-congress-after-white-house-directive",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-02-val-transocean-close",
+   "date": "2026-12-02",
+   "t": [
+    "VAL"
+   ],
+   "tag": "עסקה",
+   "tone": "neu",
+   "title": "מיזוג Valaris ו-Transocean הושלם; מניית Valaris נמחקה מהמסחר",
+   "body": "Transocean השלימה את רכישת Valaris בעסקת מניות: כל מניית Valaris הומרה ב-15.235 מניות Transocean. בעלי המניות של Transocean מחזיקים כ-53% מהחברה המאוחדת ובעלי המניות של Valaris כ-47%. שווי הפעילות של החברה המאוחדת הוא כ-$16.5 מיליארד, ויש לה צי של 68 אסדות קידוח. מניית Valaris הפסיקה להיסחר ב-NYSE.",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
+   "time": "23:54",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-kvyo-bfcm",
+   "date": "2026-12-02",
+   "t": [
+    "KVYO"
+   ],
+   "tag": "מוצרים",
+   "tone": "pos",
+   "title": "Klaviyo: לקוחות רשמו הכנסות של $4.5 מיליארד בבלאק פריידיי",
+   "body": "Klaviyo דיווחה שהמותגים בפלטפורמה שלה רשמו הכנסות של $4.5 מיליארד בחמשת הימים שבין חג ההודיה לסייבר מאנדיי, לפי השיטה שבה החברה מייחסת הכנסות להודעות שנשלחו דרכה. המכירות באותם אתרים עלו בכ-11%, ונשלחו 26.5 מיליארד הודעות, עלייה של 17%. סוכן ה-AI של החברה, Composer, הניב לפי הערכתה יותר מ-$50 מיליון.",
+   "src": "Klaviyo (הודעה) via Business Wire",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-consumer-brands-put-ai-agents-to-work-over-black-friday-cyber-monday-and-the-revenue-began-to-show-klaviyo-data-finds",
+   "time": "23:54",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-ma-dividend-buyback",
+   "date": "2026-12-02",
+   "t": [
+    "MA"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Mastercard מעלה את הדיבידנד ב-15% ומאשרת רכישה עצמית של $16 מיליארד",
+   "body": "הדירקטוריון של Mastercard העלה את הדיבידנד הרבעוני מ-$0.87 ל-$1 למניה, ואישר תוכנית חדשה לרכישה עצמית של מניות בהיקף $16 מיליארד. התוכנית החדשה תתחיל אחרי שתסתיים התוכנית הנוכחית, שנשארו בה כ-$4.1 מיליארד בסוף נובמבר.",
+   "src": "Investing.com; Mastercard (הודעה)",
+   "url": "https://www.investing.com/news/company-news/mastercard-raises-dividend-15-approves-16b-buyback-program-93CH-5059776",
+   "time": "23:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-cag-restructure",
+   "date": "2026-12-02",
+   "t": [
+    "CAG"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Conagra תתפצל לשלוש יחידות עסקיות ומינתה מנהלים חדשים",
+   "body": "Conagra Brands תתארגן מחדש בשלוש יחידות: מזון קפוא, חטיפים ומוצרי מזווה. השינוי ייכנס לתוקף ב-31 במאי 2027, וכל יחידה תקבל מנהלת או מנהל משלה. החברה תקיים יום משקיעים ב-26 בינואר 2027.",
+   "src": "Food Processing; Conagra (הודעה)",
+   "url": "https://www.foodprocessing.com/business-of-food-beverage/business-strategies/news/55422420/conagra-brands-announces-major-organizational-restructuring-plan",
+   "time": "23:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-ltc-prestige-prepay",
+   "date": "2026-12-02",
+   "t": [
+    "LTC"
+   ],
+   "tag": "מימון",
+   "tone": "pos",
+   "title": "LTC Properties קיבלה $180 מיליון בפירעון מוקדם של הלוואה",
+   "body": "Prestige Healthcare פרעה מוקדם הלוואת משכנתא של כ-$180 מיליון ל-LTC Properties. ההלוואה נשאה ריבית של 11.3% והניבה כ-$20 מיליון בשנה. LTC השתמשה בכסף כדי להקטין את החוב במסגרת האשראי שלה. לדבריה, הפירעון מגדיל את יכולתה לרכוש נכסי דיור מוגן (SHOP), וכ-$200 מיליון ברכישות כאלה צפויים להיסגר ברבעון הראשון של 2027.",
+   "src": "LTC (הודעה)",
+   "url": "https://ir.ltcreit.com/news-events/news/detail/481/ltc-receives-180-million-from-prestige-healthcare-mortgage-loan-prepayment-further-accelerating-the-companys-shop-transformation",
+   "time": "23:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-gm-moodys-outlook",
+   "date": "2026-12-02",
+   "t": [
+    "GM"
+   ],
+   "tag": "דירוג",
+   "tone": "pos",
+   "title": "Moody's העלתה את תחזית הדירוג של GM לחיובית",
+   "body": "Moody's אישררה את דירוג Baa2 של General Motors ושינתה את התחזית מיציבה לחיובית. הסוכנות צופה שמרווח ה-EBIT בפעילות הרכב יעלה לכיוון 8% עד 2027, לעומת 7.2% ב-12 החודשים שהסתיימו בספטמבר, ושהמינוף יישאר סביב פי 1 EBITDA. לדברי Moody's, תוכנית הרכישה העצמית של $20 מיליארד לא תפגע בפרופיל האשראי של החברה.",
+   "src": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/moodys-affirms-gms-baa2-rating-revises-outlook-to-positive-on-profit-trajectory-2729033",
+   "time": "23:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-bsx-notes-penumbra",
+   "date": "2026-12-02",
+   "t": [
+    "BSX"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "Boston Scientific השלימה גיוס חוב של $3 מיליארד ו-€4.25 מיליארד",
+   "body": "Boston Scientific השלימה שתי הנפקות של אג\"ח בכירות: $3 מיליארד בארבע סדרות בריבית של 5.375% עד 5.875%, ו-€4.25 מיליארד בשש סדרות שמגיעות לפירעון בין 2028 ל-2046. הכסף ישמש בעיקר לתשלום במזומן על רכישת Penumbra.",
+   "src": "Boston Scientific (הודעה, SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000885725/000088572526000079/bsx-closingpressreleasexq4.htm",
+   "time": "23:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-coke-dividend-double",
+   "date": "2026-12-02",
+   "t": [
+    "COKE"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Coca-Cola Consolidated מכפילה את הדיבידנד ל-$0.50 למניה",
+   "body": "Coca-Cola Consolidated, הבוטלרית הגדולה של Coca-Cola בארה\"ב, העלתה את הדיבידנד הרבעוני מ-$0.25 ל-$0.50 למניה. הדיבידנד ישולם ב-5 בפברואר 2027.",
+   "src": "Coca-Cola Consolidated (הודעה, SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000317540/000162828026076477/cokepressrelease_12126.htm",
+   "time": "23:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-lite-marvell-deal-update",
+   "date": "2026-12-02",
+   "t": [
+    "LITE"
+   ],
+   "tag": "עסקה",
+   "tone": "pos",
+   "title": "Marvell: מקווים להשלים את רכישת Lumentum עד סוף 2027",
+   "body": "במסגרת הדוחות שלה עדכנה Marvell שתגיש לרשות ניירות הערך את טופס S-4 לעסקת המניות לרכישת Lumentum. מנכ\"ל Marvell אמר שהחברה \"אופטימית יותר ויותר\" לגבי היעד להשלים את העסקה עד סוף 2027. Marvell מעריכה שהעסקה תגדיל את הרווח למניה כבר בשנה המלאה הראשונה אחרי ההשלמה.",
+   "src": "Marvell (הודעה)",
+   "url": "https://markets.financialcontent.com/wral/article/bizwire-2026-12-1-marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-carr-dividend",
+   "date": "2026-12-02",
+   "t": [
+    "CARR"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Carrier מעלה את הדיבידנד הרבעוני ל-$0.25 למניה",
+   "body": "הדירקטוריון של Carrier Global אישר העלאה של הדיבידנד הרבעוני ל-$0.25 למניה. הדיבידנד ישולם ב-9 בפברואר 2027 לבעלי המניות הרשומים ב-20 בינואר.",
+   "src": "Carrier (הודעה); FinScans",
+   "url": "https://finscans.com/news/2026/12/01/carrier-global-raises-quarterly-dividend-to-025-per-share",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-xene-fda-nda",
+   "date": "2026-12-02",
+   "t": [
+    "XENE"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "ה-FDA קיבל לבדיקה את התרופה של Xenon לאפילפסיה",
+   "body": "ה-FDA קיבל לבדיקה את בקשת האישור של Xenon Pharmaceuticals לתרופה azetukalner לטיפול בהתקפים מוקדיים באפילפסיה. מועד היעד להחלטה נקבע ל-17 בספטמבר 2027. שווי השוק של החברה הוא כ-$4 מיליארד.",
+   "src": "Xenon (הודעה); Stock Titan",
+   "url": "https://www.stocktitan.net/news/XENE/xenon-announces-fda-acceptance-of-new-drug-application-for-hhn5hri8o0ut.html",
+   "time": "23:01",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-shel-tri-star",
+   "date": "2026-12-02",
+   "t": [
+    "SHEL"
+   ],
+   "tag": "עסקה",
+   "tone": "neu",
+   "title": "Shell השלימה את רכישת Tri Star Energy והכפילה את רשת התחנות שלה בארה\"ב",
+   "body": "Shell הגדילה את אחזקתה ב-Tri Star Energy מ-33% ל-100%. העסקה מוסיפה 320 תחנות דלק וחנויות נוחות בטנסי ובמדינות שכנות, וגם הסכמי אספקה עם 552 תחנות בבעלות מפעילים. המחיר לא פורסם.",
+   "src": "Shell (הודעה)",
+   "url": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html",
+   "time": "23:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-bwxt-medical-sale",
+   "date": "2026-12-02",
+   "t": [
+    "BWXT"
+   ],
+   "tag": "עסקה",
+   "tone": "neu",
+   "title": "BWXT השלימה את מכירת פעילות הרפואה ל-Nordic Capital",
+   "body": "BWX Technologies השלימה את מכירת הפעילות הרפואית שלה לקרן Nordic Capital, בעסקה בשווי של עד $800 מיליון. החברה שומרת אחזקת מיעוט משמעותית בפעילות, ותתמקד בתחומי הגרעין הביטחוני והגרעין לייצור חשמל.",
+   "src": "BWXT (הודעה)",
+   "url": "https://www.bwxt.com/bwxt-completes-sale-of-medical-business-to-nordic-capital/",
+   "time": "23:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-ar-evercore",
+   "date": "2026-12-02",
+   "t": [
+    "AR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Evercore ISI החלה לסקר את Antero Resources בהמלצת Outperform",
+   "body": "Evercore ISI החלה לסקר את Antero Resources בהמלצת Outperform ובמחיר יעד של $50. לפי האנליסט Chris Baker, החברה מעניקה חשיפה ישירה לגז טבעי עם פוטנציאל בנוזלים, ושליש עד שני שלישים מהתזרים החופשי ב-2027–2028 עשויים לשמש לרכישה עצמית. המניה עלתה כ-3.3% ל-$38.88.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9233380/evercore-isi-initiates-antero-resources-ar-at-outperform-with-50-target",
+   "time": "22:56",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-fly-blue-ghost-review",
+   "date": "2026-12-02",
+   "t": [
+    "FLY"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "Firefly קפצה בכ-12.5% אחרי שהנחתת שלה עברה בדיקת תכנון של NASA",
+   "body": "מניית Firefly Aerospace עלתה בכ-12.5% ל-$22.57 במהלך המסחר. זאת אחרי שהחברה הודיעה שנחתת הירח Blue Ghost עברה את בדיקת התכנון הקריטית של NASA, לקראת ניסיון נחיתה בקוטב הדרומי של הירח ב-2029.",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/01/why-firefly-aerospace-stock-popped-today/",
+   "time": "22:19",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-mco-truist",
+   "date": "2026-12-02",
+   "t": [
+    "MCO"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Truist החלה לסקר את Moody's בהמלצת קנייה ומחיר יעד $600",
+   "body": "Truist Securities החלה לסקר את Moody's בהמלצת Buy ובמחיר יעד של $600. באותו יום החלה Truist לסקר גם את S&P Global בהמלצת Buy, במחיר יעד של $550.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4678105-truist-initiates-coverage-of-sp-global-moodys-at-buy",
+   "time": "18:39",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-msft-copilot-usage",
+   "date": "2026-12-02",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Microsoft: משתמשי Copilot היומיים עלו ב-50% ברבעון",
+   "body": "לפי Newsquawk, Microsoft מסרה ביום שלישי שמספר המשתמשים היומיים ב-Copilot עלה ב-50% לעומת הרבעון הקודם ופי 5 לעומת השנה שעברה, ושמספר ההטמעות של 50 אלף מושבים ומעלה גדל פי 8 בשנה.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/european-pre-market-summary---2nd-december-2026-european-bourses-set-for-a-subdued-open-itx-sm-reports-decent-9m-results-but-shares-dip-pre-market",
+   "time": "09:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-brkb-buffett-reaction",
+   "date": "2026-12-02",
+   "t": [
+    "BRK-B"
+   ],
+   "tag": "שוק",
+   "tone": "neg",
+   "title": "מניית Berkshire ירדה כ-1.1% במסחר המאוחר אחרי מות באפט",
+   "body": "מניית Berkshire Hathaway מסוג B ירדה כ-1.07% במסחר המאוחר, ל-$567.57, אחרי שהחברה הודיעה על מותו של Warren Buffett לאחר סגירת המסחר. במסחר הרגיל נסגרה המניה ב-$573.72. Greg Abel מכהן כמנכ\"ל מאז 1 בינואר 2026.",
+   "src": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/global-markets/berkshire-hathaway-share-price-falls-after-hours-following-warren-buffetts-death/",
+   "time": "08:09",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-rklb-cfo-sale",
+   "date": "2026-12-02",
+   "t": [
+    "RKLB"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "סמנכ\"ל הכספים של Rocket Lab הגיש בקשה למכור מניות בכ-$7.6 מיליון",
+   "body": "סמנכ\"ל הכספים Adam Spice הגיש בקשה למכור 140,157 מניות, בשווי של כ-$7.6 מיליון, במסגרת תוכנית מכירות שנקבעה מראש. המניה נסגרה ביום שלישי בעלייה של 7% ל-$58.19, וירדה בכמעט 2% במסחר הלילי.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-rocketlab-cfo-sell-shares-traders-weigh-upside-against-spacex/cN5TRWGR9Yf",
+   "time": "03:56",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-grmn-gdm-450",
+   "date": "2026-12-02",
+   "t": [
+    "GRMN"
+   ],
+   "tag": "מוצרים",
+   "tone": "neu",
+   "title": "Garmin השיקה מערכת חדשה למדידת מרחק למטוסים קלים",
+   "body": "Garmin השיקה את GDM 450, מערכת למדידת מרחק (DME) שמותקנת בלוח המכשירים של מטוסים קלים. המחיר המומלץ הוא $9,000, בלי אנטנה. Garmin מצפה לאישור הרגולטור האירופי EASA ברבעון הראשון של 2027.",
+   "src": "AVweb",
+   "url": "https://avweb.com/aviation-news/garmin-introduces-panel-mount-dme/",
+   "time": "03:16",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-gild-pipeline-2027",
+   "date": "2026-12-02",
+   "t": [
+    "GILD"
+   ],
+   "tag": "מוצרים",
+   "tone": "neu",
+   "title": "Gilead הציגה את אבני הדרך לתרופות שלה ב-2027",
+   "body": "Gilead הציגה את תוכנית הפיתוח שלה ל-2027 בתחומי HIV, סרטן ודלקת. ה-FDA צפוי להחליט עד 23 בדצמבר על טיפול ה-CAR-T שלה, anito-cel, למיאלומה נפוצה. ב-HIV החברה מפתחת גרסאות של lenacapavir שניטלות פעם בשבוע או פעם בשנה. מניית Gilead עלתה בכ-44.6% מתחילת השנה.",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/131187/html",
+   "time": "02:48",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-intc-shortage",
+   "date": "2026-12-02",
+   "t": [
+    "INTC"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Intel: מחסור בשבבי שרתים יימשך לפחות עד אמצע 2027",
+   "body": "סמנכ\"ל הכספים של Intel, Dave Zinsner, אמר בכנס של UBS שמגבלות ההיצע בשבבי מרכזי נתונים יימשכו עד המחצית הראשונה של 2027, ושהחברה לא תוכל לספק את כל הביקוש בשנה הבאה. Intel מתכננת יותר מלהכפיל את כושר הייצור של מעבדי Granite Rapids ולהכפיל כמעט את תפוקת הפרוסות במפעל באירלנד, וצופה שיפור ב-2028.",
+   "src": "MarketBeat via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/intel-sees-data-center-chip-001406412.html",
+   "time": "02:14",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-aep-permitting-bill",
+   "date": "2026-12-02",
+   "t": [
+    "AEP"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "בית הנבחרים אישר את חוק הרישוי ש-AEP תמכה בו",
+   "body": "בית הנבחרים אישר ברוב של 249 מול 176 את חוק ה-American Affordability and Jobs Act, שמקצר הליכי רישוי של קווי חשמל ומחייב מרכזי נתונים לשאת בעלויות הרשת שהם מוסיפים. AEP בירכה על האישור. החברה מתכננת השקעות של $100 מיליארד בשנים 2027 עד 2031. החוק עובר עכשיו לחתימת הנשיא.",
+   "src": "Trend & Ticker; AEP (הודעה)",
+   "url": "https://trendandticker.com/news/markets/utilities/2026-12-01/house-passes-permitting-reform-bill-baaja-aep-data-centers",
+   "time": "02:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-rok-euro-notes",
+   "date": "2026-12-02",
+   "t": [
+    "ROK"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "Rockwell Automation גייסה €500 מיליון באג\"ח לשבע שנים",
+   "body": "Rockwell Automation השלימה הנפקה של אג\"ח בהיקף €500 מיליון בריבית שנתית של 4.25%, לפירעון בדצמבר 2033. התמורה נטו היא כ-€492.4 מיליון, והיא מיועדת לצרכים כלליים, כולל דיבידנדים, רכישה עצמית, רכישות ומחזור חוב.",
+   "src": "Rockwell (דיווח 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001024478/000119312526483761/d593427d8k.htm",
+   "time": "01:39",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-cnr-leer-south",
+   "date": "2026-12-02",
+   "t": [
+    "CNR"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neg",
+   "title": "Core Natural Resources השביתה את מכרה Leer South בגלל בעירה",
+   "body": "Core Natural Resources השביתה את מכרה הפחם Leer South בגלל פעילות בעירה במכרה, ומתכוננת לכבות אותה. החברה לא פרסמה הערכה להשפעה על התפוקה או על התחזית, וגם לא מועד לחידוש הפעילות.",
+   "src": "Core (הודעה) via StockTitan",
+   "url": "https://www.stocktitan.net/news/CNR/core-natural-resources-takes-steps-to-address-combustion-related-qcqe6kmxfzuf.html",
+   "time": "01:29",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-rkt-sp500",
+   "date": "2026-12-02",
+   "t": [
+    "RKT"
+   ],
+   "tag": "מדד",
+   "tone": "pos",
+   "title": "Rocket Companies תצטרף למדד S&P 500; המניה עלתה כ-4.9%",
+   "body": "S&P Dow Jones Indices הודיעה ש-Rocket Companies תיכנס למדד S&P 500 לפני פתיחת המסחר ביום שישי, 4 בדצמבר, ותחליף את Bio-Techne, שנרכשת על ידי Merck KGaA. Rocket תשויך לסקטור הפיננסים, והמניה עלתה בעקבות ההודעה בכ-4.9%. ברבעון השלישי רשמה החברה הכנסות נטו של $3.28 מיליארד ורווח נקי של $709 מיליון.",
+   "src": "Investing.com",
+   "url": "https://in.investing.com/news/stock-market-news/rocket-companies-shares-climb-on-upcoming-sp-500-inclusion-5733853",
+   "time": "01:06",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-xom-2027-guidance",
+   "date": "2026-12-02",
+   "t": [
+    "XOM"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "ExxonMobil: השקעות של $28–30 מיליארד ו-$20 מיליארד לרכישה עצמית ב-2027",
+   "body": "ExxonMobil פרסמה תחזית ל-2027: תפוקה של כ-5 מיליון חביות שוות-ערך נפט ביום, מהן 2 מיליון מאגן Permian, בהנחה שמצר הורמוז פתוח לאורך כל השנה. ההשקעות ההוניות צפויות להסתכם ב-$28–30 מיליארד, והחברה מתכננת רכישה עצמית של מניות בהיקף $20 מיליארד. היעדים ל-2030 נשארו בעינם: גידול של $25 מיליארד ברווח ושל $35 מיליארד בתזרים לעומת 2024.",
+   "src": "ExxonMobil (הודעה) via BOE Report",
+   "url": "https://boereport.com/2026/12/01/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans/",
+   "time": "01:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-jnj-guidance-ollin",
+   "date": "2026-12-02",
+   "t": [
+    "JNJ"
+   ],
+   "tag": "תחזית",
+   "tone": "neg",
+   "title": "J&J מורידה את תחזית הרווח ל-2026 בגלל רכישת Ollin",
+   "body": "Johnson & Johnson הורידה את תחזית הרווח המתואם למניה ל-2026 ל-$10.15–10.25, מ-$11.05–11.15, בגלל רכישת Ollin Biosciences בעסקה של עד $3.4 מיליארד שצפויה להיסגר עד סוף השנה. לפי GuruFocus, העסקה תקטין את ה-EPS המתואם ב-$0.90 ב-2026 וב-$0.07 ב-2027.",
+   "src": "GuruFocus; J&J (8-K)",
+   "url": "https://www.gurufocus.com/news/9233714/johnson-johnson-jnj-cuts-2026-eps-guidance-on-34b-ollin-biosciences-deal",
+   "time": "00:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-egp-ceo",
+   "date": "2026-12-02",
+   "t": [
+    "EGP"
+   ],
+   "tag": "הנהלה",
+   "tone": "neg",
+   "title": "EastGroup Properties מינתה מנכ\"ל חדש; המניה ירדה כ-2.3%",
+   "body": "Reid Dunbar, נשיא EastGroup Properties, יחליף את המנכ\"ל Marshall Loeb ב-30 ביוני 2027. Loeb מכהן כמנכ\"ל מאז 2016 וימשיך לכהן בדירקטוריון. המניה ירדה כ-2.3% במסחר המאוחר אחרי ההודעה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/eastgroup-properties-stock-falls-after-naming-new-ceo-5059852",
+   "time": "00:12",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-tcom-q3",
+   "date": "2026-12-02",
+   "t": [
+    "TCOM"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Trip.com עקפה את התחזיות ברבעון השלישי, המניה ירדה קלות",
+   "body": "ההכנסות של Trip.com ברבעון השלישי הסתכמו בכ-19.25 מיליארד יואן, עלייה של כ-5% לעומת השנה שעברה, מעל הצפי של 18.93 מיליארד יואן. הרווח המתואם לאדס הגיע ל-8.86 יואן, לעומת צפי של 8.23 יואן. ההזמנות בפלטפורמה הבינלאומית צמחו בכ-50%, ובכל זאת המניה ירדה קלות במסחר המאוחר.",
+   "src": "Investing.com; Longbridge",
+   "url": "https://in.investing.com/news/earnings/tripcom-adr-earnings-beat-by-063-revenue-topped-estimates-5733971",
+   "time": "00:00",
+   "k": "stock"
+  },
   {
    "id": "2026-12-01-box-q3",
    "date": "2026-12-01",
