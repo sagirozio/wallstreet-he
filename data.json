@@ -137641,6 +137641,36 @@
  },
  "news": [
   {
+   "id": "2026-12-02-tsla-intel-chips",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "The Information: Tesla שוחחה עם Intel על ייצור שבבי ה-AI שלה אם Terafab יתעכב",
+   "body": "לפי הדיווח, Tesla דנה עם Intel בייצור שבבי ה-AI שלה אם פרויקט Terafab, מיזם ייצור השבבים המשותף עם SpaceX, יפגר בלוח הזמנים. לפי Yahoo Finance, מכונת ASML שהייתה אמורה להגיע לפרויקט עד סוף השנה נדחתה לתחילת 2027.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
+   "time": "17:53"
+  },
+  {
+   "id": "2026-12-02-tech-merck-kgaa-close",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "TECH"
+   ],
+   "tag": "עסקה",
+   "tone": "neu",
+   "title": "Merck KGaA השלימה את רכישת Bio-Techne בשווי כ-$11.3 מיליארד; המניה תימחק מהנאסד״ק",
+   "body": "שווי העסקה (Enterprise value) כ-$11.3 מיליארד (כ-€9.9 מיליארד), הרכישה השנייה בגודלה בתולדות Merck KGaA. החברה צופה סינרגיות עלות של כ-€140 מיליון בשנה עד השנה השלישית, ומניית Bio-Techne תפסיק להיסחר בנאסד״ק.",
+   "src": "Bio-Techne (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000842023/000114036126046493/ef20086889_ex99-1.htm",
+   "time": "18:00"
+  },
+  {
    "id": "2026-12-02-lutnick-dec17",
    "date": "2026-12-02",
    "t": [
