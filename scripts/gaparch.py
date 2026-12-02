@@ -6,9 +6,12 @@ gaps/<year>.json = {"k": K, "r": [rows, newest first]} · gaps/index.json = {"as
 A row (K): t, d, ch = the day's rise %, vx = volume / the 50-day average, rep = 1 on a report's reaction day (None = before the oldest report date we know for the stock), c / l = that day's
 close / low, rs = the site's RS rating that day (S&P 500 base), r5 r10 r20 r60 = % from that close after N sessions,
 mx / dd = the highest high / lowest low of the next 60 sessions vs that close (%), brk = sessions until a low under that day's low,
-s10 s20 s50 = % from that close to the first close under the 10 / 20 / 50-day average (h10 h20 h50 = sessions held),
-op = bit 1 / 2 / 4: the 10 / 20 / 50 stop has not been hit yet (the figure is then the return so far).
+x10 x20 x50 = the close of the first session that closed under the 10 / 20 / 50-day average (h10 h20 h50 = sessions held),
+op = bit 1 / 2 / 4: the 10 / 20 / 50 stop has not been hit yet (x is then the last close).
 A stop is armed by the first close at or above its average (from the jump day on); None = never armed.
+o1 = the next session's open (the page's other entry price), bx = the price at which a stop at the jump day's low was filled
+(that low, or the open of the day that broke it when it opened lower), lc = the stock's last close, ag = sessions since the jump,
+mk = 1 when the S&P 500 closed at or above its 50-day average that day. The page works out the returns from these prices.
 
 Rebuilt from the candles after every session. Rows the candles can no longer rebuild (a stock that left the site, a day
 older than the candle history) are kept as they were saved."""
@@ -17,25 +20,25 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import leaders
 
 root = leaders.root
-K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "s10", "h10", "s20", "h20", "s50", "h50", "op"]
+K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk"]
 r1 = lambda x: None if x is None else round(x, 1)
 
 
 def _stop(c, i, n):
-    """Entry at the close of bar i, exit at the first close under the n-bar average once armed -> (return %, bars held, still open) or None."""
+    """Entry at the close of bar i, exit at the first close under the n-bar average once armed -> (exit price, bars held, still open) or None."""
     s = sum(c[max(0, i - n + 1):i + 1]); armed = False
     for j in range(i, len(c)):
         if j > i: s += c[j] - (c[j - n] if j - n >= 0 else 0)
         if j < n - 1: continue                      # the average needs n bars
         ma = s / n
         if not armed: armed = c[j] >= ma
-        elif c[j] < ma: return (c[j] / c[i] - 1) * 100, j - i, False
-    return ((c[-1] / c[i] - 1) * 100, len(c) - 1 - i, True) if armed else None
+        elif c[j] < ma: return c[j], j - i, False
+    return (c[-1], len(c) - 1 - i, True) if armed else None
 
 
 def _selftest():
     c = [10] * 10 + [12, 13, 14, 12, 9]             # the jump is bar 10; 12 is the first close under the 3-bar average (13)
-    assert _stop(c, 10, 3) == ((12 / 12 - 1) * 100, 3, False), _stop(c, 10, 3)
+    assert _stop(c, 10, 3) == (12, 3, False), _stop(c, 10, 3)
     assert _stop(c[:13], 10, 3)[2] is True          # not hit yet: open, return so far
     assert _stop([10, 9, 8, 7], 1, 3) is None       # never closed at or above its average: not armed
 
@@ -57,9 +60,10 @@ def build(C):
             if s is not None: base.setdefault(D[i], []).append(s)
     for d in base: base[d].sort()
 
+    rc = ref["c"]; mk = {d: 1 if rc[i] >= sum(rc[i - 49:i + 1]) / 50 else 0 for i, d in enumerate(ref["d"]) if i >= 49}   # the S&P 500 against its 50-day average
     rows = []; first = {}
     for t in uni:
-        D, c, h, l, v = C[t]["d"], C[t]["c"], C[t]["h"], C[t]["l"], C[t]["v"]; n = len(c)
+        D, o, c, h, l, v = C[t]["d"], C[t]["o"], C[t]["c"], C[t]["h"], C[t]["l"], C[t]["v"]; n = len(c)
         if n < 52: continue
         first[t] = D[51]; rd, pre = rep_of(t, D); vs = sum(v[1:51]); r0 = min(rd) if rd else None   # before the oldest known report date: unknown
         for i in range(51, n):
@@ -73,7 +77,8 @@ def build(C):
             st = [_stop(c, i, m) for m in (10, 20, 50)]; op = sum(b_ for b_, x in zip((1, 2, 4), st) if x and x[2])
             rows.append([t, D[i], r1((c[i] / c[i - 1] - 1) * 100), r1(v[i] / av), 1 if D[i] in rd else 0 if r0 and D[i] > r0 else None, round(c[i], 4), round(l[i], 4), rs,
                          ret(5), ret(10), ret(20), ret(60), r1((max(h[w]) / c[i] - 1) * 100) if i + 1 < n else None, r1((min(l[w]) / c[i] - 1) * 100) if i + 1 < n else None, brk]
-                        + [y for x in st for y in ((r1(x[0]), x[1]) if x else (None, None))] + [op])
+                        + [y for x in st for y in ((round(x[0], 4), x[1]) if x else (None, None))]
+                        + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i])])
     # rows saved before that the candles can no longer rebuild: kept as they are
     have = {(r[0], r[1]) for r in rows}
     for f in (root / "gaps").glob("2*.json"):
