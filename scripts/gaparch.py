@@ -2,7 +2,7 @@
 kept for good, with what happened next. Same rule as the "jump on volume" list of leaders.py (the session before a report is
 not counted), but without its 35-day window and without the "has held since" condition.
 
-gaps/<year>.json = {"k": K, "r": [rows, newest first]} · gaps/index.json = {"asOf", "k", "years": {year: rows}}
+gaps/<year>.json = {"k": K, "r": [rows, newest first]} · gaps/index.json = {"asOf", "k", "years": {year: rows}, "cal": [every session since the first row]}
 A row (K): t, d, ch = the day's rise %, vx = volume / the 50-day average, rep = 1 on a report's reaction day (None = before the oldest report date we know for the stock), c / l = that day's
 close / low, rs = the site's RS rating that day (S&P 500 base), r5 r10 r20 r60 = % from that close after N sessions,
 mx / dd = the highest high / lowest low of the next 60 sessions vs that close (%), brk = sessions until a low under that day's low,
@@ -87,7 +87,7 @@ def build(C):
         if old.get("k") != K: continue
         rows += [r for r in old.get("r") or [] if (r[0], r[1]) not in have and (r[0] not in first or r[1] < first[r[0]])]
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
-    return {"asOf": ref["d"][-1], "rows": rows}
+    return {"asOf": ref["d"][-1], "rows": rows, "cal": [d for d in ref["d"] if d >= rows[-1][1]] if rows else []}   # cal: every session since the first row, for the page's portfolio simulation
 
 
 def write(C):
@@ -98,7 +98,7 @@ def write(C):
         for r in out["rows"]: by.setdefault(r[1][:4], []).append(r)
         dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
         for y, R in by.items(): (g / f"{y}.json").write_text(dump({"k": K, "r": R}), encoding="utf-8")
-        (g / "index.json").write_text(dump({"asOf": out["asOf"], "k": K, "years": {y: len(R) for y, R in sorted(by.items())}}), encoding="utf-8")
+        (g / "index.json").write_text(dump({"asOf": out["asOf"], "k": K, "years": {y: len(R) for y, R in sorted(by.items())}, "cal": out["cal"]}), encoding="utf-8")
         print("gaparch:", out["asOf"], {y: len(R) for y, R in sorted(by.items())}, flush=True)
     except Exception as e:
         print("gaparch failed", type(e).__name__, str(e)[:200], flush=True)
