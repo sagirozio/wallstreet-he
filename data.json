@@ -137641,6 +137641,36 @@
  },
  "news": [
   {
+   "id": "2026-12-02-lfst-breach",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "LFST"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "LifeStance Health יורדת בכ-15% אחרי שחשפה גישה לא מורשית לנתונים",
+   "body": "לפי Reuters, החברה מסרה שגורם שלישי השיג ״גישה לא מורשית לנתונים מסוימים״, אך לא מצאה סימן לפגיעה ברשומות הרפואיות האלקטרוניות או להוצאת נתונים, והבדיקה נמשכת. לפי TechCrunch, קבוצת ההאקרים Redwire לקחה אחריות וטענה שגנבה מידע אישי; הטענה לא אומתה.",
+   "src": "Reuters",
+   "url": "https://www.yahoo.com/news/articles/telehealth-platform-lifestance-health-discloses-200617297.html",
+   "time": "22:06"
+  },
+  {
+   "id": "2026-12-02-cdna-sector",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "CDNA"
+   ],
+   "tag": "בריאות",
+   "tone": "pos",
+   "title": "CareDx עולה בכ-10% עם העליות בסקטור הבריאות, ללא חדשות מהחברה",
+   "body": "לפי GuruFocus, המניה עלתה בלי חדשות ספציפיות מהחברה ובלי פעולות אנליסטים, במקביל לעלייה של כ-1.8% בסקטור הבריאות.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9235295/caredx-cdna-stock-is-up-88-today-as-health-care-stocks-rally",
+   "time": "17:30"
+  },
+  {
    "id": "2026-12-02-mdb-customers",
    "date": "2026-12-02",
    "k": "stock",
