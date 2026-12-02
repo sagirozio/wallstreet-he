@@ -66,6 +66,12 @@ try:
     _r = repdates.build(out, uni, REPO)
     if _r: out["REPD"] = _r
 except Exception as e: print("REPD step failed", type(e).__name__, str(e)[:160], flush=True)
+# S5FI (share of the S&P 500 members above their 50-day average), a file like any symbol's: the page #stock/S5FI draws it. Before the archives: their rows carry its 10 / 20-day state
+try:
+    import s5fi
+    _s = s5fi.build(out)
+    if _s: out["S5FI"] = _s; print("S5FI:", len(_s["d"]), "sessions, last", _s["d"][-1], _s["c"][-1], "of", _s["n"], "members", flush=True)
+except Exception as e: print("S5FI step failed", type(e).__name__, str(e)[:160], flush=True)
 # the market-leadership lists of the research page are built from the same candles (leaders.json, committed with the nightly data)
 try:
     import leaders
@@ -75,12 +81,6 @@ try:
     import patarch   # the chart-pattern archives of the same page (flags/, cups/)
     patarch.write(out)
 except Exception as e: print("leaders step failed", type(e).__name__, str(e)[:160], flush=True)
-# S5FI (share of the S&P 500 members above their 50-day average), a file like any symbol's: the page #stock/S5FI draws it
-try:
-    import s5fi
-    _s = s5fi.build(out)
-    if _s: out["S5FI"] = _s; print("S5FI:", len(_s["d"]), "sessions, last", _s["d"][-1], _s["c"][-1], "of", _s["n"], "members", flush=True)
-except Exception as e: print("S5FI step failed", type(e).__name__, str(e)[:160], flush=True)
 # the market monitor of the breadth page (counts of 4% days and of 25% / 50% moves), MMON.json next to the candles
 try:
     import mmon

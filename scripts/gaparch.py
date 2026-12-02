@@ -18,6 +18,8 @@ None = it did not close above them.
 m3 = the stock's change % over the 63 sessions before the day (previous close against the close 63 sessions earlier).
 gs = the share of the day's rise that was the opening gap, % (100 = it opened where it closed, 0 = it opened flat; can pass 100 or be negative).
 a5 = the previous close against the 50-day average of that day, % (above 0 = the stock was over its average before the day).
+bf = 1 when the 10-day average of S5FI (the share of S&P 500 stocks above their 50-day average, the site's own series) was above
+its 20-day average at that day's close, 0 when not, None before the series has 20 sessions.
 
 Rebuilt from the candles after every session. Rows the candles can no longer rebuild (a stock that left the site, a day
 older than the candle history) are kept as they were saved."""
@@ -26,7 +28,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import leaders
 
 root = leaders.root
-K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk", "cr", "bs", "m3", "gs", "a5"]
+K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk", "cr", "bs", "m3", "gs", "a5", "bf"]
 r1 = lambda x: None if x is None else round(x, 1)
 
 
@@ -77,6 +79,8 @@ def build(C, find=_jumps, K=K, sub="gaps"):
     for d in base: base[d].sort()
 
     rc = ref["c"]; mk = {d: 1 if rc[i] >= sum(rc[i - 49:i + 1]) / 50 else 0 for i, d in enumerate(ref["d"]) if i >= 49}   # the S&P 500 against its 50-day average
+    sf = C.get("S5FI") or {}; sc = sf.get("c") or []                   # breadth: S5FI's 10-day average against its 20-day average
+    bf = {d: 1 if sum(sc[i - 9:i + 1]) / 10 > sum(sc[i - 19:i + 1]) / 20 else 0 for i, d in enumerate(sf.get("d") or []) if i >= 19}
     rows = []; first = {}
     for t in uni:
         D, o, c, h, l, v = C[t]["d"], C[t]["o"], C[t]["c"], C[t]["h"], C[t]["l"], C[t]["v"]; n = len(c)
@@ -98,7 +102,7 @@ def build(C, find=_jumps, K=K, sub="gaps"):
                         + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i]),
                            round((c[i] - l[i]) / (h[i] - l[i]) * 100) if h[i] > l[i] else None, r1((1 - min(l[i - 30:i]) / max(h[i - 30:i])) * 100) if c[i] > max(h[i - 30:i]) else None,
                            r1((c[i - 1] / c[i - 64] - 1) * 100) if i >= 64 and c[i - 64] > 0 else None, round((o[i] - c[i - 1]) / (c[i] - c[i - 1]) * 100) if o[i] and c[i] > c[i - 1] else None,
-                           r1((c[i - 1] / (sum(c[i - 50:i]) / 50) - 1) * 100)] + ex)
+                           r1((c[i - 1] / (sum(c[i - 50:i]) / 50) - 1) * 100), bf.get(D[i])] + ex)
     # rows saved before that the candles can no longer rebuild: kept as they are
     have = {(r[0], r[1]) for r in rows}
     for f in (root / sub).glob("2*.json"):
