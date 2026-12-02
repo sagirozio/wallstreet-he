@@ -45432,7 +45432,7 @@
   }
  ],
  "overview": {
-  "asOf": "02.12.2026 · 19:05",
+  "asOf": "02.12.2026 · 20:02",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45491,18 +45491,18 @@
   ],
   "brief": [
    {
-    "h": "הדאו עולה, הטכנולוגיה בלחץ",
-    "t": "רוב הסקטורים עולים בהובלת האנרגיה והפיננסים, אבל חומרת ה-AI מכבידה: MongoDB יורדת בכ-17% למרות דוח מעל הצפי, Astera Labs בכ-12%, ו-Nvidia יורדת אחרי הביקורת בקונגרס; לוטניק יעיד בסנאט ב-17 בדצמבר.",
+    "h": "הדאו עולה, השבבים בלחץ",
+    "t": "הבריאות והתשתיות מובילות את העליות, ואילו מניות השבבים יורדות בכ-3%: Intel בכ-5.5% ו-Nvidia בכ-3% אחרי הביקורת בקונגרס; MongoDB יורדת בכ-17% למרות דוח מעל הצפי ו-Astera Labs בכ-11%.",
     "tone": "neg"
    },
    {
-    "h": "דוחות ושדרוגים מזניקים מניות",
-    "t": "Newell Brands עולה בכ-20% אחרי שדרוג של RBC; GitLab עולה בכ-10% אחרי רווח מתואם של $0.24 למניה מול צפי של $0.20 והעלאת תחזית; Chagee עולה בכ-10% בהמשך לדוח.",
+    "h": "שדרוגים ודוחות מזניקים מניות",
+    "t": "Newell Brands עולה בכ-20% אחרי שדרוג של RBC; Wells Fargo העלתה את Amgen ל-Overweight עם יעד $550; GitLab עולה אחרי רווח מתואם של $0.24 למניה מול צפי של $0.20 והעלאת תחזית.",
     "tone": "pos"
    },
    {
-    "h": "Macy's צונחת בגלל תחזית מתחת לצפי",
-    "t": "Macy's יורדת בכ-14%: תחזית המכירות לשנה ($21.725–21.825 מיליארד) נמוכה מהצפי של $21.90 מיליארד, למרות הפסד רבעוני קטן מהצפי.",
+    "h": "Macy's ו-Alexandria יורדות על תחזיות",
+    "t": "Macy's יורדת בכ-14%: תחזית המכירות לשנה ($21.725–21.825 מיליארד) מתחת לצפי של $21.90 מיליארד; Alexandria Real Estate יורדת בכ-9% אחרי תחזית FFO ל-2027 של $4.50–5.00 מול צפי של $4.86.",
     "tone": "neg"
    },
    {
@@ -45585,7 +45585,7 @@
    "from": 26.36,
    "note": "לפי Yahoo Finance, המדד ירד ב-2.63 נקודות (11.99%) ל-19.33 בסגירה ביום שלישי; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612021905,
+  "rev": 202612022002,
   "market": {
    "note": "סגירה ביום שלישי, 1.12.2026: עלייה שלישית ברציפות. לפי AP, מניות ה-AI הובילו כשג׳נסן הואנג נחקר בקונגרס, ותשואת ה-10 שנים עלתה ל-5.05% מ-4.93%, מה שהכביד על מניות הבנייה. הברנט נסגר ב-$94.79 (+4.8%). אחרי הסגירה: Marvell ירדה בכ-4% למרות תחזית מעל הצפי, GitLab זינקה בכ-22%, ו-Okta ירדה בכ-8% (Investing.com).",
    "idx": [
@@ -137640,6 +137640,80 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-02-chips-selloff-midday",
+   "date": "2026-12-02",
+   "t": [
+    "INTC",
+    "NVDA",
+    "SWKS",
+    "TXN"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "מניות השבבים יורדות: הסקטור מאבד כ-2.9%, Intel יורדת כ-5.5%",
+   "body": "לפי GuruFocus, נכון ל-11:45 שעון ניו יורק מניות השבבים ירדו בכ-2.9% והטכנולוגיה בכ-1.5%: Intel ירדה בכ-5.5%, Nvidia בכ-3.4% ו-Texas Instruments בכ-2.9%. Skyworks ירדה בכ-7.1% ל-$78.38 ללא חדשות ספציפיות לחברה, יחד עם מניות הענף.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9235511/skyworks-swks-stock-is-down-71-today-amid-chip-selloff",
+   "time": "18:45"
+  },
+  {
+   "id": "2026-12-02-midday-rotation",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "שווקים",
+   "tone": "neu",
+   "title": "באמצע היום: הדאו עולה כ-0.8%, הנאסד״ק יורד כ-0.7%; הבריאות והתשתיות מובילות",
+   "body": "לפי The Motley Fool, נכון ל-11:31 שעון ניו יורק הדאו עלה כ-0.83% ל-51,356 נקודות, ה-S&P 500 היה כמעט ללא שינוי ב-7,405 והנאסד״ק ירד כ-0.71%. סקטורי התשתיות (utilities) והבריאות הובילו, שירותי התקשורת פיגרו; הזהב עלה כ-1.3% ל-$3,673.",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/",
+   "time": "19:20"
+  },
+  {
+   "id": "2026-12-02-gild-wells-downgrade",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "GILD"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo הורידה את Gilead ל-Equal Weight",
+   "body": "Wells Fargo הורידה את ההמלצה על Gilead ל-Equal Weight עם מחיר יעד של $190. לפי הבנק, מכפיל של כ-17 על רווחי 2027 משקף שווי הוגן, יש מעט זרזים, ונתוני ה-PrEP הפומי של Merck הצפויים בסוף 2027 הם סיכון תחרותי.",
+   "src": "News Minimalist",
+   "url": "https://www.newsminimalist.com/articles/wells-fargo-upgrades-amgen-downgrades-gilead-on-growth-outlook-33ecbf76",
+   "time": "18:01"
+  },
+  {
+   "id": "2026-12-02-are-2027-ffo",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "ARE"
+   ],
+   "tag": "תחזית",
+   "tone": "neg",
+   "title": "Alexandria Real Estate יורדת בכ-9%: תחזית ה-FFO ל-2027 מתחת לצפי",
+   "body": "Alexandria צופה FFO של $4.50–5.00 למניה ב-2027 (אמצע הטווח $4.75), מתחת לצפי האנליסטים של $4.86, וירידה של 4.5%–6.5% ב-NOI של אותם נכסים. המניה ירדה בכ-9.2% ל-$39.89 באמצע היום.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9235227/alexandria-real-estate-are-shares-fall-on-weak-2027-ffo-guidance",
+   "time": "17:01"
+  },
+  {
+   "id": "2026-12-02-amgn-wells-upgrade",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "AMGN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Wells Fargo העלתה את Amgen ל-Overweight ומחיר היעד ל-$550",
+   "body": "Wells Fargo העלתה את ההמלצה על Amgen מ-Equal Weight ל-Overweight והעלתה את מחיר היעד מ-$460 ל-$550. האנליסט צופה צמיחה שנתית של כ-8% בהכנסות ב-2026–2031, מול צפי שוק של 4.5%, בזכות Uplizna, Repatha, Tezspire, Evenity ו-Imdelltra ולא רק MariTide.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9234895/amgn-upgraded-by-wells-fargo-price-target-raised-to-550",
+   "time": "15:01"
+  },
   {
    "id": "2026-12-02-tsla-intel-chips",
    "date": "2026-12-02",
