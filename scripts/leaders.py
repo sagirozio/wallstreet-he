@@ -19,6 +19,9 @@ The lists
          figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
   accum  last 25 sessions: up days on above-average volume minus down days on above-average volume
   quiet  within 5% of the 52-week high, with a narrower daily range and lower volume in the last 10 sessions than in the last 50
+  trend  the 50 stocks with the highest RS score ($10+, $20M a day, worth $1B+) that are in a trend: close > 50 > 150 > 200-day
+         average, the 200-day average higher than 21 sessions ago, within 10% of the 52-week high; plus whether the S&P 500 is
+         over a rising 200-day average (the market condition the research tested the list under)
 """
 import bisect, datetime as dt, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -248,6 +251,27 @@ def build(C):
         if a50 > 0 and v50 > 0 and a10 <= 0.75 * a50 and v10 < v50: rows.append([t, round(a10 / a50 * 100), round(v10 / v50 * 100), RS.get(t), dist[t]])
     rows.sort(key=lambda r: r[1])
     L["quiet"] = rows[:TOP]
+
+    # ---- trend: RS leaders in a trend template (the rules the research page tested; facts only) ----
+    caps = {s[0]: s[2] for lst in stocks.values() for s in lst}
+    def capn(x):
+        try: return float(x[:-1]) * {"T": 1e12, "B": 1e9, "M": 1e6}[x[-1]]
+        except Exception: return 0
+    sma = lambda c, n, e: sum(c[e - n:e]) / n
+    lead = []
+    for t in uni:
+        c, v = C[t]["c"], C[t]["v"]; n = len(c)
+        if n < 275 or c[-1] < 10 or capn(caps.get(t) or "") < 1e9: continue
+        if sum(c[i] * v[i] for i in range(n - 20, n)) / 20 < 20e6: continue
+        s_ = _rs_score(c, n - 1)
+        if s_ is not None: lead.append((s_, t))
+    lead.sort(reverse=True); rows = []
+    for rank, (s_, t) in enumerate(lead[:50], 1):
+        c = C[t]["c"]; n = len(c); m50, m150, m200 = sma(c, 50, n), sma(c, 150, n), sma(c, 200, n)
+        if c[-1] > m50 > m150 > m200 and m200 > sma(c, 200, n - 21) and dist[t] is not None and dist[t] >= -10:
+            rows.append([t, rank, RS.get(t), dist[t], r1((c[-1] / c[-64] - 1) * 100), r1((c[-1] / m50 - 1) * 100)])
+    rc_ = ref["c"]; m = sma(rc_, 200, len(rc_)); m21 = sma(rc_, 200, len(rc_) - 20)
+    L["trend"] = {"on": 1 if rc_[-1] > m and m > m21 else 0, "spx": r1((rc_[-1] / m - 1) * 100), "up": 1 if m > m21 else 0, "rows": rows}
 
     return {"asOf": last, "n": len(uni), "L": L}
 
