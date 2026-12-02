@@ -137641,6 +137641,33 @@
  },
  "news": [
   {
+   "id": "2026-12-02-eia-crude-build",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "EIA: מלאי הנפט הגולמי בארה״ב עלה ב-3.3 מיליון חביות, יותר מהצפי",
+   "body": "לפי נתוני EIA לשבוע שהסתיים ב-27 בנובמבר, מלאי הנפט הגולמי המסחרי עלה ל-422.2 מיליון חביות, ומלאי הבנזין עלה ב-1.1 מיליון חביות; במרכז Cushing ירד המלאי ב-590 אלף חביות. למרות זאת, הברנט נסחר סביב $96.2 והנפט האמריקאי (WTI) סביב $87.9, בעליות של כ-1.5% ו-1.8% בהתאמה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/commodities-news/eia-reports-rise-in-us-crude-gasoline-distillate-stocks-93CH-5062083",
+   "time": "18:06"
+  },
+  {
+   "id": "2026-12-02-achr-closes-boeing-units",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "ACHR"
+   ],
+   "tag": "עסקה",
+   "tone": "pos",
+   "title": "Archer Aviation השלימה את רכישת Wisk, SkyGrid ו-Insitu מ-Boeing",
+   "body": "בתמורה קיבלה Boeing מניות של Archer והפכה לבעלת המניות הגדולה בחברה. לפי Archer, Insitu היא פעילות ביטחונית רווחית עם הכנסות שנתיות של יותר מ-$200 מיליון ב-35 מדינות; השלמת רכישת Boeing Emirates צפויה בחודשים הקרובים, בכפוף לאישורי רגולציה באיחוד האמירויות.",
+   "src": "Archer Aviation (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001824502/000110465926133615/tm2630902d1_ex99-1.htm",
+   "time": "16:18"
+  },
+  {
    "id": "2026-12-02-upf-definition",
    "date": "2026-12-02",
    "t": [],
