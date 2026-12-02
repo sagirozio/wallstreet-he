@@ -12,6 +12,9 @@ A stop is armed by the first close at or above its average (from the jump day on
 o1 = the next session's open (the page's other entry price), bx = the price at which a stop at the jump day's low was filled
 (that low, or the open of the day that broke it when it opened lower), lc = the stock's last close, ag = sessions since the jump,
 mk = 1 when the S&P 500 closed at or above its 50-day average that day. The page works out the returns from these prices.
+cr = where the day closed in its own range, 0 (the low) to 100 (the high). bs = the day closed above the highest high of the 30
+sessions before it: the depth of those 30 sessions, % from their highest high to their lowest low (a tight base is a small number);
+None = it did not close above them.
 
 Rebuilt from the candles after every session. Rows the candles can no longer rebuild (a stock that left the site, a day
 older than the candle history) are kept as they were saved."""
@@ -20,7 +23,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import leaders
 
 root = leaders.root
-K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk"]
+K = ["t", "d", "ch", "vx", "rep", "c", "l", "rs", "r5", "r10", "r20", "r60", "mx", "dd", "brk", "x10", "h10", "x20", "h20", "x50", "h50", "op", "o1", "bx", "lc", "ag", "mk", "cr", "bs"]
 r1 = lambda x: None if x is None else round(x, 1)
 
 
@@ -41,6 +44,9 @@ def _selftest():
     assert _stop(c, 10, 3) == (12, 3, False), _stop(c, 10, 3)
     assert _stop(c[:13], 10, 3)[2] is True          # not hit yet: open, return so far
     assert _stop([10, 9, 8, 7], 1, 3) is None       # never closed at or above its average: not armed
+
+
+gaparch_K0 = lambda K: [k for k in K if k not in ("cr", "bs")] if K[-2:] == ["cr", "bs"] else None   # the jumps row as it was saved before those two fields
 
 
 def _jumps(D, o, h, l, c, v):
@@ -89,14 +95,17 @@ def build(C, find=_jumps, K=K, sub="gaps"):
             rows.append([t, D[i], r1((c[i] / c[i - 1] - 1) * 100), r1(v[i] / av), 1 if D[i] in rd else 0 if r0 and D[i] > r0 else None, round(c[i], 4), round(l[i], 4), rs,
                          ret(5), ret(10), ret(20), ret(60), r1((max(h[w]) / c[i] - 1) * 100) if i + 1 < n else None, r1((min(l[w]) / c[i] - 1) * 100) if i + 1 < n else None, brk]
                         + [y for x in st for y in ((round(x[0], 4), x[1]) if x else (None, None))]
-                        + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i])] + ex)
+                        + [op, round(o[i + 1], 4) if i + 1 < n and o[i + 1] else None, round(min(o[i + brk] or l[i], l[i]), 4) if brk else None, round(c[-1], 4), n - 1 - i, mk.get(D[i]),
+                           round((c[i] - l[i]) / (h[i] - l[i]) * 100) if h[i] > l[i] else None, r1((1 - min(l[i - 30:i]) / max(h[i - 30:i])) * 100) if c[i] > max(h[i - 30:i]) else None] + ex)
     # rows saved before that the candles can no longer rebuild: kept as they are
     have = {(r[0], r[1]) for r in rows}
     for f in (root / sub).glob("2*.json"):
         try: old = json.loads(f.read_text(encoding="utf-8"))
         except Exception: continue
-        if old.get("k") != K: continue
-        rows += [r for r in old.get("r") or [] if (r[0], r[1]) not in have and (r[0] not in first or r[1] < first[r[0]])]
+        ok = old.get("k") or []
+        if ok != K and ok != gaparch_K0(K): continue             # rows saved before cr / bs were added: kept, the two fields unknown
+        pad = [None] * (len(K) - len(ok))
+        rows += [r + pad for r in old.get("r") or [] if (r[0], r[1]) not in have and (r[0] not in first or r[1] < first[r[0]])]
     rows.sort(key=lambda r: (r[1], r[2]), reverse=True)
     return {"asOf": ref["d"][-1], "rows": rows, "cal": [d for d in ref["d"] if d >= rows[-1][1]] if rows else []}   # cal: every session since the first row, for the page's portfolio simulation
 
