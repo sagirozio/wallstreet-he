@@ -20,6 +20,10 @@ Cup with handle (fields dp, cd, hd, hp, bk):
   break      the first close above the handle's highest high
   dp = cup depth %, cd = cup sessions, hd = handle sessions, hp = the handle's low under the old high %, bk = sessions from the old high to the breakout
 
+Episodic pivot (fields gp, hd), after Stockbee and Qullamaggie: the day opens 10%+ above the previous close, on 3x+ the
+average volume of the 50 sessions before. gp = the opening gap %, hd = 1 when the day closed at or above its open (it held the gap).
+The row is the day itself (entry at its close, stop at its low).
+
 The shapes are read off daily highs, lows and closes by fixed rules: a description of the past, not a signal."""
 import json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -27,6 +31,7 @@ import gaparch
 
 KF = gaparch.K + ["pg", "pd", "fd", "rt", "ty", "bk"]
 KC = gaparch.K + ["dp", "cd", "hd", "hp", "bk"]
+KE = gaparch.K + ["gp", "hd"]
 r1 = gaparch.r1
 
 
@@ -76,6 +81,15 @@ def cups(D, o, h, l, c, v):
     return out
 
 
+def eps(D, o, h, l, c, v):
+    out = []
+    for i in range(51, len(c)):
+        if c[i - 1] > 0 and o[i] and o[i] >= 1.10 * c[i - 1]:
+            av = sum(v[i - 50:i]) / 50
+            if av > 0 and v[i] >= 3 * av: out.append((i, [r1((o[i] / c[i - 1] - 1) * 100), 1 if c[i] >= o[i] else 0]))
+    return out
+
+
 def _selftest():
     flat = lambda n, p: ([p] * n, [p] * n, [p] * n, [p] * n, [100] * n)
     def bars(cl, vol, spread=0.005):                                    # candles from closes: high / low a hair around the close
@@ -93,12 +107,16 @@ def _selftest():
     assert not cups(*bars(cl[:236] + [19.0, 19.0], [100] * len(cl), 0.002))                 # no close above the handle: no row
     shallow = [10.0] * 80 + up + [20 - 2 * (1 - ((k - 25) / 25) ** 2) for k in range(1, 50)] + [19.6, 19.3, 19.1, 18.9, 18.8, 18.9, 19.0, 19.6, 19.7]
     assert not cups(*bars(shallow, [100] * len(shallow), 0.002))                            # a 10% dip is not a cup
+    # episodic pivot: a 12% gap on 4x volume that closes above its open; a 12% gap on 2x volume is not one
+    n = 60; o = [10.0] * n + [11.2]; c = [10.0] * n + [11.5]; v = [100] * n + [400]
+    assert eps(None, o, None, None, c, v) == [(60, [12.0, 1])], eps(None, o, None, None, c, v)
+    assert not eps(None, o, None, None, c, [100] * n + [200])
 
 
 def write(C):
     try: _selftest()
     except AssertionError as e: print("patarch selftest failed", str(e)[:200], flush=True); return
-    gaparch.write(C, flags, KF, "flags"); gaparch.write(C, cups, KC, "cups")
+    gaparch.write(C, flags, KF, "flags"); gaparch.write(C, cups, KC, "cups"); gaparch.write(C, eps, KE, "eps")
 
 
 if __name__ == "__main__":

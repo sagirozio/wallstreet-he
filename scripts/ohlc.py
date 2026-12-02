@@ -78,7 +78,7 @@ try:
     leaders.write(out)
     import gaparch   # the jumps archive of the #gaps page (gaps/<year>.json), from the same candles
     gaparch.write(out)
-    import patarch   # the chart-pattern archives of the same page (flags/, cups/)
+    import patarch   # the chart-pattern and episodic-pivot archives of the same page (flags/, cups/, eps/)
     patarch.write(out)
 except Exception as e: print("leaders step failed", type(e).__name__, str(e)[:160], flush=True)
 # the market monitor of the breadth page (counts of 4% days and of 25% / 50% moves), MMON.json next to the candles
