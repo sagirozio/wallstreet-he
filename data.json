@@ -137394,6 +137394,33 @@
  },
  "news": [
   {
+   "id": "2026-12-02-futures-down-chips-asia-sixth-day",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים על וול סטריט יורדים בהובלת השבבים; אסיה עולה יום שישי ברציפות",
+   "body": "לפי Reuters, החוזים על ה-S&P 500 ירדו ב-0.5% ו-Nvidia ירדה ב-1% נוסף במסחר המאוחר, בעוד מדד MSCI אסיה-פסיפיק ללא יפן עלה ב-0.2% והניקיי ב-0.5%. לפי Bloomberg, החוזים על הנאסד״ק 100 ירדו עד 0.8%. החוזים על ריבית הפד מגלמים סיכוי של 91.3% להעלאת ריבית של רבע אחוז ב-9 בדצמבר.",
+   "src": "Reuters (via Business Recorder)",
+   "url": "https://www.brecorder.com/news/40451880/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
+   "time": "04:56"
+  },
+  {
+   "id": "2026-12-02-nvda-huang-senate-statement",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "וושינגטון",
+   "tone": "neu",
+   "title": "Nvidia: הואנג מתחייב לפעול נגד הברחת שבבים לקראת עדותו בסנאט",
+   "body": "לפי Yahoo Finance, בהצהרה הכתובה לקראת עדותו היום בוועדת הבנקאות של הסנאט אמר ג׳נסן הואנג שהחברה ״מחויבת לעצור הברחת שבבים״ ולא מכרה שבבים ללקוחות שהעבירו אותם לסין. הוא ציין צעדי ציות חדשים, בהם מינוי מנהל ציות ראשי וועדת פיקוח על ביטחון לאומי ובקרת יצוא.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
+   "time": "05:11"
+  },
+  {
    "id": "2026-12-02-katayama-bessent-yen-talks",
    "date": "2026-12-02",
    "t": [],
