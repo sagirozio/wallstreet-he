@@ -57,6 +57,14 @@ INDEX = {k: v for k, v in {"^GSPC": "SPX", "^NDX": "NDX", "DX-Y.NYB": "DXY", "^I
 for sym, name in INDEX.items():
     try: take(name, yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False))
     except Exception as e: print(sym, "failed", type(e).__name__, str(e)[:120], flush=True)
+# the crypto pages (#stock/BTC-USD, #stock/ETH-USD): daily candles by UTC day, 7 days a week; the day still running is left out
+CRYPTO = ("BTC-USD", "ETH-USD")
+for sym in CRYPTO:
+    try:
+        df = yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False)
+        if len(df) and df.index[-1].strftime("%Y-%m-%d") >= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"): df = df.iloc[:-1]
+        take(sym, df)
+    except Exception as e: print(sym, "failed", type(e).__name__, str(e)[:120], flush=True)
 print("ohlc:", len(out), "of", len(uni), "stocks +", len(EXTRA), "ETFs", flush=True)
 if not out: raise SystemExit("nothing downloaded, the ohlc branch stays as it is")
 
@@ -96,7 +104,7 @@ with tempfile.TemporaryDirectory() as d:
     old = subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", "ohlc", URL, str(tp)], capture_output=True)   # previous files (kept for stocks that failed now)
     if old.returncode != 0: tp.mkdir(parents=True, exist_ok=True)
     else: subprocess.run(["rm", "-rf", str(tp / ".git")])
-    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | {"_meta", "S5FI", "MMON", "REPD"}
+    keep = set(uni) | set(EXTRA) | set(INDEX.values()) | set(CRYPTO) | {"_meta", "S5FI", "MMON", "REPD"}
     for f in tp.glob("*.json"):
         if f.stem not in keep: f.unlink()          # left the site
     for t, j in out.items(): (tp / f"{t}.json").write_text(json.dumps(j, separators=(",", ":")), encoding="utf-8")
