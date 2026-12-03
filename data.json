@@ -137380,6 +137380,32 @@
  },
  "news": [
   {
+   "id": "2026-12-03-asia-kospi-softbank",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה מתחזקת: הקוספי עולה ב-3.1%, הניקיי ב-1.6%; SoftBank מזנקת ב-9.2%",
+   "body": "לפי AP, הניקיי עלה ב-1.6% ל-61,571.19 נקודות, עם עלייה של 9.2% ב-SoftBank Group ו-6.4% ב-Tokyo Electron. הקוספי בקוריאה עלה ב-3.1% (Samsung Electronics ב-3.1%, SK Hynix ב-4.1%), בעוד ההאנג סנג בהונג קונג ירד ב-1%. Nvidia ירדה ב-0.9% נוספים במסחר המאוחר, והחוזים בארה״ב מעורבים.",
+   "src": "AP",
+   "url": "https://www.news4jax.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+   "time": "07:25"
+  },
+  {
+   "id": "2026-12-02-nvidia-teter-contradicted-huang",
+   "date": "2026-12-02",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "וושינגטון",
+   "tone": "neg",
+   "title": "חברי קונגרס: היועץ המשפטי של Nvidia סתר את עדות הואנג",
+   "body": "לפי CBS News, יו״ר ועדת החוץ של בית הנבחרים בריאן מאסט אמר שעדות היועץ המשפטי טים טטר סתרה חלקים מעדות ג׳נסן הואנג, ויו״ר ועדת סין ג׳ון מולנאר אמר שיש ליישב בין הגרסאות בעניין Megaspeed, שלפי דבריו הוכנסה לרשימת חסימה פנימית. דובר Nvidia אמר שעדות טטר ״נשענת על העדות המקיפה של ג׳נסן״. הואנג יעיד היום בפומבי בוועדת הבנקאות של הסנאט.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
+   "time": "03:31"
+  },
+  {
    "id": "2026-12-02-futures-down-chips-asia-sixth-day",
    "date": "2026-12-02",
    "t": [],
