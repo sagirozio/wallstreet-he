@@ -137380,6 +137380,20 @@
  },
  "news": [
   {
+   "id": "2026-12-03-nvidia-commerce-guardrails-china-input",
+   "date": "2026-12-03",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "Reuters: משרד המסחר שיתף את Nvidia בתנאים למכירת שבבים לסין, והחברה ביקשה הערות מ-Alibaba ו-ByteDance",
+   "body": "לפי סיכום של ועדת החוץ של בית הנבחרים לעדות היועץ המשפטי טים טטר, משרד המסחר העביר ל-Nvidia בתחילת 2026 את התנאים המוצעים למכירת שבבים לסין, והחברה ביקשה הערות מ-Alibaba ו-ByteDance ואולי גם מ-Tencent ו-Baidu, שהעבירו תיקונים. לא ברור אם משרד המסחר אימץ את השינויים; משרד המסחר ו-Nvidia לא הגיבו מיד.",
+   "src": "Reuters",
+   "url": "https://theprint.in/world/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails/3116521",
+   "time": "12:00"
+  },
+  {
    "id": "2026-12-03-bitcoin-below-54k",
    "date": "2026-12-03",
    "t": [
