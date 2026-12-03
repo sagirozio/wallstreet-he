@@ -137380,6 +137380,48 @@
  },
  "news": [
   {
+   "id": "2026-12-03-challenger-november-job-cuts",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "תעסוקה",
+   "tone": "neg",
+   "title": "Challenger: תוכניות הפיטורים בנובמבר זינקו ב-71% ל-75,321, ה-AI צוטט ב-28% מהן",
+   "body": "לפי Challenger, Gray & Christmas, מעסיקים בארה״ב הודיעו בנובמבר על 75,321 פיטורים, לעומת 43,994 באוקטובר ו-71,321 בנובמבר אשתקד. ה-AI צוין כסיבה ל-20,992 פיטורים (כ-28%); מתחילת השנה נרשמו 692,510 פיטורים, ירידה של 41% לעומת 2025, ותוכניות הגיוס בנובמבר עלו ל-22,884.",
+   "src": "Challenger, Gray & Christmas",
+   "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+   "time": "12:19"
+  },
+  {
+   "id": "2026-12-03-td-q4-results",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "TD"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "TD Bank: רווח מתואם של 2.44 דולר קנדי למניה, מעט מתחת לצפי; יעד רכישה עצמית של מעל C$10 מיליארד",
+   "body": "ברבעון הרביעי עלה הרווח המתואם למניה ב-12% ל-C$2.44, לעומת צפי של C$2.49 לפי The Fly, וההכנסות המדווחות הסתכמו ב-C$16.74 מיליארד (C$16.72 מיליארד מתואם). לשנת 2027 הציג הבנק יעד צמיחה של 8%–10% ברווח המתואם למניה ורכישה עצמית של יותר מ-C$10 מיליארד.",
+   "src": "TD Bank / The Fly",
+   "url": "https://www.newswire.ca/news-releases/td-bank-group-reports-fourth-quarter-and-fiscal-2026-results-852490887.html",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-03-ry-q4-results",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "RY"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Royal Bank of Canada: רווח מתואם של 4.13 דולר קנדי למניה, קרוב לצפי; הדיבידנד הועלה ל-C$1.89",
+   "body": "לפי The Fly, הרווח המתואם למניה ברבעון הרביעי היה C$4.13 לעומת צפי של C$4.15 ו-C$3.85 אשתקד, וההכנסות הסתכמו ב-C$18.25 מיליארד לעומת צפי של C$18.48 מיליארד. הדיבידנד הרבעוני הועלה ל-C$1.89 מ-C$1.76, ויחס הון הליבה CET1 עמד על 13.3%.",
+   "src": "The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/royal-bank-of-canada-reports-q4-adjusted-eps-c4-13-consensus-c4-15-thefly-news",
+   "time": "13:15"
+  },
+  {
    "id": "2026-12-03-panw-premarket-nsa",
    "date": "2026-12-03",
    "k": "stock",
