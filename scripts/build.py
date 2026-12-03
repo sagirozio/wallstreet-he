@@ -288,15 +288,17 @@ def _cq(s):   # "Q3 FY27" / "Q3 27" / "Q3 2027" -> (3, 27); None when it does no
     m = re.search(r"Q([1-4])\D{0,4}?(?:FY)?\s*'?(\d{2,4})\b", str(s or ""))
     return (int(m.group(1)), int(m.group(2)) % 100) if m else None
 
+import fiscal as _fiscal
 def earn_hist(t):
-    rows = _ehh.get(t) or []
+    rows = _fiscal.clean(_ehh.get(t) or [])   # without Finnhub's repeated rows (a period a year ahead)
     if not rows: return None
     D = _dts.date.fromisoformat
     try: f = json.loads((root / "fund" / f"{t}.json").read_text())
     except Exception: f = {}
     fq, frv, fe = f.get("q") or [], f.get("rev") or [], f.get("eps") or []
     if t in _BADREV: frv = []   # the SEC revenue line is not the company's total revenue
-    _fyo = f.get("fyo") or 0   # Finnhub names the fiscal year by the year it ends in; use the company's own naming (from its 10-K)
+    # Finnhub names the fiscal year by the year it ends in; use the company's own naming (hand-written card, else the 10-K)
+    _fyo = _fiscal.offset(t, rows, sorted(_cards.get(t, []), key=lambda c: str(c.get("date", "")), reverse=True))
     def near(day, lst, lo, hi):   # index of the date in lst whose distance from day is within [lo, hi] days, closest to the middle
         best = None
         for i, x in enumerate(lst):

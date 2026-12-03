@@ -70,6 +70,7 @@ Never invent a reason for a move — no source, no explanation.
 
 **`reports`** — one card per report, id `TICKER-YYYY-MM` (update if it exists). Copy an existing card's fields:
 `t co sector date q epsAct epsEst epsYoy epsBasis revAct revEst revYoy guide guideText note react hook ir`.
+`q` = the company's own name for the quarter ("Q2 FY27" for Netskope's quarter to July 31, 2026; "Q3 FY26" for Home Depot's quarter to November 2026; "Q3 2026" for a calendar year) — `python scripts/audit_data.py` flags a wrong one as `q-name`;
 `revAct`/`revEst` in $B; `epsYoy` = the EPS change vs the same quarter last year **in percent** (e.g. 0.27 vs 0.10 → `170`), never last year's EPS itself, same basis as last year; `revYoy` likewise in percent; `guide` = raised|above|inline|below|given|none.
 Enrich `auto` cards: add `revEst`, guidance, `note`, `hook`, fix numbers, then delete `auto` (and `src`).
 For significant reporters (~$50B+ or a 10%+ move) also add research fields: `call` = 2–4 short Hebrew bullets of what management said about demand, guidance and risks (array of strings; sourced, paraphrased). Take them from the earnings call when there is one; many companies hold no call (e.g. Berkshire Hathaway, most foreign filers) — then use the press release, shareholder letter or prepared remarks, and if there is nothing reliable, leave the field out, and `delta` = one sentence on what changed versus last quarter (guidance raised/cut, trend change). The site shows last quarter's `guideText` next to the new one automatically.

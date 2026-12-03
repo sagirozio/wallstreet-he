@@ -9,9 +9,12 @@ Each line: TICKER · card date · what is suspicious · the numbers. Checks:
   rev-yoy-off  revYoy differs by 10+ points from the SEC revenue of the same quarter a year earlier
   rev-off      revAct differs by 10%+ from the SEC revenue of the same quarter
   q-year       the quarter's year in `q` is far from the report date (e.g. "Q3 2027" for a November 2026 report)
+  q-name       `q` is not the company's own name for the quarter (fiscal.py: SEC quarter-ends + Finnhub's fiscal quarter),
+               e.g. "Q3 2026" for Netskope's quarter to July 31, 2026, which Netskope calls "Q2 FY27"
   surprise     the actual EPS is 5x the estimate or more (or the opposite sign), worth a second look
   missing      a card without epsAct / revAct, or without an estimate"""
 import json, pathlib, re, sys, datetime as dt
+import fiscal
 
 root = pathlib.Path(__file__).resolve().parent.parent
 days = int(sys.argv[1]) if len(sys.argv) > 1 else 45
@@ -29,6 +32,8 @@ def fund(t):
     try: return json.loads((root / "fund" / f"{t}.json").read_text(encoding="utf-8"))
     except Exception: return {}
 
+cards = {}
+for c in sorted(data.get("reports", []), key=lambda c: str(c.get("date", "")), reverse=True): cards.setdefault(c.get("t"), []).append(c)
 for c in data.get("reports", []):
     d = str(c.get("date", ""))[:10]
     if d < since: continue
@@ -39,6 +44,9 @@ for c in data.get("reports", []):
     elif not num(e) and not c.get("auto"): out.append(f"{tag} · missing · no EPS estimate")
     q = cq(c.get("q"))
     if q and abs((2000 + q[1]) - int(d[:4])) > 1: out.append(f"{tag} · q-year · quarter year {2000 + q[1]} vs report {d[:4]}")
+    fq_ = fiscal.quarter_of(t, c, None, cards.get(t, []))
+    qn = fiscal.label(t, *fq_, cards=cards.get(t, [])) if fq_ else None
+    if qn and fiscal.qname(qn) != fiscal.qname(c.get("q")): out.append(f"{tag} · q-name · the company calls this quarter {qn}")
     if num(a) and num(e) and e and not c.get("auto"):
         if (a * e < 0 and abs(a - e) > 0.1) or (abs(a) >= 5 * abs(e) and abs(a - e) > 0.25): out.append(f"{tag} · surprise · actual {a} vs estimate {e}")
     eh = (sdet(t).get("eh") or [])

@@ -3,6 +3,7 @@ For every company in our universe that reported today or yesterday (New York) an
 add an `auto` card: EPS vs estimate, revenue vs estimate, and the stock's move (live.json). Claude runs enrich them later."""
 import json, os, re, pathlib, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
+import fiscal
 KEY = os.environ.get("FINNHUB_KEY", "").strip()
 if not KEY: raise SystemExit("FINNHUB_KEY missing")
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -25,6 +26,8 @@ for r in rows:
     cid = f"{t}-{day:%Y-%m}"
     if cid in have or any(o["t"] == t and abs((dt.date.fromisoformat(str(o["date"])[:10]) - day).days) <= 5 for o in d["reports"]): continue
     q = f"Q{r.get('quarter')} {r.get('year')}" if r.get("quarter") else ""
+    if r.get("quarter") and r.get("year"):   # the company's own name ("Q2 FY27", "Q3 FY26"); Finnhub's year is the year the fiscal year ends in
+        q = fiscal.label(t, int(r["quarter"]), int(r["year"]), cards=sorted([o for o in d["reports"] if o["t"] == t], key=lambda o: str(o.get("date", "")), reverse=True)) or q
     react = ""
     lq = (LQ.get("q") or {}).get(t)
     amc = r.get("hour") == "amc"

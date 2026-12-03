@@ -10,6 +10,7 @@ usage: python scripts/autoreports.py gainers20        # stocks up 20%+ in the la
 """
 import json, pathlib, sys, re, datetime as dt
 import pandas as pd, yfinance as yf
+import fiscal
 
 root = pathlib.Path(__file__).resolve().parent.parent
 p = root / "data.json"; data = json.loads(p.read_text(encoding="utf-8"))
@@ -83,6 +84,9 @@ for t in todo:
         except Exception: pass
         if not qlabel:
             pe = when - pd.Timedelta(days=50); qlabel = f"Q{(pe.month - 1) // 3 + 1} {pe.year}"
+        # the calendar quarter above is wrong for other fiscal years (Netskope's quarter to July 31 is "Q2 FY27"): the company's own name
+        fq_ = fiscal.quarter_of(t, {"date": f"{when:%Y-%m-%d}", "epsAct": eps_a})
+        qlabel = (fiscal.label(t, *fq_, cards=sorted([o for o in data["reports"] if o["t"] == t], key=lambda o: str(o.get("date", "")), reverse=True)) if fq_ else None) or qlabel
         # reaction: first full session after the report
         h = tk.history(start=(when - pd.Timedelta(days=7)).date(), end=(when + pd.Timedelta(days=7)).date(), auto_adjust=False)["Close"]
         react = ""
