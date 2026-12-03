@@ -137590,6 +137590,48 @@
  },
  "news": [
   {
+   "id": "2026-12-03-bessent-katayama-call",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בסנט וקטאיאמה שוחחו על היין, שנסחר סביב 160 לדולר",
+   "body": "שר האוצר סקוט בסנט ושרת האוצר של יפן סצוקי קטאיאמה קיימו שיחה מקוונת בסביבות 16:00 (שעון ישראל); לפי הודעת משרד האוצר האמריקאי בסנט הביע ״אמון חזק״ בברית בין ארה״ב ליפן, והשניים דנו בתחזית ליין ובהתפתחויות בשוק המט״ח. קטאיאמה אמרה שהנכונות של יפן לפעול ״באופן נחרץ״ אם יהיה צורך לא השתנתה; ביום רביעי הגיע הדולר לכ-161.5 ין, שיא של ארבעה חודשים.",
+   "src": "roic.ai / Reuters",
+   "url": "https://www.roic.ai/news/bessent-reaffirms-us-japan-alliance-in-call-with-katayama-as-yen-slides-past-160-12-03-2026",
+   "time": "17:45"
+  },
+  {
+   "id": "2026-12-03-sail-jefferies-pqc",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "SAIL"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "SailPoint עולה כ-12% עם מניות הסייבר; Jefferies העלתה את מחיר היעד ל-$29",
+   "body": "לפי Investing.com המניה עלתה כבר במסחר המקדים לשיא של 52 שבועות, אחרי ש-Jefferies חזרה על המלצת Buy והעלתה את מחיר היעד מ-$23 ל-$29, על רקע שילובים חדשים עם AWS לאבטחת זהויות של סוכני AI ותמיכת חברות הטכנולוגיה במעבר להצפנה פוסט-קוונטית. החברה תפרסם דוחות ב-8 בדצמבר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-sailpoint-stock-surging-today-93CH-5064728",
+   "time": "16:19"
+  },
+  {
+   "id": "2026-12-03-infq-quantum-rally",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "INFQ"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "Infleqtion עולה כ-11% עם מניות הקוונטים, יום חמישי ברציפות",
+   "body": "המניה עולה יחד עם Quantinuum, IonQ, Rigetti ו-D-Wave אחרי שחברות הטכנולוגיה הגדולות תמכו במאמץ הממשלתי לעבור להצפנה עמידה למחשבים קוונטיים. לפי TipRanks היא עלתה ב-13.9% ביום רביעי וביותר מ-53% בחמשת ימי המסחר האחרונים, אחרי ש-Nvidia בחרה במערכת Sqale שלה כמחשב הקוונטי הראשון מבוסס האטומים הניטרליים במרכז המחקר הקוונטי שלה.",
+   "src": "GuruFocus / TipRanks",
+   "url": "https://www.gurufocus.com/news/9237169/crowdstrike-rigetti-ionq-and-dwave-stocks-soar-as-tech-companies-back-new-cybersecurity-standards",
+   "time": "13:09"
+  },
+  {
    "id": "2026-12-03-trump-iran-blockade-hegseth",
    "date": "2026-12-03",
    "t": [],

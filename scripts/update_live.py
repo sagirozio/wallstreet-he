@@ -70,6 +70,8 @@ def _lst(mask, r, rev=False):
     v = r[mask.reindex(r.index).fillna(False).astype(bool)].dropna().sort_values(ascending=rev)
     return [[t, round(float(x), 1)] for t, x in v.items()]
 row["L"] = {"hi": _lst(hi_m, R["d"]), "lo": _lst(lo_m, R["d"], True), "u": _lst(R["m"] >= 10, R["m"]), "n": _lst(R["m"] <= -10, R["m"], True)}
+# counts = list lengths, so a stock with no return today (dropped from the list) is not counted either (as update.py)
+row.update(hi=len(row["L"]["hi"]), lo=len(row["L"]["lo"]), up10=len(row["L"]["u"]), dn10=len(row["L"]["n"]))
 if last == today: row["ma50"] = row["ma200"] = None   # % above the 50 / 200-day average: end of day only (filled by the nightly update.py)
 b = data.get("breadth", {"rows": []})
 b["rows"] = [row] + [r for r in b.get("rows", []) if r.get("d") != row["d"]][:19]
