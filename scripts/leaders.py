@@ -15,8 +15,6 @@ The lists
   gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 35 days (a report or not; 7th field 1 = the day of
          or after a report, and never the session just before one; 8th / 9th = that day's low / close), and since then the price never traded below that day's low (intraday lows included); every such day (a stock can appear more than once)
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
-  accel  last quarter: EPS up 25% or more and sales up 25% or more from the same quarter a year before (the two growth
-         figures O'Neil's "C" looks at); the last 4 quarters of both are shown, strongest RS first
   accum  last 25 sessions: up days on above-average volume minus down days on above-average volume
   quiet  within 5% of the 52-week high, with a narrower daily range and lower volume in the last 10 sessions than in the last 50
   trend  of the 50 stocks with the highest RS score ($10+, $20M a day, worth $1B+), those that closed above their 50-day average;
@@ -213,16 +211,6 @@ def build(C):
         rows.append([ind, t, RS[t], dist[t], sg[0] if sg else None, len(mem), round(med)])
     rows.sort(key=lambda r: (-r[6], -r[2], -(r[3] or -999)))        # the strongest industry first
     L["ind"] = rows[:40]
-
-    # ---- accel: last quarter's EPS and sales both up 25%+ from a year before ----
-    rows = []
-    for t in uni:
-        if t not in RS: continue
-        sg, eg = growth(t)
-        if not sg or sg[0] is None or eg[0] is None or sg[0] < 25 or eg[0] < 25: continue
-        rows.append([t, RS[t], sg[::-1], eg[::-1], dist[t]])     # the series run old -> new; a missing quarter stays None
-    rows.sort(key=lambda r: (-r[1], -(r[4] or -999)))
-    L["accel"] = rows[:TOP]
 
     # ---- accum: up days on above-average volume minus down days on above-average volume, last 25 sessions ----
     rows = []
