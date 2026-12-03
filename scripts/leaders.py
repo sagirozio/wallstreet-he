@@ -15,8 +15,6 @@ The lists
   gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 35 days (a report or not; 7th field 1 = the day of
          or after a report, and never the session just before one; 8th / 9th = that day's low / close), and since then the price never traded below that day's low (intraday lows included); every such day (a stock can appear more than once)
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
-  accum  last 25 sessions: up days on above-average volume minus down days on above-average volume
-  quiet  within 5% of the 52-week high, with a narrower daily range and lower volume in the last 10 sessions than in the last 50
   trend  of the 50 stocks with the highest RS score ($10+, $20M a day, worth $1B+), those that closed above their 50-day average;
          with the session's low (the stop the research tested) and whether the S&P 500 is over a rising 200-day average
 """
@@ -211,33 +209,6 @@ def build(C):
         rows.append([ind, t, RS[t], dist[t], sg[0] if sg else None, len(mem), round(med)])
     rows.sort(key=lambda r: (-r[6], -r[2], -(r[3] or -999)))        # the strongest industry first
     L["ind"] = rows[:40]
-
-    # ---- accum: up days on above-average volume minus down days on above-average volume, last 25 sessions ----
-    rows = []
-    for t in uni:
-        c, v = C[t]["c"], C[t]["v"]; n = len(c)
-        if n < 80: continue
-        up = dn = 0
-        for i in range(n - 25, n):
-            av = sum(v[i - 50:i]) / 50
-            if av > 0 and v[i] > av:
-                if c[i] > c[i - 1]: up += 1
-                elif c[i] < c[i - 1]: dn += 1
-        if up - dn >= 4: rows.append([t, up, dn, RS.get(t), dist[t]])
-    rows.sort(key=lambda r: (-(r[1] - r[2]), -(r[3] or 0)))
-    L["accum"] = rows[:TOP]
-
-    # ---- quiet: near the high, with a narrower range and lower volume ----
-    rows = []
-    for t in uni:
-        h, l, c, v = C[t]["h"], C[t]["l"], C[t]["c"], C[t]["v"]; n = len(c)
-        if n < 80 or dist[t] is None or dist[t] < -5: continue
-        rng = [(h[i] - l[i]) / c[i] for i in range(n - 50, n) if c[i] > 0]
-        if len(rng) < 50: continue
-        a10, a50 = sum(rng[-10:]) / 10, sum(rng) / 50; v10, v50 = sum(v[-10:]) / 10, sum(v[-50:]) / 50
-        if a50 > 0 and v50 > 0 and a10 <= 0.75 * a50 and v10 < v50: rows.append([t, round(a10 / a50 * 100), round(v10 / v50 * 100), RS.get(t), dist[t]])
-    rows.sort(key=lambda r: r[1])
-    L["quiet"] = rows[:TOP]
 
     # ---- trend: RS leaders in a trend template (the rules the research page tested; facts only) ----
     caps = {s[0]: s[2] for lst in stocks.values() for s in lst}
