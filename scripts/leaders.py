@@ -15,6 +15,8 @@ The lists
   gap    up 8% or more on 1.5x the 50-day average volume on any day of the last 35 days (a report or not; 7th field 1 = the day of
          or after a report, and never the session just before one; 8th / 9th = that day's low / close), and since then the price never traded below that day's low (intraday lows included); every such day (a stock can appear more than once)
   ind    the stock with the highest RS rating in each industry; the 40 strongest industries (median RS rating of the industry's stocks), strongest first
+  mkt    market leaders: in the top 10% by RS score, an industry among the strongest 20%, a trend (price > 50-day > 200-day, 200-day rising)
+         and within 15% of the high; all measured inside the trend list's universe
   trend  of the 50 stocks with the highest RS score ($10+, $20M a day, worth $1B+), those that closed above their 50-day average;
          with the session's low (the stop the research tested) and whether the S&P 500 is over a rising 200-day average
 """
@@ -230,6 +232,24 @@ def build(C):
             rows.append([t, rank, RS.get(t), dist[t], r1((c[-1] / c[-64] - 1) * 100), r1((c[-1] / m50 - 1) * 100), round(l[-1], 2), r1((1 - l[-1] / c[-1]) * 100)])
     rc_ = ref["c"]; m = sma(rc_, 200, len(rc_)); m21 = sma(rc_, 200, len(rc_) - 20)
     L["trend"] = {"on": 1 if rc_[-1] > m and m > m21 else 0, "spx": r1((rc_[-1] / m - 1) * 100), "up": 1 if m > m21 else 0, "rows": rows}
+
+    # ---- mkt: market leaders, by the traits the research found in the stocks that went on to lead (2018-2026), measured as the research
+    # measured them, inside the trend list's universe ($10+, $20M a day, $1B+): among the top 10% by RS score; an industry among the strongest 20%
+    # (the median rank of its stocks in that universe, 4+ stocks); price > 50-day > 200-day with the 200-day rising; within 15% of the 52-week high.
+    # Row: [t, industry, the industry's median rank, RS rating, % from the high, value $B], strongest RS score first
+    n_ = len(lead); pr = {t: max(1, min(99, round((n_ - 1 - i) / n_ * 99))) for i, (s_, t) in enumerate(lead)}; gi = {}
+    for t, p_ in pr.items(): gi.setdefault(ind_of[t], []).append(p_)
+    gmed = {}
+    for g_, v in gi.items():
+        if len(v) >= 4: v.sort(); m = len(v) // 2; gmed[g_] = v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2
+    iv = sorted(gmed.values()); cut = iv[int(len(iv) * 0.8)] if iv else 999
+    rows = []
+    for s_, t in lead:
+        c = C[t]["c"]; n = len(c); g = gmed.get(ind_of[t])
+        if g is None or g < cut or pr[t] < 90 or dist[t] is None or dist[t] < -15: continue
+        m50 = sma(c, 50, n); m200 = sma(c, 200, n)
+        if c[-1] > m50 > m200 > sma(c, 200, n - 20): rows.append([t, ind_of[t], round(g), RS.get(t), dist[t], round(capn(caps[t]) / 1e9, 1)])
+    L["mkt"] = rows
 
     return {"asOf": last, "n": len(uni), "L": L}
 
