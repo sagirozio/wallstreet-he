@@ -45535,7 +45535,7 @@
   }
  ],
  "overview": {
-  "asOf": "03.12.2026 · 16:06",
+  "asOf": "03.12.2026 · 16:50",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45600,7 +45600,7 @@
    },
    {
     "h": "סייבר וקוונטים עולים, הביטקוין צונח",
-    "t": "אחרי אזהרת ה-NSA על הצפנה, Cloudflare עולה כ-10% במסחר המקדים, Palo Alto כ-9% ו-CrowdStrike כ-7%; הביטקוין ירד לפי CoinDesk עד $52,200, ירידה של 11% מאז חצות, ו-Strategy ו-Coinbase יורדות.",
+    "t": "אחרי אזהרת ה-NSA על הצפנה, Cloudflare עולה כ-10% במסחר המקדים, Palo Alto כ-9% ו-CrowdStrike ו-Okta כ-7%; הביטקוין ירד לפי CoinDesk עד $52,200, ירידה של 11% מאז חצות, ו-Strategy ו-Coinbase יורדות.",
     "tone": "neu"
    },
    {
@@ -45614,8 +45614,8 @@
     "tone": "neu"
    },
    {
-    "h": "דוחות הבוקר: לחץ על הצרכן",
-    "t": "Kroger העלתה את תחזית הרווח ל-$5.20–5.35 אבל המכירות הזהות עלו ב-0.1% בלבד (צפי 0.6%); Hormel יורדת כ-7% אחרי תחזית 2027 של $1.32–1.42 למניה (צפי $1.57), ו-Dollar General כ-5% למרות העלאת התחזית.",
+    "h": "Salesforce יורדת, לחץ על הצרכן",
+    "t": "Salesforce יורדת כ-9% במסחר המקדים אחרי תחזית לרבעון הרביעי מתחת לצפי, למרות רבעון שלישי מעל התחזיות; Kroger העלתה את תחזית הרווח אבל המכירות הזהות עלו ב-0.1% בלבד (צפי 0.6%), ו-Hormel יורדת כ-7% אחרי תחזית 2027 מתחת לצפי.",
     "tone": "neg"
    }
   ],
@@ -45688,7 +45688,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612031606,
+  "rev": 202612031650,
   "market": {
    "note": "סגירה ביום רביעי, 2.12.2026: הסבב מהטכנולוגיה לבריאות ולאנרגיה דחף את הדאו לעלייה, בעוד מדד השבבים ירד ב-2.59% ו-Nvidia ב-3.16%. ה-S&P 500 והנאסד״ק סיימו רצף של שלוש עליות. תשואת ה-10 שנים כ-5.07%, ה-WTI עלה ב-1.2% ל-$87.47 והזהב ב-1.6% (The Company Chronicle, US News America). אחרי הסגירה: Salesforce ירדה בכ-10% על תחזית חלשה, Snowflake עלתה בכ-8.5%.",
    "idx": [
@@ -137589,6 +137589,78 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-03-okta-nsa-premarket",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "OKTA"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Okta עולה כ-7% במסחר המקדים אחרי אזהרת ה-NSA על הצפנה",
+   "body": "לפי The Fly, Okta עולה כ-7% לפני הפתיחה, יחד עם Palo Alto (כ-9%), CrowdStrike (כ-7%) ו-Fortinet (כ-6%), אחרי קריאת ה-NSA להאיץ את המעבר להצפנה פוסט-קוונטית. Amazon, Apple, Google, Microsoft ו-Anthropic הצטרפו להצהרה משותפת שתומכת במהלך.",
+   "src": "The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/morning-movers-cybersecurity-quantum-computing-stocks-jump-after-nsa-warning-thefly-news",
+   "time": "16:01"
+  },
+  {
+   "id": "2026-12-03-crm-guidance-premarket",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "CRM"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Salesforce יורדת כ-9% במסחר המקדים: תחזית הרבעון הרביעי מתחת לצפי",
+   "body": "ההכנסות ברבעון השלישי הגיעו ל-$11.63 מיליארד (צמיחה של 13%) והרווח המתואם ל-$4.14 למניה, שניהם מעל התחזיות, אבל תחזית ההכנסות והרווח לרבעון הרביעי נמוכה מהצפי. לפי Reuters המניה יורדת ב-9.4% לפני הפתיחה.",
+   "src": "Reuters / Yahoo Finance",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+   "time": "16:12"
+  },
+  {
+   "id": "2026-12-03-mu-goldman-upgrade",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "MU"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Goldman Sachs מעלה את Micron להמלצת Buy; המניה עולה כ-2% במסחר המקדים",
+   "body": "לפי Reuters, Micron עולה כ-2% לפני הפתיחה אחרי העלאת ההמלצה של Goldman Sachs, ביום שבו רוב מניות השבבים הגדולות יורדות.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+   "time": "16:12"
+  },
+  {
+   "id": "2026-12-03-snow-forecast-azure",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "SNOW"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Snowflake עולה כ-3% אחרי העלאת תחזית הכנסות המוצר לשנה",
+   "body": "לפי Reuters, Snowflake עולה ב-3.3% במסחר המקדים אחרי שהעלתה את תחזית הכנסות המוצר לשנה המלאה והרחיבה את השותפות עם Microsoft, כולל התחייבות של כמה מיליארדי דולרים ל-Azure לחמש שנים.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+   "time": "16:12"
+  },
+  {
+   "id": "2026-12-03-fedwatch-january-hike",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neg",
+   "title": "FedWatch: מעל 70% סיכוי להעלאת ריבית נוספת בינואר",
+   "body": "לפי Reuters, השוק מתמחר כמעט במלואה העלאת ריבית ברבע נקודה בפגישת הפד בשבוע הבא, וכלי FedWatch של CME מראה סיכוי של יותר מ-70% להעלאה נוספת בינואר. לפני דוח התעסוקה של נובמבר שיתפרסם מחר.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+   "time": "16:12"
+  },
   {
    "id": "2026-12-03-jobless-claims-181k",
    "date": "2026-12-03",
