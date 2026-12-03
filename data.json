@@ -4265,50 +4265,143 @@
  },
  "reports": [
   {
+   "id": "TD-2026-12",
+   "t": "TD",
+   "co": "Toronto-Dominion Bank",
+   "sector": "פיננסים",
+   "date": "2026-12-03",
+   "q": "Q4 FY26",
+   "epsAct": 2.44,
+   "epsEst": 2.49,
+   "epsYoy": 12,
+   "epsBasis": "מתואם (CAD)",
+   "revAct": 16.72,
+   "revEst": null,
+   "revYoy": null,
+   "guide": "given",
+   "guideText": "לשנת 2027: צמיחה של 8%–10% ברווח המתואם למניה ורכישה עצמית של יותר מ-C$10 מיליארד. יעד חיסכון העלויות המבני הועלה ל-C$4 מיליארד.",
+   "note": "כל הנתונים בדולר קנדי; הצפי לפי The Fly ו-FactSet. ההכנסות המתואמות הסתכמו ב-C$16.72 מיליארד, ולפי Seeking Alpha היו מעל הצפי.",
+   "react": "לפי Seeking Alpha המניה כמעט לא השתנתה אחרי הדוח.",
+   "hook": "רווח מעט מתחת לצפי, יעדים מועלים.",
+   "ir": "https://seekingalpha.com/news/4679050-td-bank-q4-earnings-miss-revenue-beats-ratchets-up-cost-cutting-guidance",
+   "call": [
+    "הבנק צופה צמיחה של 8%–10% ב-EPS המתואם ב-2027.",
+    "יעד החיסכון המבני הועלה ל-C$4 מיליארד."
+   ]
+  },
+  {
+   "id": "RY-2026-12",
+   "t": "RY",
+   "co": "Royal Bank of Canada",
+   "sector": "פיננסים",
+   "date": "2026-12-03",
+   "q": "Q4 FY26",
+   "epsAct": 4.13,
+   "epsEst": 4.15,
+   "epsYoy": 7,
+   "epsBasis": "מתואם (CAD)",
+   "revAct": 18.245,
+   "revEst": 18.48,
+   "revYoy": 6,
+   "guide": "none",
+   "note": "כל הנתונים בדולר קנדי; הצפי לפי The Fly. הרווח הנקי עלה ב-6% ל-C$5.785 מיליארד. ההפרשות להפסדי אשראי ירדו ל-C$913 מיליון מ-C$1.0 מיליארד ברבעון הקודם, ויחס CET1 ירד ל-13.3%. הדיבידנד הרבעוני הועלה ב-7% ל-C$1.89.",
+   "hook": "רווח והכנסות מעט מתחת לצפי, דיבידנד מועלה.",
+   "ir": "https://trendandticker.com/news/markets/banks/2026-12-03/rbc-ry-q4-profit-rises-capital-markets-slip-from-q3",
+   "call": [
+    "המנכ״ל דייב מקיי: ״אני בטוח שנמשיך לבנות את הבנק של העתיד״.",
+    "רווחי שוקי ההון ירדו ב-9% מהרבעון הקודם, בעיקר בגלל פחות הנפקות ומסחר חלש יותר באג״ח."
+   ],
+   "delta": "ה-EPS המתואם ירד ל-C$4.13 מ-C$4.28 ברבעון השלישי.",
+   "guideText": "",
+   "react": ""
+  },
+  {
+   "id": "BF-B-2026-12",
+   "t": "BF-B",
+   "co": "Brown-Forman",
+   "sector": "צריכה בסיסית",
+   "date": "2026-12-03",
+   "q": "Q2 FY27",
+   "epsAct": 0.48,
+   "epsEst": null,
+   "epsYoy": 2,
+   "epsBasis": "מדולל",
+   "revAct": 1.015,
+   "revEst": null,
+   "revYoy": -2,
+   "guide": "inline",
+   "guideText": "התחזית לשנת הכספים 2027 אושרה: מכירות אורגניות יציבות וירידה של 3%–5% ברווח התפעולי האורגני; שיעור מס של 20%–22%.",
+   "note": "המכירות ירדו ב-2% (3% אורגני), והרווח התפעולי עלה ב-1% ל-$308 מיליון. המרווח הגולמי ירד ל-58.4% מ-59.3%. במחצית הראשונה ירדו המכירות האורגניות בארה״ב ב-3%.",
+   "hook": "מכירות יורדות, תחזית נשארת.",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000014693/000001469326000055/fy27_q2xer-wdataevergreen.htm",
+   "call": [
+    "המנכ״ל לוסון וייטינג: ״התנאים נשארים חלשים בארצות הברית ובכמה שווקים מפותחים״.",
+    "לדבריו, הצמיחה של New Mix ו-Jack Daniel's Tennessee Blackberry תומכת בתחזית."
+   ],
+   "react": ""
+  },
+  {
+   "id": "PVH-2026-12",
+   "t": "PVH",
+   "co": "PVH Corp.",
+   "sector": "צריכה מחזורית",
+   "date": "2026-12-03",
+   "q": "Q3 FY26",
+   "epsAct": 2.87,
+   "epsEst": null,
+   "epsYoy": 1,
+   "epsBasis": "מתואם",
+   "revAct": 2.272,
+   "revEst": null,
+   "revYoy": -1,
+   "guide": "below",
+   "guideText": "לשנת 2026: ירידה של 1%–2% בהכנסות (קודם: יציבות) ו-EPS מתואם של $11.95–12.10 (קודם $11.80–12.10). לרבעון הרביעי: ירידה של 2%–4% בהכנסות ו-EPS מתואם של $3.40–3.55 (אשתקד $3.82).",
+   "note": "ה-EPS המתואם מעל תחזית החברה ($2.50–2.65). Tommy Hilfiger ו-Calvin Klein ירדו כל אחת ב-1%; אירופה ירדה ב-6% ואמריקה עלתה ב-5%. תוכנית חיסכון: קיצוץ של כ-4% מכוח האדם וחיסכון של $100 מיליון לפחות ב-2027.",
+   "hook": "רווח מעל התחזית, תחזית הכנסות מקוצצת.",
+   "ir": "https://www.stocktitan.net/news/PVH/pvh-corp-reports-2026-third-quarter-p5j6sfytan13.html",
+   "react": ""
+  },
+  {
    "id": "DG-2026-12",
    "t": "DG",
    "co": "Dollar General Corporation",
-   "sector": "",
+   "sector": "צריכה בסיסית",
    "date": "2026-12-03",
    "q": "Q3 FY26",
    "epsAct": 1.49,
-   "epsEst": 1.46,
-   "epsYoy": null,
-   "epsBasis": "מתואם",
+   "epsEst": null,
+   "epsYoy": 16,
+   "epsBasis": "מדולל",
    "revAct": 11.1325,
-   "revEst": 11.4727,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/DG",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revEst": null,
+   "revYoy": 4.5,
+   "guide": "raised",
+   "guideText": "לשנת 2026: צמיחה של 4.1%–4.3% במכירות (קודם 4.0%–4.3%), מכירות זהות +2.6%–2.9% (קודם 2.5%–2.9%) ו-EPS של $7.90–8.00 (קודם $7.80–8.00).",
+   "note": "המכירות הזהות עלו ב-3.1% (תנועת לקוחות +1.4%, סל ממוצע +1.6%), רבעון שישי ברציפות של עלייה בתנועה. המרווח הגולמי עלה ל-30.6% בסיוע החזרי מכסים. הצפי לרווח ולהכנסות שונה בין המקורות (Newsquawk: $1.41 ו-$11.1 מיליארד; Finnhub: $1.46 ו-$11.47 מיליארד), ולכן לא הוצג.",
+   "react": "המניה ירדה כ-5% במסחר המקדים (RTTNews).",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm",
+   "hook": "רווח +16%, תחזית מועלית קלות, המניה יורדת."
   },
   {
    "id": "HRL-2026-12",
    "t": "HRL",
    "co": "Hormel Foods Corporation",
-   "sector": "",
+   "sector": "צריכה בסיסית",
    "date": "2026-12-03",
    "q": "Q4 FY26",
-   "epsAct": 0.33,
+   "epsAct": 0.34,
    "epsEst": 0.38,
-   "epsYoy": null,
+   "epsYoy": 6,
    "epsBasis": "מתואם",
-   "revAct": 3.1019,
+   "revAct": 3.1,
    "revEst": 3.1593,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/HRL",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revYoy": -2.6,
+   "guide": "below",
+   "guideText": "לשנת 2027: מכירות של $13.0–13.3 מיליארד (+7%–10%, כולל רכישת Brakebush; אורגני 0%–3%) ו-EPS מתואם של $1.32–1.42, מול צפי של $1.57 לפי Unusual Whales.",
+   "note": "המכירות ירדו ב-2.6% (1.5% אורגני) והנפח ב-5.2%, בעיקר בגלל מכירות הודו וחזיר כסחורה בתחום הקמעונאי. המכירות הבינלאומיות האורגניות עלו ב-12.5%. הדיבידנד הועלה ב-1%, השנה ה-61 ברציפות.",
+   "react": "המניה ירדה כ-7.3% במסחר המקדים (Unusual Whales).",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000069/hrlearningsrelease2026q4.htm",
+   "hook": "תחזית 2027 מתחת לצפי."
   },
   {
    "id": "KR-2026-12",
@@ -4319,19 +4412,23 @@
    "q": "Q3 FY26",
    "epsAct": 1.23,
    "epsEst": 1.2,
-   "epsYoy": null,
+   "epsYoy": 17,
    "epsBasis": "מתואם",
    "revAct": 34.874,
    "revEst": 35.5962,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/KR",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revYoy": 3,
+   "guide": "raised",
+   "guideText": "תחזית ה-EPS המתואם ל-2026 הועלתה ל-$5.20–5.35 (מ-$5.10–5.30); תחזית המכירות הזהות (0.2%–0.8%) נשארה, והחברה צופה להגיע לקצה התחתון שלה. תזרים חופשי: $2.7–2.9 מיליארד.",
+   "note": "המכירות הזהות ללא דלק עלו ב-0.1% בלבד (2.6% לפני שנה), מול צפי של 0.6% לפי LSEG. מכירות האונליין עלו ב-16%, והמרווח הגולמי ירד ל-22.7% מ-22.8%. אושרה תוכנית רכישה עצמית חדשה של $2 מיליארד.",
+   "react": "המניה ירדה כ-2.9% במסחר המקדים (Unusual Whales).",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000056873/000110465926134087/tm2630942d1_ex99-1.htm",
+   "hook": "רווח מעל הצפי, מכירות זהות כמעט ללא צמיחה.",
+   "call": [
+    "המנכ״ל גרג פוראן: ״הגדלת המכירות היא העדיפות העליונה שלנו״.",
+    "לפי Reuters, הלקוחות עוברים למוצרים זולים יותר.",
+    "החברה צופה מכירות זהות ורווח תפעולי בקצה התחתון של הטווחים."
+   ],
+   "delta": "תחזית ה-EPS לשנה הועלתה, אך החברה הנמיכה את הציפייה למכירות הזהות לקצה התחתון של הטווח."
   },
   {
    "id": "VSXY-2026-12",
@@ -4344,17 +4441,15 @@
    "epsEst": 0.01,
    "epsYoy": null,
    "epsBasis": "מתואם",
-   "revAct": 1.6368,
+   "revAct": 1.637,
    "revEst": 1.6473,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "revYoy": 11,
+   "guide": "raised",
+   "guideText": "לשנת 2026: מכירות של $7.197–7.237 מיליארד (קודם $7.10–7.18 מיליארד) ו-EPS מתואם של $4.55–4.70. לרבעון הרביעי: מכירות של $2.39–2.43 מיליארד ו-EPS מתואם של $3.00–3.15.",
+   "note": "המכירות הזהות עלו ב-10%, רבעון שישי ברציפות של צמיחה. החברה תסגור את Adore Me עד אמצע 2027, בעלות של $18–28 מיליון ברבעון הרביעי ועם הטבת מס חד-פעמית של $115–130 מיליון. ההפסד המתואם אשתקד היה $0.27 למניה.",
    "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/VSXY",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
+   "hook": "מכירות +11%, תחזית מועלית, Adore Me נסגרת."
   },
   {
    "id": "NTSK-2026-12",
@@ -45417,7 +45512,7 @@
   }
  ],
  "overview": {
-  "asOf": "03.12.2026 · 15:00",
+  "asOf": "03.12.2026 · 16:05",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45481,8 +45576,8 @@
     "tone": "neg"
    },
    {
-    "h": "סייבר וקוונטים עולים, הביטקוין קורס",
-    "t": "אחרי אזהרת ה-NSA וההצהרה המשותפת על הצפנה פוסט-קוונטית, Cloudflare עולה כ-10% במסחר המקדים, Palo Alto כ-9% ו-CrowdStrike כ-7%, ומניות הקוונטים בכ-9%–10%; הביטקוין ירד ב-11.9% ביממה לכ-$53,800, ו-Strategy ו-Coinbase יורדות.",
+    "h": "סייבר וקוונטים עולים, הביטקוין צונח",
+    "t": "אחרי אזהרת ה-NSA על הצפנה, Cloudflare עולה כ-10% במסחר המקדים, Palo Alto כ-9% ו-CrowdStrike כ-7%; הביטקוין ירד לפי CoinDesk עד $52,200, ירידה של 11% מאז חצות, ו-Strategy ו-Coinbase יורדות.",
     "tone": "neu"
    },
    {
@@ -45496,9 +45591,9 @@
     "tone": "neu"
    },
    {
-    "h": "Kroger ו-Dollar General העלו תחזיות רווח",
-    "t": "Kroger הרוויחה $1.23 למניה והעלתה את תחזית הרווח ל-$5.20–5.35, אך המכירות הזהות עלו ב-0.1% בלבד; ב-Dollar General המכירות הזהות עלו ב-3.1% והרווח ב-16.4% ל-$1.49 למניה.",
-    "tone": "neu"
+    "h": "דוחות הבוקר: לחץ על הצרכן",
+    "t": "Kroger העלתה את תחזית הרווח ל-$5.20–5.35 אבל המכירות הזהות עלו ב-0.1% בלבד (צפי 0.6%); Hormel יורדת כ-7% אחרי תחזית 2027 של $1.32–1.42 למניה (צפי $1.57), ו-Dollar General כ-5% למרות העלאת התחזית.",
+    "tone": "neg"
    }
   ],
   "macro": {
@@ -45570,7 +45665,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612031500,
+  "rev": 202612031605,
   "market": {
    "note": "סגירה ביום רביעי, 2.12.2026: הסבב מהטכנולוגיה לבריאות ולאנרגיה דחף את הדאו לעלייה, בעוד מדד השבבים ירד ב-2.59% ו-Nvidia ב-3.16%. ה-S&P 500 והנאסד״ק סיימו רצף של שלוש עליות. תשואת ה-10 שנים כ-5.07%, ה-WTI עלה ב-1.2% ל-$87.47 והזהב ב-1.6% (The Company Chronicle, US News America). אחרי הסגירה: Salesforce ירדה בכ-10% על תחזית חלשה, Snowflake עלתה בכ-8.5%.",
    "idx": [
@@ -45782,7 +45877,7 @@
       "rev": 0.13
      }
     ],
-    "econ": ""
+    "econ": "תביעות אבטלה 15:30 · ISM שירותים לנובמבר (צפי 54.7) · PMI שירותים סופי · הזמנות מפעלים לאוקטובר"
    },
    {
     "d": "שישי 4.12",
@@ -137472,19 +137567,399 @@
  },
  "news": [
   {
-   "id": "2026-12-03-hsy-built-brands",
+   "id": "2026-12-03-consumer-trade-down",
    "date": "2026-12-03",
-   "k": "stock",
+   "t": [
+    "KR",
+    "HRL",
+    "DG"
+   ],
+   "tag": "צרכנות",
+   "tone": "neg",
+   "title": "Kroger, Hormel ו-Dollar General: סימני לחץ על הצרכן בדוחות הבוקר",
+   "body": "לפי Reuters, המכירות הזהות של Kroger עלו ב-0.1% בלבד מול צפי של 0.6% (LSEG), כשלקוחות עוברים למוצרים זולים יותר. מנכ״ל Hormel אמר שהחברה צופה ״סביבה צרכנית מאתגרת״ גם ב-2027, והמניה ירדה בכ-7.3% במסחר המקדים; Dollar General ירדה בכ-5% למרות העלאת הקצה התחתון של התחזית.",
+   "src": "Reuters / Hormel / RTTNews",
+   "url": "https://wsau.com/2026/12/03/grocer-kroger-misses-comparable-sales-estimate-as-consumers-trade-down/",
+   "time": "15:45"
+  },
+  {
+   "id": "2026-12-03-premarket-etfs",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "לפני הפתיחה: SPY יורד ב-1.2%, QQQ ב-1.3%",
+   "body": "לפי Unusual Whales, ב-07:45 שעון ניו יורק נסחרו קרנות המדדים בירידה: SPY ב-1.2%, QQQ ב-1.3%, DIA ב-1.1% ו-IWM ב-0.8%. Salesforce ירדה כ-8.8% במסחר המקדים ו-Hormel כ-7.3%, בעוד Snowflake עלתה כ-4.6% ו-Five Below כ-5%.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03",
+   "time": "14:47"
+  },
+  {
+   "id": "2026-12-03-bitcoin-52k",
+   "date": "2026-12-03",
+   "t": [
+    "MSTR",
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין ממשיך לרדת: שפל של כ-$52,200",
+   "body": "לפי CoinDesk, הביטקוין ירד בעד 11% מאז חצות (UTC) לשפל של $52,200, אחרי שה-NSA, CISA והבית הלבן קראו להאיץ את המעבר להצפנה עמידה לקוונטים. לפי CoinDesk, ההנחיה כוונה למערכות ממשל וביטחון ולא לביטקוין; האית׳ר נסחר סביב $1,530.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+   "time": "15:13"
+  },
+  {
+   "id": "2026-12-03-pentagon-nyt-hormuz",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "הפנטגון: ״רוב״ דיווח ה-NYT על הלחימה בהורמוז אינו מדויק",
+   "body": "ה-New York Times דיווח, בהסתמך על גורמים אמריקאים, שהלחימה סביב מצר הורמוז בעוצמה הגבוהה מזה חודשים ושהכוחות האמריקאיים ספגו יותר נזק משהפנטגון פרסם; לפי הדיווח, לפחות 15 ספינות מסחריות נפגעו במחצית השנייה של נובמבר. דובר הפנטגון שון פרנל אמר ש״רוב״ הדיווח אינו מדויק, בלי לפרט, ומזכיר המדינה רוביו אמר שארה״ב אינה מעורבת בפעולות לחימה גדולות נגד איראן.",
+   "src": "The Boston Report (לפי NYT)",
+   "url": "https://thebostonreport.com/2026/12/03/hormuz-fighting-heavier-than-pentagon-disclosed-nyt",
+   "time": "15:50"
+  },
+  {
+   "id": "2026-12-03-bessent-iran-oil",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בסנט: מסע הסנקציות ״עצר את סחר הנפט״ של איראן",
+   "body": "שר האוצר סקוט בסנט כתב ב-X שמסע הלחץ הכלכלי על איראן, בתוך 100 יום מתחילתו, ״עצר את סחר הנפט של המשטר״, הוריד את המטבע שלה לשפל ונתק את גישתה לרשתות פיננסיות מרכזיות. הנתונים לא פורסמו, והטענות לא אומתו באופן עצמאי.",
+   "src": "JNS (לפי חשבון ה-X של בסנט)",
+   "url": "https://www.jns.org/news/u-s-news/bessent-us-economic-pressure-campaign-has-halted-irans-oil-trade",
+   "time": "15:52"
+  },
+  {
+   "id": "2026-12-03-california-kalshi",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "קליפורניה תובעת את Kalshi: ״פלטפורמת הימורי ספורט לא חוקית״",
+   "body": "התובע הכללי של קליפורניה רוב בונטה הגיש תביעה בבית המשפט בסקרמנטו נגד שוק התחזיות Kalshi, בטענה שחוזי האירועים בספורט מפרים את חוקי ההימורים של המדינה. לפי ההודעה, מדי יום מהומרים בפלטפורמה כמעט $800 מיליון; המדינה מבקשת צו מניעה, קנסות והשבת רווחים.",
+   "src": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+   "time": "15:55"
+  },
+  {
+   "id": "2026-12-03-today-agenda",
+   "date": "2026-12-03",
+   "t": [
+    "VEEV",
+    "DOCU",
+    "ULTA"
+   ],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "היום: מדד ה-ISM לשירותים, ואחרי הסגירה Veeva, DocuSign ו-Ulta",
+   "body": "לפי Yahoo Finance, מדד ה-ISM לשירותים לנובמבר צפוי לעלות ל-54.7 מ-54.5, ויתפרסמו גם מדד ה-PMI הסופי של S&P Global והזמנות המפעלים לאוקטובר. אחרי הסגירה ידווחו בין השאר Veeva, DocuSign, Ulta Beauty, SentinelOne, UiPath, Samsara, Guidewire ו-Cooper.",
+   "src": "Yahoo Finance",
+   "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-03-pvh-q3",
+   "date": "2026-12-03",
+   "t": [
+    "PVH"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "PVH: רווח מתואם של $2.87 מעל התחזית, אבל תחזית ההכנסות לשנה קוצצה",
+   "body": "ההכנסות ברבעון השלישי ירדו ב-1% ל-$2.27 מיליארד והרווח המתואם הגיע ל-$2.87 למניה, מעל תחזית החברה ($2.50–2.65). לשנה כולה PVH צופה כעת ירידה של 1%–2% בהכנסות (קודם: יציבות), ומשיקה תוכנית חיסכון שכוללת קיצוץ של כ-4% מכוח האדם.",
+   "src": "PVH (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/PVH/pvh-corp-reports-2026-third-quarter-p5j6sfytan13.html",
+   "time": "12:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-hrl-q4",
+   "date": "2026-12-03",
+   "t": [
+    "HRL"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Hormel יורדת כ-7% במסחר המקדים: תחזית 2027 מתחת לצפי",
+   "body": "החברה צופה ב-2027 רווח מתואם של $1.32–1.42 למניה; לפי Unusual Whales הצפי היה $1.57. ברבעון הרביעי ירדו המכירות ב-2.6% ל-$3.1 מיליארד והנפח ב-5.2%, והרווח המתואם עלה ל-$0.34 למניה מ-$0.32.",
+   "src": "Hormel (8-K) / Unusual Whales",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000069/hrlearningsrelease2026q4.htm",
+   "time": "13:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-bfb-q2",
+   "date": "2026-12-03",
+   "t": [
+    "BF-B"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Brown-Forman: המכירות ירדו ב-2%; ״התנאים נשארים חלשים בארה״ב״",
+   "body": "ברבעון השני של שנת הכספים 2027 ירדו המכירות ב-2% לכ-$1.0 מיליארד (3% אורגני), והרווח למניה עלה ל-$0.48 מ-$0.47. החברה אישרה מחדש את התחזית: מכירות אורגניות יציבות וירידה של 3%–5% ברווח התפעולי האורגני.",
+   "src": "Brown-Forman (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000014693/000001469326000055/fy27_q2xer-wdataevergreen.htm",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-vsxy-q3",
+   "date": "2026-12-03",
+   "t": [
+    "VSXY"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Victoria's Secret: המכירות עלו ב-11%; החברה תסגור את Adore Me",
+   "body": "ההכנסות ברבעון השלישי עלו ל-$1.637 מיליארד, מעל תחזית החברה, והמכירות הזהות עלו ב-10%; הרווח המתואם היה $0.00 למניה לעומת הפסד של $0.27 אשתקד. תחזית המכירות לשנה הועלתה ל-$7.197–7.237 מיליארד, והחברה תסיים את פעילות Adore Me עד אמצע 2027.",
+   "src": "Victoria's Secret (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
+   "time": "13:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-hsy-built",
+   "date": "2026-12-03",
    "t": [
     "HSY"
    ],
    "tag": "רכישה",
    "tone": "neu",
-   "title": "Hershey תרכוש את יצרנית חטיפי החלבון BUILT Brands תמורת $2.8 מיליארד במזומן",
-   "body": "לפי ההודעה, המחיר נטו בניכוי הטבות מס מוערכות הוא כ-$2.3 מיליארד, ותיתכן תמורה מותנית של עד $400 מיליון. BUILT היא מותג חטיפי החלבון השני בגודלו בארה״ב; ההשלמה צפויה ברבעון הראשון של 2027, ו-Hershey צופה שהעסקה תתרום לרווח למניה כבר בשנה הראשונה.",
-   "src": "Hershey (8-K, SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
-   "time": "14:00"
+   "title": "Hershey תרכוש את יצרנית חטיפי החלבון Built תמורת $2.8 מיליארד",
+   "body": "לפי Reuters, העסקה במזומן צפויה להיסגר ברבעון הראשון של 2027. חטיפי Built נמכרים באונליין וברשתות כמו Costco ו-CVS.",
+   "src": "Reuters",
+   "url": "https://kfgo.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2-8-billion",
+   "time": "13:07",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-biib-litifilimab",
+   "date": "2026-12-03",
+   "t": [
+    "BIIB"
+   ],
+   "tag": "FDA",
+   "tone": "neu",
+   "title": "Biogen: litifilimab הצליחה בלופוס עורי ונכשלה בלופוס מערכתי",
+   "body": "בניסוי שלב 3 AMETHYST בלופוס עורי (455 מטופלים) עמדה התרופה ביעד העיקרי (p=0.0001), ו-Biogen תדון עם הרגולטורים בהגשה. שני ניסויי TOPAZ בלופוס מערכתי (SLE) לא עמדו ביעד העיקרי.",
+   "src": "HCPLive / Biogen",
+   "url": "https://www.hcplive.com/view/litifilimab-meets-primary-end-point-in-cle-misses-in-sle-phase-3-trials",
+   "time": "11:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-odfl-nov",
+   "date": "2026-12-03",
+   "t": [
+    "ODFL"
+   ],
+   "tag": "תחבורה",
+   "tone": "pos",
+   "title": "Old Dominion: ההכנסה ליום בנובמבר עלתה ב-20.6%",
+   "body": "הטונאז׳ היומי עלה ב-3.2% ומספר המשלוחים ליום ירד ב-0.8%; ההכנסה לכל 100 ליברות ברבעון עד כה עלתה ב-18.4% (5.6% ללא היטל הדלק).",
+   "src": "Old Dominion (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000878927/000087892726000037/odfl-ex99_1.htm",
+   "time": "12:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-vrtx-povetacicept",
+   "date": "2026-12-03",
+   "t": [
+    "VRTX"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Vertex עלתה ב-3% אחרי שהמנכ״לית אמרה שאפשר לענות לשאלות ה-FDA",
+   "body": "רשמה קוולרמני אמרה בכנס Evercore ISI ששאלות ה-FDA על povetacicept, תרופת הכליה של החברה, יכולות להיפתר בנתונים הקיימים ללא מחקרים חדשים. מועד ההחלטה נדחה ל-28 בפברואר 2027; המניה עלתה ביום רביעי ב-3.02% ל-$535.41.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9235473/vertex-pharmaceuticals-stocks-climb-302-as-ceo-calls-fda-questions-addressable",
+   "time": "12:23",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-iqv-truist",
+   "date": "2026-12-03",
+   "t": [
+    "IQV"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Truist מעלה את מחיר היעד ל-IQVIA ל-$350",
+   "body": "לפי Yahoo, Truist העלתה את היעד אחרי יום המשקיעים של החברה, בצפי לצמיחה בשיעור חד-ספרתי גבוה ב-2027 ושיפור בביקושים לניסויים קליניים; המניה עלתה ב-4.75%.",
+   "src": "Yahoo (Finnhub)",
+   "url": "https://finnhub.io/api/news?id=5dff5bedd2f0a5a4c05e94b96409cb56349a2d50f4d679782039149a38868aed",
+   "time": "13:24",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-t-wells-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "T"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Wells Fargo מעלה את AT&T ל-Equal Weight; יעד $23",
+   "body": "Wells Fargo העלתה את ההמלצה מ-Underweight ואת היעד מ-$20 ל-$23, בנימוק מיצוב החברה בסיבים ובחבילות משולבות מול הסיכון בסלולר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/att-stock-rating-upgraded-by-wells-fargo-to-equal-weight-on-fiber-outlook-93CH-5063921",
+   "time": "13:21",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-tmus-wells-downgrade",
+   "date": "2026-12-03",
+   "t": [
+    "TMUS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את T-Mobile ל-Underweight",
+   "body": "ההורדה מ-Equal Weight, לפי Investing.com, נובעת מחששות לגבי האינטרנט האלחוטי הביתי (FWA) והרווחים. Wells Fargo מדרגת את Verizon ראשונה ואת AT&T שנייה מבין שלוש החברות.",
+   "src": "Investing.com / MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "13:21",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-hon-db-downgrade",
+   "date": "2026-12-03",
+   "t": [
+    "HON"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Deutsche Bank מורידה את Honeywell ל-Hold אחרי הראלי",
+   "body": "לפי MarketScreener, Deutsche Bank הורידה את ההמלצה מ-Buy ל-Hold עם יעד של $254; לפי TheFly, הנימוק הוא התמחור אחרי העליות במניה.",
+   "src": "MarketScreener / TheFly",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-cart-loop-downgrade",
+   "date": "2026-12-03",
+   "t": [
+    "CART"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Loop Capital מורידה את Instacart ל-Hold",
+   "body": "לפי MarketScreener, Loop Capital הורידה את המלצת Maplebear (Instacart) מ-Buy ל-Hold.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-clf-jefferies-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "CLF"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Jefferies מעלה את Cleveland-Cliffs ל-Buy, יעד $14",
+   "body": "לפי MarketScreener, Jefferies העלתה את המלצת יצרנית הפלדה מ-Hold ל-Buy עם מחיר יעד של $14.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-ctva-bnp-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "CTVA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "BNP Paribas מעלה את Corteva ל-Outperform",
+   "body": "לפי MarketScreener, BNP Paribas העלתה את המלצת חברת הזרעים וההדברה מ-Neutral ל-Outperform.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-axta-ubs-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "AXTA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS מעלה את Axalta ל-Buy",
+   "body": "לפי MarketScreener, UBS העלתה את המלצת יצרנית הצבעים והציפויים מ-Neutral ל-Buy.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-ce-ubs-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "CE"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS מעלה את Celanese ל-Buy",
+   "body": "לפי MarketScreener, UBS העלתה את המלצת חברת הכימיקלים מ-Neutral ל-Buy.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-maa-scotia-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "MAA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Scotiabank מעלה את Mid-America Apartment ל-Sector Perform",
+   "body": "לפי MarketScreener, Scotiabank העלתה את ההמלצה מ-Sector Underperform ל-Sector Perform עם יעד של $122.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-cpt-scotia-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "CPT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Scotiabank מעלה את Camden Property ל-Sector Perform",
+   "body": "לפי MarketScreener, Scotiabank העלתה את המלצת קרן הנדל״ן מ-Sector Underperform ל-Sector Perform עם יעד של $98.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/analyst-recommendations-at-t-corteva-salesforce-stellantis-amazona--ce7851ddda88f023",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-mrk-keytruda-sbla",
+   "date": "2026-12-03",
+   "t": [
+    "MRK"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA קיבל לבדיקה את בקשות Merck ל-Keytruda בסרטן רירית הרחם",
+   "body": "הבקשות נוגעות ל-Keytruda ול-Keytruda Qlex כטיפול יחיד בחלק מהחולות בסרטן רירית הרחם מתקדם או חוזר מסוג dMMR.",
+   "src": "Merck (Finnhub)",
+   "url": "https://finnhub.io/api/news?id=0eecdcd9425145bf9de71e09c81d4f682a15f4c37855754537e3ec4c489b7b67",
+   "time": "13:45",
+   "k": "stock"
   },
   {
    "id": "2026-12-03-trump-permitting-signing",
