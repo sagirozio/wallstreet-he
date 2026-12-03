@@ -45325,7 +45325,7 @@
   }
  ],
  "overview": {
-  "asOf": "03.12.2026 · 12:57",
+  "asOf": "03.12.2026 · 14:15",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45389,8 +45389,8 @@
     "tone": "neg"
    },
    {
-    "h": "קוונטים וסייבר עולים, הביטקוין קורס",
-    "t": "אחרי ההצהרה המשותפת על הצפנה פוסט-קוונטית, Cloudflare עולה כ-10% במסחר המקדים ו-Quantinuum, IonQ ו-Rigetti בכ-9%–10%; הביטקוין ירד ב-11.9% ביממה לכ-$53,800, שפל של יותר משנתיים, ו-Strategy ו-Coinbase יורדות.",
+    "h": "סייבר וקוונטים עולים, הביטקוין קורס",
+    "t": "אחרי אזהרת ה-NSA וההצהרה המשותפת על הצפנה פוסט-קוונטית, Cloudflare עולה כ-10% במסחר המקדים, Palo Alto כ-9% ו-CrowdStrike כ-7%, ומניות הקוונטים בכ-9%–10%; הביטקוין ירד ב-11.9% ביממה לכ-$53,800, ו-Strategy ו-Coinbase יורדות.",
     "tone": "neu"
    },
    {
@@ -45404,8 +45404,8 @@
     "tone": "neg"
    },
    {
-    "h": "היום: Kroger ו-Dollar General",
-    "t": "שתי רשתות הקמעונאות מדווחות לפני הפתיחה; העלאת ריבית ב-9 בדצמבר מתומחרת כמעט בוודאות.",
+    "h": "Kroger ו-Dollar General העלו תחזיות רווח",
+    "t": "Kroger הרוויחה $1.23 למניה והעלתה את תחזית הרווח ל-$5.20–5.35, אך המכירות הזהות עלו ב-0.1% בלבד; ב-Dollar General המכירות הזהות עלו ב-3.1% והרווח ב-16.4% ל-$1.49 למניה.",
     "tone": "neu"
    }
   ],
@@ -45478,7 +45478,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612031257,
+  "rev": 202612031415,
   "market": {
    "note": "סגירה ביום רביעי, 2.12.2026: הסבב מהטכנולוגיה לבריאות ולאנרגיה דחף את הדאו לעלייה, בעוד מדד השבבים ירד ב-2.59% ו-Nvidia ב-3.16%. ה-S&P 500 והנאסד״ק סיימו רצף של שלוש עליות. תשואת ה-10 שנים כ-5.07%, ה-WTI עלה ב-1.2% ל-$87.47 והזהב ב-1.6% (The Company Chronicle, US News America). אחרי הסגירה: Salesforce ירדה בכ-10% על תחזית חלשה, Snowflake עלתה בכ-8.5%.",
    "idx": [
@@ -137379,6 +137379,89 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-03-panw-premarket-nsa",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "PANW"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Palo Alto עולה כ-9% במסחר המקדים עם גל מניות הסייבר אחרי אזהרת ה-NSA",
+   "body": "לפי Yahoo Finance, מניות הסייבר עולות אחרי התראה של ה-NSA שלפיה ממצאים של חברות AI מהווים ״איום משמעותי״ על מערכות הצפנה, ושמונה חברות טכנולוגיה גדולות קראו לעבור להצפנה פוסט-קוונטית; Cloudflare עולה כ-10% ו-CrowdStrike כ-7%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+   "time": "12:25"
+  },
+  {
+   "id": "2026-12-03-kr-q3",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "KR"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Kroger: רווח מתואם של $1.23 למניה ברבעון השלישי; תחזית הרווח השנתית הועלתה",
+   "body": "ההכנסות עלו ל-$34.9 מיליארד (לעומת $33.9 מיליארד), והמכירות בחנויות הזהות ללא דלק עלו ב-0.1% בלבד לעומת 2.6% לפני שנה. תחזית הרווח המתואם ל-2026 הועלתה ל-$5.20–5.35 למניה, ותחזית המכירות הזהות (0.2%–0.8%) נשארה, אך החברה צופה להגיע לקצה התחתון.",
+   "src": "Kroger (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
+   "time": "13:45"
+  },
+  {
+   "id": "2026-12-03-dg-q3",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "DG"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Dollar General: המכירות בחנויות הזהות עלו ב-3.1%; הקצה התחתון של התחזית הועלה",
+   "body": "ההכנסות ברבעון השלישי עלו ב-4.5% ל-$11.13 מיליארד והרווח המדולל למניה עלה ב-16.4% ל-$1.49. תחזית הרווח לשנה עודכנה ל-$7.90–8.00 למניה (מ-$7.80–8.00), והחברה צופה רכישה עצמית של עד $700 מיליון.",
+   "src": "Dollar General (Stock Titan)",
+   "url": "https://www.stocktitan.net/news/DG/dollar-general-corporation-reports-third-quarter-2026-h8ll2365vr5r.html",
+   "time": "13:50"
+  },
+  {
+   "id": "2026-12-03-asml-dutch-parliament",
+   "date": "2026-12-03",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "הפרלמנט ההולנדי קרא לארה״ב לעצור מגבלות יצוא חדשות על ASML",
+   "body": "לפי Newsquawk ו-Bloomberg, הבית התחתון בהולנד אישר החלטה שקוראת לארה״ב לעצור את הצעת החוק שמגבילה את מכירות ASML לסין. ההחלטה אינה מחייבת: מדיניות היצוא נקבעת בידי ממשלת הולנד.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/dutch-parliament-calls-on-the-us-to-halt-new-export-controls-on-asml-asml-na",
+   "time": "11:21"
+  },
+  {
+   "id": "2026-12-03-eu-pmi-final",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neu",
+   "title": "מדדי מנהלי הרכש הסופיים בשירותים: גוש האירו 51.4, בריטניה 53.3",
+   "body": "בגרמניה עלה המדד ל-55.1 מול צפי של 54.0, ובצרפת ל-47.7 מול 46.6, אבל איטליה (49.1) וספרד (51.5) היו מתחת לצפי. מדד המחירים ליצרן בגוש האירו עלה ב-1.7% באוקטובר וב-13.1% בשנה, מעל הצפי.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/duvnuqp5t7ag7x6h7u31vjat/newsquawk-daily-us-opening-news-3rd-december-2026",
+   "time": "12:43"
+  },
+  {
+   "id": "2026-12-03-capital-gains-indexing",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "הבית הלבן ידון ביום שישי בהצמדת מס רווחי ההון לאינפלציה",
+   "body": "לפי Washington Examiner, יו״ר המועצה הכלכלית הלאומית קווין הסט אמר שבכירים בבית הלבן ייפגשו כדי לבחון אפשרויות ביצועיות לנשיא טראמפ להצמיד את בסיס העלות של נכסים לאינפלציה. פקיד בבית הלבן לא אמר אם ניתן לעשות זאת ללא חקיקה.",
+   "src": "Washington Examiner",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4820615/white-house-considers-indexing-capital-gains-inflation/",
+   "time": "23:53"
+  },
   {
    "id": "2026-12-03-nvidia-commerce-guardrails-china-input",
    "date": "2026-12-03",
