@@ -59,6 +59,8 @@ def _lst(mask, r, rev=False):
 # the stocks behind the counts (for the day-by-day tracking under the breadth table)
 row["L"] = {"hi": _lst(high.iloc[-1] >= hi52, r1), "lo": _lst(low.iloc[-1] <= lo52, r1, True),
             "u": _lst(r21 >= 10, r21), "n": _lst(r21 <= -10, r21, True)}
+# counts = list lengths, so a stock with no return today (dropped from the list) is not counted either
+row.update(hi=len(row["L"]["hi"]), lo=len(row["L"]["lo"]), up10=len(row["L"]["u"]), dn10=len(row["L"]["n"]))
 # 52-week high/low reference (last 251 sessions incl. today, from intraday highs/lows) for tomorrow's intraday breadth
 data["ts"] = int(__import__("time").time())   # newer than intra.json -> the site uses core.json
 data["hl52"] = {"d": last.strftime("%Y-%m-%d"),
