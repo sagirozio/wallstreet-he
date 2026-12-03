@@ -12238,5 +12238,17 @@
 "COUR": [
 "Education & Training Services",
 "Consumer Defensive"
+],
+"PSQL": [
+"Computer Hardware",
+"Technology"
+],
+"MRTN": [
+"Trucking",
+"Industrials"
+],
+"AIP": [
+"Semiconductors",
+"Technology"
 ]
 }
