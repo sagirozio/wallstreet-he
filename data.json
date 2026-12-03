@@ -137592,6 +137592,21 @@
  },
  "news": [
   {
+   "id": "2026-12-03-amd-rotation",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "AMD"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "AMD עולה כ-6% ו-Intel כ-4% בזמן ש-Nvidia נלחצת בעדות בסנאט",
+   "body": "לפי 24/7 Wall St., סוחרי השבבים מסיטים כסף לחשיפה ל-AI ולמרכזי נתונים בלי הלחץ שמפעילה וושינגטון על Nvidia בעניין יצוא שבבים לסין. ברבעון השלישי צמחו הכנסות AMD ב-44.7% ל-$13.38 מיליארד, ותחזית הרבעון הרביעי עומדת על כ-$17 מיליארד.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/",
+   "time": "18:05"
+  },
+  {
    "id": "2026-12-03-tesla-spacex-merger-christmas",
    "date": "2026-12-03",
    "t": [
