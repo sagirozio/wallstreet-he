@@ -137380,6 +137380,367 @@
  },
  "news": [
   {
+   "id": "2026-12-03-futures-mixed-huang-day",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neu",
+   "title": "החוזים מעורבים לפני עדות הואנג: הדאו יורד, הנאסד״ק 100 עולה קלות",
+   "body": "לפי TipRanks, נכון ל-08:35 שעון ישראל החוזים על הנאסד״ק 100 עלו ב-0.2%, על הדאו ירדו ב-0.47% ועל ה-S&P 500 ב-0.11%. לפי נתוני החוזים על הריבית, הסיכוי להעלאת ריבית של 0.25% בהחלטת הפד ב-9 בדצמבר עומד על 92%.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/markets-anticipate-jensen-huangs-public-testimony",
+   "time": "08:32"
+  },
+  {
+   "id": "2026-12-03-europe-open-stoxx-alstom",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה עולה יום שני: ה-STOXX 600 מוסיף 0.3%; Alstom קופצת 3.9%",
+   "body": "לפי Reuters, ב-10:13 שעון ישראל עלה ה-STOXX 600 ב-0.3% ל-658.02 נקודות, אחרי סגירה בשיא של שבועיים אתמול. מדד הטכנולוגיה עלה ב-0.9% והתעשייה ב-1%; Daimler Truck עלתה ב-5.7%, ו-Alstom ב-3.9% אחרי שזכתה בחוזים בבריטניה בהיקף 1.7 מיליארד ליש״ט.",
+   "src": "Reuters (via Finwire)",
+   "url": "https://finwire.io/news/economy-news/european-shares-gain-on-industrials-tech-boost-ahead-of-huang-testimony-economic-data",
+   "time": "10:13"
+  },
+  {
+   "id": "2026-12-03-bitcoin-quantum-statement-56k",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין צונח ביותר מ-5% לכ-$56 אלף אחרי הצהרת חברות ה-AI על הצפנה",
+   "body": "לפי Reuters, הביטקוין ירד ביותר מ-5% לכ-$56,000, קרוב לשפל של שנתיים ($55,251) מהחודש שעבר, והאת׳ר ירד ל-$1,568. הירידה באה אחרי ש-OpenAI, Anthropic, Microsoft ו-Google, יחד עם Oracle ו-Apple, פרסמו הצהרה משותפת הקוראת לארגונים לעבור להצפנה עמידה למחשוב קוונטי.",
+   "src": "Reuters (via Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+   "time": "10:28"
+  },
+  {
+   "id": "2026-12-03-huang-senate-hearing-today",
+   "date": "2026-12-03",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "וושינגטון",
+   "tone": "neu",
+   "title": "היום ב-17:00: ג׳נסן הואנג מעיד בוועדת הבנקאות של הסנאט; תביעות האבטלה ב-15:30",
+   "body": "לפי אתר הוועדה, הדיון ״Protecting America's AI Advantage: Oversight of U.S. Export Controls״ נפתח ב-10:00 שעון וושינגטון (17:00 בישראל), והעד היחיד הוא מנכ״ל Nvidia. לפי IC Markets, תביעות האבטלה השבועיות יתפרסמו ב-15:30 ומדד ה-ISM לשירותים ב-17:00 שעון ישראל.",
+   "src": "Senate Banking Committee",
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+   "time": "11:55"
+  },
+  {
+   "id": "2026-12-02-wright-eo-state-energy-aid",
+   "date": "2026-12-02",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "שר האנרגיה רייט: הממשל מכין צו שיתנה סיוע פדרלי במדיניות האנרגיה של המדינות",
+   "body": "לפי Argus Media, שר האנרגיה כריס רייט אמר בכנס הגז של Energy Dialogues בוושינגטון שהממשל מכין צו נשיאותי שינצל סיוע פדרלי כדי ללחוץ על מדינות לשנות את מדיניות האנרגיה שלהן, וצפוי בחודשים הקרובים. רייט טען שמחירי החשמל גבוהים בכמעט 50% במדינות עם יעדי אנרגיה מתחדשת; פרטי הצו טרם פורסמו.",
+   "src": "Argus Media (via Wisevoter)",
+   "url": "https://wisevoter.com/world/us/2026/12/02/trump-order-pressure-states-energy-policy",
+   "time": "18:18"
+  },
+  {
+   "id": "2026-12-03-tesla-scraps-ai45-chip",
+   "date": "2026-12-03",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "The Information: Tesla ביטלה את שבב ה-AI4.5 לרכבים בגלל בעיות רוחב פס בזיכרון",
+   "body": "לפי Reuters, שציטט את The Information, אילון מאסק החליט לוותר על השבב אחרי בעיות בהעברת נתונים מהירה דיה; בנובמבר אמר מאסק שזיכרון השבב הוקטן מ-32GB ל-24GB. לפי הדיווח, Tesla שוקלת להתאים לרכבים את שבבי ה-AI5 וה-AI6, שתוכננו בעיקר לרובוטים ולמרכזי נתונים; החברה לא הגיבה.",
+   "src": "Reuters (via The Star)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-the-information-reports",
+   "time": "03:58"
+  },
+  {
+   "id": "2026-12-02-wmb-project-argo",
+   "date": "2026-12-02",
+   "t": [
+    "WMB"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Williams עולה כ-4% אחרי עסקת חשמל של 2.5 ג׳יגוואט עם ענקית ענן",
+   "body": "Williams חתמה על הסכם ל-20 שנה עם ״היפרסקיילר בדירוג השקעה״ לפרויקט Argo, ייצור חשמל של 2.5 ג׳יגוואט בטקסס; אספקה ראשונה צפויה ברבעון הרביעי של 2028. החברה אישרה את תחזית 2026 (EBITDA מתואם של $8.3–8.5 מיליארד) והמניה עלתה בכ-4% לפי Investing.com.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/williams-stock-jumps-on-25gigawatt-texas-power-deal-5062629",
+   "time": "23:28",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-stm-picadvanced",
+   "date": "2026-12-03",
+   "t": [
+    "STM"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "STMicroelectronics תרכוש את PICadvanced הפורטוגלית לחיזוק הסיליקון-פוטוניקה",
+   "body": "STMicroelectronics הודיעה על רכישת PICadvanced, חברה לתכנון מעגלים פוטוניים ואלקטרוניים, כדי להרחיב את פעילות מנועי התקשורת האופטית שלה. המחיר לא נמסר; ההשלמה צפויה עד סוף 2026.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414474/0/en/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced.html",
+   "time": "09:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-hum-raymond-james-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "HUM"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Raymond James מעלה את Humana ל-Strong Buy, מחיר יעד $520",
+   "body": "Raymond James העלתה את ההמלצה מ-Outperform ל-Strong Buy והשאירה יעד של $520, בנימוק ש״נקודת הכניסה אטרקטיבית״ אחרי הירידות בסקטור על רקע שינויי מדיניות ב-Medicare Advantage. המניה עלתה אתמול ב-5.25% לכ-$432.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/raymond-james-upgrades-humana-stock-to-strong-buy-on-selloff-entry-point-93CH-5063557",
+   "time": "10:01",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-kof-jefferies-downgrade",
+   "date": "2026-12-03",
+   "t": [
+    "KOF"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Jefferies מורידה את Coca-Cola FEMSA ל-Hold",
+   "body": "Jefferies הורידה את ההמלצה מ-Buy ל-Hold והעלתה את מחיר היעד ל-240 פזו מ-210, בנימוק של אפסייד מוגבל (כ-6%) אחרי עלייה של כ-26% מתחילת השנה; לדבריה ההורדה אינה נובעת מהיחלשות העסקים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/jefferies-downgrades-cocacola-femsa-stock-rating-to-hold-on-limited-upside-93CH-5063579",
+   "time": "10:16",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-stla-ubs-sell",
+   "date": "2026-12-03",
+   "t": [
+    "STLA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "UBS מורידה את Stellantis ל-Sell ומקצצת את היעד ל-2.80 אירו",
+   "body": "UBS הורידה את ההמלצה מ-Neutral ל-Sell והורידה את מחיר היעד ל-2.80 אירו מ-4.50, בגלל ספק בחזרה לתזרים חופשי חיובי ב-2027: נתח שוק חלש בארה״ב, פחות דגמים חדשים ועלויות חומרי גלם (פגיעה של כ-2 מיליארד אירו ב-2026–2027 לפי UBS). המניה נסחרה באירופה סביב 3.29 אירו.",
+   "src": "Goldesel.de",
+   "url": "https://goldesel.de/aktien/news/stellantis-aktie-ubs-stuft-auf-sell-ab-und-senkt-kursziel-auf-280-euro",
+   "time": "08:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-nvs-jpm-downgrade",
+   "date": "2026-12-03",
+   "t": [
+    "NVS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "JPMorgan מורידה את Novartis ל-Neutral, יעד 135 פרנק",
+   "body": "JPMorgan הורידה את ההמלצה מ-Overweight ל-Neutral וקיצצה את מחיר היעד ל-135 פרנק מ-145, בנימוק שנותר מעט מקום להעלאות בתחזיות הרווח ל-2027.",
+   "src": "Goldesel.de",
+   "url": "https://goldesel.de/aktien/news/novartis-adr-aktie-jpmorgan-stuft-auf-neutral-herab-und-senkt-kursziel",
+   "time": "07:49",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-gsk-jpm-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "GSK"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "JPMorgan מעלה את GSK ל-Neutral ומעלה את היעד ל-1,850 פני",
+   "body": "JPMorgan העלתה את GSK מ-Underweight ל-Neutral ואת מחיר היעד ל-1,850 פני מ-1,700, בנימוק שתחזיות הרווח ל-2027 נראות מבוססות; המניה נסחרה ב-1,920 פני.",
+   "src": "Finwire (via Investing.com)",
+   "url": "https://finwire.io/news/stock-markets-news/jp-morgan-says-eu-pharma-rally-needs-pipeline-wins-and-deals-to-extend-gains",
+   "time": "07:19",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-azn-jpm-top-pick",
+   "date": "2026-12-03",
+   "t": [
+    "AZN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "JPMorgan בוחרת ב-AstraZeneca כמניית הפארמה המועדפת באירופה",
+   "body": "באותה סקירה העלתה JPMorgan את מחיר היעד ל-AstraZeneca ל-17,000 פני מ-16,000 (המניה ב-14,106 פני) והגדירה אותה בחירה מועדפת בפארמה האירופית.",
+   "src": "Finwire (via Investing.com)",
+   "url": "https://finwire.io/news/stock-markets-news/jp-morgan-says-eu-pharma-rally-needs-pipeline-wins-and-deals-to-extend-gains",
+   "time": "07:19",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-sny-ubs-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "SNY"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS מעלה את Sanofi ל-Buy",
+   "body": "לפי Newsquawk, UBS העלתה את ההמלצה על Sanofi מ-Neutral ל-Buy.",
+   "src": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/vtdnpksf28ypcdcl6e6uowvw/newsquawk-daily-european-equity-opening-news-3rd-december-2026",
+   "time": "08:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-rio-jpm-upgrade",
+   "date": "2026-12-03",
+   "t": [
+    "RIO"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "JPMorgan מעלה את Rio Tinto ל-Overweight",
+   "body": "לפי Newsquawk, JPMorgan העלתה את ההמלצה על Rio Tinto מ-Neutral ל-Overweight.",
+   "src": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/vtdnpksf28ypcdcl6e6uowvw/newsquawk-daily-european-equity-opening-news-3rd-december-2026",
+   "time": "08:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-bhp-vicuna-fid",
+   "date": "2026-12-03",
+   "t": [
+    "BHP"
+   ],
+   "tag": "כרייה",
+   "tone": "neu",
+   "title": "BHP ו-Lundin מאשרות שלב ראשון של $8.7 מיליארד בפרויקט הנחושת Vicuña",
+   "body": "השותפות (50:50) אישרו את השלב הראשון בארגנטינה; חלקה של BHP כ-$4.3 מיליארד. בשלב זה צפויה תפוקה של כ-300 אלף טון נחושת-שווה ערך בשנה בחמש השנים הראשונות, וייצור ראשון במחצית השנייה של 2030.",
+   "src": "Mining.com.au",
+   "url": "https://mining.com.au/bhp-and-lundin-greenlight-stage-1-of-vicuna-copper-mine/",
+   "time": "06:35",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-lmt-ecass-navy-contract",
+   "date": "2026-12-03",
+   "t": [
+    "LMT"
+   ],
+   "tag": "ביטחון",
+   "tone": "pos",
+   "title": "Lockheed Martin זכתה בחוזה של עד $827 מיליון מהצי",
+   "body": "לפי רשימת החוזים של משרד ההגנה מ-2 בדצמבר, החוזה (IDIQ) הוא לייצור מלא של 200 מערכות בדיקה AN/USM-737 eCASS לצי, לנחתים וללקוחות זרים, עם עבודה עד דצמבר 2032. לא הוקצה מימון בעת החתימה.",
+   "src": "Forth.news (DoD contracts)",
+   "url": "https://www.forth.news/lists/dod/ChdhD2BsjMjB41aPGWjpw",
+   "time": "11:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-02-unf-ftc-lawsuit",
+   "date": "2026-12-02",
+   "t": [
+    "UNF"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "ה-FTC ומדינות תבעו לחסום את רכישת UniFirst על ידי Cintas",
+   "body": "לפי Reuters, ה-FTC וכמה מדינות הגישו תביעה לחסימת העסקה של $5.5 מיליארד, שהוכרזה במרץ; התביעה התגלתה ברשומות בית המשפט ביום רביעי.",
+   "src": "Reuters (via Duke FM)",
+   "url": "https://duke.fm/2026/12/02/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas/",
+   "time": "23:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-gfi-northern-star-improved",
+   "date": "2026-12-03",
+   "t": [
+    "GFI"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Gold Fields משפרת את ההצעה ל-Northern Star: תוספת של 2.50 דולר אוסטרלי במזומן למניה",
+   "body": "לפי הדיווח ל-SEC מ-2 בדצמבר, ההצעה כוללת 0.3125 מניות Gold Fields ו-9.75 דולר אוסטרלי במזומן לכל מניה, שווי מרומז של 26.83 דולר אוסטרלי ופרמיה של 9.2% על מחיר הסגירה מ-1 בדצמבר. ההצעה אינה מחייבת; דירקטוריון Northern Star דחה את ההצעה הקודמת בספטמבר.",
+   "src": "SEC (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001172724/000162828026076596/improvedoffersens-02dec2.htm",
+   "time": "11:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-wmt-flipkart-new-ceo",
+   "date": "2026-12-03",
+   "t": [
+    "WMT"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Flipkart של Walmart ממנה את רוהיט בהגט למנכ״ל",
+   "body": "לפי Reuters, בהגט, לשעבר יו״ר BlackRock באסיה-פסיפיק, יחליף את קליאן קרישנמורת׳י שעוזב ב-4 בדצמבר; עד כניסתו בסוף פברואר 2027 ינהל את החברה זמנית באלאג׳י ת׳יאגרג׳ן. השינוי מגיע לקראת הנפקה אפשרית של Flipkart.",
+   "src": "Reuters (via KFGO)",
+   "url": "https://kfgo.com/2026/12/02/walmart-names-rohit-bhagat-as-flipkart-ceo-bloomberg-news-reports/",
+   "time": "06:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-vtr-cad-notes",
+   "date": "2026-12-03",
+   "t": [
+    "VTR"
+   ],
+   "tag": "אג״ח",
+   "tone": "neu",
+   "title": "Ventas גייסה 400 מיליון דולר קנדי באג״ח בריבית 4.60%",
+   "body": "לפי הדיווח ל-SEC, חברת בת של Ventas תמחרה אג״ח בכירות בהיקף 400 מיליון דולר קנדי עם קופון 4.60% ופדיון בינואר 2032, בערבות Ventas; התמורה לצרכים כלליים, כולל פירעון חוב.",
+   "src": "SEC (Form 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000740260/000110465926133884/tm2631117d1_ex99-1.htm",
+   "time": "11:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-blk-uk-superfund",
+   "date": "2026-12-03",
+   "t": [
+    "BLK"
+   ],
+   "tag": "השקעות",
+   "tone": "neu",
+   "title": "BlackRock מתכננת ״סופר-קרן״ לפנסיות בבריטניה",
+   "body": "לפי Newsquawk, BlackRock מתכננת קרן לקליטת תוכניות פנסיה בהטבה מוגדרת בבריטניה, שוק בהיקף 1.1 טריליון ליש״ט, בכפוף לאישור רגולטורי.",
+   "src": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/vtdnpksf28ypcdcl6e6uowvw/newsquawk-daily-european-equity-opening-news-3rd-december-2026",
+   "time": "08:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-safry-theon",
+   "date": "2026-12-03",
+   "t": [
+    "SAFRY"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Safran אישרה: תרכוש את Theon ב-47 אירו למניה",
+   "body": "לפי Newsquawk, Safran אישרה את רכישת יצרנית ציוד ראיית הלילה Theon ב-47 אירו למניה, וצופה סינרגיות של כ-100 מיליון אירו ב-EBIT חמש שנים אחרי ההשלמה.",
+   "src": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/vtdnpksf28ypcdcl6e6uowvw/newsquawk-daily-european-equity-opening-news-3rd-december-2026",
+   "time": "08:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-03-scgly-buyback",
+   "date": "2026-12-03",
+   "t": [
+    "SCGLY"
+   ],
+   "tag": "רכישה עצמית",
+   "tone": "pos",
+   "title": "Société Générale מתכננת רכישה עצמית של 1.25 מיליארד אירו",
+   "body": "לפי Newsquawk, הבנק הצרפתי מתכנן תוכנית רכישה עצמית של מניות בהיקף 1.25 מיליארד אירו.",
+   "src": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/vtdnpksf28ypcdcl6e6uowvw/newsquawk-daily-european-equity-opening-news-3rd-december-2026",
+   "time": "08:45",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-03-oil-dips-inventories-hormuz",
    "date": "2026-12-03",
    "t": [],
