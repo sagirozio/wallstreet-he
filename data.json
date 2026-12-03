@@ -45325,7 +45325,7 @@
   }
  ],
  "overview": {
-  "asOf": "03.12.2026 · 12:05",
+  "asOf": "03.12.2026 · 12:35",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45389,8 +45389,8 @@
     "tone": "neg"
    },
    {
-    "h": "סייבר עולה, קריפטו יורד",
-    "t": "אחרי הנחיית ה-NSA וההצהרה המשותפת של שמונה חברות טכנולוגיה על הצפנה פוסט-קוונטית, Cloudflare עולה כ-10% במסחר המקדים, ו-Strategy ו-Coinbase יורדות בכ-10% ובכ-7.5%.",
+    "h": "סייבר וקוונטים עולים, קריפטו יורד",
+    "t": "אחרי אזהרת ה-NSA וההצהרה המשותפת של שמונה חברות טכנולוגיה על הצפנה פוסט-קוונטית, Cloudflare עולה כ-10% במסחר המקדים, IonQ, Rigetti ו-D-Wave עולות בכ-9%–10%, ו-Strategy ו-Coinbase יורדות בכ-10% ובכ-7.5%.",
     "tone": "neu"
    },
    {
@@ -45478,7 +45478,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612031205,
+  "rev": 202612031235,
   "market": {
    "note": "סגירה ביום רביעי, 2.12.2026: הסבב מהטכנולוגיה לבריאות ולאנרגיה דחף את הדאו לעלייה, בעוד מדד השבבים ירד ב-2.59% ו-Nvidia ב-3.16%. ה-S&P 500 והנאסד״ק סיימו רצף של שלוש עליות. תשואת ה-10 שנים כ-5.07%, ה-WTI עלה ב-1.2% ל-$87.47 והזהב ב-1.6% (The Company Chronicle, US News America). אחרי הסגירה: Salesforce ירדה בכ-10% על תחזית חלשה, Snowflake עלתה בכ-8.5%.",
    "idx": [
@@ -137379,6 +137379,63 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-03-ionq-pqc-premarket",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "IONQ"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "IonQ עולה כ-9% במסחר המקדים אחרי ההצהרה המשותפת על הצפנה פוסט-קוונטית",
+   "body": "לפי CNBC, מניות הסייבר והמחשוב הקוונטי, ובהן IonQ, עלו ב-6%–10% במסחר המקדים אחרי שאמזון, Anthropic, אפל, Cloudflare, גוגל, מיקרוסופט, OpenAI ואורקל קראו להאיץ את המעבר לתקני ההצפנה הפוסט-קוונטית של NIST, בעקבות אזהרת ה-NSA מאתמול.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+   "time": "12:30"
+  },
+  {
+   "id": "2026-12-03-rgti-pqc-premarket",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "RGTI"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "Rigetti עולה כ-10% במסחר המקדים עם מניות הקוונטים",
+   "body": "לפי Stocktwits, Rigetti עלתה ב-6.4% כבר במסחר הלילי, על רקע ההצהרה המשותפת של שמונה חברות טכנולוגיה גדולות בעד אימוץ מהיר של תקני ההצפנה הפוסט-קוונטית של NIST. מניות הקוונטים עלו ב-15%–24% בשבוע שהסתיים אתמול.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8",
+   "time": "10:32"
+  },
+  {
+   "id": "2026-12-03-qbts-pqc-premarket",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "QBTS"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "D-Wave עולה כ-9% במסחר המקדים עם מניות הקוונטים",
+   "body": "לפי Stocktwits, D-Wave עלתה ב-5.5% כבר במסחר הלילי, על רקע ההצהרה המשותפת של שמונה חברות טכנולוגיה גדולות בעד אימוץ מהיר של תקני ההצפנה הפוסט-קוונטית של NIST, בעקבות אזהרת ה-NSA.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8",
+   "time": "10:32"
+  },
+  {
+   "id": "2026-12-03-yen-bessent-katayama",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "היין ליד 161 לדולר לפני שיחת בסנט וקטאיאמה היום ב-16:00",
+   "body": "הדולר עלה ל-160.98 ין בבוקר, אחרי שאתמול נגע היין בשפל של ארבעה חודשים, 161.49 לדולר. שר האוצר סקוט בסנט ושרת האוצר של יפן סאצוקי קטאיאמה צפויים לקיים שיחה מקוונת בסביבות 16:00 שעון ישראל; קטאיאמה אמרה אתמול שיפן מוכנה לפעול בנחישות נגד תנודות חריגות במטבע.",
+   "src": "economies.com",
+   "url": "https://www.economies.com/markets/asia-pacific-news/yen-under-pressure-ahead-of-us-japan-finance-talks-50960",
+   "time": "08:55"
+  },
   {
    "id": "2026-12-03-premarket-cyber-up-crypto-down-pqc",
    "date": "2026-12-03",
