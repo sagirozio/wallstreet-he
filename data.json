@@ -137394,6 +137394,36 @@
  },
  "news": [
   {
+   "id": "2026-12-02-nvo-ozempic-pill-25mg",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר מינון גבוה של 25 מ״ג לגלולת Ozempic של Novo Nordisk",
+   "body": "האישור לסוכרת מסוג 2 מבוסס על ניסוי PIONEER PLUS: ירידה של 1.9 נקודות אחוז ב-HbA1c וירידה ממוצעת של 7 ק״ג במשקל אחרי 52 שבועות, לעומת 1.5 נקודות ו-4.5 ק״ג במינון 14 מ״ג. Novo צופה השקה בארה״ב בינואר 2027.",
+   "src": "Novo Nordisk (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now-fda-approved-in-a-higher-25-mg-dose.html",
+   "time": "01:08"
+  },
+  {
+   "id": "2026-12-02-bsx-seismiq-fda",
+   "date": "2026-12-02",
+   "k": "stock",
+   "t": [
+    "BSX"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Boston Scientific קיבלה אישור FDA לקטטר SEISMIQ לטיפול בהסתיידות בעורקים הכליליים",
+   "body": "הקטטר מפרק הסתיידויות בעורקי הלב בגלי לחץ. האישור מבוסס על ניסוי FRACTURE: 93.3% ללא אירועי לב חמורים אחרי 30 יום ו-93.7% הצלחה בפרוצדורה. החברה צופה השקה בארה״ב בתחילת 2027.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/company-news/boston-scientific-wins-fda-approval-for-coronary-calcium-catheter-93CH-5062881",
+   "time": "01:16"
+  },
+  {
    "id": "2026-12-02-ntsk-q3-fy27-results",
    "date": "2026-12-02",
    "k": "stock",
