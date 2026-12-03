@@ -137592,6 +137592,51 @@
  },
  "news": [
   {
+   "id": "2026-12-03-sndk-memory-rally",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Sandisk עולה כ-9% עם ראלי מניות הזיכרון אחרי שדרוג Micron ב-Goldman",
+   "body": "לפי 24/7 Wall St., המניה עלתה בבוקר לכ-$98.26; העלייה מיוחסת לשדרוג של Micron להמלצת Buy ב-Goldman Sachs עם מחיר יעד של $1,100, שהוביל לקניות במניות הזיכרון והאחסון. Sandisk ירדה בכ-27% בחודש האחרון.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/03/sandisk-rallies-9-with-100-in-sight-is-sndk-the-best-value-in-tech-today/",
+   "time": "17:58"
+  },
+  {
+   "id": "2026-12-03-csco-nsa-rally",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "CSCO"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Cisco עולה כ-7% עם גל מניות האבטחה אחרי אזהרת ה-NSA",
+   "body": "לפי Investing.com, המניה עלתה בבוקר ב-7.3% ל-$108.88. האתר מייחס את העלייה להנחיית ה-NSA מאתמול להאיץ את המעבר להצפנה פוסט-קוונטית, ולשיתוף פעולה שהוכרז אתמול עם Thales Alenia Space לתשתית מחשוב AI במסלול.",
+   "src": "Investing.com",
+   "url": "https://ng.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-today-93CH-2841555",
+   "time": "18:40"
+  },
+  {
+   "id": "2026-12-03-saic-q3-fy27",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "SAIC"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "SAIC עולה כ-15%: רווח מתואם של $3.07 למניה ותחזית שנתית מועלית",
+   "body": "ברבעון השלישי של שנת הכספים 2027 עלו ההכנסות בכ-4% ל-$1.93 מיליארד והרווח המתואם למניה עלה ב-19% ל-$3.07. החברה העלתה את תחזית הרווח המתואם לשנה לכ-$11.50 (לעומת $10.65–$10.75) ואת תחזית ההכנסות לכ-$7.375 מיליארד; לפי Investing.com המניה עלתה בכ-15%.",
+   "src": "SAIC / Investing.com",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3414606/0/en/saic-announces-third-quarter-of-fiscal-year-2027-results.html",
+   "time": "14:15"
+  },
+  {
    "id": "2026-12-03-factory-orders-oct",
    "date": "2026-12-03",
    "t": [],
