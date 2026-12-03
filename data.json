@@ -137380,6 +137380,18 @@
  },
  "news": [
   {
+   "id": "2026-12-03-oil-dips-inventories-hormuz",
+   "date": "2026-12-03",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט יורד אחרי שלושה ימי עליות: הברנט ב-$94.71",
+   "body": "לפי Reuters, נכון ל-09:13 שעון ישראל הברנט ירד ב-0.7% ל-$94.71 לחבית וה-WTI ב-0.4% ל-$86.64, על רקע עלייה במלאי הנפט הגולמי בארה״ב ותחזית לעלייה בהיצע העולמי. החשש מפגיעות במכליות במצר הורמוז ממשיך לתמוך במחירים; לפי Reuters, זרימת הנפט במצר בנובמבר חזרה ליותר מ-80% מהרמה שלפני המלחמה.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
+   "time": "09:13"
+  },
+  {
    "id": "2026-12-03-nvda-mellanox-china-condition",
    "date": "2026-12-03",
    "t": [
