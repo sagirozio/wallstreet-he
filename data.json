@@ -136715,6 +136715,36 @@
  },
  "news": [
   {
+   "id": "2026-12-04-cls-tech-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "CLS"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Celestica יורדת כ-11.5% עם המכירה במניות הטכנולוגיה",
+   "body": "לפי Seeking Alpha, מניית Celestica ירדה כ-11.5% לכ-$206 בתחילת המסחר, בלי חדשות ספציפיות על החברה, במקביל לירידה של יותר מ-4% בתעודת הסל של מגזר הטכנולוגיה (XLK).",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4679588-celestica-loses-12-as-tech-stocks-slide-in-tandem",
+   "time": "17:35"
+  },
+  {
+   "id": "2026-12-04-vrt-ai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "VRT"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Vertiv יורדת כ-7.5% עם מניות תשתיות ה-AI",
+   "body": "לפי Unusual Whales, Vertiv ירדה כ-7.5% במכירה של מניות ה-AI אחרי הדיווח על הכנסות OpenAI; באותה שעה AMD ירדה כ-9.1%, Broadcom כ-8.4%, Seagate כ-8.3% ו-GE Vernova כ-5.6%.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/vertiv-stock-falls-ai-selloff-openai-revenue-report-2026-12-04",
+   "time": "17:49"
+  },
+  {
    "id": "2026-12-04-umich-sentiment-dec",
    "date": "2026-12-04",
    "t": [],
