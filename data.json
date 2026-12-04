@@ -136611,6 +136611,23 @@
  },
  "news": [
   {
+   "id": "2026-12-03-ai-task-force-deadline",
+   "date": "2026-12-03",
+   "t": [
+    "NVDA",
+    "GOOGL",
+    "META",
+    "ANT"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "כוח המשימה של הבית הלבן לבינה מלאכותית קבע מועד אחרון למעבדות: צוותי בטיחות ומבקרים חיצוניים עד 31 בדצמבר",
+   "body": "לפי Semafor, כוח המשימה בראשות ג׳יי קלייטון קבע לשש החברות שחתמו על ה-AI Compact (OpenAI,‏ Anthropic,‏ Alphabet,‏ Meta,‏ Nvidia ו-SpaceX) להקים צוות בטיחות פנימי ולהעסיק מבקר חיצוני עד 31 בדצמבר, ולהקים ועדת ציות עצמאית עד 31 בינואר. ההסכם וולונטרי, ולא דווחו סנקציות על אי-עמידה במועדים.",
+   "src": "Semafor via AI Weekly",
+   "url": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs",
+   "time": "03:59"
+  },
+  {
    "id": "2026-12-03-asia-open-kospi",
    "date": "2026-12-03",
    "t": [],
