@@ -806,12 +806,19 @@ button.sxeRw{cursor:pointer}button.sxeRw:hover{background:var(--panel2)}.sxeRw.o
 #qv .ocbox:not(.full) .ocfx,#wsCd:not(.full) .ocfx{display:none}
 [data-oclst]{display:none!important}.ocls{display:none}
 @media(min-width:900px){.ocbox.full [data-oclst]{display:inline-flex!important}.ocbox.full [data-oclst].on{color:#8fb0ff;border-color:#5b8cff}
-  .ocbox.full.lson .ocls{display:block;position:relative;flex:none;width:176px;border-left:1px solid var(--line);margin-left:4px}
-  .ocls .lsw{position:absolute;inset:0;display:flex;flex-direction:column;padding-left:8px}.ocls .lsh{padding:0 0 6px}
-  .ocls select{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:12px;padding:5px 6px}
-  .ocls .lsb{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin}
-  .ocls .lsb button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;background:none;border:0;border-radius:5px;color:var(--text);font:500 12.5px "JetBrains Mono",monospace;padding:5px 8px;cursor:pointer}
-  .ocls .lsb button:hover{background:var(--panel2)}.ocls .lsb button.on{background:rgba(91,140,255,.18);color:var(--hl)}.ocls .lsb button.no{opacity:.38}.ocls .lsb span{font-size:12px}
+  .ocbox.full .ocw{position:relative}
+  .ocbox.full.lson .ocls{display:flex;flex-direction:column;position:absolute;z-index:5;top:6px;left:52px;width:196px;max-height:min(74%,600px);background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  .ocls .lsg{flex:none;display:flex;justify-content:center;padding:7px 0 5px;cursor:grab;touch-action:none}.ocls .lsg::before{content:"";width:36px;height:4px;border-radius:2px;background:var(--line)}.ocls .lsg:active{cursor:grabbing}
+  .ocls .lsw{display:flex;flex-direction:column;min-height:0;padding:0 8px 7px}.ocls .lsh{padding:0 0 5px}
+  .ocls select{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:12px;padding:5px 6px}
+  .ocls .lso{display:flex;gap:3px;margin-top:5px}.ocls .lso button{flex:1;background:none;border:1px solid var(--line);border-radius:5px;color:var(--muted);font:inherit;font-size:11px;padding:3px 0;cursor:pointer}.ocls .lso button.on{color:var(--hl);border-color:#5b8cff;background:rgba(91,140,255,.12)}
+  .ocls .lsb{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;position:relative}
+  .ocls .lsr{display:flex;align-items:center}
+  .ocls .lsr [data-ocls]{flex:1;min-width:0;display:flex;justify-content:space-between;align-items:center;gap:8px;background:none;border:0;border-radius:5px;color:var(--text);font:500 12.5px "JetBrains Mono",monospace;padding:5px 8px;cursor:pointer}
+  .ocls .lsr [data-ocls]:hover{background:var(--panel2)}.ocls .lsr [data-ocls].on{background:rgba(91,140,255,.18);color:var(--hl)}.ocls .lsr [data-ocls].no{opacity:.38}.ocls .lsr span{font-size:12px}
+  .ocls .lsr i{font-style:normal;font-size:10.5px;color:var(--muted);margin-inline-start:auto}
+  .ocls .lsx{flex:none;width:20px;height:22px;padding:0;background:none;border:0;border-radius:4px;color:var(--muted);font-size:14px;line-height:1;cursor:pointer;opacity:0}.ocls .lsr:hover .lsx,.ocls .lsx:focus-visible{opacity:1}.ocls .lsx:hover{color:#f0616d;background:var(--panel2)}
+  .ocls .lsa{flex:none;margin-top:5px;background:none;border:1px dashed var(--line);border-radius:6px;color:var(--hl);font:inherit;font-size:12px;padding:5px 6px;cursor:pointer}.ocls .lsa:hover{border-color:#5b8cff}
   .ocls .lsk{flex:none;padding:6px 0 0;text-align:center;color:var(--muted);font-size:11px}}
 /* full-screen chart: its ancestors rise above the desktop shell */
 html.ocfull .ocup{z-index:2000!important}
@@ -4018,7 +4025,7 @@ function ocFx(t){ let s; try{ s=stockIndex()[t]; }catch(e){} if(!s||!s.r) return
   if(r.hi!=null) P.push(['Off high<small class="ocfw">52W</small>',r.hi.toFixed(0)+'%']); return P.map(([k,v])=>`<span>${k} <b>${esc(String(v))}</b></span>`).join(''); }
 /* ---------- full-screen chart: a list of stocks beside it (desktop). A click, or the up / down arrows, swaps the chart to that stock.
    The lists: the one the chart was opened from, the visitor's watchlists, the screener's results, the leadership list, saved symbol lists ---------- */
-let OCLS=(()=>{ try{ const o=JSON.parse(localStorage.getItem('ocLs')||'null'); if(o&&typeof o==='object') return {on:o.on?1:0,src:String(o.src||'')}; }catch(e){} return {on:1,src:''}; })();
+let OCLS=(()=>{ try{ const o=JSON.parse(localStorage.getItem('ocLs')||'null'); if(o&&typeof o==='object') return {on:o.on?1:0,src:String(o.src||''),so:['a','d','r'].includes(o.so)?o.so:'',dr:Array.isArray(o.dr)&&o.dr.length===2?[+o.dr[0]||0,+o.dr[1]||0]:null}; }catch(e){} return {on:1,src:'',so:'',dr:null}; })();   /* so: sort ('' the list's own order, a = A-Z, d = change, r = RS); dr: where the panel was dragged to */
 const ocLsStore=()=>{ try{ localStorage.setItem('ocLs',JSON.stringify(OCLS)); }catch(e){} };
 function ocLsSrc(box){ const S=[];
   try{ if(box.closest('#qv')&&QV.L&&QV.L.length>1) S.push(['q','הרשימה הנוכחית',QV.L]); }catch(e){}
@@ -4026,21 +4033,44 @@ function ocLsSrc(box){ const S=[];
   try{ if(HUB.last&&HUB.last.length>1) S.push(['s','תוצאות הסורק',HUB.last.slice(0,300)]); }catch(e){}
   try{ const T=($('mlBody')||{})._t||[]; if(T.length>1) S.push(['m','מובילות',T]); }catch(e){}
   try{ CLIP.forEach((c,i)=>{ if(c&&c.L&&c.L.length>1) S.push(['c:'+i,String(c.n||'רשימה'),c.L]); }); }catch(e){}
+  try{ if(ML&&ML.L){ const mk=(ML.L.mkt||[]).map(r=>r[0]), gp=[...new Set((ML.L.gap||[]).filter(r=>r[1]===ML.asOf).map(r=>r[0]))];   /* the jumps of the last session, the market-leaders list */
+      if(mk.length) S.push(['k','מובילות שוק',mk]); if(gp.length) S.push(['g','קפיצות · יום אחרון',gp]); }
+    else if(!box._mlw){ box._mlw=1; mlLoad().then(()=>{ if(ML&&box.isConnected) ocLsRender(box); }); } }catch(e){}
   return S; }
+/* a list the reader owns (a watch list, a symbol list) takes "+ add" and "x"; the others are read-only */
+const ocLsEd=k=>/^[wc]:/.test(k||'');
+function ocLsEdit(box,t,add){ const k=box._ls||''; try{
+    if(k.startsWith('w:')){ const x=WL.find(y=>y.id===k.slice(2)); if(x&&x.L.includes(t)!==add) wlToggle(x.id,t); }
+    else if(k.startsWith('c:')){ const c=CLIP[+k.slice(2)]; if(c){ c.L=add?[t,...c.L.filter(y=>y!==t)]:c.L.filter(y=>y!==t); clipSave(); } }
+  }catch(e){} ocLsRender(box); }
 function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; const S=ocLsSrc(box), wide=innerWidth>=900, on=!!(OCLS.on&&box._full&&S.length&&wide);
   el.hidden=!on; box.classList.toggle('lson',on); const bt=box.querySelector('[data-oclst]'); if(bt){ bt.classList.toggle('on',on); bt.disabled=!S.length; } if(!on){ el.innerHTML=''; box._lsL=null; return; }
-  const cur=S.find(x=>x[0]===box._ls)||S.find(x=>x[0]===OCLS.src)||S[0]; box._ls=cur[0]; box._lsL=cur[2]; let ix={}; try{ ix=stockIndex()||{}; }catch(e){}
-  el.innerHTML=`<div class="lsw"><div class="lsh"><select data-oclss aria-label="בחירת רשימה" dir="rtl">${S.map(x=>`<option value="${esc(x[0])}"${x===cur?' selected':''}>${esc(x[1])} (${x[2].length})</option>`).join('')}</select></div><div class="lsb" role="listbox" aria-label="מניות ברשימה">${cur[2].map(t=>{ let d=null; try{ const L=liveQ(t); d=L?L[1]:((ix[t]||{}).r||{}).d; }catch(e){}
-    return `<button type="button" role="option" data-ocls="${esc(t)}" class="${t===box._t?'on':''}" aria-selected="${t===box._t}" title="${esc((ix[t]||{}).co||'')}"><b>${esc(t)}</b><span class="${d==null?'':d>=0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(2)+'%'}</span></button>`; }).join('')}</div><small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
+  const cur=S.find(x=>x[0]===box._ls)||S.find(x=>x[0]===OCLS.src)||S[0]; box._ls=cur[0]; let ix={}; try{ ix=stockIndex()||{}; }catch(e){}
+  const chg=t=>{ try{ const L=liveQ(t); return L?L[1]:((ix[t]||{}).r||{}).d; }catch(e){ return null; } }, rsv=t=>((ix[t]||{}).r||{}).rs, so=OCLS.so, ed=ocLsEd(cur[0]);
+  const hi=f=>(a,b)=>{ const x=f(a), y=f(b); return (x==null)-(y==null)||(y||0)-(x||0); };   /* high to low, no value last */
+  const Ls=so==='a'?[...cur[2]].sort():so==='d'?[...cur[2]].sort(hi(chg)):so==='r'?[...cur[2]].sort(hi(rsv)):cur[2]; box._lsL=Ls;   /* the arrows follow the order shown */
+  const sb=(k,l,ti)=>`<button type="button" data-oclso="${k}" class="${so===k?'on':''}" aria-pressed="${so===k}" title="${ti}">${l}</button>`;
+  el.innerHTML=`<div class="lsg" title="גרירה מזיזה את הרשימה על הגרף" aria-hidden="true"></div><div class="lsw"><div class="lsh"><select data-oclss aria-label="בחירת רשימה" dir="rtl">${S.map(x=>`<option value="${esc(x[0])}"${x===cur?' selected':''}>${esc(x[1])} (${x[2].length})</option>`).join('')}</select>
+      <div class="lso" dir="rtl" role="group" aria-label="סדר הרשימה">${sb('','רשימה','הסדר של הרשימה עצמה')}${sb('a','א-ב','לפי סימול')}${sb('d','%','לפי השינוי, מהגבוה לנמוך')}${sb('r','RS','לפי דירוג RS, מהגבוה לנמוך')}</div></div>
+    <div class="lsb" role="listbox" aria-label="מניות ברשימה">${Ls.map(t=>{ const d=chg(t), r=so==='r'?rsv(t):null;
+    return `<div class="lsr"><button type="button" role="option" data-ocls="${esc(t)}" class="${t===box._t?'on':''}" aria-selected="${t===box._t}" title="${esc((ix[t]||{}).co||'')}"><b>${esc(t)}</b>${r!=null?`<i>RS ${r}</i>`:''}<span class="${d==null?'':d>=0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(2)+'%'}</span></button>${ed?`<button type="button" class="lsx" data-oclsrm="${esc(t)}" title="הסרה מהרשימה" aria-label="הסרת ${esc(t)} מהרשימה">×</button>`:''}</div>`; }).join('')}</div>
+    ${ed&&box._t&&!cur[2].includes(box._t)&&stockIndex()[box._t]?`<button type="button" class="lsa" data-oclsadd dir="rtl">+ הוסף את <bdi>${esc(box._t)}</bdi> לרשימה</button>`:''}<small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
+  if(OCLS.dr&&!el._dr){ el._dr=OCLS.dr; el.style.transform=`translate(${el._dr[0]}px,${el._dr[1]}px)`; }
+  if(el._dr){ const r=el.getBoundingClientRect(), R=(el.offsetParent||el).getBoundingClientRect(), dx=Math.min(0,R.right-r.right)+Math.max(0,R.left-Math.min(r.left,r.left+R.right-r.right)), dy=Math.min(0,R.bottom-r.bottom)+Math.max(0,R.top-Math.min(r.top,r.top+R.bottom-r.bottom));
+    if(dx||dy){ el._dr=OCLS.dr=[el._dr[0]+dx,el._dr[1]+dy]; el.style.transform=`translate(${el._dr[0]}px,${el._dr[1]}px)`; } }   /* a longer list or a smaller window: the panel slides back inside the chart */
   ocLsNear(box); ocLsDim(box);
   const b=el.querySelector('.lsb'), c=b.querySelector('.on'); if(box._lsY!=null) b.scrollTop=box._lsY; if(c){ const y=c.offsetTop; if(y<b.scrollTop||y+c.offsetHeight>b.scrollTop+b.clientHeight) b.scrollTop=Math.max(0,y-b.clientHeight/2); } }
-function ocLsMark(box,sy){ const lb=box.querySelector('.ocls .lsb'); if(!lb) return; let c=null; lb.querySelectorAll('button').forEach(b=>{ const on=b.dataset.ocls===sy; b.classList.toggle('on',on); b.setAttribute('aria-selected',on); if(on) c=b; });
+function ocLsMark(box,sy){ const lb=box.querySelector('.ocls .lsb'); if(!lb) return; let c=null; lb.querySelectorAll('[data-ocls]').forEach(b=>{ const on=b.dataset.ocls===sy; b.classList.toggle('on',on); b.setAttribute('aria-selected',on); if(on) c=b; });
   if(c){ const y=c.offsetTop, hh=c.offsetHeight; if(y<lb.scrollTop) lb.scrollTop=Math.max(0,y-hh*2); else if(y+hh>lb.scrollTop+lb.clientHeight) lb.scrollTop=y+hh*3-lb.clientHeight; } }
 function ocLsNear(box){ const L=box._lsL; if(!L) return; const i=L.indexOf(box._t); if(i<0) return; [i+1,i+2,i+3,i-1,i-2].forEach(k=>{ const t=L[k]; if(t&&!OCNO.has(t)) try{ ocEnsure(t).then(j=>{ if(!j){ OCNO.add(t); ocLsDim(box); } }); }catch(e){} }); }
-const ocLsDim=box=>box.querySelectorAll('.ocls .lsb button').forEach(b=>{ const no=OCNO.has(b.dataset.ocls); b.classList.toggle('no',no); if(no) b.title='אין נתוני גרף למניה הזו'; });
+const ocLsDim=box=>box.querySelectorAll('.ocls .lsb [data-ocls]').forEach(b=>{ const no=OCNO.has(b.dataset.ocls); b.classList.toggle('no',no); if(no) b.title='אין נתוני גרף למניה הזו'; });
 /* the next index in a list in one direction, past the symbols that have no chart; -1 at the end */
 function ocLsStep(L,i,dir){ for(let k=i+dir;k>=0&&k<L.length;k+=dir) if(!OCNO.has(L[k])) return k; return -1; }   /* the next and previous stocks load ahead, so an arrow press draws at once */
 function ocLsGo(box,sym,dir){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocSwap(box,sym,dir); }
+document.addEventListener('click',e=>{ const c=e.target.closest&&e.target.closest('[data-oclso],[data-oclsrm],[data-oclsadd]'), box=c&&c.closest('.ocbox'); if(!box) return;
+  if(c.hasAttribute('data-oclso')){ OCLS.so=c.dataset.oclso; ocLsStore(); box._lsY=0; ocLsRender(box); }
+  else if(c.hasAttribute('data-oclsrm')){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocLsEdit(box,c.dataset.oclsrm,false); }
+  else ocLsEdit(box,box._t,true); });
 document.addEventListener('click',e=>{ const r=e.target.closest&&e.target.closest('[data-ocls]'); if(r){ const box=r.closest('.ocbox'); if(box){ OCNO.delete(r.dataset.ocls); ocLsGo(box,r.dataset.ocls); } return; }   /* a click tries again, also on a dimmed row */
   const bt=e.target.closest&&e.target.closest('[data-oclst]'); if(bt){ const box=bt.closest('.ocbox'); if(!box) return; OCLS.on=OCLS.on?0:1; ocLsStore(); ocLsRender(box); if(box._g) ocDraw(box); } });
 document.addEventListener('change',e=>{ if(e.target&&e.target.matches&&e.target.matches('[data-ocbf]')){ OCPREF.bf=e.target.checked?1:0; ocPrefSave(); e.target.blur(); ocEach(ocDraw); return; }   /* the brush's "fades after 3 seconds" box */
@@ -4488,10 +4518,10 @@ const ocWho=()=>{ let n=''; try{ const u=CLK&&CLK.user; n=u?(u.fullName||u.first
 /* the moving-averages and chart-look windows float over the chart, just under the toolbar (they no longer push the chart down) */
 function ocFloat(box,p){ try{ if(p._dr){ const r=p.getBoundingClientRect(), R=(p.offsetParent||p).getBoundingClientRect(); if(r.left<R.left-1||r.right>R.right+1||r.top<R.top-1||r.bottom>R.bottom+1){ p._dr=null; p.style.transform=''; } }   /* a moved panel that no longer fits (resize, full screen) goes back to its place */
   if(box._full){ p.style.top=''; return; } const h=box.querySelector('.oh'), d=p.offsetParent; if(!h||!d) return; p.style.top=Math.round(h.getBoundingClientRect().bottom-d.getBoundingClientRect().top+4)+'px'; }catch(e){} }
-/* the chart's panels (calculator, settings, compare, averages) move by dragging their title bar, inside the chart; the phone's bottom sheet stays put */
-document.addEventListener('pointerdown',e=>{ const h=e.target.closest&&e.target.closest('.map :is(.s2h,.mah)'); if(!h||e.button||e.target.closest('button,input,select,a,label')||!ocBox(h)) return; const p=h.closest('.map'), par=p.offsetParent; if(!par||getComputedStyle(p).position!=='absolute') return;
+/* the chart's panels (calculator, settings, compare, averages) move by dragging their title bar, and the full-screen stock list by its grip, inside the chart; the phone's bottom sheet stays put */
+document.addEventListener('pointerdown',e=>{ const h=e.target.closest&&e.target.closest('.map :is(.s2h,.mah),.ocls .lsg'); if(!h||e.button||e.target.closest('button,input,select,a,label')||!ocBox(h)) return; const p=h.closest('.map,.ocls'), par=p.offsetParent; if(!par||getComputedStyle(p).position!=='absolute') return;
   const o=p._dr||[0,0], x0=e.clientX-o[0], y0=e.clientY-o[1], r=p.getBoundingClientRect(), R=par.getBoundingClientRect(), lo=[R.left-r.left+o[0],R.top-r.top+o[1]], hi=[R.right-r.right+o[0],R.bottom-r.bottom+o[1]], cl=(v,i)=>Math.max(Math.min(lo[i],hi[i]),Math.min(hi[i],v));
-  const mv=ev=>{ p._dr=[cl(ev.clientX-x0,0),cl(ev.clientY-y0,1)]; p.style.transform=`translate(${p._dr[0]}px,${p._dr[1]}px)`; }, up=()=>['pointermove','pointerup','pointercancel'].forEach((k,i)=>removeEventListener(k,i?up:mv));
+  const mv=ev=>{ p._dr=[cl(ev.clientX-x0,0),cl(ev.clientY-y0,1)]; p.style.transform=`translate(${p._dr[0]}px,${p._dr[1]}px)`; }, up=()=>{ ['pointermove','pointerup','pointercancel'].forEach((k,i)=>removeEventListener(k,i?up:mv)); if(p.classList.contains('ocls')){ OCLS.dr=p._dr||null; ocLsStore(); } };
   addEventListener('pointermove',mv); addEventListener('pointerup',up); addEventListener('pointercancel',up); e.preventDefault(); });
 const ocPanels=(box,keep)=>['.ocMaP','.ocAlP','.ocStP','.ocCmP','.ocPsP'].forEach(c=>{ const p=box.querySelector(c); if(p&&c!==keep) p.hidden=true; });
 /* the compare panel: SPY / QQQ / the stock's sector ETF / the S&P 500 index, or any symbol with a chart */
