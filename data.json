@@ -136636,6 +136636,20 @@
  },
  "news": [
   {
+   "id": "2026-12-03-anthropic-nasdaq-100",
+   "date": "2026-12-03",
+   "t": [
+    "ANT"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "Anthropic תצטרף למדד הנאסד״ק 100 ב-21 בדצמבר",
+   "body": "לפי הודעת Nasdaq, Anthropic (ANT) תיכנס למדד לפני פתיחת המסחר ביום שני, 21 בדצמבר, לפי כללי הכניסה המהירה לחברות שהונפקו לאחרונה. תוצאות העדכון השנתי המלא של המדד, כולל הוספות והוצאות נוספות, יפורסמו אחרי הסגירה ב-11 בדצמבר. לפי Bloomberg, המניה עלתה עד 7.8% במסחר בשעות אסיה ואחר כך צמצמה את העלייה.",
+   "src": "Nasdaq / Bloomberg",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html",
+   "time": "03:00"
+  },
+  {
    "id": "2026-12-04-openai-revenue-wsj",
    "date": "2026-12-04",
    "t": [],
