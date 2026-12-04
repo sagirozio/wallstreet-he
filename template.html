@@ -27,7 +27,7 @@
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0c0d10"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="וולסטריטר"><meta name="mobile-web-app-capable" content="yes">
 <link rel="canonical" href="https://wallstreeter.co.il/"><meta property="og:url" content="https://wallstreeter.co.il/"><meta property="og:image" content="https://wallstreeter.co.il/og-thumb.png"><meta property="og:image:width" content="256"><meta property="og:image:height" content="256"><meta property="og:image:alt" content="וולסטריטר"><meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta name="twitter:card" content="summary">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
 <meta name="description" content="שוק המניות האמריקאי בעברית: חדשות מוול סטריט, דוחות רבעוניים, נתוני מניות ודירוג RS, סקטורים ותעשיות מובילות, מתעדכן כל יום."><meta property="og:description" content="שוק המניות האמריקאי בעברית: חדשות מוול סטריט, דוחות רבעוניים, נתוני מניות ודירוג RS, סקטורים ותעשיות מובילות, מתעדכן כל יום.">
 <meta property="og:title" content="וולסטריטר | וול סטריט בעברית – מניות, דוחות וחדשות">
 <meta property="og:site_name" content="וולסטריטר">
@@ -2290,7 +2290,7 @@ function renderCrypto(c){
     <div id="crCd" style="margin-top:14px"></div>
     <p class="spdesc">${esc(c.about)}</p>
     ${rel.length?`<h3 class="sph3">מניות שקשורות ל${esc(c.he)}</h3><div class="peers">${rel.map(t=>hubTile(t,ix[t].co,ix[t].r?ix[t].r.m:null,ix[t].cap?'$'+ix[t].cap:'')).join('')}</div><p class="legend">השינוי בחודש האחרון. הרשימה היא לצורך התמצאות בלבד ואינה המלצה.</p>`:''}
-    <p class="legend">הגרף: נרות יומיים לפי שעון UTC, 7 ימים בשבוע, עד היום האחרון שהסתיים. מקור: Yahoo Finance. מידע בלבד, לא ייעוץ השקעות. מטבעות קריפטו תנודתיים במיוחד.</p>`;
+    <p class="legend">הגרף: נרות יומיים לפי שעון UTC, 7 ימים בשבוע. הנר של היום נבנה מהמחיר האחרון (בלי גבוה ונמוך של היום), והנר של אתמול מתעדכן סופית בלילה. מקור: Yahoo Finance. מידע בלבד, לא ייעוץ השקעות. מטבעות קריפטו תנודתיים במיוחד.</p>`;
   ocMount($('crCd'),c.t);
 }
 /* ETFs in the search: symbol, Hebrew theme or English fund name; opens the fund's page */
@@ -2800,7 +2800,7 @@ function qvOpen(t,list,etf){
   if(!etf&&!stockIndex()[t]&&!etfRow(t)){ location.hash='#stock/'+encodeURIComponent(t); return; }   /* the window has no header for it (an index fund like SPY, a sector fund, an index, crypto): its full page opens */
   let p=$('qv'); if(!p){ p=document.createElement('aside'); p.id='qv'; p.setAttribute('role','dialog'); p.setAttribute('aria-modal','true'); p.setAttribute('aria-label','תצוגה מהירה'); document.body.appendChild(p); const bg=document.createElement('div'); bg.id='qvBg'; document.body.appendChild(bg); bg.addEventListener('click',qvClose); }
   QV.L=(list&&list.length?list:[t]).filter(x=>x===t||etf||stockIndex()[x]||etfRow(x)); QV.i=Math.max(0,QV.L.indexOf(t));   /* ‹ › skip what the window cannot show */ QV.tab='ch'; QV.etf=!!etf;
-  qvShow(); p.classList.add('on'); $('qvBg').classList.add('on'); document.body.classList.add('qvon');
+  qvShow(); p.classList.add('on'); $('qvBg').classList.add('on'); document.body.classList.add('qvon'); qvNear();
 }
 function qvFrom(el,sel,tk){   /* the list around the clicked stock (its table / list / section) becomes the ‹ › sequence */
   const scope=el.closest('.mlc, #hubTable, .ethw, table, .hxt, ul, ol, section')||document;   /* .mlc: one industry's symbols in the "highs by industry" list, so the sequence is that group only */
@@ -2809,7 +2809,8 @@ function qvFrom(el,sel,tk){   /* the list around the clicked stock (its table / 
   const list=[...new Set([...scope.querySelectorAll(sel)].map(tk).filter(Boolean))];
   qvOpen(tk(el),list);
 }
-function qvStep(k){ const j=QV.i+k; if(j<0||j>=QV.L.length) return; QV.i=j; qvShow(); }
+function qvStep(k){ const j=QV.i+k; if(j<0||j>=QV.L.length) return; QV.i=j; qvShow(); qvNear(); }
+function qvNear(){ try{ const L=QV.L, i=QV.i, N=[1,-1,2,3,-2,4,5].map(k=>L[i+k]).filter(Boolean); ocWarm(N); N.slice(0,2).forEach(t=>{ if(stockIndex()[t]) loadDet(t); }); }catch(e){} }
 document.addEventListener('click',e=>{
   if(!e.target.closest) return;
   if(e.target.closest('.qvx')||e.target.closest('.qvgo')){ qvClose(); return; }
@@ -3910,8 +3911,25 @@ document.addEventListener('pointerleave',ev=>{ if(ev.target&&ev.target.classList
    Kept in this browser (localStorage): ocMA = moving averages, ocPref = chart type / volume / bar size / zoom, ocDr = drawings and alerts per symbol. ---------- */
 const OC={}, OCF={};
 const OC_TF={D:['יומי',1,15],W:['שבועי',5,10],M:['חודשי',21,6]};   /* bar size: label, trading days per bar, fewest bars on screen */
-const OC_URL=t=>'https://raw.githubusercontent.com/sagirozio/wallstreet-he/ohlc/'+encodeURIComponent(t)+'.json?v='+Math.floor(Date.now()/36e5);
-function ocEnsure(t){ if(OC[t]) return Promise.resolve(OC[t]); return OCF[t]||(OCF[t]=fetch(OC_URL(t),{cache:'default'}).then(r=>r.ok?r.json():null).then(j=>{ if(j&&j.d&&j.d.length>1) OC[t]=j; delete OCF[t]; return OC[t]||null; }).catch(()=>{ delete OCF[t]; return null; })); }
+const OC_URL=t=>'https://raw.githubusercontent.com/sagirozio/wallstreet-he/ohlc/'+encodeURIComponent(t)+'.json';
+/* A stock's candles come from memory, then from the browser's own store (a stock seen on any earlier visit draws at once), then from the network.
+   A stored file is shown first and checked against the server behind it, once per symbol per visit; the charts showing it redraw if it changed
+   (a new session, a split). The store keeps the last 300 symbols or so. No store (private window, old browser): the network, as before */
+let OCC=null; const ocStore=()=>OCC||(OCC=(async()=>{ try{ const C=await caches.open('oc1'); C.keys().then(K=>{ if(K.length>400) K.slice(0,K.length-300).forEach(r=>C.delete(r)); }).catch(()=>{}); return C; }catch(e){ return null; } })());
+const ocOk=j=>!!(j&&j.d&&j.d.length>1&&j.c&&j.v), ocSig=j=>j.d.length+'|'+j.d[j.d.length-1]+'|'+j.c.reduce((a,b)=>a+b,0).toFixed(1)+'|'+j.v[j.v.length-1];
+function ocNet(t){ return fetch(OC_URL(t),{cache:'no-cache'}).then(r=>{ if(!r.ok) return null; const c=r.clone(); return r.json().then(j=>{ if(ocOk(j)) ocStore().then(C=>C&&C.put(OC_URL(t),c)).catch(()=>{}); return j; }); }).catch(()=>null); }
+function ocEnsure(t){ if(OC[t]) return Promise.resolve(OC[t]); const done=v=>{ delete OCF[t]; return v; };
+  return OCF[t]||(OCF[t]=ocStore().then(C=>C?C.match(OC_URL(t)).then(r=>r?r.json():null).catch(()=>null):null).then(j=>{
+    if(ocOk(j)){ OC[t]=j; ocNet(t).then(n=>{ if(ocOk(n)&&ocSig(n)!==ocSig(j)){ OC[t]=n; ocEach(b=>{ if(b._t===t) ocDraw(b); }); } }); return j; }
+    return ocNet(t).then(n=>{ if(ocOk(n)) OC[t]=n; return OC[t]||null; }); }).then(done,()=>done(null))); }
+/* loading ahead, four at a time: the list beside the chart, the neighbours in the quick window. A new call replaces the queue */
+let OCWQ=[], OCWN=0;
+function ocWarm(L){ try{ if(navigator.connection&&navigator.connection.saveData) return; }catch(e){}
+  OCWQ=[...new Set(L||[])].filter(t=>t&&!OC[t]&&!OCNO.has(t)).slice(0,80); const go=()=>{ const t=OCWQ.shift(); if(!t){ OCWN--; return; } ocEnsure(t).then(go,go); }; while(OCWN<4&&OCWQ.length){ OCWN++; go(); } }
+/* a stock link under the pointer, or touched: its candles and details are on the way before the click lands */
+{ let ht=0; const pre=a=>{ try{ const t=decodeURIComponent(a.getAttribute('href').slice(7)).split('/')[0]; if(t&&stockIndex()[t]){ ocEnsure(t); loadDet(t); } }catch(e){} };
+  document.addEventListener('pointerover',e=>{ if(e.pointerType==='touch') return; const a=e.target.closest&&e.target.closest('a[href^="#stock/"]'); clearTimeout(ht); if(a) ht=setTimeout(()=>pre(a),50); },{passive:true});
+  document.addEventListener('touchstart',e=>{ const a=e.target.closest&&e.target.closest('a[href^="#stock/"]'); if(a) pre(a); },{passive:true}); }
 /* moving averages: as many as wanted, each with its own period, kind (SMA / EMA), bar size, colour, opacity and line width */
 const OCMA_DEF=[{n:50,c:'#58a6ff',o:100,w:1.5,on:1,u:'D',k:'s'},{n:200,c:'#f5b942',o:100,w:1.5,on:1,u:'D',k:'s'}], OCMA_PAL=['#58a6ff','#f5b942','#c084fc','#34d399','#f472b6','#fb923c','#22d3ee','#a3e635','#f87171','#e5e7eb'];
 let OCMA=(()=>{ try{ const a=JSON.parse(localStorage.getItem('ocMA')||'null'); if(Array.isArray(a)) return a.filter(m=>m&&m.n>=2).slice(0,12).map(m=>({n:Math.round(+m.n),c:/^#[0-9a-f]{6}$/i.test(m.c)?m.c:'#58a6ff',o:Math.max(10,Math.min(100,+m.o||100)),w:Math.max(.5,Math.min(5,+m.w||1.5)),on:m.on?1:0,u:['D','W','M'].includes(m.u)?m.u:'D',k:m.k==='e'?'e':'s'})); }catch(e){} return OCMA_DEF.map(m=>({...m})); })();
@@ -4065,7 +4083,8 @@ function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; c
   const b=el.querySelector('.lsb'), c=b.querySelector('.on'); if(box._lsY!=null) b.scrollTop=box._lsY; if(c){ const y=c.offsetTop; if(y<b.scrollTop||y+c.offsetHeight>b.scrollTop+b.clientHeight) b.scrollTop=Math.max(0,y-b.clientHeight/2); } }
 function ocLsMark(box,sy){ const lb=box.querySelector('.ocls .lsb'); if(!lb) return; let c=null; lb.querySelectorAll('[data-ocls]').forEach(b=>{ const on=b.dataset.ocls===sy; b.classList.toggle('on',on); b.setAttribute('aria-selected',on); if(on) c=b; });
   if(c){ const y=c.offsetTop, hh=c.offsetHeight; if(y<lb.scrollTop) lb.scrollTop=Math.max(0,y-hh*2); else if(y+hh>lb.scrollTop+lb.clientHeight) lb.scrollTop=y+hh*3-lb.clientHeight; } }
-function ocLsNear(box){ const L=box._lsL; if(!L) return; const i=L.indexOf(box._t); if(i<0) return; [i+1,i+2,i+3,i-1,i-2].forEach(k=>{ const t=L[k]; if(t&&!OCNO.has(t)) try{ ocEnsure(t).then(j=>{ if(!j){ OCNO.add(t); ocLsDim(box); } }); }catch(e){} }); }
+function ocLsNear(box){ const L=box._lsL; if(!L) return; const i=L.indexOf(box._t); if(i<0){ ocWarm(L); return; } [i+1,i+2,i+3,i-1,i-2].forEach(k=>{ const t=L[k]; if(t&&!OCNO.has(t)) try{ ocEnsure(t).then(j=>{ if(!j){ OCNO.add(t); ocLsDim(box); } }); }catch(e){} });
+  ocWarm([...L.slice(i+4),...L.slice(0,Math.max(0,i-2)).reverse()]); }
 const ocLsDim=box=>box.querySelectorAll('.ocls .lsb [data-ocls]').forEach(b=>{ const no=OCNO.has(b.dataset.ocls); b.classList.toggle('no',no); if(no) b.title='אין נתוני גרף למניה הזו'; });
 /* the next index in a list in one direction, past the symbols that have no chart; -1 at the end */
 function ocLsStep(L,i,dir){ for(let k=i+dir;k>=0&&k<L.length;k+=dir) if(!OCNO.has(L[k])) return k; return -1; }   /* the next and previous stocks load ahead, so an arrow press draws at once */
@@ -4100,8 +4119,13 @@ function ocExt(t){ try{ if(!LIVE) return null; const m=nyMin(), td=nyToday(), do
     const P=preQ(t); if(P) return {k:'pre',v:P.v}; }catch(e){} return null; }
 function ocPriceNow(t){ const x=ocExt(t); if(x&&x.v[0]) return x.v[0]; const q=ocQuote(t); return q&&q[0]?q[0]:null; }   /* the most current price we have */
 function ocData(t){ const j=OC[t]; if(!j) return []; let q=null; try{ q=LIVE&&((LIVE.q&&LIVE.q[t])||(LIVE.etf&&LIVE.etf[t]))||null; }catch(e){}   /* the quote of live.json's session (LIVE.date), also after the close and on the weekend: it fills that day's candle when the nightly file does not have it yet */
-  const key=(q?LIVE.asOf:'')+'|'+j.d.length; if(j._A&&j._k===key) return j._A;
+  let cq=null; if(CRYPTO[t]){ try{ const r=((FALLBACK.crypto||{}).rows||{})[t]; cq=(LIVE&&LIVE.idx&&LIVE.idx[t])||(r&&r.p?[r.p,r.d]:null); }catch(e){} }   /* [price, % against the day before] */
+  const key=(q?LIVE.asOf:'')+'|'+j.d.length+(cq?'|'+cq[0]:''); if(j._A&&j._k===key) return j._A;
   const A=j.d.map((d,i)=>({d,o:j.o[i],h:j.h[i],l:j.l[i],c:j.c[i],v:j.v[i]}));
+  if(cq&&cq[0]>0){ const td=new Date().toISOString().slice(0,10), lz=A[A.length-1];   /* crypto's day is the UTC day. A day the file has not got yet opens at the close before it (the quote's own change), with no wicks: only the price is known */
+    if(td>lz.d){ const o=cq[1]!=null?cq[0]/(1+cq[1]/100):lz.c; A.push({d:td,o,h:Math.max(o,cq[0]),l:Math.min(o,cq[0]),c:cq[0],v:0,lv:1}); }
+    else if(td===lz.d) A[A.length-1]={d:lz.d,o:lz.o,h:Math.max(lz.h,cq[0]),l:Math.min(lz.l,cq[0]),c:cq[0],v:lz.v,lv:1};
+    j._A=A; j._k=key; return A; }
   /* the candle of the live session (until the nightly file covers that day). Needs the day's range */
   const last=A[A.length-1];
   if(q&&q[0]&&q.length>=4&&LIVE.date>=last.d){ const nw=LIVE.date>last.d, o=q[4]||(nw?last.c:last.o), lvv=LIVE.vol&&LIVE.vol[t]&&LIVE.vol[t][0], c={d:LIVE.date,o,h:Math.max(q[2]||q[0],q[0],o),l:Math.min(q[3]||q[0],q[0],o),c:q[0],v:lvv||(nw?0:last.v),lv:1};   /* the live volume so far (live.json vol) */

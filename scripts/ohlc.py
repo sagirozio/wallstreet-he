@@ -30,10 +30,10 @@ ny = dt.datetime.now(ZoneInfo("America/New_York"))
 open_today = ny.strftime("%Y-%m-%d") if ny.weekday() < 5 and ny.hour * 60 + ny.minute < 16 * 60 + 10 else None   # today's session is not finished yet
 
 out = {}
-def take(t, df):
+def take(t, df, running=False):   # running: keep the last row even when it is today's (crypto, whose day is always still running)
     try:
         df = df.dropna(subset=["Open", "High", "Low", "Close"])
-        if len(df) and open_today and df.index[-1].strftime("%Y-%m-%d") == open_today: df = df.iloc[:-1]
+        if len(df) and open_today and not running and df.index[-1].strftime("%Y-%m-%d") == open_today: df = df.iloc[:-1]
         if len(df) < 30: return
         r = lambda c: [round(float(x), 2) for x in df[c]]
         out[t] = {"d": [d.strftime("%Y-%m-%d") for d in df.index], "o": r("Open"), "h": r("High"), "l": r("Low"), "c": r("Close"), "v": [int(x) for x in df["Volume"].fillna(0)]}
@@ -57,13 +57,11 @@ INDEX = {k: v for k, v in {"^GSPC": "SPX", "^NDX": "NDX", "DX-Y.NYB": "DXY", "^I
 for sym, name in INDEX.items():
     try: take(name, yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False))
     except Exception as e: print(sym, "failed", type(e).__name__, str(e)[:120], flush=True)
-# the crypto pages (#stock/BTC-USD, #stock/ETH-USD): daily candles by UTC day, 7 days a week; the day still running is left out
+# the crypto pages (#stock/BTC-USD, #stock/ETH-USD): daily candles by UTC day, 7 days a week. The day still running is kept as it stands at
+# the run (the nightly run is an hour before the UTC day ends, so "yesterday" would be missing all morning); the next run writes it in full
 CRYPTO = ("BTC-USD", "ETH-USD")
 for sym in CRYPTO:
-    try:
-        df = yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False)
-        if len(df) and df.index[-1].strftime("%Y-%m-%d") >= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"): df = df.iloc[:-1]
-        take(sym, df)
+    try: take(sym, yf.Ticker(sym).history(period="10y", interval="1d", auto_adjust=False), running=True)
     except Exception as e: print(sym, "failed", type(e).__name__, str(e)[:120], flush=True)
 print("ohlc:", len(out), "of", len(uni), "stocks +", len(EXTRA), "ETFs", flush=True)
 if not out: raise SystemExit("nothing downloaded, the ohlc branch stays as it is")
