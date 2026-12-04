@@ -45866,7 +45866,7 @@
   }
  ],
  "overview": {
-  "asOf": "04.12.2026 · 18:15",
+  "asOf": "04.12.2026 · 18:58",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45925,8 +45925,8 @@
   ],
   "brief": [
    {
-    "h": "פתיחה מעורבת: השבבים נופלים, הדאו עולה",
-    "t": "המסחר נפתח בירידות במניות ה-AI והשבבים (SOXX כ-5%-) אחרי דיווח ה-WSJ שהכנסות OpenAI נמוכות בכ-20% מהיעד הפנימי; הבריאות, התקשורת והצריכה הבסיסית עולות.",
+    "h": "מניות ה-AI ממשיכות לרדת, רוב השוק עולה",
+    "t": "לפי AP, Nvidia יורדת כ-8%, Broadcom כ-8%, AMD כ-9% ו-CoreWeave כ-12% על רקע הדיווח שהכנסות OpenAI נמוכות מהיעד, בזמן שרוב המניות בארה״ב עולות והדאו כמעט ללא שינוי.",
     "tone": "neg"
    },
    {
@@ -45936,17 +45936,17 @@
    },
    {
     "h": "Nvidia צפויה לדחות את ה-10-Q",
-    "t": "לפי Semafor, Nvidia צפויה לדחות את הגשת הדוח הרבעוני שמועדו היום, והמניה יורדת כ-7%; AMD יורדת כ-8%, Nebius כ-12% ו-CoreWeave כ-11% על רקע הדיווח על OpenAI.",
+    "t": "לפי Semafor, Nvidia צפויה לדחות את הגשת הדוח הרבעוני שמועדו היום; טראמפ אמר לכתבים שלא ראה דבר שמחייב את ג׳נסן הואנג לעזוב את החברה.",
     "tone": "neg"
    },
    {
-    "h": "DocuSign, SentinelOne ו-ServiceTitan עולות",
-    "t": "DocuSign עולה כ-18%, SentinelOne כ-14% ו-ServiceTitan כ-12% אחרי דוחות והעלאת תחזיות; בצד השני Applied Optoelectronics, AXT, Credo, Arm ו-Applied Digital יורדות כ-10%–14% עם מניות ה-AI.",
+    "h": "AtriCure, SentinelOne ו-DocuSign מזנקות",
+    "t": "AtriCure עולה כ-21% אחרי ש-Edwards עצרה את השקת המכשיר המתחרה ECLIPTIS, SentinelOne ו-DocuSign כ-16% אחרי דוחות; Cerebras יורדת כ-15.5%, TeraWulf כ-12% ו-CoreWeave, Celestica ו-Nebius כ-11%.",
     "tone": "neu"
    },
    {
-    "h": "סנטימנט הצרכנים בשיא של 10 חודשים",
-    "t": "מדד מישיגן המקדמי לדצמבר עלה ל-55.7 (צפי 53) וציפיות האינפלציה לשנה ירדו ל-3.5%; לפי CME FedWatch העלאת ריבית ברבע נקודה בשבוע הבא מתומחרת במלואה.",
+    "h": "התשואות יורדות, מניות הבנייה עולות",
+    "t": "תשואת ה-10 שנים ירדה ל-5.00% מ-5.07% אחרי דוח התעסוקה, ו-Lennar ו-D.R. Horton עולות כ-2%–2.5%; מדד מישיגן עלה ל-55.7 והעלאת ריבית ברבע נקודה בשבוע הבא עדיין מתומחרת.",
     "tone": "neu"
    }
   ],
@@ -46019,7 +46019,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612041815,
+  "rev": 202612041858,
   "market": {
    "note": "סגירה ביום חמישי, 3.12.2026: הנאסד״ק 100 עלה ב-0.89% בהובלת מניות השבבים והזיכרון (AMD ‏+7.14%, Micron ‏+5.78%, Sandisk ‏+12.27%), בעוד Nvidia ירדה ב-0.76% ביום עדותו של ג׳נסן הואנג בסנאט. מניות הסייבר זינקו אחרי אזהרת ה-NSA על הצפנה, והביטקוין ירד כ-12% לכ-$52,178; Strategy צנחה ב-15.49%. ה-WTI ירד ב-3.02% ל-$84.36 אחרי עלייה רביעית ברציפות במלאי. אחרי הסגירה: SentinelOne עלתה בכ-14% ו-Guidewire ירדה בכ-15% במסחר המאוחר (InvestingLive, Reuters, Investing.com).",
    "idx": [
@@ -136714,6 +136714,112 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-04-atrc-eclipsis-halt",
+   "date": "2026-12-04",
+   "t": [
+    "ATRC"
+   ],
+   "k": "stock",
+   "tag": "מכשור רפואי",
+   "tone": "pos",
+   "title": "AtriCure מזנקת כ-20% אחרי ש-Edwards עצרה את השקת המכשיר המתחרה ECLIPTIS",
+   "body": "לפי Investing.com, Edwards Lifesciences הודיעה בכנס המשקיעים השנתי שלה שעצרה את השקת ECLIPTIS, מכשיר לסגירת זרת העלייה השמאלית שמתחרה ב-AtriClip של AtriCure, בעקבות משוב מרופאים, ולא נתנה מועד להשקה מחדש. לפי Needham, החשש מאובדן נתח שוק ל-ECLIPTIS הכביד על המניה.",
+   "src": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/atricure-shares-rally-as-edwards-lifesciences-halts-ecliptis-rollout-2736412",
+   "time": "18:32"
+  },
+  {
+   "id": "2026-12-04-ew-eclipsis-halt",
+   "date": "2026-12-04",
+   "t": [
+    "EW"
+   ],
+   "k": "stock",
+   "tag": "מכשור רפואי",
+   "tone": "neu",
+   "title": "Edwards Lifesciences עוצרת את השקת ECLIPTIS בעקבות משוב מרופאים",
+   "body": "לפי Investing.com, Edwards אמרה בכנס המשקיעים השנתי שתטפל בבעיות ותשיק מחדש את המכשיר לסגירת זרת העלייה השמאלית, שקיבל אישור 510(k) מה-FDA ביוני, אך לא נתנה לוח זמנים.",
+   "src": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/atricure-shares-rally-as-edwards-lifesciences-halts-ecliptis-rollout-2736412",
+   "time": "18:32"
+  },
+  {
+   "id": "2026-12-04-midday-ai-selloff-breadth",
+   "date": "2026-12-04",
+   "t": [
+    "NVDA",
+    "AVGO",
+    "AMD"
+   ],
+   "tag": "שוק",
+   "tone": "neg",
+   "title": "באמצע המסחר: מניות ה-AI מובילות ירידות, אבל רוב המניות עולות",
+   "body": "לפי AP, בסביבות 18:15 שעון ישראל ירד S&P 500 ב-1.1% והנאסד״ק ב-2.1%, והדאו היה כמעט ללא שינוי. Nvidia ירדה ב-8.3%, Broadcom ב-8.1%, AMD ב-8.8% ו-CoreWeave ב-11.7%, על רקע הדיווח על הכנסות OpenAI; למרות זאת רוב המניות בארה״ב עלו.",
+   "src": "AP (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+   "time": "18:48"
+  },
+  {
+   "id": "2026-12-04-yields-homebuilders",
+   "date": "2026-12-04",
+   "t": [
+    "LEN",
+    "DHI"
+   ],
+   "tag": "ריבית",
+   "tone": "pos",
+   "title": "תשואת ה-10 שנים יורדת ל-5.00%; מניות הבנייה למגורים עולות",
+   "body": "לפי AP, תשואת האג״ח ל-10 שנים ירדה ל-5.00% מ-5.07% אחרי דוח התעסוקה החלש, שצמצם את ההימורים על העלאת ריבית גדולה יותר בפד; עדיין צפויה העלאה בישיבה בשבוע הבא. Lennar עלתה ב-2.2% ו-D.R. Horton ב-2.5% על רקע תקוות לריבית משכנתאות נמוכה יותר.",
+   "src": "AP (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+   "time": "18:48"
+  },
+  {
+   "id": "2026-12-04-avgo-midday",
+   "date": "2026-12-04",
+   "t": [
+    "AVGO"
+   ],
+   "k": "stock",
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Broadcom יורדת כ-8% במסחר על רקע הדיווח על OpenAI",
+   "body": "לפי AP, Broadcom ירדה ב-8.1% בסביבות 18:15 שעון ישראל, יחד עם Nvidia ו-AMD, אחרי דיווח ה-WSJ שההכנסות של OpenAI נמוכות מהיעדים לרבעון הרביעי.",
+   "src": "AP (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+   "time": "18:48"
+  },
+  {
+   "id": "2026-12-04-ulta-rises-after-report",
+   "date": "2026-12-04",
+   "t": [
+    "ULTA"
+   ],
+   "k": "stock",
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Ulta Beauty עולה כ-6% אחרי דוח מעל התחזיות",
+   "body": "לפי AP, המניה עלתה ב-6.2% אחרי שהרווח וההכנסות ברבעון עקפו את תחזיות האנליסטים; החברה העלתה שוב את תחזית הרווח השנתית ל-$29.05–29.25 למניה.",
+   "src": "AP (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+   "time": "18:48"
+  },
+  {
+   "id": "2026-12-04-apd-cfo-transition",
+   "date": "2026-12-04",
+   "t": [
+    "APD"
+   ],
+   "k": "stock",
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "סמנכ״לית הכספים של Air Products תעזוב בסוף השנה; Benjamin Hussa יחליף אותה",
+   "body": "לפי דיווח ל-SEC שסוכם ב-Fintel, Melissa Schaeffer תסיים את תפקידה ב-31 בדצמבר בהסכמה הדדית, ולא בשל מחלוקת על ביצועים או חשבונאות. Benjamin Hussa, סגן נשיא למיסים וגזבר החברה, ייכנס לתפקיד ב-1 בינואר 2027.",
+   "src": "Fintel (SEC filing)",
+   "url": "https://fintel.io/news/sec-filing-brief-7978-en",
+   "time": "15:39"
+  },
   {
    "id": "2026-12-04-cls-tech-selloff",
    "date": "2026-12-04",
