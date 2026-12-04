@@ -45866,7 +45866,7 @@
   }
  ],
  "overview": {
-  "asOf": "04.12.2026 · 18:58",
+  "asOf": "04.12.2026 · 19:58",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45926,7 +45926,7 @@
   "brief": [
    {
     "h": "מניות ה-AI ממשיכות לרדת, רוב השוק עולה",
-    "t": "לפי AP, Nvidia יורדת כ-8%, Broadcom כ-8%, AMD כ-9% ו-CoreWeave כ-12% על רקע הדיווח שהכנסות OpenAI נמוכות מהיעד, בזמן שרוב המניות בארה״ב עולות והדאו כמעט ללא שינוי.",
+    "t": "Nvidia, Broadcom ו-AMD יורדות כ-8%–8.5% על רקע הדיווח שהכנסות OpenAI נמוכות מהיעד, ומניות הקריפטו נחלשות עם ירידת הביטקוין לכ-$50.8 אלף, בזמן שהדאו כמעט ללא שינוי.",
     "tone": "neg"
    },
    {
@@ -45941,7 +45941,7 @@
    },
    {
     "h": "AtriCure, SentinelOne ו-DocuSign מזנקות",
-    "t": "AtriCure עולה כ-21% אחרי ש-Edwards עצרה את השקת המכשיר המתחרה ECLIPTIS, SentinelOne ו-DocuSign כ-16% אחרי דוחות; Cerebras יורדת כ-15.5%, TeraWulf כ-12% ו-CoreWeave, Celestica ו-Nebius כ-11%.",
+    "t": "AtriCure עולה כ-23% אחרי ש-Edwards עצרה את השקת המכשיר המתחרה ECLIPTIS, SentinelOne ו-DocuSign כ-16.5% אחרי דוחות ו-Victoria's Secret כ-11% אחרי שדרוג של UBS; Cerebras יורדת כ-15%, TeraWulf כ-12.5% ו-CoreWeave ו-Nebius כ-11.5%.",
     "tone": "neu"
    },
    {
@@ -46019,7 +46019,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612041858,
+  "rev": 202612041958,
   "market": {
    "note": "סגירה ביום חמישי, 3.12.2026: הנאסד״ק 100 עלה ב-0.89% בהובלת מניות השבבים והזיכרון (AMD ‏+7.14%, Micron ‏+5.78%, Sandisk ‏+12.27%), בעוד Nvidia ירדה ב-0.76% ביום עדותו של ג׳נסן הואנג בסנאט. מניות הסייבר זינקו אחרי אזהרת ה-NSA על הצפנה, והביטקוין ירד כ-12% לכ-$52,178; Strategy צנחה ב-15.49%. ה-WTI ירד ב-3.02% ל-$84.36 אחרי עלייה רביעית ברציפות במלאי. אחרי הסגירה: SentinelOne עלתה בכ-14% ו-Guidewire ירדה בכ-15% במסחר המאוחר (InvestingLive, Reuters, Investing.com).",
    "idx": [
@@ -136714,6 +136714,48 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-04-pentagon-china-minerals-waivers",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "Bloomberg: הפנטגון יאפשר לקבלני ביטחון להמשיך להשתמש במינרלים קריטיים מסין למרות האיסור",
+   "body": "לפי Bloomberg, הפנטגון הודיע לקבלנים גדולים שיעניק פטורים במקרים דחופים מהאיסור שנכנס לתוקף ב-1 בינואר 2027 על מגנטים, טנטלום וטונגסטן שמקורם בסין, רוסיה, איראן או צפון קוריאה. לפי הדיווח הפטורים יינתנו למערכות כמו טילים ורכיבי F-35, לתקופה של עד שנתיים עם אפשרות חידוש, ויחייבו תוכנית מעבר.",
+   "src": "Bloomberg (דרך Roic AI)",
+   "url": "https://www.roic.ai/news/pentagon-to-offer-waivers-for-chinese-critical-minerals-as-defense-restrictions-loom-12-04-2026",
+   "time": "17:25"
+  },
+  {
+   "id": "2026-12-04-bitcoin-quantum-saylor",
+   "date": "2026-12-04",
+   "t": [
+    "MSTR",
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין סביב $50.8 אלף על רקע אזהרת ה-NSA בנושא הצפנה; סיילור: ״אין איום אמין״",
+   "body": "לפי 24/7 Wall St., הביטקוין נסחר סביב $50,758, ירידה של 6.5% ב-24 שעות, אחרי שה-NSA קרא להאיץ את המעבר להצפנה עמידה למחשוב קוונטי. מייקל סיילור מ-Strategy אמר שאין מחשב קוונטי אמין ואין איום קריפטוגרפי אמין; מניית Strategy ירדה כ-6% ו-Coinbase כ-5%.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/04/there-isnt-a-credible-threat-michael-saylor-says-of-the-quantum-scare-strategy-still-is-still-down-6-as-bitcoin-stocks-stay-under-pressure/",
+   "time": "17:55"
+  },
+  {
+   "id": "2026-12-04-coin-quantum-armstrong",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Coinbase יורדת כ-5% עם הביטקוין; ארמסטרונג: אין איום מיידי מצד מחשוב קוונטי",
+   "body": "לפי 24/7 Wall St., מניית Coinbase נסחרה סביב $92.64, ירידה של כ-5%. המנכ״ל בריאן ארמסטרונג אמר שאין איום מיידי, ושהחברה מאיצה את ההגנות שלה מפני מחשוב קוונטי.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/04/there-isnt-a-credible-threat-michael-saylor-says-of-the-quantum-scare-strategy-still-is-still-down-6-as-bitcoin-stocks-stay-under-pressure/",
+   "time": "17:55"
+  },
   {
    "id": "2026-12-04-trump-huang-hearings-end",
    "date": "2026-12-04",
