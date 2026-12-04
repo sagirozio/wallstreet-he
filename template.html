@@ -811,7 +811,9 @@ button.sxeRw{cursor:pointer}button.sxeRw:hover{background:var(--panel2)}.sxeRw.o
   .ocls .lsg{flex:none;display:flex;justify-content:center;padding:7px 0 5px;cursor:grab;touch-action:none}.ocls .lsg::before{content:"";width:36px;height:4px;border-radius:2px;background:var(--line)}.ocls .lsg:active{cursor:grabbing}
   .ocls .lsw{display:flex;flex-direction:column;min-height:0;padding:0 8px 7px}.ocls .lsh{padding:0 0 5px}
   .ocls select{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:12px;padding:5px 6px}
-  .ocls .lso{display:flex;gap:3px;margin-top:5px}.ocls .lso button{flex:1;background:none;border:1px solid var(--line);border-radius:5px;color:var(--muted);font:inherit;font-size:11px;padding:3px 0;cursor:pointer}.ocls .lso button.on{color:var(--hl);border-color:#5b8cff;background:rgba(91,140,255,.12)}
+  .ocls .lsh{display:flex;gap:4px}.ocls .lsh select{min-width:0}
+  .ocls .lsso{flex:none;width:28px;padding:0;color:transparent;appearance:none;-webkit-appearance:none;cursor:pointer;background:var(--panel2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%239aa3ad' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+  .ocls .lsso.on{border-color:#5b8cff}.ocls .lsso option{color:var(--text);background:var(--panel)}
   .ocls .lsb{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;position:relative}
   .ocls .lsr{display:flex;align-items:center}
   .ocls .lsr [data-ocls]{flex:1;min-width:0;display:flex;justify-content:space-between;align-items:center;gap:8px;background:none;border:0;border-radius:5px;color:var(--text);font:500 12.5px "JetBrains Mono",monospace;padding:5px 8px;cursor:pointer}
@@ -4049,9 +4051,7 @@ function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; c
   const chg=t=>{ try{ const L=liveQ(t); return L?L[1]:((ix[t]||{}).r||{}).d; }catch(e){ return null; } }, rsv=t=>((ix[t]||{}).r||{}).rs, so=OCLS.so, ed=ocLsEd(cur[0]);
   const hi=f=>(a,b)=>{ const x=f(a), y=f(b); return (x==null)-(y==null)||(y||0)-(x||0); };   /* high to low, no value last */
   const Ls=so==='a'?[...cur[2]].sort():so==='d'?[...cur[2]].sort(hi(chg)):so==='r'?[...cur[2]].sort(hi(rsv)):cur[2]; box._lsL=Ls;   /* the arrows follow the order shown */
-  const sb=(k,l,ti)=>`<button type="button" data-oclso="${k}" class="${so===k?'on':''}" aria-pressed="${so===k}" title="${ti}">${l}</button>`;
-  el.innerHTML=`<div class="lsg" title="גרירה מזיזה את הרשימה על הגרף" aria-hidden="true"></div><div class="lsw"><div class="lsh"><select data-oclss aria-label="בחירת רשימה" dir="rtl">${S.map(x=>`<option value="${esc(x[0])}"${x===cur?' selected':''}>${esc(x[1])} (${x[2].length})</option>`).join('')}</select>
-      <div class="lso" dir="rtl" role="group" aria-label="סדר הרשימה">${sb('','רשימה','הסדר של הרשימה עצמה')}${sb('a','א-ב','לפי סימול')}${sb('d','%','לפי השינוי, מהגבוה לנמוך')}${sb('r','RS','לפי דירוג RS, מהגבוה לנמוך')}</div></div>
+  el.innerHTML=`<div class="lsg" title="גרירה מזיזה את הרשימה על הגרף" aria-hidden="true"></div><div class="lsw"><div class="lsh"><select data-oclss aria-label="בחירת רשימה" dir="rtl">${S.map(x=>`<option value="${esc(x[0])}"${x===cur?' selected':''}>${esc(x[1])} (${x[2].length})</option>`).join('')}</select><select data-oclsso class="lsso${so?' on':''}" dir="rtl" aria-label="סדר הרשימה" title="סדר הרשימה">${[['','סדר הרשימה'],['a','א-ב'],['d','שינוי %'],['r','RS']].map(([k,l])=>`<option value="${k}"${so===k?' selected':''}>${l}</option>`).join('')}</select></div>
     <div class="lsb" role="listbox" aria-label="מניות ברשימה">${Ls.map(t=>{ const d=chg(t), r=so==='r'?rsv(t):null;
     return `<div class="lsr"><button type="button" role="option" data-ocls="${esc(t)}" class="${t===box._t?'on':''}" aria-selected="${t===box._t}" title="${esc((ix[t]||{}).co||'')}"><b>${esc(t)}</b>${r!=null?`<i>RS ${r}</i>`:''}<span class="${d==null?'':d>=0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(2)+'%'}</span></button>${ed?`<button type="button" class="lsx" data-oclsrm="${esc(t)}" title="הסרה מהרשימה" aria-label="הסרת ${esc(t)} מהרשימה">×</button>`:''}</div>`; }).join('')}</div>
     ${ed&&box._t&&!cur[2].includes(box._t)&&stockIndex()[box._t]?`<button type="button" class="lsa" data-oclsadd title="הוספת ${esc(box._t)} לרשימה" aria-label="הוספת ${esc(box._t)} לרשימה">+</button>`:''}<small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
@@ -4067,13 +4067,13 @@ const ocLsDim=box=>box.querySelectorAll('.ocls .lsb [data-ocls]').forEach(b=>{ c
 /* the next index in a list in one direction, past the symbols that have no chart; -1 at the end */
 function ocLsStep(L,i,dir){ for(let k=i+dir;k>=0&&k<L.length;k+=dir) if(!OCNO.has(L[k])) return k; return -1; }   /* the next and previous stocks load ahead, so an arrow press draws at once */
 function ocLsGo(box,sym,dir){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocSwap(box,sym,dir); }
-document.addEventListener('click',e=>{ const c=e.target.closest&&e.target.closest('[data-oclso],[data-oclsrm],[data-oclsadd]'), box=c&&c.closest('.ocbox'); if(!box) return;
-  if(c.hasAttribute('data-oclso')){ OCLS.so=c.dataset.oclso; ocLsStore(); box._lsY=0; ocLsRender(box); }
-  else if(c.hasAttribute('data-oclsrm')){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocLsEdit(box,c.dataset.oclsrm,false); }
+document.addEventListener('click',e=>{ const c=e.target.closest&&e.target.closest('[data-oclsrm],[data-oclsadd]'), box=c&&c.closest('.ocbox'); if(!box) return;
+  if(c.hasAttribute('data-oclsrm')){ const lb=box.querySelector('.lsb'); box._lsY=lb?lb.scrollTop:null; ocLsEdit(box,c.dataset.oclsrm,false); }
   else ocLsEdit(box,box._t,true); });
 document.addEventListener('click',e=>{ const r=e.target.closest&&e.target.closest('[data-ocls]'); if(r){ const box=r.closest('.ocbox'); if(box){ OCNO.delete(r.dataset.ocls); ocLsGo(box,r.dataset.ocls); } return; }   /* a click tries again, also on a dimmed row */
   const bt=e.target.closest&&e.target.closest('[data-oclst]'); if(bt){ const box=bt.closest('.ocbox'); if(!box) return; OCLS.on=OCLS.on?0:1; ocLsStore(); ocLsRender(box); if(box._g) ocDraw(box); } });
 document.addEventListener('change',e=>{ if(e.target&&e.target.matches&&e.target.matches('[data-ocbf]')){ OCPREF.bf=e.target.checked?1:0; ocPrefSave(); e.target.blur(); ocEach(ocDraw); return; }   /* the brush's "fades after 3 seconds" box */
+  const so=e.target&&e.target.matches&&e.target.matches('[data-oclsso]')?e.target:null; if(so){ const box=so.closest('.ocbox'); if(box){ OCLS.so=so.value; ocLsStore(); box._lsY=0; so.blur(); ocLsRender(box); } return; }
   const sl=e.target&&e.target.matches&&e.target.matches('[data-oclss]')?e.target:null; if(!sl) return; const box=sl.closest('.ocbox'); if(!box) return; box._ls=sl.value; OCLS.src=sl.value; ocLsStore(); box._lsY=0; sl.blur(); ocLsRender(box); });
 document.addEventListener('keydown',e=>{ if((e.key!=='ArrowDown'&&e.key!=='ArrowUp')||e.altKey||e.ctrlKey||e.metaKey) return; const tg=e.target; if(tg&&/^(INPUT|SELECT|TEXTAREA)$/.test(tg.tagName)) return;
   const fb=document.querySelector('.ocbox.full.lson'); if(!fb||!fb._lsL) return; const L=fb._lsL, dir=e.key==='ArrowDown'?1:-1, i=L.indexOf(fb._want||fb._t), j=i<0?ocLsStep(L,-1,1):ocLsStep(L,i,dir); e.preventDefault(); if(j>=0&&L[j]!==(fb._want||fb._t)) ocLsGo(fb,L[j],dir); });
