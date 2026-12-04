@@ -3176,13 +3176,13 @@ function jrPack(){ const now=Date.now(), L=JR.filter(t=>!t.del||now-t.u<5184e6).
 function jrSave(){ try{ localStorage.setItem('wsJr',JSON.stringify(JR)); }catch(e){} clearTimeout(JRU.tm); JRU.tm=setTimeout(()=>{ try{ if(window.CLK&&CLK.user) accMeta(()=>({jr:jrPack()})); }catch(e){} },600); }
 /* the account's copy and this browser's are merged trade by trade: the side changed last wins (a removed trade stays as a mark for 60 days, so it is removed on the other devices too) */
 function jrSyncIn(){ const u=window.CLK&&CLK.user, R=u&&(u.unsafeMetadata||{}).jr; if(!R||!Array.isArray(R.t)) { if(u&&JR.length) jrSave(); return; } const M=new Map(JR.map(t=>[t.id,t])); let ch=0;
-  R.t.map(jrFix).filter(Boolean).forEach(t=>{ const m=M.get(t.id); if(!m||t.u>m.u){ M.set(t.id,t); ch=1; } }); if(ch){ JR=[...M.values()]; try{ localStorage.setItem('wsJr',JSON.stringify(JR)); }catch(e){} try{ if(CURPG==='journal') renderJr(); }catch(e){} }
+  R.t.map(jrFix).filter(Boolean).forEach(t=>{ const m=M.get(t.id); if(!m||t.u>m.u){ M.set(t.id,t); ch=1; } }); if(ch){ JR=[...M.values()]; try{ localStorage.setItem('wsJr',JSON.stringify(JR)); }catch(e){} try{ if(CURPG==='journal') renderJr(); }catch(e){} try{ jrStopChk(); }catch(e){} }
   if(JSON.stringify(jrPack())!==JSON.stringify(R)) jrSave(); }
 function jrStats(){ const S=ocPsS(), all=jrLive(), O=all.filter(jrOpen), C=all.filter(t=>!jrOpen(t)).sort((a,b)=>jrLast(a)<jrLast(b)?-1:1), mo=jrToday().slice(0,7);
   const risk=O.reduce((a,t)=>a+(t.sl>0&&t.sl<t.e?jrRem(t)*(t.e-t.sl):t.sl>0?0:jrRem(t)*t.e),0);   /* what is lost if every stop is hit; a stop at or above the entry risks nothing; no stop = the whole position */
   const moPl=all.reduce((a,t)=>a+t.x.filter(o=>o.d.slice(0,7)===mo).reduce((b,o)=>b+o.q*(o.p-t.e),0),0), pl=C.map(jrReal), W=pl.filter(v=>v>0), L=pl.filter(v=>v<=0), av=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null, Rm=C.map(t=>jrR0(t)?jrReal(t)/jrR0(t):null).filter(v=>v!=null);
   return {S,O,C,risk,moPl,pl,W,L,av,Rm}; }
-function renderJr(){ const el=$('jrBody'); if(!el) return; if(!STK_OK) loadStocks(); const S=ocPsS(), inp=(k,v,a)=>`<input data-jrs="${k}" type="number" inputmode="decimal" value="${v}" ${a}>`;
+function renderJr(){ const el=$('jrBody'); if(!el) return; try{ jrStopChk(); }catch(e){} if(!STK_OK) loadStocks(); const S=ocPsS(), inp=(k,v,a)=>`<input data-jrs="${k}" type="number" inputmode="decimal" value="${v}" ${a}>`;
   if(!el.querySelector('#jrOut')) el.innerHTML=`<div id="jrTop"></div>
     <details class="gpx jrn"${jrLive().length?'':' open'}><summary class="mlcp">+ עסקה חדשה</summary><form class="gpf jrf" id="jrAdd" autocomplete="off"><label>סימול<input name="s" type="text" dir="ltr" autocapitalize="characters" required maxlength="8" placeholder="NVDA"></label><label>תאריך<input name="d" type="date" required value="${jrToday()}" max="${jrToday()}"></label><label>מחיר כניסה ($)<input name="e" type="number" inputmode="decimal" step="any" min="0" required></label>
       <label>סטופ ($)<input name="st" type="number" inputmode="decimal" step="any" min="0"></label><label>כמות<input name="q" type="number" inputmode="decimal" step="any" min="0" placeholder="לפי הסיכון"></label>
@@ -3216,6 +3216,20 @@ function jrDraw(){ const o=$('jrOut'), top=$('jrTop'); if(!o||!top) return; cons
     <div class="gpw jrt"><table class="mlt"><thead><tr><th>מניה</th><th>רווח / הפסד</th><th>R</th><th class="x">כמות ומחירים</th><th class="x">הערה</th><th></th></tr></thead><tbody>${[...C].reverse().slice(0,300).map(crow).join('')}</tbody></table></div>`:''}
     <div class="mlh"><span class="mlhb"><button type="button" class="mlcp" data-jrcsv>ייצוא CSV</button><label class="mlcp jrimp">ייבוא CSV<input type="file" accept=".csv,text/csv" data-jrimp hidden></label></span></div>
     <details class="gpx"><summary>איך זה מחושב</summary><p class="legend">"סיכון פתוח": מה שיאבד אם כל הסטופים יופעלו במחיר שלהם (הכמות שנשארה כפול המרחק מהכניסה לסטופ). סטופ בכניסה או מעליה לא נספר כסיכון; פוזיציה בלי סטופ נספרת במלואה. R: הרווח או ההפסד חלקי הסיכון ההתחלתי של העסקה (הכמות כפול המרחק מהכניסה לסטופ הראשון). "ממומש": רק מכירות שבוצעו, פחות העמלות שהוזנו. המחיר הנוכחי: המחיר החי באתר, ומחוץ למסחר הסגירה האחרונה. פוזיציות לונג בלבד. היומן נשמר בדפדפן הזה; למחוברים, הפוזיציות הפתוחות והעסקאות הסגורות האחרונות נשמרות גם בחשבון ועוברות בין המכשירים, וההיסטוריה המלאה נשארת בדפדפן: כדאי לייצא קובץ CSV לגיבוי. מידע בלבד, לא ייעוץ השקעות.</p></details>`; }
+/* a stop that was hit closes the position by itself: the rest of the shares are sold at the stop (at the open, when the day opened under it) on the first day whose low reached it.
+   Only days after the trade was last changed count in full, so a stop that was raised is not tested against older candles. On the day of the change itself only prices after
+   the change are known: before the open the whole day counts, during the session only its close (the live price), after the close nothing.
+   shortcut: a dip to the stop and back between two price refreshes on that first day is missed; the price is the stop, not the broker's fill. Upgrade: a broker connection */
+let JRSC=0;
+function jrStopHit(t,A){ if(!(t.sl>0)||!jrOpen(t)||t.x.length>=20) return null; const dU=NYF_D.format(t.u), hm=NYF_T.format(t.u).replace(/^24/,'00'), from=dU>t.d?dU:t.d;
+  const b=A.find(b=>b.d>=from&&(b.d!==dU?b.l<=t.sl:hm<'09:30'?b.l<=t.sl:hm<'16:00'&&b.c<=t.sl)); if(!b) return null;
+  return {d:b.d,p:+(b.d!==dU||hm<'09:30'?Math.min(t.sl,b.o):t.sl).toFixed(4),q:jrRem(t)}; }
+async function jrStopChk(){ if(JRSC) return; JRSC=1; const hit=[];
+  try{ for(const t0 of jrLive().filter(t=>jrOpen(t)&&t.sl>0)){ try{ await ocEnsure(t0.s); }catch(e){ continue; } const t=JR.find(x=>x.id===t0.id&&!x.del), x=t&&jrStopHit(t,ocData(t.s)); if(!x) continue;
+      if(jrPut({...t,x:[...t.x,x],n:(t.n?t.n+' · ':'')+'סטופ אוטומטי'})) hit.push(t.s+' '+x.p.toFixed(2)); }
+    if(hit.length){ toast('הסטופ נפגע, היציאה נרשמה ביומן: '+hit.join(', ')); try{ ocEach(ocDraw); }catch(e){} try{ if(CURPG==='journal') renderJr(); }catch(e){} } }
+  finally{ JRSC=0; } }
+try{ (window.requestIdleCallback||(f=>setTimeout(f,3000)))(()=>{ jrStopChk(); },{timeout:8000}); setInterval(jrStopChk,3*60*1000); }catch(e){}
 function jrPut(t){ t=jrFix({...t,u:Date.now()}); if(!t) return null; const i=JR.findIndex(x=>x.id===t.id); if(i>=0) JR[i]=t; else JR.push(t); jrSave(); return t; }
 /* the quantity the risk settings give for an entry and a stop (the same sum as the chart's position calculator) */
 const jrQty=(e,st)=>{ const S=ocPsS(); return e>0&&st>0&&st<e?Math.floor(S.acc*S.risk/100/(e-st)):0; };
