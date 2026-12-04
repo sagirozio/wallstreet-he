@@ -818,7 +818,7 @@ button.sxeRw{cursor:pointer}button.sxeRw:hover{background:var(--panel2)}.sxeRw.o
   .ocls .lsr [data-ocls]:hover{background:var(--panel2)}.ocls .lsr [data-ocls].on{background:rgba(91,140,255,.18);color:var(--hl)}.ocls .lsr [data-ocls].no{opacity:.38}.ocls .lsr span{font-size:12px}
   .ocls .lsr i{font-style:normal;font-size:10.5px;color:var(--muted);margin-inline-start:auto}
   .ocls .lsx{flex:none;width:20px;height:22px;padding:0;background:none;border:0;border-radius:4px;color:var(--muted);font-size:14px;line-height:1;cursor:pointer;opacity:0}.ocls .lsr:hover .lsx,.ocls .lsx:focus-visible{opacity:1}.ocls .lsx:hover{color:#f0616d;background:var(--panel2)}
-  .ocls .lsa{flex:none;margin-top:5px;background:none;border:1px dashed var(--line);border-radius:6px;color:var(--hl);font:inherit;font-size:12px;padding:5px 6px;cursor:pointer}.ocls .lsa:hover{border-color:#5b8cff}
+  .ocls .lsa{flex:none;margin-top:5px;background:none;border:1px dashed var(--line);border-radius:6px;color:var(--hl);font:inherit;font-size:16px;line-height:1;padding:3px 6px;cursor:pointer}.ocls .lsa:hover{border-color:#5b8cff}
   .ocls .lsk{flex:none;padding:6px 0 0;text-align:center;color:var(--muted);font-size:11px}}
 /* full-screen chart: its ancestors rise above the desktop shell */
 html.ocfull .ocup{z-index:2000!important}
@@ -4054,7 +4054,7 @@ function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; c
       <div class="lso" dir="rtl" role="group" aria-label="סדר הרשימה">${sb('','רשימה','הסדר של הרשימה עצמה')}${sb('a','א-ב','לפי סימול')}${sb('d','%','לפי השינוי, מהגבוה לנמוך')}${sb('r','RS','לפי דירוג RS, מהגבוה לנמוך')}</div></div>
     <div class="lsb" role="listbox" aria-label="מניות ברשימה">${Ls.map(t=>{ const d=chg(t), r=so==='r'?rsv(t):null;
     return `<div class="lsr"><button type="button" role="option" data-ocls="${esc(t)}" class="${t===box._t?'on':''}" aria-selected="${t===box._t}" title="${esc((ix[t]||{}).co||'')}"><b>${esc(t)}</b>${r!=null?`<i>RS ${r}</i>`:''}<span class="${d==null?'':d>=0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(2)+'%'}</span></button>${ed?`<button type="button" class="lsx" data-oclsrm="${esc(t)}" title="הסרה מהרשימה" aria-label="הסרת ${esc(t)} מהרשימה">×</button>`:''}</div>`; }).join('')}</div>
-    ${ed&&box._t&&!cur[2].includes(box._t)&&stockIndex()[box._t]?`<button type="button" class="lsa" data-oclsadd dir="rtl">+ הוסף את <bdi>${esc(box._t)}</bdi> לרשימה</button>`:''}<small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
+    ${ed&&box._t&&!cur[2].includes(box._t)&&stockIndex()[box._t]?`<button type="button" class="lsa" data-oclsadd title="הוספת ${esc(box._t)} לרשימה" aria-label="הוספת ${esc(box._t)} לרשימה">+</button>`:''}<small class="lsk" dir="rtl">חיצים ↑ ↓ מחליפים מניה</small></div>`;
   if(OCLS.dr&&!el._dr){ el._dr=OCLS.dr; el.style.transform=`translate(${el._dr[0]}px,${el._dr[1]}px)`; }
   if(el._dr){ const r=el.getBoundingClientRect(), R=(el.offsetParent||el).getBoundingClientRect(), dx=Math.min(0,R.right-r.right)+Math.max(0,R.left-Math.min(r.left,r.left+R.right-r.right)), dy=Math.min(0,R.bottom-r.bottom)+Math.max(0,R.top-Math.min(r.top,r.top+R.bottom-r.bottom));
     if(dx||dy){ el._dr=OCLS.dr=[el._dr[0]+dx,el._dr[1]+dy]; el.style.transform=`translate(${el._dr[0]}px,${el._dr[1]}px)`; } }   /* a longer list or a smaller window: the panel slides back inside the chart */
