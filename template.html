@@ -3959,7 +3959,7 @@ let OCMA=(()=>{ try{ const a=JSON.parse(localStorage.getItem('ocMA')||'null'); i
 const ocMaSave=()=>{ try{ localStorage.setItem('ocMA',JSON.stringify(OCMA)); }catch(e){} try{ ocSyPrefCh(); }catch(e){} };
 /* chart type, volume bars, volume average, bar size and zoom: one choice for every chart */
 /* look: bg = background ('' = the site's); wm = watermark on, wmw = its weight 1-3, wmo = its strength in %; gh / gv = horizontal / vertical grid lines on, ghn / gvn = how dense 1-3 */
-const OC_LOOK={bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:''};
+const OC_LOOK={pm:1,bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:''};
 /* lg = logarithmic price scale; mg = strong magnet (a drawing point always takes the bar's nearest open / high / low / close); vx = highlight unusual volume (2x the 50-bar average or more); cmp = the symbol compared on the chart ('' = none) */
 const OC_CMC='#c084fc', OCBAD={}, OCEQ={};
 let OCPREF=(()=>{ const d={v:1,ty:'c',tf:'D',n:0,lg:0,mg:0,vx:1,cmp:'',vma:{on:0,n:50,c:'#f5b942'},...OC_LOOK};   /* the look of the chart, see OC_LOOK */ try{ const p=Object.assign(d,JSON.parse(localStorage.getItem('ocPref')||'{}')); p.vma=Object.assign({on:0,n:50,c:'#f5b942'},p.vma||{}); if(!OC_TF[p.tf]) p.tf='D'; return p; }catch(e){ return d; } })();
@@ -4584,11 +4584,11 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
     o+=`<line class="ext ${EX.k}" x1="${pl}" x2="${W-pr}" y1="${F(ay)}" y2="${F(ay)}" stroke="${AC}" stroke-width="${F(N1/DPR)}" stroke-dasharray="2 4"${CE}/><rect x="${W-pr+1}" y="${F(SY(ty-9))}" width="${pr-2}" height="18" rx="3" fill="${AC}"/><text x="${W-pr+pr/2}" y="${F(SY(ty-9)+13)}" font-size="11" fill="${pre?'#0c0d10':'#fff'}" text-anchor="middle">${ocP(EX.v[0])}</text>`; }
   /* an open position of the journal on this stock: a thin line from its entry day to the price axis at the entry price and at the stop (the moved stop, if there is one),
      each with its price on the axis, and a small arrow under the entry day's candle. An entry day left of the screen: the lines start at the edge */
-  try{ JR.filter(t=>!t.del&&t.s===box._t&&t.q-t.x.reduce((a,x)=>a+x.q,0)>1e-9).slice(0,3).forEach(t=>{ const bgc=BG||(dark?'#0e1014':'#ffffff'); let x0=pl, ar='';
-      if(t.d>=A[0].d&&t.d<=A[L-1].d){ const i=ocIdxOf(A,t.d), b=A[i], x=Xi(i); if(x>W-pr-6) return; if(b&&x>pl+6){ x0=x; if(b.l>=lo&&b.l<=hi) ar=`<g class="ocpos ocpe"><title>כניסה ${dm(t.d)} · ${ocP(t.e)}</title><path d="M${R(x)} ${R(Y(b.l)+5)}l5 8h-10z" fill="${INK}" stroke="${bgc}" stroke-width="1"/></g>`; } }
-      else if(t.d>A[L-1].d) return;
-      [[t.e,INK,bgc,'כניסה'],[t.sl||t.st,'#f0616d','#fff','סטופ']].forEach(([v,c,tc,lb])=>{ if(!v||v<lo||v>hi) return; const y=Y(v);
-        o+=`<g class="ocpos"><title>${lb} ${ocP(v)}</title><line x1="${R(x0)}" x2="${W-pr}" y1="${F(y)}" y2="${F(y)}" stroke="${c}" stroke-width="${F(N1/DPR)}" opacity=".9"${CE}/><rect x="${W-pr+1}" y="${F(SY(y-9))}" width="${pr-2}" height="18" rx="3" fill="${c}"/><text x="${W-pr+pr/2}" y="${F(SY(y-9)+13)}" font-size="11" fill="${tc}" text-anchor="middle">${ocP(v)}</text></g>`; });
+  try{ (OCPREF.pm===0?[]:JR).filter(t=>!t.del&&t.s===box._t&&t.q-t.x.reduce((a,x)=>a+x.q,0)>1e-9).slice(0,3).forEach(t=>{ const bgc=BG||(dark?'#0e1014':'#ffffff'); let x0=pl, ar='', py=null;   /* setting pm: off = no marks */
+      if(t.d>=A[0].d&&t.d<=A[L-1].d){ const i=ocIdxOf(A,t.d), b=A[i], x=Xi(i); if(x>W-pr) return; if(b&&x>pl+6){ x0=x; if(b.l>=lo&&b.l<=hi) ar=`<g class="ocpos ocpe"><title>כניסה ${dm(t.d)} · ${ocP(t.e)}</title><path d="M${R(x)} ${R(Y(b.l)+4)}l3 5h-6z" fill="${INK}" stroke="${bgc}" stroke-width=".75"/></g>`; } }
+      else if(t.d>A[L-1].d){ const x=Xi(L-1); if(x>W-pr) return; if(x>pl+6) x0=x; }   /* entered after the last candle on file: the lines start at that candle, with no arrow */
+      [[t.e,INK,bgc,'כניסה'],[t.sl||t.st,'#f0616d','#fff','סטופ']].forEach(([v,c,tc,lb])=>{ if(!v||v<lo||v>hi) return; const y=Y(v); let ty=lin&&Math.abs(y-ly)<16?ly+(y>=ly?16:-16):y; if(py!=null&&Math.abs(ty-py)<14) ty=py+14; py=ty;   /* the tag moves off the last price's tag, and the stop's tag off the entry's: neither is hidden */
+        o+=`<g class="ocpos"><title>${lb} ${ocP(v)}</title><line x1="${R(x0)}" x2="${W-pr}" y1="${F(y)}" y2="${F(y)}" stroke="${c}" stroke-width="${F(N1/DPR)}" opacity=".7"${CE}/><rect x="${W-pr+1}" y="${F(SY(ty-6.5))}" width="${pr-2}" height="13" rx="2.5" fill="${c}"/><text x="${W-pr+pr/2}" y="${F(SY(ty-6.5)+9.5)}" font-size="9.5" fill="${tc}" text-anchor="middle">${ocP(v)}</text></g>`; });
       o+=ar; }); }catch(e){}
   o+=`<g class="ocC" style="display:none"><line class="ocX" y1="${pt}" y2="${H-pb}" stroke="#7d8590" stroke-width="${F(GN/DPR)}" stroke-dasharray="3 3"${CE}/><line class="ocY" x1="${pl}" x2="${W-pr}" stroke="#7d8590" stroke-width="${F(GN/DPR)}" stroke-dasharray="3 3"${CE}/><rect class="ocB" x="${W-pr+1}" width="${pr-2}" height="18" rx="3" fill="#c5cbd3"/><text class="ocT" x="${W-pr+pr/2}" font-size="11" fill="#0c0d10" text-anchor="middle"></text><rect class="ocDB" y="${H-pb+2}" width="68" height="18" rx="3" fill="#c5cbd3"/><text class="ocDT" y="${H-pb+15}" font-size="11" fill="#0c0d10" text-anchor="middle"></text></g>`;
   svg.innerHTML=o; ocSelBar(box); if(box._hv) ocCross(box); else ocInfo(box);
@@ -4685,6 +4685,7 @@ function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; c
     row('קווים אנכיים',sel('gv',P.gv?(+P.gvn||2):0,['כבוי','דליל','רגיל','צפוף'],'קווים אנכיים'))+
     (P.ty==='l'?'':row('צבע לפי',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="pcc"${P.pcc?' checked':''}> סגירה של היום הקודם</label>`))+
     row('ווליום חריג',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="vx"${P.vx!==0?' checked':''}> הדגשה (פי 2 מהממוצע)</label>`)+
+    row('פוזיציה פתוחה',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="pm"${P.pm!==0?' checked':''}> סימון כניסה וסטופ</label>`)+
     `<div class="s2g">סימן מים</div>`+
     row('סגנון',sel('wm',P.wm?(+P.wmw||2):0,['כבוי','דק','רגיל','עבה'],'סימן מים'))+
     row('שקיפות',`<input type="range" class="s2rg" data-ocst="wmo" min="2" max="40" step="1" value="${+P.wmo||6}" aria-label="בהירות סימן המים"${P.wm?'':' disabled'}>`)+
