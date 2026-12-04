@@ -2668,7 +2668,7 @@ async function qvFund(t,el,hasRc,det){ let f=FUNDC[t]; let eh=''; try{ eh=ehBloc
     +(()=>{ try{ return growthChart(f)||''; }catch(_){ return ''; } })()
     +`<a class="q2fl" href="#stock/${encodeURIComponent(t)}">כל הדוחות והגרפים בדף המניה ←</a>`; }
 function qvTab(k){ QV.tab=k; const p=$('qv'), t=QV.L[QV.i]; if(!p||!t) return;
-  if(QV.etf){ qvTabEtf(k,t); return; }
+  if(qvIsEtf(t)){ qvTabEtf(k,t); return; }
   p.querySelectorAll('.qvtabs button').forEach(b=>b.classList.toggle('on',b.dataset.qt===k));
   const box=$('qvBody'); if(!box) return;
   if(k==='ch'){ box.innerHTML='<div class="qvoc"></div>'; ocMount(box.firstChild,t); box.insertAdjacentHTML('beforeend','<div class="cupq"></div>'); cupInto(box.querySelector('.cupq'),t); return; }
@@ -2690,9 +2690,11 @@ function qvPx(t){ const r=(stockIndex()[t]||{}).r||{}, L=liveQ(t), px=L?L[0]:nul
   return `<b class="num">${px!=null?'$'+(px>=1000?Math.round(px).toLocaleString('en-US'):px.toFixed(2)):'—'}</b> ${d==null?'':`<span class="num ${d>=0?'up':'down'}" dir="ltr">${d>0?'+':''}${d.toFixed(2)}%</span>`}<small>${liveStamp()||'מחיר סגירה'}</small>${extLines(t)}`; }
 function qvStats(t){ const s=stockIndex()[t]||{}, r=s.r||{}, x=(SCR||{})[t]||{}, p1=v=>v==null?'—':`<span class="${v>=0?'up':'down'}" dir="ltr">${v>0?'+':''}${v.toFixed(1)}%</span>`, c=(l,v)=>`<div><small>${l}</small><b class="num">${v}</b></div>`;
   return c('RS',r.rs??'—')+c('YTD',p1(r.ytd))+c('חודש',p1(r.m))+c('שווי שוק',s.cap?'$'+esc(s.cap):'—')+c('מהשיא',p1(r.hi))+(x.pe!=null?c('P/E',x.pe.toFixed(1)):'')+(x.e?c('דוח הבא',dm(x.e)):''); }
+/* a fund in the window: the list was opened as funds, or the symbol is a fund and not a stock (a fund link on an index page, a mixed list) */
+const qvIsEtf=t=>QV.etf||(!stockIndex()[t]&&!!etfRow(t));
 function qvShow(){
   const t=QV.L[QV.i], p=$('qv'); if(!t||!p) return;
-  if(QV.etf){ qvShowEtf(t,p); return; }
+  if(qvIsEtf(t)){ qvShowEtf(t,p); return; }
   const ix=stockIndex(), s=ix[t]||{t,co:t}, r=s.r||{}, L=liveQ(t), px=L?L[0]:null, d=L&&liveOn()?L[1]:r.d, x=(SCR||{})[t]||{};
   const pc=v=>v==null?'—':`<span class="${v>=0?'up':'down'}" dir="ltr">${v>0?'+':''}${v.toFixed(2)}%</span>`;
   const tile=(l,v)=>`<div><small>${l}</small><b class="num">${v}</b></div>`, n=QV.L.length;
@@ -2783,8 +2785,9 @@ function qvTabEtf(k,t){ QV.tab=k; const p=$('qv'), box=$('qvBody'), r=etfRow(t);
   box.innerHTML='<div class="qvoc"></div>'; ocMount(box.firstChild,t);
 }
 function qvOpen(t,list,etf){
+  if(!etf&&!stockIndex()[t]&&!etfRow(t)){ location.hash='#stock/'+encodeURIComponent(t); return; }   /* the window has no header for it (an index fund like SPY, a sector fund, an index, crypto): its full page opens */
   let p=$('qv'); if(!p){ p=document.createElement('aside'); p.id='qv'; p.setAttribute('role','dialog'); p.setAttribute('aria-modal','true'); p.setAttribute('aria-label','תצוגה מהירה'); document.body.appendChild(p); const bg=document.createElement('div'); bg.id='qvBg'; document.body.appendChild(bg); bg.addEventListener('click',qvClose); }
-  QV.L=list&&list.length?list:[t]; QV.i=Math.max(0,QV.L.indexOf(t)); QV.tab='ch'; QV.etf=!!etf;
+  QV.L=(list&&list.length?list:[t]).filter(x=>x===t||etf||stockIndex()[x]||etfRow(x)); QV.i=Math.max(0,QV.L.indexOf(t));   /* ‹ › skip what the window cannot show */ QV.tab='ch'; QV.etf=!!etf;
   qvShow(); p.classList.add('on'); $('qvBg').classList.add('on'); document.body.classList.add('qvon');
 }
 function qvFrom(el,sel,tk){   /* the list around the clicked stock (its table / list / section) becomes the ‹ › sequence */
@@ -2806,7 +2809,7 @@ document.addEventListener('click',e=>{
   if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.button) return;
   const sel='a[href^="#stock/"]', a=e.target.closest(sel); if(!a||a.closest('#qv')) return;
   const ib=e.target.closest('button'); if(ib&&a.contains(ib)) return;
-  { let ht=''; try{ ht=decodeURIComponent(a.getAttribute('href').slice(7)).split('/')[0]; if(IDX_PG[ht]&&!stockIndex()[ht]) return; }catch(x){} }   /* an index page (SPX, NDX, DXY, S5FI) opens in full: the quick view has no header for it */
+  { let ht=''; try{ ht=decodeURIComponent(a.getAttribute('href').slice(7)).split('/')[0]; if((IDX_PG[ht]||CRYPTO[ht])&&!stockIndex()[ht]) return; }catch(x){} }   /* an index or crypto page (SPX, NDX, DXY, S5FI, BTC-USD) opens in full: the quick view has no header for it */
   e.preventDefault(); qvFrom(a,sel,x=>decodeURIComponent(x.getAttribute('href').slice(7)).split('/')[0]);
 });
 document.addEventListener('keydown',e=>{ const p=$('qv'); if(!p||!p.classList.contains('on')) return;
