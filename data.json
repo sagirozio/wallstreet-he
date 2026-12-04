@@ -45866,7 +45866,7 @@
   }
  ],
  "overview": {
-  "asOf": "04.12.2026 · 16:40",
+  "asOf": "04.12.2026 · 17:10",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45935,18 +45935,18 @@
     "tone": "neg"
    },
    {
-    "h": "Nvidia, AMD ו-Nebius יורדות בפתיחה",
-    "t": "Nvidia יורדת כ-6.4% ו-AMD כ-6.9%; Nebius צונחת כ-10% ו-CoreWeave כ-9% על רקע הדיווח על OpenAI. היום גם המועד האחרון של Nvidia להגיש את ה-10-Q שהתעכב.",
+    "h": "Nvidia צפויה לדחות את ה-10-Q",
+    "t": "לפי Semafor, Nvidia צפויה לדחות את הגשת הדוח הרבעוני שמועדו היום, והמניה יורדת כ-7%; AMD יורדת כ-8%, Nebius כ-12% ו-CoreWeave כ-11% על רקע הדיווח על OpenAI.",
     "tone": "neg"
    },
    {
-    "h": "SentinelOne ו-DocuSign מזנקות",
-    "t": "SentinelOne עולה כ-17% אחרי דוח מעל היעדים, העלאת תחזית ורכישה עצמית של $300 מיליון; DocuSign עולה כ-18% אחרי העלאת תחזית השנה.",
-    "tone": "pos"
+    "h": "SentinelOne ו-DocuSign מזנקות, Cerebras צונחת",
+    "t": "SentinelOne עולה כ-16% ו-DocuSign כ-21% אחרי דוחות והעלאת תחזיות; Victoria's Secret מתאוששת בכ-10% אחרי שדרוג של UBS, ו-Cerebras יורדת כ-14%.",
+    "tone": "neu"
    },
    {
-    "h": "טראמפ נואם היום בפורום ההגנה",
-    "t": "לפי AP, טראמפ ינאם בספריית רייגן ויקרא לתקציב ביטחון של $1.5 טריליון; תשואת ה-10 שנים ירדה ל-5.04% אחרי דוח התעסוקה והברנט ירד ב-2.5% ל-$90.60.",
+    "h": "הפד: העלאת ריבית עדיין על השולחן",
+    "t": "לפי Yahoo Finance, כלכלנים מעריכים שדוח התעסוקה החלש לא יעצור העלאת ריבית בשבוע הבא; תשואת ה-10 שנים ב-5.04% והברנט ירד ב-2.5% ל-$90.60. טראמפ ינאם היום בפורום ההגנה בספריית רייגן.",
     "tone": "neu"
    }
   ],
@@ -46019,7 +46019,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612041640,
+  "rev": 202612041710,
   "market": {
    "note": "סגירה ביום חמישי, 3.12.2026: הנאסד״ק 100 עלה ב-0.89% בהובלת מניות השבבים והזיכרון (AMD ‏+7.14%, Micron ‏+5.78%, Sandisk ‏+12.27%), בעוד Nvidia ירדה ב-0.76% ביום עדותו של ג׳נסן הואנג בסנאט. מניות הסייבר זינקו אחרי אזהרת ה-NSA על הצפנה, והביטקוין ירד כ-12% לכ-$52,178; Strategy צנחה ב-15.49%. ה-WTI ירד ב-3.02% ל-$84.36 אחרי עלייה רביעית ברציפות במלאי. אחרי הסגירה: SentinelOne עלתה בכ-14% ו-Guidewire ירדה בכ-15% במסחר המאוחר (InvestingLive, Reuters, Investing.com).",
    "idx": [
@@ -136714,6 +136714,77 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-04-nvda-10q-delay",
+   "date": "2026-12-04",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Semafor: Nvidia צפויה לדחות את הגשת הדוח הרבעוני (10-Q); המניה יורדת כ-7%",
+   "body": "כתב של Semafor דיווח ב-X, בהסתמך על מקורות, ש-Nvidia צפויה לדחות את הגשת ה-10-Q שמועדו האחרון היום; הסיבה לא ידועה. לפי Investing.com, סמנכ״לית הכספים קולט קרס אמרה קודם שנדרשת בדיקה נוספת של סיכונים שעשויים לחייב גילוי, והמניה יורדת היום כ-6.5%–7.7%.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502",
+   "time": "16:07"
+  },
+  {
+   "id": "2026-12-04-fed-hike-despite-jobs",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "כלכלנים: דוח התעסוקה החלש לא צפוי לעצור העלאת ריבית בפד בשבוע הבא",
+   "body": "לפי Yahoo Finance, אנליסטים מעריכים שהירידה של 6,000 משרות בנובמבר לא תמנע מהפד להעלות את הריבית בישיבה בשבוע הבא. ג׳ו ברוסואלס מ-RSM אמר ש״השווקים כבר מתמחרים העלאת ריבית״.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "time": "16:08"
+  },
+  {
+   "id": "2026-12-04-cbrs-slide",
+   "date": "2026-12-04",
+   "t": [
+    "CBRS"
+   ],
+   "k": "stock",
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Cerebras צונחת כ-14% במסחר",
+   "body": "לפי Investing.com, הירידה באה אחרי זינוק בשלושה ימים בעקבות השותפות עם Nvidia ב-1 בדצמבר (ללא פרטים כספיים), חקירה שהודיע עליה משרד עורכי הדין Bronstein, Gewirtz & Grossman בעקבות דוח של Culper Research (טענות שלא הוכחו), ומכירות של בעלי עניין; זאת על רקע ירידה רחבה במניות הטכנולוגיה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5067135",
+   "time": "14:18"
+  },
+  {
+   "id": "2026-12-04-cohr-optics",
+   "date": "2026-12-04",
+   "t": [
+    "COHR"
+   ],
+   "k": "stock",
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Coherent יורדת כ-10% עם מניות התקשורת האופטית",
+   "body": "לפי TradingKey, Coherent ירדה ביותר מ-7% לפני הפתיחה, יחד עם Lumentum, Astera Labs ו-Corning, על רקע חשש מהאטה בהרחבת כוח המחשוב אחרי דיווח ה-WSJ על הכנסות OpenAI. לפי Investing.com, מניות התקשורת האופטית ירדו יחד על אותו רקע.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262335104-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-nfp-spcx-tradingkey",
+   "time": "13:55"
+  },
+  {
+   "id": "2026-12-04-vsxy-ubs",
+   "date": "2026-12-04",
+   "t": [
+    "VSXY"
+   ],
+   "k": "stock",
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Victoria's Secret מתאוששת בכ-10% אחרי שדרוג של UBS ל-Buy",
+   "body": "UBS העלתה את המניה ל-Buy מ-Neutral והעלתה את מחיר היעד ל-$110 מ-$100, יום אחרי ירידה של כ-28% בעקבות הדוח. לפי Stocktwits, הבנק ציין את הירידה כנקודת כניסה ואת ירידת המבצעים והקלה בעלויות ההובלה כתומכים בהתאוששות הרווח.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/vsxy-stock-edges-higher-premarket-as-ubs-turns-bullish-on-victoria-s-secret-here-s-what-investors-need-to-know/cN54HJaR9ru",
+   "time": "13:39"
+  },
   {
    "id": "2026-12-04-wall-street-open",
    "date": "2026-12-04",
