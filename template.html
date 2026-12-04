@@ -570,7 +570,11 @@ html.light .hgip{box-shadow:0 14px 36px rgba(15,23,42,.18)}
 /* the averages sit under the MA button on every screen (its panel shows, hides and edits each one) */
 .ocd .macs .mac:not(.set){display:none}
 /* full screen with a mouse: the toolbar starts lower, so reaching it does not pull down the browser / system menu bar at the top edge */
-@media(hover:hover) and (min-width:761px){.ocbox.full .ocd{padding-top:6px!important}.ocbox.full .map{top:52px!important}}   /* no empty band above the toolbar; the rows keep their own height (the owner found them too small when lowered) */
+@media(hover:hover) and (min-width:761px){.ocbox.full .ocd{padding-top:6px!important}.ocbox.full .map{top:46px!important}   /* a tight full screen: no empty band above the toolbar, a low toolbar and range row */
+  .ocbox.full .tvb{margin:0 0 2px;padding:0 2px 3px}.ocbox.full .tvb button,.ocbox.full .tvb .vol{height:28px}.ocbox.full .ocrb button{min-height:22px;padding:1px 9px}.ocbox.full .ocrb{margin-top:1px}
+  /* the two data lines lie over the top of the chart, small and with no background of their own, so they take no row from it */
+  .ocbox.full .ocd :is(.oi,.ocfx){height:0;min-height:0;margin:0;overflow:visible;position:relative;z-index:4;pointer-events:none;padding-left:56px;font-size:11px;align-items:flex-start;text-shadow:0 0 3px var(--panel),0 0 3px var(--panel)}
+  .ocbox.full .oi>*{margin-top:4px}.ocbox.full .ocfx>*{margin-top:20px}.ocbox.full .ocfx b{font-size:11px}}
 /* chart-grid toolbar: one quiet bar (flat buttons, neutral active state, thin separators), the count at its end */
 .hgbar{gap:2px;padding:5px 8px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin:6px 0 12px;flex-wrap:nowrap}
 .hgbar .hgr{border:0;border-radius:0;overflow:visible;gap:1px}
@@ -832,7 +836,6 @@ button.sxeRw{cursor:pointer}button.sxeRw:hover{background:var(--panel2)}.sxeRw.o
   .ocbox.full.lson.lsdock .ocls{position:relative;top:auto;left:auto;transform:none!important;width:214px!important;height:auto!important;max-width:none;max-height:none!important;resize:none;flex:none;border:0;border-left:1px solid var(--line);border-radius:0;box-shadow:none;margin-left:6px;background:none}
   .ocbox.full.lson.lsdock .ocls::after,.ocbox.full.lson.lsdock .ocls .lsg{display:none}
   .ocbox.full.lson.lsdock .ocls .lsw{padding:0 0 0 8px}
-  .ocbox.full.lson.lsdock .ocfx{display:none}   /* the figures sit in the column */
   .ocbox.full.lson.lsdock .ocls .lsd{display:flex;flex-direction:column;gap:3px;flex:none;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
   .ocls .lsd strong{color:var(--text);font-weight:600;font-size:12.5px;line-height:1.3}.ocls .lsd em{font-style:normal;font-size:11.5px;margin-bottom:4px}
   .ocls .lsd span{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.ocls .lsd b{color:var(--text);font:500 12px "JetBrains Mono",monospace}}
@@ -4097,8 +4100,8 @@ function ocLsEdit(box,t,add){ const k=box._ls||''; try{
     if(k.startsWith('w:')){ const x=WL.find(y=>y.id===k.slice(2)); if(x&&x.L.includes(t)!==add) wlToggle(x.id,t); }
     else if(k.startsWith('c:')){ const c=CLIP[+k.slice(2)]; if(c){ c.L=add?[t,...c.L.filter(y=>y!==t)]:c.L.filter(y=>y!==t); clipSave(); } }
   }catch(e){} ocLsRender(box); }
-/* the docked column's lower part: the stock's name, industry and the chart's own figures, one under the other */
-function ocLsData(t){ let s0=null; try{ s0=stockIndex()[t]; }catch(e){} if(!s0) return ''; return `<strong dir="auto">${esc(s0.co||t)}</strong>${s0.ind?`<em>${esc(s0.ind)}</em>`:''}${ocFx(t)}`; }
+/* the docked column's lower part: the stock's name, sector and industry (its figures are on the chart) */
+function ocLsData(t){ let s0=null; try{ s0=stockIndex()[t]; }catch(e){} if(!s0) return ''; return `<strong dir="auto">${esc(s0.co||t)}</strong>${s0.sec||s0.ind?`<em>${esc([s0.sec,s0.ind].filter(Boolean).join(' · '))}</em>`:''}`; }
 function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; const S=ocLsSrc(box), wide=innerWidth>=900, on=!!(OCLS.on&&box._full&&S.length&&wide);
   el.hidden=!on; box.classList.toggle('lson',on); box.classList.toggle('lsdock',on&&!!OCLS.dock); const bt=box.querySelector('[data-oclst]'); if(bt){ bt.classList.toggle('on',on); bt.disabled=!S.length; } if(!on){ el.innerHTML=''; box._lsL=null; return; }
   const cur=S.find(x=>x[0]===box._ls)||S.find(x=>x[0]===OCLS.src)||S[0]; box._ls=cur[0]; let ix={}; try{ ix=stockIndex()||{}; }catch(e){}
