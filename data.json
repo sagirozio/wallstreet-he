@@ -136636,6 +136636,421 @@
  },
  "news": [
   {
+   "id": "2026-12-04-futures-before-payrolls",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים בירידה לפני דוח התעסוקה: הנאסד״ק 100 יורד ב-2.2%",
+   "body": "ב-10:30 (שעון ישראל) ירדו החוזים על ה-S&P 500 ב-1.08% והחוזים על הנאסד״ק 100 ב-2.22%; לפי Investing.com, בשיא הלילה ירדו החוזים על הנאסד״ק 100 ב-2.57%. הנפט מסוג WTI ירד ב-1% ל-$83.49. דוח התעסוקה לנובמבר יפורסם ב-15:30, והשווקים מתמחרים העלאת ריבית של רבע נקודה בישיבת הפד ב-8–9 בדצמבר.",
+   "src": "Squawk News, Investing.com",
+   "url": "https://squawknews.com/news/1015868-european-session-market-picture-s-and-p-500-1-12-nasdaq-100-2-34-eur-usd-0-14-wti-1-03",
+   "time": "10:30"
+  },
+  {
+   "id": "2026-12-04-europe-open-stoxx",
+   "date": "2026-12-04",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה נפתחה בירידה: מדד הטכנולוגיה יורד ב-1.2%, Swiss Re צונחת ב-5.3%",
+   "body": "לפי Reuters, מדד STOXX 600 ירד ב-0.25% ל-654.91 נקודות ב-10:00 (שעון ישראל), אחרי שש עליות ברציפות; מדד הטכנולוגיה ירד ב-1.24%. ASML ירדה ב-4.4%, ו-Swiss Re ירדה ב-5.3% אחרי שתחזית הרווח הנקי שלה ל-2027 הייתה נמוכה מהציפיות.",
+   "src": "Reuters",
+   "url": "https://www.1049thewolf.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/",
+   "time": "10:00"
+  },
+  {
+   "id": "2026-12-04-ndaa-china-chip-curbs",
+   "date": "2026-12-04",
+   "t": [
+    "NVDA",
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Bloomberg: הקונגרס מצרף הגבלות חדשות על ייצוא שבבים לסין לחוק תקציב הביטחון",
+   "body": "לפי Bloomberg, יו״ר ועדת הבנקאות של הסנאט טים סקוט אישר ביום חמישי לצרף שלוש הצעות חוק לחוק תקציב הביטחון (NDAA). AI Overwatch Act תחסום מכירת שבבים ברמת Blackwell לסין למשך 18 חודשים לפחות, Chip Security Act תחייב מעקב מיקום אחרי שבבי AI שנשלחים לחו״ל, ו-Match Act תגביל עוד מכירת ציוד לייצור שבבים לסין, כולל של ASML ו-Tokyo Electron. האמצעים עדיין צריכים לעבור את שני בתי הקונגרס.",
+   "src": "Bloomberg דרך Longbridge",
+   "url": "https://longbridge.com/en/news/307700916",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-rbi-hike-50bp",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "הבנק המרכזי של הודו העלה את הריבית בחצי נקודה ל-6.00%",
+   "body": "לפי Newsquawk, הבנק המרכזי של הודו (RBI) העלה את הריבית ב-0.5 נקודת אחוז ל-6.00%, יותר מהעלאה של 0.25 נקודה שהייתה צפויה, ברוב של 5 מול 1. הבנק העלה את תחזית האינפלציה לשנת 2027 ל-5.3% (לעומת 5.2%) ואת תחזית הצמיחה ל-7.5% (לעומת 7.1%).",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---4th-december-2026",
+   "time": "08:15"
+  },
+  {
+   "id": "2026-12-04-fmc-imo-carbon-tax-sanctions",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "הממשל מאיים בסנקציות על אוניות של מדינות שיתמכו במס פחמן על הספנות",
+   "body": "לפי Reuters, שציטט את ה-Financial Times, יו״ר נציבות הספנות הפדרלית (FMC) לורה דיבלה איימה בסנקציות על אוניות ומטענים של ״מדינות דגל גדולות״ שיתמכו בהצעה למס פחמן עולמי על הספנות, שנדונה השבוע בארגון הימי הבינלאומי (IMO). לדבריה, ההשלכות עלולות להגיע ל״מיליארדי דולרים״.",
+   "src": "Reuters",
+   "url": "https://www.marinelink.com/news/us-threatens-shipping-sanctions-global-544788",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-trump-80-star-letter",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ פרסם את ״מכתב 80 הכוכבים״ של הגנרלים בעד תקציב ביטחון של $1.5 טריליון",
+   "body": "בפוסט ב-Truth Social כתב טראמפ ש״כל מנהיגי הצבא מסכימים שאנחנו צריכים מימון ביטחוני מיידי, עד המקסימום״. לפי Fox News, 20 גנרלים ואדמירלים בדרגת ארבעה כוכבים, ובהם יו״ר המטות המשולבים דן קיין, ביקשו מהקונגרס במכתב מ-3 בדצמבר לאשר תקציב שתואם לבקשת הנשיא, $1.5 טריליון לשנת 2027, עלייה של כ-42%.",
+   "src": "Truth Social, Fox News",
+   "url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
+   "time": "01:08"
+  },
+  {
+   "id": "2026-12-04-minimax-m4",
+   "date": "2026-12-04",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "MiniMax הסינית זינקה ב-36.7% בהונג קונג אחרי השקת מודל M4",
+   "body": "לפי Yahoo Finance, מניית MiniMax עלתה ב-36.7% ל-180.70 דולר הונג קונגי אחרי השקת מודל ה-AI M4, עם 2.74 טריליון פרמטרים. לפי החברה, M4 עקף מודלים פתוחים כמו DeepSeek V4.1 ב-27 מתוך 30 מבחנים, ורץ מהר יותר על שבב Ascend 950DT של Huawei מאשר מודלים קטנים יותר על GB300 של Nvidia.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/china-minimax-surges-release-m4-040149086.html",
+   "time": "06:01"
+  },
+  {
+   "id": "2026-12-04-gold-copper-slide",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "סחורות",
+   "tone": "neg",
+   "title": "הזהב חזר מתחת ל-$3,700 והנחושת יורדת ב-2.7%",
+   "body": "לפי Newsquawk, הזהב ירד ב-2.4% וחזר מתחת ל-$3,700 לאונקיה אחרי העלייה ביום חמישי, והנחושת בבורסת לונדון ירדה ב-2.7%. לפי Reuters, מפעלי ההתכה בסין התבקשו לסחור ישירות מול המכרות כדי לצמצם את התנודתיות בשוק העפרות.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---4th-december-2026",
+   "time": "08:15"
+  },
+  {
+   "id": "2026-12-04-canada-carney-us-deal",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "סחר",
+   "tone": "neu",
+   "title": "קרני: קנדה תיקח את כל הזמן שצריך בהסכם עם ארה״ב; המכס על רכב קנדי עשוי לעלות ל-50%",
+   "body": "לפי Newsquawk, ראש ממשלת קנדה מארק קרני אמר שקנדה תיקח את כל הזמן הנדרש בהסכם הסחר עם ארה״ב. לפי The Hub, טראמפ איים באוגוסט להעלות את המכס על רכבים וחלקי רכב מקנדה מ-25% ל-50% ב-1 בינואר 2027, אבל עדיין לא נחתם צו שמיישם זאת.",
+   "src": "Newsquawk, The Hub",
+   "url": "https://thehub.ca/2026/12/03/canada-seeks-interim-u-s-trade-deal-ahead-of-threatened-auto-tariff-hike",
+   "time": "08:15"
+  },
+  {
+   "id": "2026-12-04-nvda-premarket-scott",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Nvidia יורדת כ-3% לפני הפתיחה; הסנאטור סקוט דורש עדות של היועץ המשפטי והדירקטוריון",
+   "body": "לפי Investing.com המניה יורדת בכמעט 3% במסחר המוקדם. לפי Newsquawk, הסנאטור טים סקוט אמר שהואנג ״לא סיפר את כל הסיפור״ ושהיועץ המשפטי טים טטר והדירקטוריון צריכים להופיע לפני חג המולד; CNN דיווחה שהסיווג הביטחוני של הואנג כבר לא פעיל, ו-Nvidia הקימה יחידת מודיעין גלובלית לפיקוח על שרשרת האספקה.",
+   "src": "Investing.com, Newsquawk",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+   "time": "08:17"
+  },
+  {
+   "id": "2026-12-04-ant-premarket-drop",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Anthropic יורדת כ-4% לפני הפתיחה אחרי שיא של 8.3%",
+   "body": "לפי Investing.com, המניה יורדת בכ-4% במסחר המוקדם אחרי עלייה של 8.3% ביום חמישי לשיא מאז ההנפקה. הירידה מגיעה עם הירידה במניות ה-AI אחרי הדיווח ב-WSJ על ההכנסות של OpenAI.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+   "time": "08:17"
+  },
+  {
+   "id": "2026-12-04-crwv-overnight-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "CRWV"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "CoreWeave יורדת כ-6% במסחר הלילי אחרי הדיווח על OpenAI",
+   "body": "לפי Stocktwits, המניה ירדה בכ-6% במסחר הלילי אחרי הדיווח ב-WSJ שקצב ההכנסות השנתי של OpenAI נתקע על כ-$50 מיליארד, כמעט 20% מתחת לתחזית הפנימית.",
+   "src": "Stocktwits דרך TradingView",
+   "url": "https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-orcl-overnight-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ORCL"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Oracle יורדת כ-4.1% במסחר הלילי אחרי הדיווח על OpenAI",
+   "body": "לפי Stocktwits, המניה ירדה ב-4.1% במסחר הלילי, יחד עם מניות נוספות שקשורות להשקעות ה-AI, אחרי הדיווח ב-WSJ על פיגור ההכנסות של OpenAI אחרי היעד הפנימי.",
+   "src": "Stocktwits דרך TradingView",
+   "url": "https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-amd-overnight-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "AMD"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "AMD יורדת כ-4% במסחר הלילי אחרי עלייה של 7% ביום חמישי",
+   "body": "לפי TipRanks, המניה ירדה בכ-4% במסחר הלילי אחרי הדיווח על ההכנסות של OpenAI, שמעורר ספק לגבי התחייבויות המחשוב שלה. ביום חמישי עלתה המניה בכ-7%.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/why-nvidia-amd-micron-and-sandisk-stocks-suddenly-tumbled-overnight-and-what-wall-street-sees-next",
+   "time": "05:43"
+  },
+  {
+   "id": "2026-12-04-mu-overnight-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "MU"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Micron יורדת כ-3.5% במסחר הלילי, יום אחרי השדרוג של Goldman",
+   "body": "לפי TipRanks, המניה ירדה בכ-3.5% במסחר הלילי בעקבות הדיווח על OpenAI, יום אחרי ש-Goldman Sachs העלתה אותה להמלצת Buy.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/why-nvidia-amd-micron-and-sandisk-stocks-suddenly-tumbled-overnight-and-what-wall-street-sees-next",
+   "time": "05:43"
+  },
+  {
+   "id": "2026-12-04-sndk-overnight-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Sandisk יורדת כ-3.5% במסחר הלילי אחרי זינוק של 12%",
+   "body": "לפי TipRanks, המניה ירדה בכ-3.5% במסחר הלילי בעקבות הדיווח על OpenAI; ביום חמישי עלתה ב-12.3% עם ראלי מניות הזיכרון.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/why-nvidia-amd-micron-and-sandisk-stocks-suddenly-tumbled-overnight-and-what-wall-street-sees-next",
+   "time": "05:43"
+  },
+  {
+   "id": "2026-12-04-amzn-overnight-jpm",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Amazon יורדת כ-1.6% במסחר הלילי; JPMorgan חזרה על Overweight",
+   "body": "לפי Stocktwits, המניה ירדה בכ-1.6% במסחר הלילי אחרי הדיווח על OpenAI. ביום חמישי JPMorgan חזרה על המלצת Overweight עם מחיר יעד של $365, וצופה צמיחה של 42% ב-AWS ברבעון הרביעי, לפי Yahoo Finance.",
+   "src": "Stocktwits, Yahoo Finance",
+   "url": "https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-msft-overnight-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Microsoft יורדת כ-1.6% במסחר הלילי אחרי הדיווח על OpenAI",
+   "body": "לפי Stocktwits, המניה ירדה בכ-1.6% במסחר הלילי, אחרי הדיווח ב-WSJ שההכנסות של OpenAI מפגרות בכמעט 20% אחרי התחזית הפנימית לרבעון.",
+   "src": "Stocktwits דרך TradingView",
+   "url": "https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-asml-restructuring-revised",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "ASML יורדת ב-4.4% באמסטרדם; עדכנה את תוכנית ההתייעלות",
+   "body": "לפי Reuters, המניה ירדה ב-4.4% אחרי שהחברה עדכנה את תוכנית הארגון מחדש שהכריזה עליה השנה ואמרה שייתכן שתפטר פחות עובדים מהמתוכנן. לפי Bloomberg, הצעת ה-Match Act שצורפה לחוק תקציב הביטחון תגביל עוד מכירת ציוד לייצור שבבים לסין.",
+   "src": "Reuters",
+   "url": "https://www.1049thewolf.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/",
+   "time": "10:00"
+  },
+  {
+   "id": "2026-12-04-bx-airtrunk-japan",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "BX"
+   ],
+   "tag": "מרכזי נתונים",
+   "tone": "neu",
+   "title": "AirTrunk של Blackstone תשקיע כ-$20 מיליארד במרכזי נתונים ביפן",
+   "body": "לפי Reuters, AirTrunk, שבשליטת Blackstone, תשקיע כ-3 טריליון ין (כ-$20 מיליארד) בקמפוסים חדשים ביפן שיוסיפו כ-900 מגה-וואט: כ-$10 מיליארד בטוקיו רבתי, כ-$4 מיליארד באוסקה וכ-$6 מיליארד בשלב ראשון של אשכול אזורי. הקיבולת הראשונה צפויה מ-2029.",
+   "src": "Reuters",
+   "url": "https://www.marketscreener.com/news/blackstone-backed-airtrunk-to-invest-another-20-billion-in-japan-data-centres-ce7851ddd080ff2c",
+   "time": "04:26"
+  },
+  {
+   "id": "2026-12-04-arm-short-reports",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ARM"
+   ],
+   "tag": "שורטיסטים",
+   "tone": "neg",
+   "title": "Hunterbrook ו-Bear Cave: SoftBank תומכת בהכנסות של Arm בעסקאות עם צדדים קשורים",
+   "body": "לפי Investing.com, Hunterbrook, שהודיעה על פוזיציית שורט ב-Arm, טוענת ש-SoftBank משלמת ל-Arm כ-$800 מיליון בשנה, ושהמכירות לגופים בשליטת SoftBank היו 14% מההכנסות ו-61% מהצמיחה בשנה הקודמת. Arm מסרה שוועדת הביקורת מפקחת על העסקאות, ו-SoftBank מסרה שהן בתנאי שוק.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/hunterbrook-and-bear-cave-allege-softbank-props-up-arm-amid-ai-debt-strain-4994040",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-nvo-oral-ozempic-25mg",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר מינון של 25 מ״ג לגלולת ה-Ozempic של Novo Nordisk",
+   "body": "לפי AJMC, ה-FDA אישר את המינון הגבוה ביותר של סמגלוטייד בגלולה לסוכרת מסוג 2. בניסוי PIONEER PLUS ירד ה-HbA1c ב-1.8 נקודות אחוז לעומת 1.5 במינון של 14 מ״ג, והמשקל ירד ב-6.7 ק״ג לעומת 4.4 ק״ג. ההשקה בארה״ב מתוכננת לינואר 2027.",
+   "src": "AJMC",
+   "url": "https://www.ajmc.com/view/fda-approves-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-04-googl-waymo-tender",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "GOOGL"
+   ],
+   "tag": "רכב אוטונומי",
+   "tone": "neu",
+   "title": "Bloomberg: Waymo של Alphabet בשיחות על מכירת מניות עובדים לפי שווי של כ-$140 מיליארד",
+   "body": "לפי Bloomberg, Waymo בשיחות מוקדמות על הצעת רכש של כ-$500 מיליון במניות קיימות לפי שווי של כ-$140 מיליארד, לעומת $126 מיליארד בגיוס של פברואר 2026. Blackstone ו-Sequoia דנות בהובלה משותפת; Waymo לא תקבל כסף מהעסקה.",
+   "src": "Bloomberg דרך Startup Fortune",
+   "url": "https://startupfortune.com/waymo-talks-employee-share-sale-at-about-140-billion-bloomberg-reports/",
+   "time": "03:48"
+  },
+  {
+   "id": "2026-12-03-coin-code-red-quantum",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "מנכ״ל Coinbase הכריז על ״Code Red״ להגנה מפני פריצת הצפנה עתידית",
+   "body": "לפי Yahoo Finance, בריאן ארמסטרונג הכריז על ״Code Red״ כדי להאיץ את העבודה על הגנת נכסי הלקוחות מפני פריצות עתידיות בקריפטוגרפיה. המניה ירדה ביום חמישי ב-9.9%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+   "time": "23:08"
+  },
+  {
+   "id": "2026-12-03-glxy-crypto-drop",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "GLXY"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Galaxy Digital ירדה ב-5.3% עם מניות הקריפטו",
+   "body": "לפי StockTitan, המניה ירדה ב-5.31% ביום חמישי, יחד עם Coinbase (9.92%-) ו-Circle (9.49%-), אחרי צניחת הביטקוין על רקע אזהרת ההצפנה של ה-NSA.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+   "time": "23:00"
+  },
+  {
+   "id": "2026-12-03-asst-strive-drop",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "ASST"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Strive ירדה בכ-20% עם צניחת הביטקוין",
+   "body": "לפי Bitcoin Magazine, המניה ירדה בכ-20% לכ-$11.70 במהלך המסחר ביום חמישי, בלי חדשות מהחברה, אחרי צניחה של כ-15% בביטקוין על רקע החשש שה-AI והמחשוב הקוונטי יאיימו על ההצפנה שלו.",
+   "src": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
+   "time": "22:15"
+  },
+  {
+   "id": "2026-12-03-xxi-crypto-drop",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "XXI"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Twenty One Capital ירדה בכ-15% עם הביטקוין",
+   "body": "לפי Bitcoin Magazine, המניה ירדה בכ-15% ל-$3.71 במהלך המסחר ביום חמישי, יחד עם חברות אחרות שמחזיקות ביטקוין, כמו Strategy שירדה לשפל של 52 שבועות.",
+   "src": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
+   "time": "22:15"
+  },
+  {
+   "id": "2026-12-03-djt-crypto-drop",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "DJT"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Trump Media ירדה בכ-9% עם מניות הקריפטו",
+   "body": "לפי Bitcoin Magazine, המניה ירדה בכ-9% במהלך המסחר ביום חמישי, יחד עם מניות הקריפטו, אחרי הצניחה בביטקוין על רקע החשש לאבטחת ההצפנה.",
+   "src": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
+   "time": "22:15"
+  },
+  {
+   "id": "2026-12-03-hood-crypto-drop",
+   "date": "2026-12-03",
+   "k": "stock",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Robinhood ירדה ב-2.9% עם הביטקוין",
+   "body": "לפי StockTitan, המניה ירדה ב-2.94% ביום חמישי, כשהביטקוין צנח על רקע אזהרת ההצפנה של ה-NSA ומניות הקריפטו ירדו.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+   "time": "23:00"
+  },
+  {
    "id": "2026-12-04-kospi-close-openai",
    "date": "2026-12-04",
    "t": [],
