@@ -570,8 +570,7 @@ html.light .hgip{box-shadow:0 14px 36px rgba(15,23,42,.18)}
 /* the averages sit under the MA button on every screen (its panel shows, hides and edits each one) */
 .ocd .macs .mac:not(.set){display:none}
 /* full screen with a mouse: the toolbar starts lower, so reaching it does not pull down the browser / system menu bar at the top edge */
-@media(hover:hover) and (min-width:761px){.ocbox.full .ocd{padding-top:6px!important}.ocbox.full .map{top:46px!important}   /* a tight full screen: the rows above and under the chart are as low as they can be read */
-  .ocbox.full .tvb{margin:0 0 2px;padding:0 2px 3px}.ocbox.full .tvb button,.ocbox.full .tvb .vol{height:28px}.ocbox.full .oi{margin-bottom:2px}.ocbox.full .ocrb button{min-height:22px;padding:1px 9px}.ocbox.full .ocrb{margin-top:1px}}
+@media(hover:hover) and (min-width:761px){.ocbox.full .ocd{padding-top:6px!important}.ocbox.full .map{top:52px!important}}   /* no empty band above the toolbar; the rows keep their own height (the owner found them too small when lowered) */
 /* chart-grid toolbar: one quiet bar (flat buttons, neutral active state, thin separators), the count at its end */
 .hgbar{gap:2px;padding:5px 8px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin:6px 0 12px;flex-wrap:nowrap}
 .hgbar .hgr{border:0;border-radius:0;overflow:visible;gap:1px}
