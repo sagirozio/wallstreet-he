@@ -136715,6 +136715,51 @@
  },
  "news": [
   {
+   "id": "2026-12-04-path-guidance",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "PATH"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "UiPath יורדת כ-11% אחרי תחזית הכנסות לרבעון הרביעי מתחת לצפי",
+   "body": "ברבעון השלישי (Q3 FY27) ההכנסות עלו ב-12% ל-$461 מיליון, מעל הצפי של $443 מיליון, והרווח המתואם למניה היה 21 סנט לעומת צפי של 19 סנט. לרבעון הרביעי החברה צופה הכנסות של $502–507 מיליון, מתחת לצפי של כ-$520.6 מיליון לפי Investing.com, ו-ARR של $2.045–2.05 מיליארד.",
+   "src": "Investing.com / UiPath",
+   "url": "https://investing.com/news/earnings/uipath-stock-sinks-as-revenue-guidance-disappoints-5065623",
+   "time": "22:35"
+  },
+  {
+   "id": "2026-12-04-oklo-ai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "OKLO"
+   ],
+   "tag": "אנרגיה גרעינית",
+   "tone": "neg",
+   "title": "Oklo יורדת כ-11% עם המכירה במניות הקשורות ל-AI",
+   "body": "לפי 24/7 Wall St., הירידה מיוחסת למכירה הרחבה במניות הקשורות לבינה מלאכותית ולביקוש לחשמל, אחרי הדיווח ב-WSJ שההכנסות של OpenAI מפגרות אחרי היעד הפנימי; לא דווח על אירוע ספציפי בחברה. ב-1 בדצמבר Bank of America חתכה את מחיר היעד ל-$40 מ-$80 בגלל דחייה של שנה בכור Aurora, והשאירה המלצת Buy.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/04/oklo-just-sank-9-despite-a-buy-rating-from-bank-of-america-which-cut-its-price-target-in-half-the-nuclear-stock-is-now-down-71-this-year/",
+   "time": "20:51"
+  },
+  {
+   "id": "2026-12-04-mara-bitcoin",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "MARA"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "MARA Holdings יורדת כ-10% עם הצניחה בביטקוין",
+   "body": "המניה ירדה ב-9% ל-$5.29 אחר הצהריים על רקע המכירה בביטקוין, שירד לשפל תוך-יומי של $50,018 אחרי אזהרת ה-NSA בנושא סיכוני מחשוב קוונטי להצפנה. גם הורדת יעד המחיר של Standard Chartered לביטקוין הכבידה, לפי Finexus.",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/133179/html",
+   "time": "21:06"
+  },
+  {
    "id": "2026-12-04-trump-tsmc-265b-post",
    "date": "2026-12-04",
    "t": [
