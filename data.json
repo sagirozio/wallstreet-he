@@ -136715,6 +136715,20 @@
  },
  "news": [
   {
+   "id": "2026-12-04-trump-huang-hearings-end",
+   "date": "2026-12-04",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ״לא ראיתי שום דבר פלילי״ בעניין הואנג; רוצה שהדיונים בקונגרס יסתיימו",
+   "body": "לפי Yahoo Finance, טראמפ אמר לכתבים ביציאה מהבית הלבן שהוא רוצה שהשימועים בעניין ג׳נסן הואנג יסתיימו, ושעד כה לא ראה דבר פלילי; לדבריו ההחלטה על עתידו של הואנג תלויה ״במידה רבה בסנאטורים״. לפי הדיווח הואנג צפוי לחזור בשבוע הבא לוועדת המודיעין של בית הנבחרים.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/trump-says-huang-should-remain-at-nvidia-but-his-full-throated-defense-is-softening-153958511.html",
+   "time": "17:39"
+  },
+  {
    "id": "2026-12-04-atrc-eclipsis-halt",
    "date": "2026-12-04",
    "t": [
