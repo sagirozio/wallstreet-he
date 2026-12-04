@@ -4179,7 +4179,8 @@ function ocExt(t){ try{ if(!LIVE) return null; const m=nyMin(), td=nyToday(), do
 function ocPriceNow(t){ const x=ocExt(t); if(x&&x.v[0]) return x.v[0]; const q=ocQuote(t); return q&&q[0]?q[0]:null; }   /* the most current price we have */
 function ocData(t){ const j=OC[t]; if(!j) return []; let q=null; try{ q=LIVE&&((LIVE.q&&LIVE.q[t])||(LIVE.etf&&LIVE.etf[t]))||null; }catch(e){}   /* the quote of live.json's session (LIVE.date), also after the close and on the weekend: it fills that day's candle when the nightly file does not have it yet */
   let cq=null; if(CRYPTO[t]){ try{ const r=((FALLBACK.crypto||{}).rows||{})[t]; cq=(LIVE&&LIVE.idx&&LIVE.idx[t])||(r&&r.p?[r.p,r.d]:null); }catch(e){} }   /* [price, % against the day before] */
-  const key=(q?LIVE.asOf:'')+'|'+j.d.length+(cq?'|'+cq[0]:''); if(j._A&&j._k===key) return j._A;
+  let iq=null; try{ const k=IDX_PG[t]&&IDX_PG[t].lv; iq=(k&&LIVE&&LIVE.idx&&LIVE.idx[k])||null; }catch(e){}   /* an index, the dollar, oil, gold: [level, % against the day before, and from the live job also the day's open, high, low] */
+  const key=(q?LIVE.asOf:'')+'|'+j.d.length+(cq?'|'+cq[0]:'')+(iq?'|'+LIVE.date+iq[0]:''); if(j._A&&j._k===key) return j._A;
   const A=j.d.map((d,i)=>({d,o:j.o[i],h:j.h[i],l:j.l[i],c:j.c[i],v:j.v[i]}));
   if(cq&&cq[0]>0){ const td=new Date().toISOString().slice(0,10), lz=A[A.length-1];   /* crypto's day is the UTC day. A day the file has not got yet opens at the close before it (the quote's own change), with no wicks: only the price is known */
     if(td>lz.d){ const o=cq[1]!=null?cq[0]/(1+cq[1]/100):lz.c; A.push({d:td,o,h:Math.max(o,cq[0]),l:Math.min(o,cq[0]),c:cq[0],v:0,lv:1}); }
@@ -4187,6 +4188,9 @@ function ocData(t){ const j=OC[t]; if(!j) return []; let q=null; try{ q=LIVE&&((
     j._A=A; j._k=key; return A; }
   /* the candle of the live session (until the nightly file covers that day). Needs the day's range */
   const last=A[A.length-1];
+  /* an index has no row in live.json's quotes: its level comes from live.json idx. The session the nightly file has not got yet is added as a candle, so the chart ends at the price the page shows.
+     Without the day's range (an older live file) the candle opens at the close before it and has no wicks */
+  if(iq&&iq[0]>0&&LIVE.date>last.d){ const o=iq[2]>0?iq[2]:iq[1]!=null?iq[0]/(1+iq[1]/100):last.c; A.push({d:LIVE.date,o,h:Math.max(iq[3]||0,o,iq[0]),l:Math.min(iq[4]>0?iq[4]:o,o,iq[0]),c:iq[0],v:0,lv:1}); }
   if(q&&q[0]&&q.length>=4&&LIVE.date>=last.d){ const nw=LIVE.date>last.d, o=q[4]||(nw?last.c:last.o), lvv=LIVE.vol&&LIVE.vol[t]&&LIVE.vol[t][0], c={d:LIVE.date,o,h:Math.max(q[2]||q[0],q[0],o),l:Math.min(q[3]||q[0],q[0],o),c:q[0],v:lvv||(nw?0:last.v),lv:1};   /* the live volume so far (live.json vol) */
     if(nw) A.push(c); else A[A.length-1]=c; }
   j._A=A; j._k=key; return A; }

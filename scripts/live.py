@@ -159,10 +159,14 @@ while True:
             payload = {"asOf": now.strftime("%d.%m.%Y · %H:%M"), "date": sess, "state": state or ("REGULAR" if 9 * 60 + 30 <= mins < 16 * 60 else "POST" if mins >= 16 * 60 else "PRE"), "q": q}
             if FH: payload["sec"] = sectors_now(); payload["secN"] = len(FH)
             ix = {}
-            for sym in ("^GSPC", "^IXIC", "^DJI", "^RUT", "^VIX", "BTC-USD", "DX-Y.NYB", "ILS=X", "CL=F", "GC=F"):   # index levels: the "market in 30 seconds" line and the index boxes on home
+            for sym in ("^GSPC", "^IXIC", "^NDX", "^DJI", "^RUT", "^VIX", "BTC-USD", "DX-Y.NYB", "ILS=X", "CL=F", "GC=F"):   # index levels: the "market in 30 seconds" line and the index boxes on home
                 try:
                     fi = yf.Ticker(sym).fast_info; lp, pc = fi.last_price, fi.previous_close
                     if lp and pc: ix[sym] = [round(float(lp), 4 if sym.endswith("=X") else 2), round((float(lp) / float(pc) - 1) * 100, 2)]
+                    try:   # the day's open, high, low: the index page's chart draws the running session as a candle
+                        ohl = [float(fi.open), float(fi.day_high), float(fi.day_low)]
+                        if lp and pc and all(v > 0 and v == v for v in ohl) and ohl[2] <= float(lp) <= ohl[1]: ix[sym] += [round(v, 2) for v in ohl]
+                    except Exception: pass
                 except Exception as e: print("index", sym, type(e).__name__, flush=True)
             if ix: payload["idx"] = ix
             etf = {}
