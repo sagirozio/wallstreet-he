@@ -45787,7 +45787,7 @@
   }
  ],
  "overview": {
-  "asOf": "04.12.2026 · 13:05",
+  "asOf": "04.12.2026 · 13:24",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45851,9 +45851,9 @@
     "tone": "neg"
    },
    {
-    "h": "לפני הפתיחה: SentinelOne עולה כ-12.5%",
-    "t": "החברה דיווחה על רווח של $0.11 למניה מול צפי של $0.09 והכנסות של $314.7 מיליון (+22%), העלתה את תחזית השנה ואישרה רכישה עצמית של $300 מיליון; Guidewire ירדה כ-15% במסחר המאוחר למרות דוח מעל הצפי.",
-    "tone": "pos"
+    "h": "לפני הפתיחה: SentinelOne ו-PagerDuty עולות",
+    "t": "SentinelOne עולה כ-12.5% אחרי רווח של $0.11 למניה מול צפי של $0.09 והעלאת תחזית; PagerDuty עולה כ-12.4% אחרי רווח של $0.42 מול צפי של $0.36 והעלאת תחזית השנה; Broadcom יורדת כ-4.5% ו-Intel כ-5.8% עם מניות השבבים.",
+    "tone": "neu"
    },
    {
     "h": "הביטקוין סיים בירידה של 12%",
@@ -45940,7 +45940,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612041305,
+  "rev": 202612041324,
   "market": {
    "note": "סגירה ביום חמישי, 3.12.2026: הנאסד״ק 100 עלה ב-0.89% בהובלת מניות השבבים והזיכרון (AMD ‏+7.14%, Micron ‏+5.78%, Sandisk ‏+12.27%), בעוד Nvidia ירדה ב-0.76% ביום עדותו של ג׳נסן הואנג בסנאט. מניות הסייבר זינקו אחרי אזהרת ה-NSA על הצפנה, והביטקוין ירד כ-12% לכ-$52,178; Strategy צנחה ב-15.49%. ה-WTI ירד ב-3.02% ל-$84.36 אחרי עלייה רביעית ברציפות במלאי. אחרי הסגירה: SentinelOne עלתה בכ-14% ו-Guidewire ירדה בכ-15% במסחר המאוחר (InvestingLive, Reuters, Investing.com).",
    "idx": [
@@ -136636,6 +136636,75 @@
  },
  "news": [
   {
+   "id": "2026-12-04-pd-premarket",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "PD"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "PagerDuty עולה כ-12.4% לפני הפתיחה אחרי רווח מעל הצפי והעלאת תחזית השנה",
+   "body": "ברבעון השלישי הרוויחה החברה $0.42 למניה (Non-GAAP) מול צפי של $0.36, וההכנסות עלו ב-1.2% ל-$126 מיליון מול צפי של $124.2 מיליון. היא העלתה את תחזית ההכנסות לשנה ל-$495.5–497.5 מיליון ואת תחזית הרווח ל-$1.42–1.44 למניה.",
+   "src": "Investing.com; PagerDuty (SEC)",
+   "url": "https://www.investing.com/news/company-news/pagerduty-q3-fy27-slides-record-margins-raised-outlook-boost-shares-93CH-5065763",
+   "time": "13:24"
+  },
+  {
+   "id": "2026-12-04-avgo-premarket-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Broadcom יורדת כ-4.5% לפני הפתיחה על רקע הדיווח על OpenAI",
+   "body": "לפי Reuters, מניות השבבים יורדות לפני הפתיחה אחרי דיווח ב-WSJ ש-OpenAI מחטיאה את יעדי ההכנסות הפנימיים שלה לרבעון הרביעי; AMD יורדת ב-6.3% ו-Nvidia ב-4.3%.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "time": "12:37"
+  },
+  {
+   "id": "2026-12-04-intc-premarket-openai",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "INTC"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Intel יורדת כ-5.8% לפני הפתיחה עם מניות השבבים",
+   "body": "לפי Reuters, הירידה במניות השבבים ובחברות הענן לבינה מלאכותית (CoreWeave, Nebius ו-IREN יורדות ב-6.2%–7.5%) באה אחרי דיווח ב-WSJ ש-OpenAI מחטיאה את יעדי ההכנסות הפנימיים לרבעון הרביעי.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "time": "12:37"
+  },
+  {
+   "id": "2026-12-04-capital-gains-indexing-meeting",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בכירים בבית הלבן דנים היום בהצמדת מס רווחי ההון לאינפלציה בצו נשיאותי",
+   "body": "לפי 24/7 Wall St, ראש המועצה הכלכלית הלאומית קווין האסט אמר שבכירים ייפגשו ביום שישי לבחון אפשרויות לפעולה ביצועית שתצמיד את בסיס העלות של השקעות לאינפלציה, ללא חקיקה; טרם פורסם נוסח. לפי הערכת מכון לחקר תקציב, גרסה רטרואקטיבית תעלה כמעט $1 טריליון לאורך עשור, ולפי חוות דעת של משרד המשפטים מ-1992 אין למשרד האוצר סמכות לעשות זאת בתקנה.",
+   "src": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/03/trumps-team-is-weighing-an-investor-tax-break-that-could-cost-1-trillion/",
+   "time": "13:24"
+  },
+  {
+   "id": "2026-12-04-fed-hike-priced-jobs",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neg",
+   "title": "השווקים מתמחרים העלאת ריבית ברבע נקודה בפד בשבוע הבא; תשואת ה-10 שנים 5.08%",
+   "body": "לפי Reuters, הסוחרים כמעט מתמחרים במלואה העלאת ריבית של רבע נקודה בישיבת הפד ב-8–9 בדצמבר, וטראמפ אמר שהוא מצפה שהיו״ר וורש יצביע על נתונים חזקים כדי לתמוך בהעלאה, אך לדבריו יש להוריד את הריבית. צפי Reuters לדוח התעסוקה: כ-90 אלף משרות (טווח 50–210 אלף), אחרי 165 אלף באוקטובר.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "time": "12:37"
+  },
+  {
    "id": "2026-12-04-europe-midday-flat",
    "date": "2026-12-04",
    "t": [
@@ -138528,7 +138597,7 @@
    "body": "החברה צופה ב-2027 רווח מתואם של $1.32–1.42 למניה; לפי Unusual Whales הצפי היה $1.57. ברבעון הרביעי ירדו המכירות ב-2.6% ל-$3.1 מיליארד והנפח ב-5.2%, והרווח המתואם עלה ל-$0.34 למניה מ-$0.32.",
    "src": "Hormel (8-K) / Unusual Whales",
    "url": "https://www.sec.gov/Archives/edgar/data/0000048465/000004846526000069/hrlearningsrelease2026q4.htm",
-   "time": "13:30",
+   "time": "13:24",
    "k": "stock"
   },
   {
@@ -138910,7 +138979,7 @@
    "body": "ברבעון הרביעי עלה הרווח המתואם למניה ב-12% ל-C$2.44, לעומת צפי של C$2.49 לפי The Fly, וההכנסות המדווחות הסתכמו ב-C$16.74 מיליארד (C$16.72 מיליארד מתואם). לשנת 2027 הציג הבנק יעד צמיחה של 8%–10% ברווח המתואם למניה ורכישה עצמית של יותר מ-C$10 מיליארד.",
    "src": "TD Bank / The Fly",
    "url": "https://www.newswire.ca/news-releases/td-bank-group-reports-fourth-quarter-and-fiscal-2026-results-852490887.html",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-12-03-ry-q4-results",
@@ -140896,7 +140965,7 @@
    "body": "Trane Technologies השלימה את רכישת Cancoil Thermal, יצרנית צפון-אמריקאית של מוצרי העברת חום עם מתקנים באונטריו ובטקסס. העסקה הוכרזה ב-21 באוקטובר ומחירה לא פורסם.",
    "src": "Trane Technologies",
    "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Completes-Acquisition-of-Cancoil/default.aspx",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-12-02-3m-growth-2027",
@@ -140971,7 +141040,7 @@
    "body": "Park Hotels & Resorts העלתה את תחזית ה-EBITDA המתואם ל-2026 ל-$648–652 מיליון (מ-$635–645 מיליון) ואת תחזית ה-FFO המתואם למניה ל-$2.07–2.09 (מ-$2.00–2.05). החברה צופה צמיחה של 6.0%–6.3% בהכנסה לחדר זמין (RevPAR).",
    "src": "Park Hotels & Resorts (SEC 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/0001617406/000161740626000052/parkpressrelease-opsupdate.htm",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-12-01-oklo-bofa-target",
@@ -141121,7 +141190,7 @@
    "body": "Sprinklr דיווחה על ירידה של 2% בהכנסות ל-$215.5 מיליון ועל רווח מתואם של $0.11 למניה, בהתאם לצפי. החברה הורידה את תחזית ההכנסות לשנה ל-$862.8–863.8 מיליון ואת תחזית ה-EPS המתואם לכ-$0.44, והדירקטוריון אישר רכישה עצמית נוספת של $100 מיליון.",
    "src": "Stock Titan",
    "url": "https://www.stocktitan.net/news/CXM/sprinklr-announces-third-quarter-fiscal-2027-u12r5bexnqoj.html",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-12-02-adp-november",
@@ -143015,7 +143084,7 @@
    "body": "לפי Reuters, חיל הים של משמרות המהפכה אמר ששלוש מכליות נפט עלו היום על מוקשים בניסיון לצאת מהמצר, והשלישית עלתה באש מצפון לחצי האי מוסנדם. המשמרות לא זיהו את המכליות, וגופי ביטחון ימי מדווחים על פחות אירועים. איראן אומרת שלא תפתח את המצר לשיט רגיל עד שוושינגטון תסיר את המצור הימי על נמליה.",
    "src": "Reuters (Yahoo)",
    "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-113056924.html",
-   "time": "13:30",
+   "time": "13:24",
    "date": "2026-12-01"
   },
   {
@@ -143083,7 +143152,7 @@
    "body": "ברבעון הראשון של שנת הכספים 2027 עלו ההכנסות ל-$1.21 מיליארד, והרווח הנקי ירד ב-19% ל-$327 מיליון ($0.35 למניה; $0.37 בניכוי עלויות רכישה, לעומת $0.41 אשתקד). הצפי היה $0.41 למניה לפי Finnhub. הרבעון כולל לראשונה את ACV, שנרכשה ב-16 באוקטובר.",
    "src": "Copart (SEC)",
    "url": "https://www.sec.gov/Archives/edgar/data/0000900075/000119312526482831/cprt-ex99_1.htm",
-   "time": "13:30",
+   "time": "13:24",
    "k": "stock"
   },
   {
@@ -158378,7 +158447,7 @@
    "body": "הדיבידנד ישולם ב-7 בדצמבר 2026; התאריך הקובע ויום האקס הם 30 בנובמבר.",
    "src": "GlobeNewswire",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lyondellbasell-announces-quarterly-dividend-113000126.html",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-11-20-mga-targets",
@@ -159776,7 +159845,7 @@
    "body": "ההכנסות ברבעון השלישי היו 108.3 מיליארד יואן ($16.2 מיליארד), כמעט ללא שינוי לעומת השנה שעברה ומתחת לצפי של 116.2 מיליארד יואן לפי Investing.com; הרווח המתואם למניית ADS היה 21.04 יואן מול צפי של 18.93 יואן. הרווח הנקי עלה ל-29.5 מיליארד יואן מ-29.3 מיליארד.",
    "src": "PDD Holdings / Investing.com",
    "url": "https://www.globenewswire.com/news-release/2026/11/19/3406398/0/en/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results.html",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-11-19-anthropic-worst-start-since-2008",
@@ -160857,7 +160926,7 @@
    "body": "ההכנסות ברבעון השלישי היו 108.3 מיליארד יואן (כ-$16.2 מיליארד), כמעט ללא שינוי לעומת אשתקד ומתחת לצפי של 115.5 מיליארד יואן לפי TheFly; הכנסות שירותי העסקאות ירדו ב-12%. הרווח המתואם למניה (ADS) היה 21.04 יואן מול צפי של 18.84 יואן, והרווח התפעולי עלה ל-31.2 מיליארד יואן מ-25.0 מיליארד.",
    "src": "PDD Holdings / TheFly",
    "url": "https://www.globenewswire.com/news-release/2026/11/19/3406398/0/en/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results.html",
-   "time": "13:30"
+   "time": "13:24"
   },
   {
    "id": "2026-11-19-bonds-dollar-fed",
