@@ -135329,6 +135329,38 @@
  },
  "news": [
   {
+   "id": "2026-12-04-sp500-rebalance-lng-roiv",
+   "date": "2026-12-04",
+   "t": [
+    "LNG",
+    "ROIV",
+    "ARE",
+    "MOS"
+   ],
+   "tag": "מדדים",
+   "tone": "neu",
+   "title": "Cheniere ו-Roivant יצטרפו ל-S&P 500; Alexandria ו-Mosaic יוצאות",
+   "body": "S&P Dow Jones Indices הודיעה בעדכון הרבעוני כי Cheniere Energy ו-Roivant Sciences ייכנסו ל-S&P 500 לפני פתיחת המסחר ב-21 בדצמבר, ו-Alexandria Real Estate ו-Mosaic יעברו ל-S&P SmallCap 600. ב-MidCap 400 נכנסות Life Time Group ו-TG Therapeutics, ו-Whirlpool יורדת ל-SmallCap 600.",
+   "src": "S&P Dow Jones Indices",
+   "url": "https://www.stocktitan.net/news/ARE/cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-gwd8gtmwrtm5.html",
+   "time": "00:59"
+  },
+  {
+   "id": "2026-12-04-lng-sp500-ah",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "LNG"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "Cheniere עולה כ-4.7% במסחר המאוחר לקראת הכניסה ל-S&P 500",
+   "body": "לפי Investing.com, מניית Cheniere Energy עלתה בכ-4.7% במסחר שאחרי הסגירה אחרי ההודעה על צירופה ל-S&P 500 ב-21 בדצמבר; Roivant, שתצטרף גם היא, כמעט לא השתנתה.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/cheniere-energy-roivant-sciences-set-to-join-sp-500-in-quarterly-rebalance-4996850",
+   "time": "01:05"
+  },
+  {
    "id": "2026-12-04-nvidia-nt-10q-material-weaknesses",
    "date": "2026-12-04",
    "t": [
