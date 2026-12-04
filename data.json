@@ -45866,7 +45866,7 @@
   }
  ],
  "overview": {
-  "asOf": "04.12.2026 · 17:10",
+  "asOf": "04.12.2026 · 17:50",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45940,8 +45940,8 @@
     "tone": "neg"
    },
    {
-    "h": "SentinelOne ו-DocuSign מזנקות, Cerebras צונחת",
-    "t": "SentinelOne עולה כ-16% ו-DocuSign כ-21% אחרי דוחות והעלאת תחזיות; Victoria's Secret מתאוששת בכ-10% אחרי שדרוג של UBS, ו-Cerebras יורדת כ-14%.",
+    "h": "SentinelOne ו-DocuSign מזנקות, האופטיקה צונחת",
+    "t": "SentinelOne עולה כ-14% ו-DocuSign כ-16% אחרי דוחות והעלאת תחזיות; בצד השני Applied Optoelectronics, AXT, Credo, Astera Labs ו-Arm יורדות 10%–14% על רקע הדיווח על OpenAI, ו-Cerebras כ-16%.",
     "tone": "neu"
    },
    {
@@ -46019,7 +46019,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612041710,
+  "rev": 202612041750,
   "market": {
    "note": "סגירה ביום חמישי, 3.12.2026: הנאסד״ק 100 עלה ב-0.89% בהובלת מניות השבבים והזיכרון (AMD ‏+7.14%, Micron ‏+5.78%, Sandisk ‏+12.27%), בעוד Nvidia ירדה ב-0.76% ביום עדותו של ג׳נסן הואנג בסנאט. מניות הסייבר זינקו אחרי אזהרת ה-NSA על הצפנה, והביטקוין ירד כ-12% לכ-$52,178; Strategy צנחה ב-15.49%. ה-WTI ירד ב-3.02% ל-$84.36 אחרי עלייה רביעית ברציפות במלאי. אחרי הסגירה: SentinelOne עלתה בכ-14% ו-Guidewire ירדה בכ-15% במסחר המאוחר (InvestingLive, Reuters, Investing.com).",
    "idx": [
@@ -136714,6 +136714,108 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-04-solar-232-tariffs-effective",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "מכסי סעיף 232 על פוליסיליקון ומוצרי סולאר נכנסים לתוקף היום",
+   "body": "לפי סיכום של משרד Hunton Andrews Kurth שפורסם ב-now.solar, המכסים שקבע טראמפ בצו מ-6 באוגוסט נכנסים לתוקף היום: מכס נוסף של 15% על פוליסיליקון, פרוסות סיליקון, תאים ומודולים סולאריים (10% לבריטניה; לאיחוד האירופי, יפן, קוריאה, טייוואן ושווייץ שיעור כולל של 15%), יחד עם מחירי יבוא מינימליים. הם מחליפים את מכסי ההגנה לפי סעיף 201 שפקעו בפברואר.",
+   "src": "now.solar",
+   "url": "https://now.solar/2026/12/04/us-imposes-new-tariffs-and-minimum-import-prices-on-polysilicon-and-solar-products-hunton-andrews-kurth-llp/",
+   "time": "17:45"
+  },
+  {
+   "id": "2026-12-04-aaoi-openai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "AAOI"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Applied Optoelectronics יורדת כ-14% עם מניות האופטיקה",
+   "body": "לפי Tickeron, אין הודעה ספציפית מהחברה; הירידה באה בעקבות דיווח ה-WSJ שהכנסות OpenAI נתקעו על כ-$50 מיליארד בקצב שנתי, כ-20% מתחת ליעד הפנימי לרבעון הרביעי, שהחזיר את החששות מהוצאות ה-AI ופגע במניות האופטיקה והתקשורת.",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-applied-optoelectronics-aaoi-stock-down-9-67-today-53625/",
+   "time": "17:43"
+  },
+  {
+   "id": "2026-12-04-axti-openai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "AXTI"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "AXT יורדת כ-12% עם מניות התקשורת האופטית",
+   "body": "לפי Tickeron, הירידה היא חלק ממכירה רוחבית בעקבות דיווח ה-WSJ שהכנסות OpenAI נתקעו על כ-$50 מיליארד בקצב שנתי, כ-20% מתחת ליעד הפנימי לרבעון הרביעי, יחד עם Lumentum, Marvell ו-Coherent; עוד צוין מימוש רווחים אחרי עלייה של כ-35% מהשפל של 20 בנובמבר.",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-axt-inc-axti-stock-down-9-40-today-53624/",
+   "time": "17:43"
+  },
+  {
+   "id": "2026-12-04-alab-openai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ALAB"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Astera Labs יורדת כ-10.5% על רקע הדיווח על OpenAI",
+   "body": "לפי Tickeron, הירידה נובעת מלחץ רוחבי על מניות תשתית ה-AI ולא מחדשות של החברה, אחרי דיווח ה-WSJ שהכנסות OpenAI נתקעו על כ-$50 מיליארד בקצב שנתי, כ-20% מתחת ליעד הפנימי לרבעון הרביעי; מניות האופטיקה והקישוריות ירדו לפני הפתיחה ב-6%–7%.",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-astera-labs-inc-alab-stock-down-7-42-today-53645/",
+   "time": "17:45"
+  },
+  {
+   "id": "2026-12-04-crdo-openai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "CRDO"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Credo יורדת כ-11% במכירה של מניות ה-AI",
+   "body": "לפי Tickeron, הסיבה העיקרית היא דיווח ה-WSJ שהכנסות OpenAI נתקעו על כ-$50 מיליארד בקצב שנתי, כ-20% מתחת ליעד הפנימי לרבעון הרביעי, שמעורר ספק לגבי הוצאות מרכזי הנתונים; גורמים נוספים: החשש משולי הרווח הגולמי בתחזית מהדוח של 1 בדצמבר וקיצוצי מחיר יעד של אנליסטים.",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-credo-technology-group-holding-crdo-stock-down-8-37-today-53636/",
+   "time": "17:45"
+  },
+  {
+   "id": "2026-12-04-iren-neocloud-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "IREN"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "IREN יורדת כ-13% עם מניות ה-Neocloud",
+   "body": "לפי Investing.com, IREN ירדה יחד עם CoreWeave ו-Nebius על רקע הלחץ על מניות תשתית ה-AI אחרי דיווח ה-WSJ שהכנסות OpenAI מפגרות אחרי היעד הפנימי לרבעון הרביעי.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/premarket-movers-ai-stocks-fall-on-openai-revenue-concerns-sentinelone-jumps-4995915",
+   "time": "17:45"
+  },
+  {
+   "id": "2026-12-04-arm-openai-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ARM"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Arm יורדת כ-10% עם מניות שבבי ה-AI",
+   "body": "לפי Investing.com, מניות שבבי ה-AI בעולם ירדו בעקבות דיווח ה-WSJ שההכנסות השנתיות של OpenAI נתקעו על כ-$50 מיליארד, מה שמעורר ספק אם הלקוחה הגדולה של כוח המחשוב תוכל לממן את תוכניות ההוצאה שלה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719",
+   "time": "12:12"
+  },
   {
    "id": "2026-12-04-nvda-10q-delay",
    "date": "2026-12-04",
