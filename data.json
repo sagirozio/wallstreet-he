@@ -136636,6 +136636,18 @@
  },
  "news": [
   {
+   "id": "2026-12-04-gates-congress-ai-letter",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "ביל גייטס קרא לקונגרס החדש להפוך את הבינה המלאכותית לעדיפות עליונה",
+   "body": "במכתב פתוח לחברי הקונגרס הנכנס הציע מייסד Microsoft תוכנית של שבעה צעדים ל-100 הימים הראשונים, ובהם הכנה לאובדן משרות בגלל AI, חובה על מפתחים להציג לממשל הערכות בטיחות לפני השקת המודלים המתקדמים ביותר והגנות על ילדים. Yahoo Finance ציינה את המכתב לצד הירידה בחוזים על הנאסד״ק בעקבות הדיווח על OpenAI.",
+   "src": "Business Today / Yahoo Finance",
+   "url": "https://www.businesstoday.in/technology/news/story/bill-gates-calls-on-congress-to-act-on-ai-flags-job-losses-child-safety-and-security-risks-571318-2026-12-04",
+   "time": "11:33"
+  },
+  {
    "id": "2026-12-04-s-premarket-earnings",
    "date": "2026-12-04",
    "k": "stock",
