@@ -136715,6 +136715,35 @@
  },
  "news": [
   {
+   "id": "2026-12-04-glxy-bitcoin-slide",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "GLXY"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Galaxy Digital יורדת כ-10% עם הירידה בביטקוין ובמניות הקריפטו",
+   "body": "לפי Bitcoin Magazine, Galaxy Digital ירדה בכ-9% באמצע היום עם מניות הקריפטו, כשהביטקוין נסחר סביב $50,600, ירידה של כ-15% מאז ההצהרה המשותפת של NSA, CISA ומשרד הסייבר בבית הלבן ב-2 בדצמבר על הצורך במעבר מהיר להצפנה עמידה לקוונטים. לפי הכתבה, גם הדיווח על האטה בהכנסות OpenAI פגע במניות הכורים שקשורות ל-AI.",
+   "src": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
+   "time": "19:18"
+  },
+  {
+   "id": "2026-12-04-sec-nasdaq-microcap-ipo",
+   "date": "2026-12-04",
+   "t": [
+    "NDAQ"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "ה-SEC האשימה את Nasdaq בהפרת כלל הרישום שלה בהנפקות מיקרו-קאפ; הבורסה תשלם $8 מיליון",
+   "body": "לפי Reuters, רשות ניירות הערך טוענת ש-Nasdaq לא פעלה לפי אחד מכללי הרישום שלה בבדיקת יותר מ-50 בקשות להנפקה ב-2024–2025 של חברות שסימנה כבעלות סיכון גבוה למסחר תנודתי. Nasdaq הסכימה לשלם קנס אזרחי של $8 מיליון בלי להודות באשמה, ואמרה שהמחלוקת נוגעת להיקף שיקול הדעת שלה. יו״ר ה-SEC פול אטקינס אמר שהבורסות הן שומרות סף וחייבות לפעול לפי הכללים שלהן.",
+   "src": "Reuters דרך Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications-5067513",
+   "time": "16:09"
+  },
+  {
    "id": "2026-12-04-pentagon-china-minerals-waivers",
    "date": "2026-12-04",
    "t": [],
