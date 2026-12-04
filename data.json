@@ -136636,6 +136636,46 @@
  },
  "news": [
   {
+   "id": "2026-12-04-kospi-close-openai",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "הקוספי נסגר בירידה של 5% ושבר רצף של שבעה ימי עליות",
+   "body": "לפי Korea Times הקוספי נסגר ב-5,241.55, ירידה של 5.01%, אחרי פתיחה בעלייה של 1.83%; Samsung Electronics ו-SK hynix ירדו ביותר מ-6% כל אחת. בטוקיו SoftBank ירדה בכ-8.2% אחרי עלייה של עד 15% בבוקר, ו-Tokyo Electron ירדה ב-8.1%, לפי Dow Jones. הירידות באו בעקבות הדיווח ב-WSJ שההכנסות של OpenAI מפגרות אחרי היעד הפנימי.",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-04-europe-premarket-asml",
+   "date": "2026-12-04",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה צפויה להיפתח בירידות; ASML יורדת כ-4% לפני הפתיחה",
+   "body": "לפי Newsquawk הבורסות באירופה מצביעות על פתיחה בירידות על רקע חזרת החשש מהאטה בבינה המלאכותית: ASML יורדת בכ-4% ו-Infineon בכ-3.5% במסחר המוקדם. Swiss Re הכריזה על רכישה עצמית של עד $1 מיליארד ויעד רווח של $15 למניה ל-2027.",
+   "src": "StockNow / Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/w95yykqcfgbphhi44fmu7h63/european-pre-market-summary-4th-december-2026-european-bourses-point-lower-as-ai",
+   "time": "09:15"
+  },
+  {
+   "id": "2026-12-04-trump-tsmc-arizona",
+   "date": "2026-12-04",
+   "t": [
+    "TSM"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ יבקר היום במפעל של TSMC באריזונה",
+   "body": "לפי AP טראמפ ינאם בטקס הנחת אבן פינה בקמפוס של TSMC בפיניקס, שבו מתחיל שלב הבנייה החמישי. TSMC התחייבה להשקעות של $265 מיליארד בארה״ב ומעסיקה כ-3,500 עובדים באריזונה; לפי הבית הלבן, פרויקטי ההרחבה מייצרים יותר מ-12 אלף משרות בנייה.",
+   "src": "AP",
+   "url": "https://www.news4jax.com/business/2026/12/04/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/",
+   "time": "07:01"
+  },
+  {
    "id": "2026-12-03-anthropic-nasdaq-100",
    "date": "2026-12-03",
    "t": [
