@@ -24,6 +24,12 @@ if sys.argv[1:] == ["live"]:
     elif L.get("state") == "REGULAR":
         q = L.get("q") or {}
         if len(q) < 1700: P.append(f"המחירים החיים: רק {len(q)} מניות")
+        # every page that shows a live level (index, dollar, oil, gold, crypto) draws its chart's last candle from live.json idx: a level missing there leaves that chart at last night's close
+        try:
+            need = set(re.findall(r"lv:'([^']+)'", (root / "template.html").read_text(encoding="utf8"))) | {"BTC-USD", "ETH-USD"}
+            miss = sorted(need - set(L.get("idx") or {}))
+            if miss: P.append("מחיר חי חסר (הגרף של העמוד יישאר בסגירה של אתמול): " + ", ".join(miss))
+        except Exception as e: print("idx check failed", e)
         I = get(f"{RAW}/intra/intra.json")
         ia = (now.timestamp() - I.get("ts", 0)) / 60
         if ia > 25: P.append(f"טבלאות זמן המסחר (intra.json) לא התעדכנו {round(ia)} דקות")
