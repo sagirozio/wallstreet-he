@@ -45866,7 +45866,7 @@
   }
  ],
  "overview": {
-  "asOf": "04.12.2026 · 21:00",
+  "asOf": "04.12.2026 · 22:06",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45926,7 +45926,7 @@
   "brief": [
    {
     "h": "מניות ה-AI ממשיכות לרדת, רוב השוק עולה",
-    "t": "Oracle יורדת כ-9.5% לשפל של יותר משלוש שנים, ו-Nvidia, Broadcom ו-AMD כ-7.5%–8% על רקע הדיווח שהכנסות OpenAI נמוכות מהיעד; Strategy יורדת כ-9% ו-Coinbase כ-5.5% עם ירידת הביטקוין, בזמן שהדאו יורד מעט.",
+    "t": "Oracle יורדת כ-8.5%, Nvidia, Broadcom ו-AMD כ-7.5% על רקע הדיווח שהכנסות OpenAI נמוכות מהיעד והעיכוב בדוח של Nvidia; Strategy יורדת כ-9% ו-Coinbase כ-5% עם הביטקוין, שנגע ב-$50 אלף אחרי יום הפסדים ממומשים בשיא של $4 מיליארד.",
     "tone": "neg"
    },
    {
@@ -45935,13 +45935,13 @@
     "tone": "neg"
    },
    {
-    "h": "טראמפ: הזימון ללוטניק ״מעליב במידה מסוימת״",
-    "t": "טראמפ אמר שלוטניק ״אין לו מה להסתיר״ ושלא ראה דבר פלילי בעדות של ג׳נסן הואנג; לפי Semafor, Nvidia צפויה לדחות את הגשת הדוח הרבעוני שמועדו היום.",
+    "h": "טראמפ ב-TSMC; הזימון ללוטניק ״מעליב״",
+    "t": "טראמפ כתב שישתתף בטקס אבן הפינה לשלב החמישי של TSMC בפיניקס וציין ״השקעה של 265 מיליארד דולר״; קודם אמר שהזימון ללוטניק ״מעליב במידה מסוימת״ ושלא ראה דבר פלילי בעדות של ג׳נסן הואנג.",
     "tone": "neu"
    },
    {
-    "h": "SentinelOne, AtriCure ו-DocuSign מזנקות",
-    "t": "SentinelOne ו-AtriCure עולות כ-20% (דוח מעל התחזיות; עצירת המכשיר המתחרה של Edwards), DocuSign כ-15% אחרי העלאת התחזית ו-Victoria's Secret כ-10%; Cerebras יורדת כ-15%, TeraWulf כ-13% ו-CoreWeave ו-Nebius כ-11%–12%.",
+    "h": "AtriCure, SentinelOne ו-DocuSign מזנקות",
+    "t": "AtriCure עולה כ-24% אחרי עצירת המכשיר המתחרה של Edwards, SentinelOne כ-20% אחרי דוח מעל התחזיות ו-DocuSign כ-14.5% אחרי העלאת התחזית; Cerebras יורדת כ-15%, CoreWeave כ-11% ו-Guidewire כ-10% אחרי תחזית חלשה לרבעון הבא.",
     "tone": "neu"
    },
    {
@@ -46019,7 +46019,7 @@
    "from": 26.36,
    "note": "לפי The Company Chronicle, המדד ירד ל-18.38 מ-19.26 בסגירה הקודמת; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612042100,
+  "rev": 202612042206,
   "market": {
    "note": "סגירה ביום חמישי, 3.12.2026: הנאסד״ק 100 עלה ב-0.89% בהובלת מניות השבבים והזיכרון (AMD ‏+7.14%, Micron ‏+5.78%, Sandisk ‏+12.27%), בעוד Nvidia ירדה ב-0.76% ביום עדותו של ג׳נסן הואנג בסנאט. מניות הסייבר זינקו אחרי אזהרת ה-NSA על הצפנה, והביטקוין ירד כ-12% לכ-$52,178; Strategy צנחה ב-15.49%. ה-WTI ירד ב-3.02% ל-$84.36 אחרי עלייה רביעית ברציפות במלאי. אחרי הסגירה: SentinelOne עלתה בכ-14% ו-Guidewire ירדה בכ-15% במסחר המאוחר (InvestingLive, Reuters, Investing.com).",
    "idx": [
@@ -136714,6 +136714,125 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-04-trump-tsmc-265b-post",
+   "date": "2026-12-04",
+   "t": [
+    "TSM"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ב-Truth Social לפני טקס אבן הפינה של TSMC: ״השקעה של 265 מיליארד דולר בארה״ב״",
+   "body": "בפוסט ב-Truth Social כתב טראמפ שישתתף בטקס הנחת אבן הפינה של TSMC באריזונה, ציין ״השקעה של 265 מיליארד דולר״ ושיבח את יו״ר החברה C.C. Wei. לפי BNN Bloomberg, הטקס הוא לשלב החמישי בקמפוס של TSMC בפיניקס; המפעל הראשון כבר בייצור המוני והשני אמור להתחיל ייצור ברבעון השלישי של 2027.",
+   "src": "Truth Social / BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push/",
+   "time": "22:05"
+  },
+  {
+   "id": "2026-12-04-bitcoin-record-realized-loss",
+   "date": "2026-12-04",
+   "t": [
+    "COIN",
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין נגע ב-$50 אלף אחרי יום של הפסדים ממומשים בשיא של $4 מיליארד",
+   "body": "לפי Glassnode, המחזיקים בביטקוין מימשו ב-3 בדצמבר הפסדים של כ-$4 מיליארד, שיא ליום אחד (השיא הקודם: $3.2 מיליארד ביוני 2022). קרנות הביטקוין האמריקאיות רשמו באותו יום פדיונות נטו של $715.6 מיליון (Farside), והמטבע ירד עד כ-$50,001 ב-Coinbase.",
+   "src": "Coinpaper / Crypto Briefing",
+   "url": "https://coinpaper.com/39892/bitcoin-crashes-below-50-000-as-investors-record-4-billion-in-realized-losses",
+   "time": "20:23"
+  },
+  {
+   "id": "2026-12-04-gwre-guidance-drop",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "GWRE"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Guidewire יורדת כ-10% אחרי תחזית חלשה לרבעון הבא",
+   "body": "Guidewire דיווחה על הכנסות של $381.4 מיליון ברבעון הראשון (+15%), רווח מתואם של $0.90 למניה ו-ARR של $1.262 מיליארד (+19%). לפי GuruFocus, התחזית לרבעון השני ($403–409 מיליון) נמוכה מהצפי של כ-$418.6 מיליון, ותחזית הכנסות השירותים לשנה קוצצה ב-$15 מיליון לכ-$270 מיליון.",
+   "src": "Guidewire / GuruFocus",
+   "url": "https://www.prnewswire.com/news-releases/guidewire-announces-first-quarter-fiscal-year-2027-financial-results-302957253.html",
+   "time": "22:05"
+  },
+  {
+   "id": "2026-12-04-ttmi-tech-selloff",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "TTMI"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "TTM Technologies יורדת כ-10% עם המכירה במניות הטכנולוגיה",
+   "body": "לפי Seeking Alpha, יצרנית המעגלים המודפסים ירדה ב-11% ל-$65.63 על רקע לחץ רחב על מניות הטכנולוגיה; קרן XLK ירדה באותה שעה בכמעט 4%. לא פורסמה הודעה של החברה שמסבירה את הירידה.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4679635-ttm-technologies-drops-11-percent-amid-broad-technology-sector-pressure",
+   "time": "18:03"
+  },
+  {
+   "id": "2026-12-04-mp-pentagon-waivers",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "MP"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "MP Materials יורדת כ-6% אחרי הדיווח על פטורים למינרלים מסין",
+   "body": "לפי 24/7 Wall St., המניה ירדה ב-6% ל-$39.43 ו-USA Rare Earth ב-4%, אחרי דיווח ב-Bloomberg שהפנטגון יאפשר לקבלני ביטחון להמשיך להשתמש במינרלים קריטיים מסין במקרים דחופים. התנאים המחמירים לפטורים לפי הצו של טראמפ מיולי נכנסים לתוקף ב-1 בינואר 2027.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/04/trump-tightened-rules-on-chinese-critical-minerals-in-july-mp-materials-just-fell-6-as-the-pentagon-reportedly-plans-waivers-for-defense-contractors/",
+   "time": "20:54"
+  },
+  {
+   "id": "2026-12-04-ggg-dividend",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "GGG"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Graco מעלה את הדיבידנד הרבעוני ב-5.1% ל-31 סנט",
+   "body": "הדירקטוריון של Graco הכריז על דיבידנד רבעוני של $0.31 למניה, עלייה של 5.1%, שישולם ב-3 בפברואר 2027 לבעלי המניות הרשומים ב-18 בינואר.",
+   "src": "Business Wire",
+   "url": "https://finnhub.io/api/news?id=6e4b83137126e91ea858635f4e37e5598f7dd82ecf69d6cca930b9a663fc2bf7",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-04-orcl-ellison-pledged",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "ORCL"
+   ],
+   "tag": "בעלי עניין",
+   "tone": "neg",
+   "title": "אחזקת אליסון ב-Oracle איבדה כ-$163 מיליארד מאז יוני; המניות המשועבדות עלו ל-413 מיליון",
+   "body": "לפי 24/7 Wall St., שווי אחזקתו של לארי אליסון ב-Oracle היה נמוך ב-$162.7 מיליארד בסגירה ביום חמישי לעומת השיא ב-1 ביוני, ומספר המניות שהוא שיעבד עלה ל-413 מיליון מ-346 מיליון.",
+   "src": "24/7 Wall St.",
+   "url": "https://finnhub.io/api/news?id=18ecbcc32b757384feea7cae3df7ce4067cf6470f2d9f73f1a6516f4ea3c0057",
+   "time": "19:35"
+  },
+  {
+   "id": "2026-12-04-tsla-ai5-q2",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "מאסק: שבב ה-AI5 של Tesla אמור להגיע לייצור המוני ברבעון השני של 2027",
+   "body": "לפי הדיווח, אילון מאסק אמר ששבב ה-AI5 ״אמור, בתקווה״ להגיע לייצור בהיקף ברבעון השני של השנה הבאה, ושהרובוטים Optimus יקבלו אותו ראשונים. את השבב מייצרות TSMC ו-Samsung.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=95910e817f4120fad4febe98c9763eeb9c4f6e443bc1e58cc507ecbb8330e18e",
+   "time": "19:34"
+  },
   {
    "id": "2026-12-04-trump-israel-iran-strikes",
    "date": "2026-12-04",
