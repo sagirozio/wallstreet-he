@@ -34,7 +34,7 @@ def take(t, df, running=False):   # running: keep the last row even when it is t
     try:
         df = df.dropna(subset=["Open", "High", "Low", "Close"])
         if len(df) and open_today and not running and df.index[-1].strftime("%Y-%m-%d") == open_today: df = df.iloc[:-1]
-        if len(df) < 30: return
+        if len(df) < 2: return   # a new listing gets its chart from its second session (the page needs 2 bars; scripts that need history check length themselves)
         r = lambda c: [round(float(x), 2) for x in df[c]]
         out[t] = {"d": [d.strftime("%Y-%m-%d") for d in df.index], "o": r("Open"), "h": r("High"), "l": r("Low"), "c": r("Close"), "v": [int(x) for x in df["Volume"].fillna(0)]}
     except Exception as e:
