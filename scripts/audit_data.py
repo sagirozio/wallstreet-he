@@ -46,7 +46,7 @@ for c in data.get("reports", []):
     if q and abs((2000 + q[1]) - int(d[:4])) > 1: out.append(f"{tag} · q-year · quarter year {2000 + q[1]} vs report {d[:4]}")
     fq_ = fiscal.quarter_of(t, c, None, cards.get(t, []))
     qn = fiscal.label(t, *fq_, cards=cards.get(t, [])) if fq_ else None
-    if qn and (fiscal.qname(qn) != fiscal.qname(c.get("q")) or ("FY" in qn) != ("FY" in str(c.get("q")))): out.append   # also "Q1 2027" for Copart's Q1 FY27(f"{tag} · q-name · the company calls this quarter {qn}")
+    if qn and (fiscal.qname(qn) != fiscal.qname(c.get("q")) or ("FY" in qn) != ("FY" in str(c.get("q")))): out.append(f"{tag} · q-name · the company calls this quarter {qn}")  # also "Q1 2027" for Copart's Q1 FY27
     if num(a) and num(e) and e and not c.get("auto"):
         if (a * e < 0 and abs(a - e) > 0.1) or (abs(a) >= 5 * abs(e) and abs(a - e) > 0.25): out.append(f"{tag} · surprise · actual {a} vs estimate {e}")
     eh = (sdet(t).get("eh") or [])
