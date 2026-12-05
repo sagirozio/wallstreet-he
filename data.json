@@ -135329,6 +135329,21 @@
  },
  "news": [
   {
+   "id": "2026-12-04-lhx-sms-president",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "LHX"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "L3Harris ממנה את David Zack לנשיא חטיבת Space & Mission Systems",
+   "body": "L3Harris הודיעה על מינויו של David (Dave) Zack לנשיא חטיבת Space & Mission Systems, בתוקף מיידי. הוא מחליף את Lauren Barnes, שהחליטה לעזוב את החברה מסיבות אישיות.",
+   "src": "L3Harris",
+   "url": "https://finnhub.io/api/news?id=7ee8acf7b14d28615d2d979d1456e9ed8ffed94501e0d24af51589d4cf6fbc7d",
+   "time": "23:45"
+  },
+  {
    "id": "2026-12-04-cnp-dividend-raise",
    "date": "2026-12-04",
    "k": "stock",
