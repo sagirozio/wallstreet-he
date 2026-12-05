@@ -4736,40 +4736,50 @@ function ocShotBlob(box){ return new Promise((res,rej)=>{ try{
   }catch(e){ rej(e); } }); }
 /* "the market in 30 seconds" as a picture (same frame as the chart screenshot: logo and site name on the right, date on the left): title, the index line, the three items with their colour dots */
 /* a table as a picture (sectors, ETFs): the site's header, a title, then rows of name + coloured % cells, as sorted on the page. o={title, sub, cols:[labels], on: index of the sorted column, rows:[{a: main name, b: small name, v:[numbers or null], rs: flags per column}], note} */
+/* a table as a picture, laid out like the table on the site: a panel, the name cell on the right (ticker chip, name, second name, price), the columns right to left in the site's order,
+   coloured figures with no cell fill, the sorted column bigger, and the small YTD line on the far left when the rows have one */
 function tblShotBlob(o){ return new Promise((res,rej)=>{ (async()=>{
   const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444';
-  const F='Heebo, Arial, Helvetica, sans-serif', M='"JetBrains Mono", ui-monospace, Menlo, monospace', W=720, P=20, nc=o.cols.length, cw=nc>7?58:64, RH=34, n=o.rows.length, H=56+62+26+n*RH+40;
+  const PN=(getComputedStyle(document.documentElement).getPropertyValue('--panel')||'').trim()||(light?'#f7f8fa':'#16191f');
+  const F='Heebo, Arial, Helvetica, sans-serif', M='"JetBrains Mono", ui-monospace, Menlo, monospace', W=1000, P=20, IN=14, nc=o.cols.length, cw=62, HH=36, RH=40, n=o.rows.length, SPW=o.rows.some(r=>r.sp&&r.sp.length>2)?66:0, TOP=56+64, H=TOP+HH+n*RH+44;
   const lg=document.querySelector('.logo .lgi'), lc=lg?lg.cloneNode(true):null; if(lc){ lc.setAttribute('width',64); lc.setAttribute('height',64); lc.removeAttribute('class'); }
   const logo=await new Promise(r=>{ if(!lc) return r(null); const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(lc)); });
   let S=Math.max(2,Math.min(6,Math.ceil(2800/W))); while(S>2&&W*S*H*S>15.5e6) S--;
   const cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
   const tx=(str,xx,yy,font,col,al,dir)=>{ x.font=font; x.fillStyle=col; x.textAlign=al||'left'; x.direction=dir||'ltr'; x.fillText(str,xx,yy); return x.measureText(str).width; };
+  const rr=(a,b,w,h,r)=>{ x.beginPath(); if(x.roundRect) x.roundRect(a,b,w,h,r); else x.rect(a,b,w,h); }, he=t=>/[֐-׿]/.test(t)?'rtl':'ltr';
   let rx=W-14; if(logo){ x.drawImage(logo,rx-30,12,30,30); rx-=38; } tx('Wallstreeter',rx,28,'700 17px '+F,INK,'right'); tx('wallstreeter.co.il',rx,42,'11px '+F,MUT,'right');
   const dd=String(nyToday()).split('-'); tx(dd.length===3?`${+dd[2]}.${+dd[1]}.${dd[0]}`:'',14,28,'12px '+F,MUT);
   x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(0,56.5); x.lineTo(W,56.5); x.stroke();
   tx(o.title,W-P,56+32,'800 22px '+F,INK,'right','rtl'); if(o.sub) tx(o.sub,W-P,56+52,'12.5px '+F,MUT,'right','rtl');
-  /* columns from the left edge; the names take what is left on the right */
-  let y=56+62; const cx=k=>P+k*cw+cw/2;
-  o.cols.forEach((c,k)=>tx(c,cx(k),y+17,(k===o.on?'700 ':'')+'11.5px '+M,k===o.on?INK:MUT,'center'));
-  y+=26; const mxv=Math.max(1,...o.rows.flatMap(r=>r.v.filter((v,k)=>v!=null&&!(o.rs||[])[k]).map(Math.abs))), cap=Math.min(mxv,40);
-  o.rows.forEach((r,i)=>{ const yy=y+i*RH; x.strokeStyle=LN; x.beginPath(); x.moveTo(P,yy+.5); x.lineTo(W-P,yy+.5); x.stroke();
-    r.v.forEach((v,k)=>{ if(v==null){ tx('—',cx(k),yy+22,'12px '+M,MUT,'center'); return; } const isRs=(o.rs||[])[k], pos=isRs?v>=80:v>0, neg=isRs?v<=20:v<0, col=pos?GRN:neg?RED:(isRs?INK:MUT);
-      if(!isRs&&(pos||neg)){ x.globalAlpha=.08+.26*Math.min(1,Math.abs(v)/cap); x.fillStyle=col; x.beginPath(); if(x.roundRect) x.roundRect(cx(k)-cw/2+3,yy+5,cw-6,RH-9,5); else x.rect(cx(k)-cw/2+3,yy+5,cw-6,RH-9); x.fill(); x.globalAlpha=1; }
-      tx(isRs?String(v):(v>0?'+':'')+v.toFixed(Math.abs(v)>=100?0:1)+'%',cx(k),yy+22,(k===o.on?'700 ':'500 ')+'12px '+M,light||isRs?col:(pos||neg?INK:MUT),'center'); });
-    tx(String(i+1),W-P,yy+22,'11px '+M,MUT,'right'); const wa=tx(r.a,W-P-24,yy+22,'700 13.5px '+(o.mono?M:F),INK,'right',/[֐-׿]/.test(r.a)?'rtl':'ltr');
-    if(r.b){ let b=r.b; const room=W-P-24-wa-10-(P+nc*cw+6); x.font='12.5px '+F; while(b.length>3&&x.measureText(b).width>room) b=b.slice(0,-2).trimEnd()+'…'; if(room>30) tx(b,W-P-24-wa-10,yy+22,'12.5px '+F,MUT,'right',/[֐-׿]/.test(b)?'rtl':'ltr'); } });
-  x.strokeStyle=LN; x.beginPath(); x.moveTo(P,y+n*RH+.5); x.lineTo(W-P,y+n*RH+.5); x.stroke();
-  tx((o.note?o.note+' · ':'')+'מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H-14,'11px '+F,MUT,'center','rtl');
+  /* the panel */
+  const PH=HH+n*RH; x.fillStyle=PN; rr(P,TOP,W-2*P,PH,10); x.fill(); x.strokeStyle=LN; rr(P+.5,TOP+.5,W-2*P-1,PH-1,10); x.stroke();
+  /* columns: the first one sits next to the names, the last one next to the small line (or the left edge) */
+  const X0=P+IN+SPW, cx=k=>X0+(nc-1-k)*cw+cw/2, NR=W-P-IN, NL=X0+nc*cw+10;
+  tx(o.head||'',NR,TOP+23,'11.5px '+F,MUT,'right','rtl'); o.cols.forEach((c,k)=>tx(c+(k===o.on?' ▾':''),cx(k),TOP+23,(k===o.on?'700 ':'500 ')+'11.5px '+M,k===o.on?INK:MUT,'center'));
+  if(SPW) tx('גרף YTD',P+IN+SPW/2-4,TOP+23,'11px '+F,MUT,'center','rtl');
+  o.rows.forEach((r,i)=>{ const yy=TOP+HH+i*RH, by=yy+25; x.strokeStyle=LN; x.beginPath(); x.moveTo(P,yy+.5); x.lineTo(W-P,yy+.5); x.stroke();
+    r.v.forEach((v,k)=>{ if(v==null){ tx('—',cx(k),by,'12px '+M,MUT,'center'); return; } const isRs=(o.rs||[])[k], pos=isRs?v>=80:v>0, neg=isRs?v<=20:v<0, on=k===o.on;
+      tx(isRs?String(v):(v>0?'+':'')+v.toFixed(Math.abs(v)>=100?0:1)+'%',cx(k),by,(on||isRs?'700 ':'600 ')+(on?'14px ':'12.5px ')+M,pos?GRN:neg?RED:(isRs?INK:MUT),'center'); });
+    /* the name cell, from the right: chip, name, second name, price. What does not fit is left out, the name is cut last */
+    let xr=NR; if(r.tk){ x.font='600 11px '+M; const w=x.measureText(r.tk).width+14; x.strokeStyle=LN; rr(xr-w+.5,yy+10.5,w-1,RH-21,5); x.stroke(); tx(r.tk,xr-w/2,by-1,'600 11px '+M,MUT,'center'); xr-=w+10; }
+    x.font='12px '+M; const pw=r.px!=null?x.measureText(r.px).width+10:0; x.font='12.5px '+F; const bw=r.b?x.measureText(r.b).width+12:0;
+    let a=String(r.a||''); x.font='700 14px '+F; let showB=!!r.b, showP=r.px!=null; const fit=()=>x.measureText(a).width+(showB?bw:0)+(showP?pw:0)<=xr-NL;
+    if(!fit()) showB=false; if(!fit()) showP=false; while(a.length>4&&!fit()) a=a.slice(0,-2).trimEnd()+'…';
+    xr-=tx(a,xr,by,'700 14px '+F,INK,'right',he(a)); if(showB){ xr-=12; xr-=tx(r.b,xr,by,'12.5px '+F,MUT,'right',he(r.b)); } if(showP) tx(r.px,xr-10,by,'12px '+M,INK,'right');
+    if(SPW&&r.sp&&r.sp.length>2){ const A=r.sp, mn=Math.min(...A), mx=Math.max(...A), sx=P+IN, sw=46, sh=18, sy=yy+(RH-sh)/2; x.beginPath(); A.forEach((v,q)=>{ const px=sx+q/(A.length-1)*sw, py=sy+1+(1-(v-mn)/((mx-mn)||1))*(sh-2); q?x.lineTo(px,py):x.moveTo(px,py); });
+      x.strokeStyle=(r.up!=null?r.up:A[A.length-1]>=A[0])?GRN:RED; x.lineWidth=1.3; x.lineJoin='round'; x.stroke(); x.lineWidth=1; } });
+  tx((o.note?o.note+' · ':'')+'מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H-16,'11px '+F,MUT,'center','rtl');
   cv.toBlob(b=>b?res(b):rej(new Error('blob')),'image/png'); })().catch(rej); }); }
 function tblShotData(kind){
   if(kind==='etf'){ const E=FALLBACK.etfs||{}, C=[['d','1D'],['w','5D'],['m','1M'],['q','3M'],['ytd','YTD'],['y','1Y'],['rs','RS']];
     const rows=(E.rows||[]).map(etfLive).filter(r=>!ETF.g||r.g===ETF.g).sort((a,b)=>{ const k=ETF.sort; if(k==='n') return a.n.localeCompare(b.n,'he')*ETF.dir; const p=a[k],q=b[k]; if(p==null) return 1; if(q==null) return -1; return (p-q)*ETF.dir; }), tot=rows.length; if(!ETF.all) rows.length=Math.min(10,tot);   /* the picture shows what the table shows: the first 10, or all after "show more" */
     return {title:'תעודות סל'+(ETF.g?' · '+ETF.g:''), sub:`${rows.length<tot?`${rows.length} הראשונות מתוך ${tot} קרנות`:`${tot} קרנות לפי נושא`} · ממוין לפי ${ETF.sort==='n'?'שם':(C.find(c=>c[0]===ETF.sort)||[,'YTD'])[1]}${E.asOf?' · סגירת '+dm(E.asOf):''}`, cols:C.map(c=>c[1]), on:C.findIndex(c=>c[0]===ETF.sort), rs:C.map(c=>c[0]==='rs'), mono:1,
-      rows:rows.map(r=>({a:r.t,b:r.n,v:C.map(c=>r[c[0]]??null)})), name:'etfs', label:'צילום טבלת תעודות הסל'}; }
+      head:'קרן', rows:rows.map(r=>({tk:r.t,a:r.n,v:C.map(c=>r[c[0]]??null)})), name:'etfs', label:'צילום טבלת תעודות הסל'}; }
   const SR=(THEMES||{}).secRs||{}, E=(LIVE&&LIVE.etf&&liveOn())?LIVE.etf:null, C=[...PER.map(p=>[p[0],String(PL[p[0]]).replace(/<[^>]+>/g,'')]),['rs','RS']];
-  const rows=[...(SECTORS.rows||[])].map(r=>({...r,d:E&&E[r.t]?E[r.t][1]:r.d,rs:SR[r.t]??null})).sort(byKey(secKey));
+  const SEC_EN=Object.fromEntries(Object.entries(SEC_HE).map(([e,h])=>[h,e])), XS=((THEMES||{}).x||{}).sec||{}, rows=[...(SECTORS.rows||[])].map(r=>({...r,en:SEC_EN[r.name]||'',d:E&&E[r.t]?E[r.t][1]:r.d,rs:SR[r.t]??null})).sort(byKey(secKey));
   return {title:'סקטורים', sub:`11 הסקטורים של השוק האמריקאי · ממוין לפי ${(C.find(c=>c[0]===secKey)||[,''])[1]}${SECTORS.asOf?' · '+SECTORS.asOf:''}`, cols:C.map(c=>c[1]), on:C.findIndex(c=>c[0]===secKey), rs:C.map(c=>c[0]==='rs'),
-    rows:rows.map(r=>({a:r.name,b:r.t,v:C.map(c=>r[c[0]]??null)})), name:'sectors', label:'צילום טבלת הסקטורים'}; }
+    head:'סקטור', rows:rows.map(r=>{ const e=E&&E[r.t], px=e?e[0]:r.px; return {tk:r.t,a:r.en||r.name,b:r.en?r.name:'',px:px!=null?'$'+px.toFixed(2):null,sp:r.sp||(XS[r.en]||{}).sp,up:r.ytd!=null?r.ytd>=0:null,v:C.map(c=>r[c[0]]??null)}; }), name:'sectors', label:'צילום טבלת הסקטורים'}; }
 function tblShot(kind){ let o; try{ o=tblShotData(kind); }catch(e){ o=null; } if(!o||!o.rows.length){ toast('אין נתונים לצילום.'); return; }
   const pb=tblShotBlob(o); let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
   pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:o.name},blob,!!ok,{name:o.name,alt:o.label,label:o.label,title:o.title}))).catch(()=>toast('לא הצלחתי ליצור את הצילום.')); }
@@ -4823,7 +4833,9 @@ function briefShotBlob(){ return new Promise((res,rej)=>{ try{
     const m=document.createElement('canvas').getContext('2d');
     const wrap=(t,font,w)=>{ m.font=font; const out=[]; let line=''; String(t||'').split(/\s+/).forEach(wd=>{ const tr=line?line+' '+wd:wd; if(m.measureText(tr).width>w&&line){ out.push(line); line=wd; } else line=tr; }); if(line) out.push(line); return out; };
     const fH='700 16px '+F, fT='14px '+F, tw=W-2*P-22, L=items.map(x=>({h:wrap(x.h,fH,tw), t:x.t?wrap(x.t,fT,tw):[], tone:x.tone}));
-    let H=58+40+(sum.length?30:0)+10; L.forEach(x=>{ H+=x.h.length*22+x.t.length*20+18; }); H+=34;
+    /* the "latest news" list beside the brief, as the page shows it: tone dot, headline, date and time */
+    const fN='700 14.5px '+F, NW=[...document.querySelectorAll('#bnList li')].map(li=>{ const b=li.querySelector('b'), sm=li.querySelector('small'), i=li.querySelector('i'); return b?{h:wrap(b.textContent.trim(),fN,tw), s:sm?sm.textContent.trim():'', tone:i&&i.classList.contains('pos')?'pos':i&&i.classList.contains('neg')?'neg':''}:null; }).filter(Boolean);
+    let H=58+40+(sum.length?30:0)+10; L.forEach(x=>{ H+=x.h.length*22+x.t.length*20+18; }); if(NW.length){ H+=52; NW.forEach(n=>{ H+=n.h.length*21+(n.s?17:0)+13; }); } H+=34;
     let S=Math.max(2,Math.min(8,Math.ceil(2700/W))); while(S>2&&W*S*H*S>15.5e6) S--;
     const cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
     /* header */
@@ -4839,6 +4851,10 @@ function briefShotBlob(){ return new Promise((res,rej)=>{ try{
     L.forEach(it=>{ y+=22; const c=it.tone==='pos'?GRN:it.tone==='neg'?RED:MUT; x.fillStyle=c; x.beginPath(); x.arc(W-P-4,y-5,4,0,Math.PI*2); x.fill();
       x.fillStyle=INK; x.font=fH; it.h.forEach((l,k)=>{ x.fillText(l,W-P-18,y+k*22); }); y+=(it.h.length-1)*22;
       x.fillStyle=MUT; x.font=fT; it.t.forEach(l=>{ y+=20; x.fillText(l,W-P-18,y); }); y+=10; });
+    if(NW.length){ y+=12; x.strokeStyle=LN; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke(); y+=32; x.fillStyle=INK; x.font='800 20px '+F; x.fillText('חדשות אחרונות',W-P,y); y+=8;
+      NW.forEach(n=>{ y+=21; x.fillStyle=n.tone==='pos'?GRN:n.tone==='neg'?RED:MUT; x.beginPath(); x.arc(W-P-4,y-5,3.5,0,Math.PI*2); x.fill();
+        x.fillStyle=INK; x.font=fN; n.h.forEach((l,k)=>{ x.fillText(l,W-P-18,y+k*21); }); y+=(n.h.length-1)*21;
+        if(n.s){ y+=17; x.fillStyle=MUT; x.font='11.5px '+F; x.fillText(n.s,W-P-18,y); } y+=13; }); }
     /* footer, then cut the picture to what was drawn */
     const H2=Math.min(H,Math.ceil(y+44)); x.fillStyle=MUT; x.font='11px '+F; x.textAlign='center'; x.fillText('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H2-14);
     const out=document.createElement('canvas'); out.width=cv.width; out.height=Math.round(H2*S); out.getContext('2d').drawImage(cv,0,0);
