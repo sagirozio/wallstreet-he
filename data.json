@@ -136029,6 +136029,33 @@
  },
  "news": [
   {
+   "id": "2026-12-05-houthis-riyadh-third-night",
+   "date": "2026-12-05",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "החות׳ים ירו טיל לעבר ריאד בלילה השלישי ברציפות; סעודיה: יורט",
+   "body": "לפי Gulf News, ההגנה האווירית הסעודית יירטה בשבת בבוקר טיל בליסטי שנורה מתימן לעבר ריאד – הלילה השלישי ברציפות של ירי לעבר הבירה. לא דווח על נזק או נפגעים בתקיפה האחרונה; ביום חמישי נפגעו ארבעה אנשים מרסיסי יירוט שפגעו במגדל משרדים. הקואליציה בראשות סעודיה דיווחה גם על תקיפה של החות׳ים במזח צף בנמל פרסאן, שגרמה לנזק מוגבל.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-12-04-rdy-denosumab-biosimilars",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "RDY"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Dr. Reddy's קיבלה אישור FDA לשני ביוסימילרים של Prolia ו-Xgeva של Amgen",
+   "body": "Dr. Reddy's הודיעה כי ה-FDA אישר את SYBDENSI ו-FIDONCY (denosumab-bcfi), גרסאות ביוסימילר לתרופות Prolia ו-Xgeva של Amgen. את התרופות פיתחה ומייצרת Alvotech, ו-Dr. Reddy's תהיה השותפה המסחרית הבלעדית בארה״ב – הביוסימילרים הראשונים שהחברה תשווק בעצמה בארה״ב. מועד ההשקה לא פורסם.",
+   "src": "TaxGuru",
+   "url": "https://taxguru.in/finance/business/dr-reddys-secures-u-s-fda-approval-for-biosimilars-sybdensi-and-fidoncy.html",
+   "time": "05:33"
+  },
+  {
    "id": "2026-12-05-aramco-january-osp-asia",
    "date": "2026-12-05",
    "t": [],
