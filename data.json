@@ -136029,6 +136029,33 @@
  },
  "news": [
   {
+   "id": "2026-12-05-qatar-north-field-delay",
+   "date": "2026-12-05",
+   "t": [],
+   "tag": "אנרגיה",
+   "tone": "neg",
+   "title": "קטאר: השיבושים בהורמוז מעכבים את הרחבת שדה הגז North Field",
+   "body": "לפי Reuters, שר האנרגיה של קטאר ומנכ״ל QatarEnergy סעד אל-כעבי אמר בפורום דוחא שהחלקים הדרומי והמערבי של הרחבת North Field יתעכבו, משום שציוד חיוני אינו יכול לעבור במצר הורמוז; משך העיכוב לא פורט. הבנייה ב-North Field East נמשכת, וההפקה צפויה להתחיל במחצית הראשונה של 2027. לדבריו, תיקון שתי יחידות ה-LNG שנפגעו בראס לפאן במרץ יימשך כשלוש שנים, וקטאר תאריך את מצב ה-force majeure לפי מצב השיט במצר.",
+   "src": "Reuters via Business Standard",
+   "url": "https://www.business-standard.com/world-news/hormuz-disruption-to-delay-qatar-s-north-field-expansion-says-minister-126120500525_1.html",
+   "time": "13:31"
+  },
+  {
+   "id": "2026-12-04-teva-fda-biosimilars-simponi-eylea",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "TEVA"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Teva קיבלה אישורי FDA לביוסימילרים של Simponi ו-Eylea",
+   "body": "Teva הודיעה כי ה-FDA אישר את GOMOSDI ו-GOMOSDI VICI, ביוסימילרים ל-Simponi ול-Simponi Aria של Johnson & Johnson, ואת JYELEI, ביוסימילר בר-החלפה ל-Eylea של Regeneron ו-Bayer. את התרופות פיתחה ומייצרת Alvotech, ו-Teva היא השותפה המסחרית הבלעדית בארה״ב; מועד ההשקה לא פורסם.",
+   "src": "Teva (GlobeNewswire)",
+   "url": "https://globenewswire.com/news-release/2026/12/04/3415889/0/en/teva-receives-u-s-fda-approvals-for-biosimilars-to-simponi-simponi-aria-and-eylea.html",
+   "time": "23:49"
+  },
+  {
    "id": "2026-12-05-trump-fox-iran-lasting-deal",
    "date": "2026-12-05",
    "t": [],
