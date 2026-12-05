@@ -135329,6 +135329,33 @@
  },
  "news": [
   {
+   "id": "2026-12-04-trump-reagan-forum-defense-budget",
+   "date": "2026-12-04",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ בפורום ההגנה ע״ש רייגן: מבקש תקציב ביטחון של $1.5 טריליון",
+   "body": "בנאום בספריית רייגן בסימי ואלי אמר טראמפ שהוא מבקש תקציב צבאי של $1.5 טריליון, ש-$350 מיליארד ממנו אמורים לעבור בהליך תקציבי (reconciliation) ברוב רגיל, ונימק זאת בהתחמשות של סין ומדינות אחרות. לפי Breaking Defense, ועדות ההקצבות בקונגרס עובדות על סכום קרוב יותר לבקשת הבסיס של הבית הלבן, $1.1 טריליון. טראמפ גם אמר שארה״ב יכולה לסיים את המלחמה באיראן בכל עת אך נמנעת מכך כרגע.",
+   "src": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+   "time": "03:27"
+  },
+  {
+   "id": "2026-12-04-barrick-reko-diq-attack",
+   "date": "2026-12-04",
+   "k": "stock",
+   "t": [
+    "B"
+   ],
+   "tag": "כרייה",
+   "tone": "neg",
+   "title": "Barrick: מחבלים תקפו את מחנה פרויקט Reko Diq בפקיסטן ולקחו בני ערובה",
+   "body": "לפי Reuters, מחבלים תקפו מחנה בפרויקט הנחושת והזהב Reko Diq בבלוצ׳יסטן ולקחו בני ערובה, בהם אזרחים זרים; כוחות הביטחון פתחו במבצע לשחרורם. Barrick, שמחזיקה 50% בפרויקט שעדיין אינו מפיק, אישרה את התקיפה ואמרה שהיא פועלת עם הרשויות. המניה ירדה בפחות מ-1% במסחר המאוחר.",
+   "src": "Reuters",
+   "url": "https://ca.investing.com/news/stock-market-news/militants-attack-barrick-gold-mine-in-pakistan-take-foreign-hostages-4997043",
+   "time": "03:45"
+  },
+  {
    "id": "2026-12-04-nvda-puri-probe-controls",
    "date": "2026-12-04",
    "t": [
