@@ -136029,6 +136029,33 @@
  },
  "news": [
   {
+   "id": "2026-12-05-anthropic-openai-cryptography",
+   "date": "2026-12-05",
+   "t": [],
+   "tag": "סייבר",
+   "tone": "neu",
+   "title": "Anthropic ו-OpenAI: מודלים שטרם שוחררו מצאו חולשות בחלק ממערכות ההצפנה",
+   "body": "לפי Fortune, בהודעה משותפת מסרו שתי החברות שמודלים שנבדקו לפני שחרור מצאו חולשות בחלק משיטות ההצפנה, שאינן מהוות לדבריהן איום מיידי על הציבור, והממצאים הועברו לממשל האמריקאי. החברות מקדימות את המעבר שלהן להצפנה עמידה לקוונטים (PQC) למחצית הראשונה של 2027 ומגבילות את הגישה לממצאים. ב-3 בדצמבר קראו Amazon, Apple, Cloudflare, Google, Microsoft ו-Oracle בהודעה נפרדת להאיץ את המעבר להצפנה חזקה יותר.",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+   "time": "01:16"
+  },
+  {
+   "id": "2026-12-05-barrick-reko-diq-siege-ends",
+   "date": "2026-12-05",
+   "k": "stock",
+   "t": [
+    "B"
+   ],
+   "tag": "כרייה",
+   "tone": "neg",
+   "title": "Barrick: אירוע בני הערובה בפרויקט Reko Diq בפקיסטן הסתיים; שמונה בני ערובה נהרגו",
+   "body": "לפי AP, פקיסטן הודיעה שכל שבעת התוקפים נהרגו במבצע החילוץ במחנה הפרויקט בבלוצ׳יסטן, וכך גם שמונה בני ערובה (אוסטרלי, שני דרום אפריקאים וחמישה פקיסטנים) וחייל פקיסטני; יותר מ-1,000 עובדים פונו. Barrick, שמחזיקה במחצית הפרויקט, מסרה שהיא עובדת עם הרשויות המקומיות; לא דווח על שינוי בלוחות הזמנים של הפרויקט.",
+   "src": "AP (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-dead-following-mining-camp-attack-that-killed-8-hostages",
+   "time": "01:36"
+  },
+  {
    "id": "2026-12-06-ratcliffe-iran-oil-exports",
    "date": "2026-12-06",
    "t": [],
