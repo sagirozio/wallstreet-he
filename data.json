@@ -45879,7 +45879,7 @@
   }
  ],
  "overview": {
-  "asOf": "07.12.2026 · 13:56",
+  "asOf": "07.12.2026 · 15:10",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45943,6 +45943,11 @@
     "tone": "neg"
    },
    {
+    "h": "Tesla צונחת, מגעי המיזוג עם SpaceX בוטלו",
+    "t": "Tesla מסרה בדיווח ל-SEC שהמגעים עם SpaceX הסתיימו בלי הסכמה על התנאים, כולל השווי; לפי StockAnalysis המניה ירדה ב-9.4% במסחר המוקדם ו-SpaceX עלתה ב-3.3%.",
+    "tone": "neg"
+   },
+   {
     "h": "Modexus מזנקת על דיווח רכישה",
     "t": "לפי Reuters המניה עלתה בכ-42% בטרום המסחר אחרי דיווח Bloomberg על מגעים מתקדמים עם Samsung לעסקה של כ-$15 מיליארד; Samsung מסרה שלא התקבלה החלטה סופית ואין הסכם מחייב.",
     "tone": "pos"
@@ -45956,11 +45961,6 @@
     "h": "אירופה וטייוואן בירידה על חשש מ-AI",
     "t": "לפי Reuters ה-STOXX 600 ירד ב-0.17% עם ירידות ב-Infineon (2%) וב-ASML (0.8%), ומדד טייוואן ירד ב-4.1% אחרי שהממשלה מסרה שהיא משתפת פעולה עם חקירה אמריקאית על העברת שרתי AI לסין.",
     "tone": "neg"
-   },
-   {
-    "h": "הביטקוין מתאושש, הנפט עולה",
-    "t": "לפי Reuters הביטקוין עלה ב-4% ל-$48,450 אחרי ירידה של כמעט 22% בשבוע שעבר; לפי StockTwits ברנט עלה ב-1.41% ל-$92.92 על רקע הפיצוצים במכליות במצר הורמוז.",
-    "tone": "neu"
    }
   ],
   "macro": {
@@ -46032,7 +46032,7 @@
    "from": 26.36,
    "note": "לפי נתוני הסגירה, המדד עלה ל-21.67 מ-18.45 בסגירה הקודמת, ביום של מכירות במניות ה-AI; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612071356,
+  "rev": 202612071510,
   "market": {
    "note": "סגירה ביום שישי, 4.12.2026: לפי Reuters הנאסד״ק ירד ב-2.37% בהובלת Nvidia ‏(‎-7.8%) ו-Oracle ‏(‎-9.5%) ומדד השבבים צנח ב-6.4%, בעוד מגזרי הבריאות, הנדל״ן והצריכה הבסיסית עלו. בסיכום השבוע ה-S&P 500 והדאו כמעט ללא שינוי והנאסד״ק עלה ב-0.2%.",
    "idx": [
@@ -135989,6 +135989,96 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-07-tesla-spacex-end-merger-talks",
+   "date": "2026-12-07",
+   "t": [
+    "TSLA",
+    "SPCX"
+   ],
+   "tag": "עסקאות",
+   "tone": "neg",
+   "title": "Tesla ו-SpaceX סיימו את מגעי המיזוג; Tesla יורדת כ-9% בטרום המסחר",
+   "body": "לפי דיווח של Tesla לרשות ניירות ערך ביום שני, הוועדות המיוחדות של שתי החברות לא הגיעו להסכמה על התנאים, בין היתר על השווי, והוועדה המיוחדת של Tesla פורקה. לפי StockAnalysis, נכון ל-07:01 שעון ניו יורק Tesla ירדה ב-9.4% במסחר המוקדם ו-SpaceX עלתה ב-3.3%.",
+   "src": "StockAnalysis / Fox Business",
+   "url": "https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/",
+   "time": "14:05"
+  },
+  {
+   "id": "2026-12-07-tsla-premarket-merger-off",
+   "date": "2026-12-07",
+   "t": [
+    "TSLA"
+   ],
+   "k": "stock",
+   "tag": "עסקאות",
+   "tone": "neg",
+   "title": "Tesla יורדת כ-9% בטרום המסחר אחרי סיום המגעים עם SpaceX",
+   "body": "Tesla מסרה בדיווח ל-SEC שהמגעים לצירוף עסקים עם SpaceX הסתיימו, אחרי שהוועדות המיוחדות לא הסכימו על התנאים, כולל השווי. המניה ירדה ב-9.4% במסחר המוקדם, לפי StockAnalysis.",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/",
+   "time": "14:05"
+  },
+  {
+   "id": "2026-12-07-spcx-premarket-merger-off",
+   "date": "2026-12-07",
+   "t": [
+    "SPCX"
+   ],
+   "k": "stock",
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "SpaceX עולה כ-3% בטרום המסחר אחרי ביטול מגעי המיזוג עם Tesla",
+   "body": "לפי StockAnalysis, מניית SpaceX עלתה ב-3.3% במסחר המוקדם אחרי ש-Tesla הודיעה על סיום המגעים בין החברות בשל מחלוקת על התנאים, בהם השווי.",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/",
+   "time": "14:05"
+  },
+  {
+   "id": "2026-12-07-lng-premarket-sp500",
+   "date": "2026-12-07",
+   "t": [
+    "LNG"
+   ],
+   "k": "stock",
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "Cheniere עולה ב-2.8% בטרום המסחר לקראת הכניסה ל-S&P 500",
+   "body": "לפי Reuters המניה עלתה ב-2.8% במסחר המוקדם, אחרי ש-S&P Dow Jones Indices הודיעה ש-Cheniere תצטרף למדד S&P 500 לפני פתיחת המסחר ב-21 בדצמבר.",
+   "src": "Reuters",
+   "url": "https://kfgo.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/",
+   "time": "12:03"
+  },
+  {
+   "id": "2026-12-07-bbwi-jpm-downgrade",
+   "date": "2026-12-07",
+   "t": [
+    "BBWI"
+   ],
+   "k": "stock",
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "JPMorgan מורידה את Bath & Body Works ל-Underweight; המניה יורדת כ-4%",
+   "body": "לפי Investing.com, JPMorgan הורידה את המלצת המניה ל-Underweight בשל סיכונים לשולי הרווח וחשש מהנחות, והמניה ירדה ב-4% בטרום המסחר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738",
+   "time": "14:34"
+  },
+  {
+   "id": "2026-12-07-cpri-wells-downgrade",
+   "date": "2026-12-07",
+   "t": [
+    "CPRI"
+   ],
+   "k": "stock",
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את Capri ל-Underweight עם יעד של $13",
+   "body": "לפי Investing.com, Wells Fargo הורידה את Capri Holdings ל-Underweight עם מחיר יעד של $13, והמניה ירדה ב-2.5% ל-$16.92 בטרום המסחר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738",
+   "time": "14:34"
+  },
   {
    "id": "2026-12-07-premarket-ai-chips-nvda",
    "date": "2026-12-07",
