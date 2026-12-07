@@ -4891,7 +4891,10 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   const det=SDET[t]||{}, Fx=det.f||{}, AF='13.5px '+F, AP=String((det.p||{}).about||'').split(/\n+/).filter(z=>z.trim()).map(z=>wrap(z.trim(),AF,W-2*P)), nL=AP.reduce((a,l)=>a+l.length,0);
   const facts=nL?[Fx.hq?'מטה: '+Fx.hq:'', Fx.emp?'עובדים: '+Fx.emp.toLocaleString('en-US'):'', Fx.web?'אתר החברה: '+String(Fx.web).replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''):''].filter(Boolean):[], fr=[[]]; mc.font='12px '+F; { let fw=0; facts.forEach(f=>{ const w=mc.measureText(f).width; if(fw&&fw+18+w>W-2*P){ fr.push([]); fw=0; } fr[fr.length-1].push([f,w]); fw+=(fw?18:0)+w; }); }
   const ABH=nL?46+nL*20+(AP.length-1)*7+(facts.length?fr.length*18+6:0)+10:0;
-  const CH=190, QB=134, H=56+78+ABH+(hasPx?(ABH?8:0)+34+CH+30:0)+(SER.length?44+QB:0)+34;
+  /* pre-market price, and the reason for a big move (today's news item the page shows in "why is it moving"), when the day or the pre-market move is 5%+ */
+  const PQ=preQ(t), L0=liveQ(t), dc0=L0?L0[1]:(s.r&&s.r.d!=null?s.r.d:null), WN=WHY_USED&&WHY_USED.title&&(Array.isArray(WHY_USED.t)?WHY_USED.t.includes(t):true)&&((dc0!=null&&Math.abs(dc0)>=5)||(PQ&&Math.abs(PQ.v[1])>=5))?WHY_USED:null;
+  const WT=WN?wrap(WN.title,'700 14.5px '+F,W-2*P).slice(0,3):[], WB=WN&&WN.body?(l=>l.length>4?[...l.slice(0,3),l[3].replace(/\s*\S*$/,'')+' …']:l)(wrap(WN.body,'13px '+F,W-2*P)):[], WHH=WN?40+WT.length*20+WB.length*19+24:0, HD=PQ?94:78;
+  const CH=190, QB=134, H=56+HD+WHH+ABH+(hasPx?(ABH?8:0)+34+CH+30:0)+(SER.length?44+QB:0)+34;
   let S=Math.max(2,Math.min(8,Math.ceil(2700/W))); while(S>2&&W*S*H*S>15.5e6) S--;
   const cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
   const tx=(str,xx,yy,font,col,al,dir)=>{ x.font=font; x.fillStyle=col; x.textAlign=al||'left'; x.direction=dir||'ltr'; x.fillText(str,xx,yy); return x.measureText(str).width; };
@@ -4908,7 +4911,13 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   if(he) tx(String(s.co).slice(0,48),W-P,y+22,'13px '+F,MUT,'right');
   if(pS){ const w2=tx(pS,P,y,'800 24px '+F,INK); if(dS) tx(dS,P+w2+10,y,'700 16px '+F,dc>=0?GRN:RED);
     const ld=String((LIVE&&LIVE.date)||'').split('-'), open=L&&mktOpen()&&LIVE.date===nyToday(); tx(open?'מחיר במהלך המסחר':('מחיר סגירה'+(L&&ld.length===3?` · ${+ld[2]}.${+ld[1]}`:'')),P,y+22,'12px '+F,MUT,'left','rtl'); }
-  y=56+78;
+  if(PQ){ const v=PQ.v, w5=tx('מסחר מוקדם',P,y+42,'12px '+F,MUT,'left','rtl'), w6=tx('$'+v[0].toFixed(2),P+w5+8,y+42,'700 13.5px '+F,INK); tx((v[1]>=0?'+':'')+v[1].toFixed(2)+'%',P+w5+w6+16,y+42,'700 13.5px '+F,v[1]>=0?GRN:RED); }
+  y=56+HD;
+  /* why it moves */
+  if(WN){ x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke(); const up=(PQ&&Math.abs(PQ.v[1])>=5?PQ.v[1]:dc0)>=0;
+    x.fillStyle=up?GRN:RED; x.fillRect(W-P+8,y+14,3,WHH-24); tx('למה המניה זזה',W-P,y+26,'800 16px '+F,INK,'right','rtl'); let yy=y+50;
+    WT.forEach(l=>{ tx(l,W-P,yy,'700 14.5px '+F,INK,'right','rtl'); yy+=20; }); WB.forEach(l=>{ tx(l,W-P,yy,'13px '+F,INK,'right','rtl'); yy+=19; });
+    tx([WN.time,WN.src].filter(Boolean).join(' · '),W-P,yy+2,'11.5px '+F,MUT,'right','rtl'); y+=WHH; }
   /* about the company */
   if(ABH){ x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke(); tx('על החברה',W-P,y+26,'800 16px '+F,INK,'right','rtl'); let yy=y+50;
     AP.forEach(ls=>{ ls.forEach(l=>{ tx(l,W-P,yy,AF,INK,'right','rtl'); yy+=20; }); yy+=7; }); yy-=7;
