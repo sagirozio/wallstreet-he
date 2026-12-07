@@ -66,7 +66,7 @@ for t in todo:
         if len(old):
             e0 = num(old.iloc[0]["Reported EPS"])
             if e0 is not None and eps_a is not None and e0 >= 0.01:   # a % change from a loss base means nothing
-                eps_y = round((eps_a - e0) / e0 * 100)
+                eps_y = round((eps_a - e0) / e0 * 100, 1)
         rev = rev_y = None; qlabel = ""
         qi = tk.quarterly_income_stmt
         if qi is not None and not qi.empty and "Total Revenue" in qi.index:
