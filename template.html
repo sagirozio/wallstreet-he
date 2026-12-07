@@ -4879,10 +4879,12 @@ function briefShotBlob(){ return new Promise((res,rej)=>{ try{
 /* a stock as a picture: header (logo, site, date), the company with its price, "about the company" (text + head office, employees, site), the overview price line in the range chosen on the page, and two quarterly bar charts side by side (EPS and revenue; the last 4 quarters) */
 function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   const s=stockIndex()[t]; if(!s) throw new Error('stock');
-  await Promise.all([loadPxDates(), loadPx(t), (PXR==='5Y'||PXR==='10Y')&&!OC[t]?ocEnsure(t):null, FUNDC[t]?null:fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(f=>{ if(f&&f.q) FUNDC[t]=fundFix(t,f); }).catch(()=>{})]);
+  await Promise.all([loadPxDates(), loadPx(t), ocEnsure(t).catch(()=>null), FUNDC[t]?null:fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(f=>{ if(f&&f.q) FUNDC[t]=fundFix(t,f); }).catch(()=>{})]);
   const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444';
-  const F='Heebo, Arial, Helvetica, sans-serif', W=600, P=24;
-  const {a0,D}=pxSeries(t), pts=(a0||[]).map((v,i)=>[i,v]).filter(z=>z[1]!=null), hasPx=pts.length>2;
+  const F='Heebo, Arial, Helvetica, sans-serif', M='"JetBrains Mono", ui-monospace, Menlo, monospace', W=680, P=24;
+  /* candles: the range chosen on the page (1M, 3M, 6M, YTD, 1Y; longer ranges show one year), with 20- and 50-day averages and volume */
+  let CA=[]; try{ CA=ocData(t)||[]; }catch(e){} const NB={'1M':22,'3M':63,'6M':126,'1Y':252}[PXR]||(PXR==='YTD'?CA.filter(b=>b.d>=String(nyToday()).slice(0,4)+'-01-01').length+1:252), nb=Math.max(20,Math.min(NB,CA.length)), C0=CA.length-nb, hasPx=CA.length>=20;
+  const RNG=PXR==='5Y'||PXR==='10Y'?'1Y':PXR, ma=(n,i)=>i+1>=n?CA.slice(i+1-n,i+1).reduce((a,b)=>a+b.c,0)/n:null;
   const Fq=FUNDC[t], nq=Fq&&Fq.q?Math.min(4,Fq.q.length):0, sl=a=>(a||[]).slice(-nq), QQ=nq?sl(Fq.q):[], SER=nq?[['רווח למניה (EPS)',sl(Fq.eps),'#a855f7',1],['הכנסות',sl(Fq.rev),'#5b8cff',0]].filter(z=>z[1].length===nq&&z[1].some(v=>v!=null)):[];
   const lg=document.querySelector('.logo .lgi'), lc=lg?lg.cloneNode(true):null; if(lc){ lc.setAttribute('width',64); lc.setAttribute('height',64); lc.removeAttribute('class'); }
   const logo=await new Promise(r=>{ if(!lc) return r(null); const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(lc)); });
@@ -4894,7 +4896,8 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   /* pre-market price, and the reason for a big move (today's news item the page shows in "why is it moving"), when the day or the pre-market move is 5%+ */
   const PQ=preQ(t), L0=liveQ(t), dc0=L0?L0[1]:(s.r&&s.r.d!=null?s.r.d:null), WN=WHY_USED&&WHY_USED.title&&(Array.isArray(WHY_USED.t)?WHY_USED.t.includes(t):true)&&((dc0!=null&&Math.abs(dc0)>=5)||(PQ&&Math.abs(PQ.v[1])>=5))?WHY_USED:null;
   const WT=WN?wrap(WN.title,'700 14.5px '+F,W-2*P).slice(0,3):[], WB=WN&&WN.body?(l=>l.length>4?[...l.slice(0,3),l[3].replace(/\s*\S*$/,'')+' …']:l)(wrap(WN.body,'13px '+F,W-2*P)):[], WHH=WN?40+WT.length*20+WB.length*19+24:0, HD=PQ?94:78;
-  const CH=190, QB=134, H=56+HD+WHH+ABH+(hasPx?(ABH?8:0)+34+CH+30:0)+(SER.length?44+QB:0)+34;
+  const r0=s.r||{}, ST=[['שווי שוק',s.cap?'$'+s.cap:null],['RS',r0.rs!=null?String(r0.rs):null],['ADR',r0.adr!=null?r0.adr.toFixed(1)+'%':null],['מהשיא',r0.hi!=null?(r0.hi>0?'+':'')+r0.hi.toFixed(1)+'%':null],['YTD',r0.ytd!=null?(r0.ytd>=0?'+':'')+r0.ytd.toFixed(1)+'%':null],['1Y',r0.y!=null?(r0.y>=0?'+':'')+r0.y.toFixed(1)+'%':null]].filter(z=>z[1]!=null), STH=ST.length?58:0;
+  const CH=230, VH=52, QB=134, H=56+HD+STH+WHH+ABH+(hasPx?(ABH?8:0)+40+CH+VH+30:0)+(SER.length?44+QB:0)+34;
   let S=Math.max(2,Math.min(8,Math.ceil(2700/W))); while(S>2&&W*S*H*S>15.5e6) S--;
   const cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
   const tx=(str,xx,yy,font,col,al,dir)=>{ x.font=font; x.fillStyle=col; x.textAlign=al||'left'; x.direction=dir||'ltr'; x.fillText(str,xx,yy); return x.measureText(str).width; };
@@ -4903,16 +4906,20 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   const dd=String(nyToday()).split('-'); tx(dd.length===3?`${+dd[2]}.${+dd[1]}.${dd[0]}`:'',14,28,'12px '+F,MUT);
   x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(0,56.5); x.lineTo(W,56.5); x.stroke();
   /* the company (right) and its price (left) */
-  let y=56+34; const L=liveQ(t), px=L?L[0]:(hasPx?pts[pts.length-1][1]:null), dc=L?L[1]:(s.r&&s.r.d!=null?s.r.d:null), pS=px!=null?'$'+(px>=1000?Math.round(px).toLocaleString('en-US'):px.toFixed(2)):'', dS=dc!=null?(dc>=0?'+':'')+dc.toFixed(2)+'%':'';
+  let y=56+34; const L=liveQ(t), px=L?L[0]:(hasPx?CA[CA.length-1].c:null), dc=L?L[1]:(s.r&&s.r.d!=null?s.r.d:null), pS=px!=null?'$'+(px>=1000?Math.round(px).toLocaleString('en-US'):px.toFixed(2)):'', dS=dc!=null?(dc>=0?'+':'')+dc.toFixed(2)+'%':'';
   const mw=(str,font)=>{ mc.font=font; return mc.measureText(str).width; }, he=heName(t), nm0=String(he||s.co||t), rtl=/[֐-׿]/.test(nm0), wT=mw(t,'600 15px '+F)+10, room=W-2*P-(pS?mw(pS,'800 24px '+F):0)-(dS?mw(dS,'700 16px '+F)+10:0)-22;
   let fs=24, nm=nm0; while(fs>16&&mw(nm,'800 '+fs+'px '+F)+wT>room) fs--;   /* a long name: smaller letters first, then cut with … (it must not run into the price) */
   for(let b=nm0; b.length>6&&mw(nm,'800 '+fs+'px '+F)+wT>room; ){ b=b.slice(0,-1).trimEnd(); nm=b+'…'; }
   const w1=tx(nm,W-P,y,'800 '+fs+'px '+F,INK,'right',rtl?'rtl':'ltr'); tx(t,W-P-w1-10,y,'600 15px '+F,MUT,'right');
-  if(he) tx(String(s.co).slice(0,48),W-P,y+22,'13px '+F,MUT,'right');
+  { const sub=[s.sec,s.ind,s.ex].filter(Boolean).join(' · '); if(he) tx(String(s.co).slice(0,48),W-P,y+22,'13px '+F,MUT,'right'); else if(sub) tx(sub,W-P,y+22,'12.5px '+F,MUT,'right'); }
   if(pS){ const w2=tx(pS,P,y,'800 24px '+F,INK); if(dS) tx(dS,P+w2+10,y,'700 16px '+F,dc>=0?GRN:RED);
     const ld=String((LIVE&&LIVE.date)||'').split('-'), open=L&&mktOpen()&&LIVE.date===nyToday(); tx(open?'מחיר במהלך המסחר':('מחיר סגירה'+(L&&ld.length===3?` · ${+ld[2]}.${+ld[1]}`:'')),P,y+22,'12px '+F,MUT,'left','rtl'); }
   if(PQ){ const v=PQ.v, w5=tx('מסחר מוקדם',P,y+42,'12px '+F,MUT,'left','rtl'), w6=tx('$'+v[0].toFixed(2),P+w5+8,y+42,'700 13.5px '+F,INK); tx((v[1]>=0?'+':'')+v[1].toFixed(2)+'%',P+w5+w6+16,y+42,'700 13.5px '+F,v[1]>=0?GRN:RED); }
   y=56+HD;
+  /* key figures in one row of cells */
+  if(STH){ const cw2=(W-2*P)/ST.length; x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke();
+    ST.forEach(([k,v],i)=>{ const cx=W-P-i*cw2-cw2/2, col=/^[+-]/.test(v)&&k!=='RS'?(v[0]==='+'?GRN:RED):k==='RS'?(+v>=80?GRN:+v<=20?RED:INK):INK; tx(k,cx,y+22,'11px '+F,MUT,'center',/[֐-׿]/.test(k)?'rtl':'ltr'); tx(v,cx,y+43,'700 15px '+M,col,'center');
+      if(i) { x.strokeStyle=LN; x.beginPath(); x.moveTo(Math.round(cx+cw2/2)+.5,y+12); x.lineTo(Math.round(cx+cw2/2)+.5,y+46); x.stroke(); } }); y+=STH; }
   /* why it moves */
   if(WN){ x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke(); const up=(PQ&&Math.abs(PQ.v[1])>=5?PQ.v[1]:dc0)>=0;
     x.fillStyle=up?GRN:RED; x.fillRect(W-P+8,y+14,3,WHH-24); tx('למה המניה זזה',W-P,y+26,'800 16px '+F,INK,'right','rtl'); let yy=y+50;
@@ -4923,16 +4930,28 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
     AP.forEach(ls=>{ ls.forEach(l=>{ tx(l,W-P,yy,AF,INK,'right','rtl'); yy+=20; }); yy+=7; }); yy-=7;
     if(facts.length){ yy+=6; fr.forEach(row=>{ let xx=W-P; row.forEach(([f,w])=>{ tx(f,xx,yy,'12px '+F,MUT,'right','rtl'); xx-=w+18; }); yy+=18; }); }
     y+=ABH; if(hasPx){ x.strokeStyle=LN; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke(); y+=8; } }
-  /* the price line */
-  if(hasPx){ const vs=pts.map(z=>z[1]), mn=Math.min(...vs), mx=Math.max(...vs), n=Math.max(1,a0.length-1), cw=W-2*P-46, ch=(vs[vs.length-1]/vs[0]-1)*100, col=ch>=0?GRN:RED, f$=v=>'$'+(v>=1000?Math.round(v).toLocaleString('en-US'):v.toFixed(2));
-    const X=i=>P+i/n*cw, Y=v=>y+34+8+(1-(mx>mn?(v-mn)/(mx-mn):.5))*(CH-16), stk=!!PXF[t];
-    const w3=tx(stk?PXR:'YTD',W-P,y+20,'700 14px '+F,INK,'right'); const w4=tx((ch>=0?'+':'')+ch.toFixed(1)+'%',W-P-w3-8,y+20,'700 14px '+F,col,'right'); tx(`גבוה ${f$(mx)} · נמוך ${f$(mn)}`,P,y+20,'12px '+F,MUT,'left','rtl');
-    x.strokeStyle=LN; x.lineWidth=1; [mn,(mn+mx)/2,mx].forEach(v=>{ const yy=Math.round(Y(v))+.5; x.beginPath(); x.setLineDash([3,3]); x.moveTo(P,yy); x.lineTo(P+cw,yy); x.stroke(); x.setLineDash([]); tx(f$(v),P+cw+6,yy+4,'11px '+F,MUT); });
-    x.beginPath(); pts.forEach(([i,v],k)=>{ k?x.lineTo(X(i),Y(v)):x.moveTo(X(i),Y(v)); }); x.strokeStyle=col; x.lineWidth=1.8; x.lineJoin='round'; x.stroke();
-    x.lineTo(X(pts[pts.length-1][0]),y+34+CH); x.lineTo(X(pts[0][0]),y+34+CH); x.closePath(); x.globalAlpha=.10; x.fillStyle=col; x.fill(); x.globalAlpha=1;
-    const dl=d=>{ const q=String(d||'').split('-'); return q.length===3?`${+q[2]}.${+q[1]}.${q[0].slice(2)}`:''; }, d0=dl(D[pts[0][0]]), d1=dl(D[pts[pts.length-1][0]])||dl(LIVE&&LIVE.date);
-    tx(d0,P,y+34+CH+16,'11px '+F,MUT); tx(d1,P+cw,y+34+CH+16,'11px '+F,MUT,'right');
-    y+=34+CH+30; }
+  /* the candle chart */
+  if(hasPx){ const B=CA.slice(C0), lo0=Math.min(...B.map(b=>b.l)), hi0=Math.max(...B.map(b=>b.h)), pad=(hi0-lo0)*.06||1, lo=lo0-pad, hi=hi0+pad, AX=58, cw=(W-2*P-AX)/B.length, X=i=>P+cw*(i+.5), top=y+40, Y=v=>top+(hi-v)/(hi-lo)*CH;
+    const first=B[0].o||B[0].c, last=B[B.length-1].c, chg=(last/first-1)*100, f$=v=>'$'+(v>=1000?Math.round(v).toLocaleString('en-US'):v.toFixed(2));
+    const w3=tx(RNG+' · '+'יומי',W-P,y+22,'700 14px '+F,INK,'right','rtl'); tx((chg>=0?'+':'')+chg.toFixed(1)+'%',W-P-w3-10,y+22,'700 14px '+M,chg>=0?GRN:RED,'right');
+    let lx=P; [['MA20','#5b8cff'],['MA50','#f5a524']].forEach(([n,c])=>{ x.fillStyle=c; x.fillRect(lx,y+16,14,2); lx+=18; lx+=tx(n,lx,y+21,'11px '+M,MUT)+14; }); tx(`גבוה ${f$(hi0)} · נמוך ${f$(lo0)}`,lx+4,y+21,'11px '+F,MUT,'left','rtl');
+    /* grid and price axis */
+    const tk=ocTicks(lo,hi,5); x.lineWidth=1; (tk.v||[]).forEach(v=>{ const yy=Math.round(Y(v))+.5; if(yy<top||yy>top+CH) return; x.strokeStyle=LN; x.beginPath(); x.moveTo(P,yy); x.lineTo(W-P-AX,yy); x.stroke(); tx(v.toLocaleString('en-US',{minimumFractionDigits:tk.dec,maximumFractionDigits:tk.dec}),W-P-AX+8,yy+4,'10.5px '+M,MUT); });
+    x.strokeStyle=LN; x.strokeRect(P+.5,top+.5,W-2*P-AX-1,CH+VH);
+    /* month marks */
+    let pm=''; B.forEach((b,i)=>{ const m=b.d.slice(0,7); if(m!==pm&&i>2){ const xx=Math.round(X(i))+.5, q=b.d.split('-'); x.strokeStyle=LN; x.setLineDash([2,4]); x.beginPath(); x.moveTo(xx,top); x.lineTo(xx,top+CH+VH); x.stroke(); x.setLineDash([]); tx(q[1]==='01'?q[0]:['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+q[1]],xx,top+CH+VH+15,'10.5px '+M,MUT,'center'); } pm=m; });
+    /* volume */
+    const vmx=Math.max(...B.map(b=>b.v||0))||1, vb=top+CH+VH; B.forEach((b,i)=>{ const hv=(b.v||0)/vmx*(VH-8); x.fillStyle=b.c>=b.o?GRN:RED; x.globalAlpha=.35; x.fillRect(X(i)-Math.max(.5,cw*.35),vb-hv,Math.max(1,cw*.7),hv); x.globalAlpha=1; });
+    /* averages */
+    [[20,'#5b8cff'],[50,'#f5a524']].forEach(([n,c])=>{ x.beginPath(); let st=0; B.forEach((b,i)=>{ const v=ma(n,C0+i); if(v==null) return; const xx=X(i), yy=Y(v); st?x.lineTo(xx,yy):x.moveTo(xx,yy); st=1; }); x.strokeStyle=c; x.lineWidth=1.3; x.stroke(); });
+    /* candles */
+    x.save(); x.beginPath(); x.rect(P,top,W-2*P-AX,CH); x.clip(); const bw=Math.max(1,Math.min(9,cw*.66));
+    B.forEach((b,i)=>{ const up=b.c>=b.o, c=up?GRN:RED, xx=X(i); x.strokeStyle=c; x.fillStyle=c; x.lineWidth=1; x.beginPath(); x.moveTo(Math.round(xx)+.5,Y(b.h)); x.lineTo(Math.round(xx)+.5,Y(b.l)); x.stroke();
+      const y1=Y(Math.max(b.o,b.c)), y2=Y(Math.min(b.o,b.c)); x.fillRect(xx-bw/2,y1,bw,Math.max(1,y2-y1)); }); x.restore();
+    /* last price tag on the axis */
+    const yl=Y(last), lc=B[B.length-1].c>=B[B.length-1].o?GRN:RED; x.strokeStyle=lc; x.setLineDash([3,3]); x.beginPath(); x.moveTo(P,Math.round(yl)+.5); x.lineTo(W-P-AX,Math.round(yl)+.5); x.stroke(); x.setLineDash([]);
+    x.fillStyle=lc; x.fillRect(W-P-AX+2,yl-9,AX-2,18); tx(last>=1000?Math.round(last).toLocaleString('en-US'):last.toFixed(2),W-P-AX/2+1,yl+4,'700 11px '+M,'#ffffff','center');
+    y+=40+CH+VH+30; }
   /* quarterly figures: the charts side by side, right to left */
   if(SER.length){ x.strokeStyle=LN; x.beginPath(); x.moveTo(P,y+.5); x.lineTo(W-P,y+.5); x.stroke();
     tx('נתונים רבעוניים',W-P,y+26,'800 16px '+F,INK,'right','rtl'); tx(nq+' הרבעונים האחרונים · מקור: SEC',P,y+26,'11px '+F,MUT,'left','rtl');
