@@ -4882,7 +4882,7 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   await Promise.all([loadPxDates(), loadPx(t), ocEnsure(t).catch(()=>null), FUNDC[t]?null:fetch('fund/'+encodeURIComponent(t)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(f=>{ if(f&&f.q) FUNDC[t]=fundFix(t,f); }).catch(()=>{})]);
   const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444';
   const F='Heebo, Arial, Helvetica, sans-serif', M='"JetBrains Mono", ui-monospace, Menlo, monospace', W=680, P=24;
-  /* candles: the range chosen on the page (1M, 3M, 6M, YTD, 1Y; longer ranges show one year), with 20- and 50-day averages and volume */
+  /* candles: the range chosen on the page (1M, 3M, 6M, YTD, 1Y; longer ranges show one year), with the 200-day average and volume */
   let CA=[]; try{ CA=ocData(t)||[]; }catch(e){} const NB={'1M':22,'3M':63,'6M':126,'1Y':252}[PXR]||(PXR==='YTD'?CA.filter(b=>b.d>=String(nyToday()).slice(0,4)+'-01-01').length+1:252), nb=Math.max(20,Math.min(NB,CA.length)), C0=CA.length-nb, hasPx=CA.length>=20;
   const RNG=PXR==='5Y'||PXR==='10Y'?'1Y':PXR, ma=(n,i)=>i+1>=n?CA.slice(i+1-n,i+1).reduce((a,b)=>a+b.c,0)/n:null;
   const Fq=FUNDC[t], nq=Fq&&Fq.q?Math.min(4,Fq.q.length):0, sl=a=>(a||[]).slice(-nq), QQ=nq?sl(Fq.q):[], SER=nq?[['רווח למניה (EPS)',sl(Fq.eps),'#a855f7',1],['הכנסות',sl(Fq.rev),'#5b8cff',0]].filter(z=>z[1].length===nq&&z[1].some(v=>v!=null)):[];
@@ -4934,16 +4934,15 @@ function spShotBlob(t){ return new Promise((res,rej)=>{ (async()=>{
   if(hasPx){ const B=CA.slice(C0), lo0=Math.min(...B.map(b=>b.l)), hi0=Math.max(...B.map(b=>b.h)), pad=(hi0-lo0)*.06||1, lo=lo0-pad, hi=hi0+pad, AX=58, cw=(W-2*P-AX)/B.length, X=i=>P+cw*(i+.5), top=y+40, Y=v=>top+(hi-v)/(hi-lo)*CH;
     const first=B[0].o||B[0].c, last=B[B.length-1].c, chg=(last/first-1)*100, f$=v=>'$'+(v>=1000?Math.round(v).toLocaleString('en-US'):v.toFixed(2));
     const w3=tx(RNG+' · '+'יומי',W-P,y+22,'700 14px '+F,INK,'right','rtl'); tx((chg>=0?'+':'')+chg.toFixed(1)+'%',W-P-w3-10,y+22,'700 14px '+M,chg>=0?GRN:RED,'right');
-    let lx=P; [['MA20','#5b8cff'],['MA50','#f5a524']].forEach(([n,c])=>{ x.fillStyle=c; x.fillRect(lx,y+16,14,2); lx+=18; lx+=tx(n,lx,y+21,'11px '+M,MUT)+14; }); tx(`גבוה ${f$(hi0)} · נמוך ${f$(lo0)}`,lx+4,y+21,'11px '+F,MUT,'left','rtl');
+    let lx=P; x.globalAlpha=.6; x.fillStyle=RED; x.fillRect(lx,y+16,14,1.5); x.globalAlpha=1; lx+=18; lx+=tx('MA200',lx,y+21,'11px '+M,MUT)+14; tx(`גבוה ${f$(hi0)} · נמוך ${f$(lo0)}`,lx+4,y+21,'11px '+F,MUT,'left','rtl');
     /* grid and price axis */
-    const tk=ocTicks(lo,hi,5); x.lineWidth=1; (tk.v||[]).forEach(v=>{ const yy=Math.round(Y(v))+.5; if(yy<top||yy>top+CH) return; x.strokeStyle=LN; x.beginPath(); x.moveTo(P,yy); x.lineTo(W-P-AX,yy); x.stroke(); tx(v.toLocaleString('en-US',{minimumFractionDigits:tk.dec,maximumFractionDigits:tk.dec}),W-P-AX+8,yy+4,'10.5px '+M,MUT); });
-    x.strokeStyle=LN; x.strokeRect(P+.5,top+.5,W-2*P-AX-1,CH+VH);
+    const tk=ocTicks(lo,hi,4); x.lineWidth=1; (tk.v||[]).forEach(v=>{ const yy=Math.round(Y(v))+.5; if(yy<top||yy>top+CH) return; tx(v.toLocaleString('en-US',{minimumFractionDigits:tk.dec,maximumFractionDigits:tk.dec}),W-P-AX+8,yy+4,'10.5px '+M,MUT); });
     /* month marks */
-    let pm=''; B.forEach((b,i)=>{ const m=b.d.slice(0,7); if(m!==pm&&i>2){ const xx=Math.round(X(i))+.5, q=b.d.split('-'); x.strokeStyle=LN; x.setLineDash([2,4]); x.beginPath(); x.moveTo(xx,top); x.lineTo(xx,top+CH+VH); x.stroke(); x.setLineDash([]); tx(q[1]==='01'?q[0]:['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+q[1]],xx,top+CH+VH+15,'10.5px '+M,MUT,'center'); } pm=m; });
+    let pm=''; B.forEach((b,i)=>{ const m=b.d.slice(0,7); if(m!==pm&&i>2){ const xx=Math.round(X(i))+.5, q=b.d.split('-'); tx(q[1]==='01'?q[0]:['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+q[1]],xx,top+CH+VH+15,'10.5px '+M,MUT,'center'); } pm=m; });
     /* volume */
     const vmx=Math.max(...B.map(b=>b.v||0))||1, vb=top+CH+VH; B.forEach((b,i)=>{ const hv=(b.v||0)/vmx*(VH-8); x.fillStyle=b.c>=b.o?GRN:RED; x.globalAlpha=.35; x.fillRect(X(i)-Math.max(.5,cw*.35),vb-hv,Math.max(1,cw*.7),hv); x.globalAlpha=1; });
     /* averages */
-    [[20,'#5b8cff'],[50,'#f5a524']].forEach(([n,c])=>{ x.beginPath(); let st=0; B.forEach((b,i)=>{ const v=ma(n,C0+i); if(v==null) return; const xx=X(i), yy=Y(v); st?x.lineTo(xx,yy):x.moveTo(xx,yy); st=1; }); x.strokeStyle=c; x.lineWidth=1.3; x.stroke(); });
+    { x.save(); x.beginPath(); x.rect(P,top,W-2*P-AX,CH); x.clip(); x.beginPath(); let st=0; B.forEach((b,i)=>{ const v=ma(200,C0+i); if(v==null) return; const xx=X(i), yy=Y(v); st?x.lineTo(xx,yy):x.moveTo(xx,yy); st=1; }); x.strokeStyle=RED; x.globalAlpha=.6; x.lineWidth=1; x.stroke(); x.globalAlpha=1; x.restore(); }   /* the 200-day average: thin red at 60% */
     /* candles */
     x.save(); x.beginPath(); x.rect(P,top,W-2*P-AX,CH); x.clip(); const bw=Math.max(1,Math.min(9,cw*.66));
     B.forEach((b,i)=>{ const up=b.c>=b.o, c=up?GRN:RED, xx=X(i); x.strokeStyle=c; x.fillStyle=c; x.lineWidth=1; x.beginPath(); x.moveTo(Math.round(xx)+.5,Y(b.h)); x.lineTo(Math.round(xx)+.5,Y(b.l)); x.stroke();
