@@ -135989,6 +135989,36 @@
  },
  "news": [
   {
+   "id": "2026-12-07-vz-array-cband",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "VZ"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Verizon רוכשת את כל רישיונות ה-C-band של Array תמורת $1.5 מיליארד",
+   "body": "Array Digital Infrastructure הודיעה שתמכור ל-Verizon את כל רישיונות ספקטרום ה-C-band שלה, 1.6 מיליארד MHz POPs, תמורת $1.5 מיליארד במזומן. העסקה כפופה לאישורים רגולטוריים ולתנאי השלמה נוספים.",
+   "src": "Array Digital Infrastructure (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000821130/000082113026000054/array20268-kcxbandex991.htm",
+   "time": "16:00"
+  },
+  {
+   "id": "2026-12-07-bsx-coils-merit",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "BSX"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Boston Scientific מוכרת את פעילות סלילי האמבוליזציה ל-Merit Medical תמורת $750 מיליון",
+   "body": "הפעילות, הכוללת את משפחות EMBOLD, IDC, INTERLOCK ו-VortX, צפויה להכניס כ-$240 מיליון ב-2026. המכירה צפויה להיסגר בתחילת 2027, במקביל להשלמת רכישת Penumbra ובכפוף לאישורים רגולטוריים.",
+   "src": "Boston Scientific (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000885725/000088572526000081/bsx-20261207.htm",
+   "time": "17:30"
+  },
+  {
    "id": "2026-12-07-sndk-nand-pricing",
    "date": "2026-12-07",
    "k": "stock",
