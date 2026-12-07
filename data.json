@@ -45878,7 +45878,7 @@
   }
  ],
  "overview": {
-  "asOf": "07.12.2026 · 17:00",
+  "asOf": "07.12.2026 · 18:20",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -45937,23 +45937,23 @@
   ],
   "brief": [
    {
-    "h": "פתיחה בירידות, השבבים מובילים את הלחץ",
-    "t": "Nvidia יורדת ב-7.4% בפתיחה אחרי דחיית ה-10-Q והדיווח על ליקויים בבקרה הפנימית, Micron יורדת ב-8.8% ו-Sandisk ב-12.4% על רקע חששות ממחירי ה-NAND, בעוד סקטורי הבריאות והצריכה הבסיסית עולים בכ-1%.",
+    "h": "השבבים ממשיכים לרדת, Meta ו-Alphabet עולות",
+    "t": "Nvidia יורדת בכ-4.7% אחרי דחיית ה-10-Q ו-Citi הורידה את היעד ל-$190, Micron יורדת בכ-7.6% ו-Sandisk בכ-11%; מנגד Meta עולה בכ-4.3% ו-Alphabet בכ-1.4%.",
     "tone": "neg"
    },
    {
     "h": "Tesla צונחת, מגעי המיזוג עם SpaceX בוטלו",
-    "t": "Tesla מסרה בדיווח ל-SEC שהמגעים עם SpaceX הסתיימו בלי הסכמה על התנאים, כולל השווי; המניה יורדת ב-11.7% בפתיחה.",
+    "t": "Tesla מסרה בדיווח ל-SEC שהמגעים עם SpaceX הסתיימו בלי הסכמה על התנאים, כולל השווי; המניה יורדת בכ-10.4%.",
     "tone": "neg"
    },
    {
-    "h": "Modexus מזנקת, Brighthouse צונחת על ביטול עסקה",
-    "t": "Modexus עולה ב-37.9% בפתיחה אחרי דיווח Bloomberg על מגעים עם Samsung לרכישתה בכ-$15 מיליארד, ו-Brighthouse Financial יורדת ב-17% אחרי שביטלה את עסקת המיזוג עם Aquarian בשווי $4.1 מיליארד.",
+    "h": "Modexus מזנקת, Brighthouse ו-SOLV צונחות",
+    "t": "Modexus עולה בכ-35% על דיווח Bloomberg שסמסונג קרובה לרכוש אותה בכ-$15 מיליארד, Brighthouse יורדת בכ-19% אחרי ביטול העסקה עם Aquarian, ו-SOLV Energy יורדת בכ-10% על הנפקת 10 מיליון מניות.",
     "tone": "neu"
    },
    {
     "h": "שבוע ריבית: העלאה צפויה בפד ביום רביעי",
-    "t": "לפי Reuters הפד צפוי להעלות ב-0.25% ביום רביעי; היום ב-20:00 תוצאות מכרז אג״ח ל-3 שנים בהיקף $58 מיליארד, ב-22:00 נתוני האשראי הצרכני לאוקטובר ואחרי הסגירה הדוח של Toll Brothers.",
+    "t": "לפי CME FedWatch הסיכוי להעלאה של 0.25% ביום רביעי הוא 94.6%, והסיכוי להעלאה נוספת בינואר עלה ל-64.8%; ביום חמישי מדד המחירים לצרכן ואחרי הסגירה היום הדוח של Toll Brothers.",
     "tone": "neu"
    },
    {
@@ -46031,7 +46031,7 @@
    "from": 26.36,
    "note": "לפי נתוני הסגירה, המדד עלה ל-21.67 מ-18.45 בסגירה הקודמת, ביום של מכירות במניות ה-AI; לפי FRED הוא נסגר ב-26.36 ב-24.11."
   },
-  "rev": 202612071700,
+  "rev": 202612071820,
   "market": {
    "note": "סגירה ביום שישי, 4.12.2026: לפי Reuters הנאסד״ק ירד ב-2.37% בהובלת Nvidia ‏(‎-7.8%) ו-Oracle ‏(‎-9.5%) ומדד השבבים צנח ב-6.4%, בעוד מגזרי הבריאות, הנדל״ן והצריכה הבסיסית עלו. בסיכום השבוע ה-S&P 500 והדאו כמעט ללא שינוי והנאסד״ק עלה ב-0.2%.",
    "idx": [
@@ -135988,6 +135988,95 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-07-fedwatch-january-hike",
+   "date": "2026-12-07",
+   "tag": "ריבית",
+   "tone": "neg",
+   "t": [],
+   "title": "FedWatch: הסיכוי להעלאת ריבית נוספת בינואר עלה ל-64.8%",
+   "body": "לפי CME FedWatch השווקים מתמחרים סיכוי של 94.6% להעלאה של 0.25% בהחלטת הפד ביום רביעי, והסיכוי להעלאה נוספת של 0.25% בישיבת 27 בינואר עלה ל-64.8%, לעומת 63% לפני שבוע. ביום חמישי יתפרסם מדד המחירים לצרכן לנובמבר.",
+   "src": "Upstox",
+   "url": "https://upstox.com/news/market-news/us-stocks/wall-street-tumbles-as-ai-and-chip-makers-fall-nasdaq-100-and-s-and-p-500-drop-up-to-1-3-nvidia-falls-7/article-204613/",
+   "time": "17:35"
+  },
+  {
+   "id": "2026-12-07-soxx-40pct-below-high",
+   "date": "2026-12-07",
+   "tag": "שבבים",
+   "tone": "neg",
+   "t": [
+    "MU",
+    "AMD",
+    "INTC",
+    "AVGO"
+   ],
+   "title": "מדד השבבים כמעט 40% מתחת לשיא של יוני",
+   "body": "קרן הסל iShares Semiconductor (SOXX) ירדה בכ-3% בטרום המסחר, אחרי ירידה של 7% בסשן הקודם, והיא קרובה ל-40% מתחת לשיא של יוני. Micron ירדה בכ-5% אחרי הורדת דירוג מ-Bernstein, ו-AMD ו-Intel ירדו בכ-4%–5%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+   "time": "15:28"
+  },
+  {
+   "id": "2026-12-07-mod-samsung-surge",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "MOD"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Modexus מזנקת בכ-35% על דיווח שסמסונג קרובה לרכוש אותה ב-$15 מיליארד",
+   "body": "לפי Bloomberg, Samsung Electronics נמצאת במגעים מתקדמים לרכישת Modexus (לשעבר Modine) לפי שווי של כ-$15 מיליארד כולל חוב, כמעט פי שניים משוויה לפני הדיווח; עסקה עשויה להיות מוכרזת כבר בשבוע הבא, אך עדיין עלולה להתעכב או להתבטל. המניה עלתה ביותר מ-50% במסחר הלילי.",
+   "src": "Investing.com / Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html",
+   "time": "09:51"
+  },
+  {
+   "id": "2026-12-07-mwh-offering-dividend",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "MWH"
+   ],
+   "tag": "הנפקה",
+   "tone": "neg",
+   "title": "SOLV Energy יורדת בכ-10% אחרי השקת הנפקה של 10 מיליון מניות",
+   "body": "החברה השיקה הנפקה של 10 מיליון מניות: כ-4.76 מיליון מהחברה וכ-5.24 מיליון מגופים הקשורים ל-American Securities; התמורה של החברה תשמש לרכישת זכויות מבעלים קיימים. במקביל הוכרז דיבידנד מיוחד של $140 מיליון (כ-$1.03 למניה), שישולם ב-28 בדצמבר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/solv-energy-stock-drops-as-company-launches-10m-share-offering-5071115",
+   "time": "15:49"
+  },
+  {
+   "id": "2026-12-07-vera-bofa-downgrade",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "VERA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Vera Therapeutics יורדת בכ-10% אחרי הורדת דירוג של BofA ל-Neutral",
+   "body": "BofA הורידה את הדירוג מ-Buy ל-Neutral ואת מחיר היעד מ-$60 ל-$40, וקיצצה את הערכת שיא המכירות בארה״ב של Trutakna מ-$2 מיליארד ל-$1.2 מיליארד, על רקע תחרות בשוק ה-IgA nephropathy.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-vera-therapeutics-stock-sliding-today-93CH-5070648",
+   "time": "14:09"
+  },
+  {
+   "id": "2026-12-07-nvda-citi-target",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Citi מורידה את מחיר היעד של Nvidia ל-$190; המניה יורדת כ-5%",
+   "body": "Citigroup הורידה את מחיר היעד ל-Nvidia מ-$240 ל-$190. המניה ירדה בכ-30% בחודש האחרון ומחקה את כל העליות מאז התערבות הנשיא טראמפ להחזרת ג׳נסן הואנג לתפקיד.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+   "time": "17:19"
+  },
   {
    "id": "2026-12-07-vz-array-cband",
    "date": "2026-12-07",
