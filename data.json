@@ -135989,381 +135989,48 @@
  },
  "news": [
   {
-   "id": "2026-12-07-huang-trump-50pct-fee",
+   "id": "2026-12-07-gev-jpmorgan-downgrade",
    "date": "2026-12-07",
+   "k": "stock",
    "t": [
-    "NVDA"
-   ],
-   "tag": "טראמפ",
-   "tone": "neu",
-   "title": "תמליל העדות של הואנג: טראמפ ביקש בתחילה 50% מהכנסות Nvidia ממכירות שבבים לסין",
-   "body": "לפי תמליל העדות הסגורה של ג׳נסן הואנג בבית הנבחרים, שפורסם ביום שישי, אמר הואנג כי ״הנשיא טראמפ התחיל ב-50%״ כשיעור העמלה על מכירות שבבי ה-AI לסין, הוא עצמו הציע 15%, ובסוף קיבל את ה-25% שקבע טראמפ. לפי הדיווח, הואנג השיב ״אני לא זוכר״ 138 פעמים במהלך העדות.",
-   "src": "Korea JoongAng Daily / MT Newswires",
-   "url": "https://www.koreajoongangdaily.com/world/trump-demanded-50-cut-of-nvidia-china-chip-sales-huang-testifies/13009433",
-   "time": "06:31"
-  },
-  {
-   "id": "2026-12-07-nyt-tiktok-settlement-dc-projects",
-   "date": "2026-12-07",
-   "t": [],
-   "tag": "ממשל",
-   "tone": "neu",
-   "title": "NYT: $300 מיליון מהסדר TikTok הועברו לפרויקטי הבנייה של טראמפ בוושינגטון",
-   "body": "לפי New York Times, הכסף שש-TikTok שילמה במסגרת הסדר של $400 מיליון עם TikTok ו-ByteDance ($300 מיליון שולמו מיד) הועבר לחשבון תרומות של שירות הפארקים הלאומיים, שממנו ממומנים פרויקטים בוושינגטון כמו שער הניצחון המתוכנן. גורם בבית הלבן אמר ל-CNN שהכספים ״נבדקו ונמצאו חוקיים על ידי משרד המשפטים״.",
-   "src": "Forbes (Yahoo)",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-administration-reportedly-redirects-300-093821405.html",
-   "time": "11:38"
-  },
-  {
-   "id": "2026-12-07-blue-origin-10b-140b",
-   "date": "2026-12-07",
-   "t": [
-    "AMZN",
-    "NVDA"
-   ],
-   "tag": "חלל",
-   "tone": "neu",
-   "title": "Blue Origin גייסה יותר מ-$10 מיליארד לפי שווי של $140 מיליארד",
-   "body": "חברת החלל של ג׳ף בזוס השלימה את סבב הגיוס החיצוני הראשון שלה מאז נוסדה ב-2000, בהובלת בזוס ו-Coatue ובהשתתפות Amazon, Nvidia, OpenAI, Fidelity, Goldman Sachs ו-JPMorgan. לפי Reuters הכסף ישמש להאצת קצב השיגורים של New Glenn ולפריסת רשת הלוויינים TerraWave (5,408 לוויינים) ורשת מרכזי הנתונים במסלול Project Sunrise.",
-   "src": "Reuters (News Tribune)",
-   "url": "https://www.newstribune.com/news/2026/dec/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/",
-   "time": "12:35"
-  },
-  {
-   "id": "2026-12-07-europe-vestas-ecb-moulin",
-   "date": "2026-12-07",
-   "t": [],
-   "tag": "אירופה",
-   "tone": "neu",
-   "title": "אירופה: Vestas צונחת 14.8% אחרי תקלה בלהב; בכיר ב-ECB צופה העלאת ריבית החודש",
-   "body": "לפי Reuters, ה-STOXX 600 עלה ב-0.11% ל-657.33 נקודות בשעה 09:39 (GMT), בהובלת הבנקים (+0.6%). Vestas צנחה ב-14.8% אחרי תקלה בלהב בחוות הרוח Hollandse Kust West, ו-Genmab ירדה ב-5.2%. חבר מועצת ה-ECB עמנואל מולן אמר שכנראה תידרש העלאת ריבית נוספת החודש, אך היא תהיה ״מדודה״.",
-   "src": "Reuters (WTBX)",
-   "url": "https://wtbx.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-   "time": "11:39"
-  },
-  {
-   "id": "2026-12-07-thune-megadeal-shutdown",
-   "date": "2026-12-07",
-   "t": [],
-   "tag": "קונגרס",
-   "tone": "neu",
-   "title": "השבתת הממשל: ת׳ון קבע הצבעה פרוצדורלית על חבילת מימון, הבית רוצה חוק זמני ״נקי״",
-   "body": "לפי Politico, מנהיג הרוב בסנאט ג׳ון ת׳ון קבע הצבעה פרוצדורלית ראשונה על חבילת הוצאות, והסנאט מכין חוק מימון זמני שיצורף לחוק תקציב הביטחון ולחוקים נוספים, בתיאום עם הבית הלבן. מנהיגי הרפובליקנים בבית הנבחרים מעדיפים להעביר השבוע חוק זמני ״נקי״ ולדון בחבילה בשבוע הבא; המימון פוקע ביום שישי.",
-   "src": "Political Wire / Politico",
-   "url": "https://politicalwire.com/2026/12/07/thune-eyes-megadeal-as-shutdown-looms/",
-   "time": "12:39"
-  },
-  {
-   "id": "2026-12-07-comac-210-c919-orders",
-   "date": "2026-12-07",
-   "t": [],
-   "tag": "סין",
-   "tone": "neu",
-   "title": "COMAC הסינית: הזמנות ל-210 מטוסי C919 בתערוכת ג׳וחאי",
-   "body": "לפי Reuters, יצרנית המטוסים הממשלתית הסינית COMAC הודיעה ביום שני על הזמנות של 210 מטוסי C919 צרי גוף מחברות התעופה Air China ו-Sichuan Airlines ומחברות ליסינג, בתערוכת האוויר הגדולה בסין בג׳וחאי.",
-   "src": "Reuters (TradingView)",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45202A:0-chinese-planemaker-comac-receives-orders-for-210-c919-jets-at-air-show/",
-   "time": "15:55"
-  },
-  {
-   "id": "2026-12-07-nvda-citi-pt-190",
-   "date": "2026-12-07",
-   "t": [
-    "NVDA"
+    "GEV"
    ],
    "tag": "אנליסטים",
    "tone": "neg",
-   "title": "Citi חותכת את מחיר היעד של Nvidia ל-$190 ומשאירה המלצת Buy",
-   "body": "האנליסט עטיף מאליק מ-Citi הוריד את מחיר היעד ל-Nvidia מ-$240 ל-$190 (ירידה של 20%) והשאיר את ההמלצה על Buy. המניה נסגרה ביום שישי ב-$138.81.",
-   "src": "Finbold",
-   "url": "https://finbold.com/banking-giant-cuts-nvidia-stock-price-target/",
-   "time": "15:01",
-   "k": "stock"
+   "title": "JPMorgan מורידה את GE Vernova ל-Neutral; המניה יורדת כ-3.7% בטרום המסחר",
+   "body": "האנליסט ג׳וליאן מיטשל הוריד את ההמלצה מ-Overweight ל-Neutral וקיצץ את מחיר היעד ל-$950 מ-$1,000, בנימוק של חשש מהתמחור, הערכה זהירה לשנת 2027 ואי-ודאות לגבי השקעות ה-AI אחרי הטווח הקרוב.",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/133602/html",
+   "time": "14:40"
   },
   {
-   "id": "2026-12-07-ovv-csv-midstream",
+   "id": "2026-12-07-sm-bkv-south-texas",
    "date": "2026-12-07",
+   "k": "stock",
    "t": [
-    "OVV"
+    "SM"
    ],
    "tag": "עסקאות",
-   "tone": "neu",
-   "title": "Ovintiv רוכשת את CSV Midstream ב-$1.2 מיליארד במזומן",
-   "body": "Ovintiv תרכוש מקרנות Northleaf את CSV Midstream, שמחזיקה חמישה מתקני עיבוד גז ומתקן דחיסה במונטני, בכ-$1.2 מיליארד (1.7 מיליארד דולר קנדי). החברה צופה תוספת של כ-$170 מיליון בשנה לתזרים התפעולי ועלייה של כ-4% בתזרים החופשי למניה ב-2027, ותוריד את יעד החזר ההון לבעלי המניות ל-2026 לכ-50% מהתזרים החופשי; ההשלמה צפויה ברבעון הראשון של 2027.",
-   "src": "Ovintiv (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001792580/000095014226003215/eh260864030_ex9901.htm",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-ares-infra-debt-13-4b",
-   "date": "2026-12-07",
-   "t": [
-    "ARES"
-   ],
-   "tag": "גיוס",
    "tone": "pos",
-   "title": "Ares גייסה יותר מ-$13.4 מיליארד לפלטפורמת חוב התשתיות",
-   "body": "Ares Management הודיעה על גיוס של יותר מ-$13.4 מיליארד לאסטרטגיית חוב התשתיות, כולל סגירה סופית של קרן IDF VI ביותר מ-$8.1 מיליארד (כ-$7.2 מיליארד הון), מעל יעד של $6 מיליארד. הקרן כבר התחייבה ליותר מ-$2.7 מיליארד ב-23 השקעות.",
-   "src": "Ares (StockTitan)",
-   "url": "https://www.stocktitan.net/news/ARES/ares-raises-over-13-4-billion-for-global-infrastructure-debt-583oypxwf1y3.html",
-   "time": "13:30",
-   "k": "stock"
+   "title": "SM Energy מוכרת את נכסיה הנותרים בדרום טקסס ל-BKV תמורת $2 מיליארד",
+   "body": "העסקה כוללת כ-95 אלף אקר נטו ו-350 בארות מפיקות (כ-46 אלף חביות שווה ערך ביום ברבעון השלישי); SM תפנה את כל התמורה להקטנת החוב לכ-$4.5 מיליארד ותגדיל את תוכנית הרכישה העצמית ל-$1 מיליארד עם השלמת העסקה, הצפויה ברבעון הראשון של 2027.",
+   "src": "SM Energy (PR Newswire)",
+   "url": "https://finance.yahoo.com/energy/articles/sm-energy-divest-remaining-south-120100435.html",
+   "time": "14:01"
   },
   {
-   "id": "2026-12-07-gddy-2b-converts-buyback",
-   "date": "2026-12-07",
+   "id": "2026-12-06-trump-300pct-tariff-factories",
+   "date": "2026-12-06",
    "t": [
-    "GDDY"
+    "TSM"
    ],
-   "tag": "גיוס",
-   "tone": "neu",
-   "title": "GoDaddy מגייסת $2 מיליארד באג״ח להמרה ותרכוש מניות ב-$750 מיליון",
-   "body": "GoDaddy מציעה $1.2 מיליארד באג״ח להמרה לפירעון ב-2032 ו-$800 מיליון לפירעון ב-2033. התמורה תשמש לרכישה עצמית של מניות בהיקף של עד $750 מיליון, לפדיון אג״ח של $600 מיליון לפירעון ב-2027 ולעסקאות capped call. לפי ABC Money המניה ירדה ב-14% ב-20 ימי המסחר האחרונים.",
-   "src": "GoDaddy (StockTitan) / ABC Money",
-   "url": "https://www.stocktitan.net/news/GDDY/go-daddy-announces-proposed-convertible-senior-notes-2kqdb6lxn0qz.html",
-   "time": "13:43",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-ip-ds-smith-spin-complete",
-   "date": "2026-12-07",
-   "t": [
-    "IP"
-   ],
-   "tag": "עסקאות",
-   "tone": "neu",
-   "title": "International Paper השלימה את הפיצול של DS Smith",
-   "body": "International Paper הודיעה על השלמת הפיצול של עסקי האריזות שלה באירופה, המזרח התיכון ואפריקה, שפועלים מעתה כ-DS Smith ונסחרים בלונדון וב-NYSE תחת הסימול SMDS. לפי הודעת החברה מנובמבר, בעלי המניות ביום הקובע (3 בדצמבר) מקבלים 0.36 ADS של DS Smith לכל מניה, ו-International Paper שומרת כ-19.9% מהחברה.",
-   "src": "International Paper (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000051434/000162828026075360/exhibit991-8xk.htm",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-amzn-blue-origin-round",
-   "date": "2026-12-07",
-   "t": [
-    "AMZN"
-   ],
-   "tag": "חלל",
-   "tone": "neu",
-   "title": "Amazon משתתפת בגיוס של Blue Origin לפי שווי של $140 מיליארד",
-   "body": "Amazon היא אחת המשקיעות בסבב של יותר מ-$10 מיליארד ב-Blue Origin של ג׳ף בזוס. לפי Reuters, Amazon חתמה בעבר על 120 שיגורים של New Glenn לפריסת 5,000 לוויינים לרשת Leo שלה.",
-   "src": "Reuters (News Tribune)",
-   "url": "https://www.newstribune.com/news/2026/dec/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/",
-   "time": "12:35",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-gmab-epcoritamab-delay",
-   "date": "2026-12-07",
-   "t": [
-    "GMAB"
-   ],
-   "tag": "פארמה",
+   "tag": "טראמפ",
    "tone": "neg",
-   "title": "Genmab יורדת 5.2% אחרי עיכוב בהגשת Epkinly ל-FDA",
-   "body": "לפי Reuters, מניית Genmab ירדה ב-5.2% בקופנהגן. Genmab ו-AbbVie הודיעו ביום שישי שבעקבות משוב מה-FDA יבצעו הערכה בלתי תלויה נוספת של נתוני ניסוי EPCORE DLBCL-2 (epcoritamab עם R-CHOP בלימפומה מסוג DLBCL), ולכן ההגשה בארה״ב תתעכב; לא נמסר מועד חדש.",
-   "src": "Reuters / AbbVie",
-   "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
-   "time": "11:39",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-sndk-premarket-memory",
-   "date": "2026-12-07",
-   "t": [
-    "SNDK"
-   ],
-   "tag": "טרום מסחר",
-   "tone": "neg",
-   "title": "Sandisk יורדת כ-5.8% בטרום המסחר עם מניות הזיכרון",
-   "body": "לפי Swingfolio, Sandisk ירדה ב-5.83% בטרום המסחר ו-Micron ב-4.81%, יחד עם הירידה ב-Nvidia (5.03%), נכון ל-07:31 (שעון ניו יורק).",
-   "src": "Swingfolio",
-   "url": "https://swingfolio.com/daily/us/2026-12-07/morning",
-   "time": "14:37",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-orcl-premarket-cds",
-   "date": "2026-12-07",
-   "t": [
-    "ORCL"
-   ],
-   "tag": "טרום מסחר",
-   "tone": "neg",
-   "title": "Oracle יורדת כ-1.9% בטרום המסחר; עלות ביטוח החוב עולה לפני הדוח",
-   "body": "לפי Swingfolio, Oracle ירדה ב-1.85% בטרום המסחר על רקע עלייה בעלות ביטוח החוב שלה (CDS) לקראת הדוח הרבעוני בשבוע הבא.",
-   "src": "Swingfolio",
-   "url": "https://swingfolio.com/daily/us/2026-12-07/morning",
-   "time": "14:37",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-snps-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "SNPS"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Synopsys מדווחת מחר אחרי הסגירה",
-   "body": "Synopsys תפרסם את הדוח הרבעוני מחר אחרי הסגירה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $4.21 והכנסות של $2.61 מיליארד.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-lulu-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "LULU"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "lululemon מדווחת מחר אחרי הסגירה",
-   "body": "lululemon תפרסם את הדוח הרבעוני מחר אחרי הסגירה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $1.13 והכנסות של $2.36 מיליארד.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-casy-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "CASY"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Casey's מדווחת מחר אחרי הסגירה",
-   "body": "Casey's תפרסם את הדוח הרבעוני מחר אחרי הסגירה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $5.96 והכנסות של $5.68 מיליארד.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-gme-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "GME"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "GameStop מדווחת מחר אחרי הסגירה",
-   "body": "GameStop תפרסם את הדוח הרבעוני מחר אחרי הסגירה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $0.30 והכנסות של $780 מיליון.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-avav-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "AVAV"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "AeroVironment מדווחת מחר אחרי הסגירה",
-   "body": "AeroVironment תפרסם את הדוח הרבעוני מחר אחרי הסגירה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $0.40 והכנסות של $520 מיליון.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-tho-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "THO"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Thor Industries מדווחת מחר אחרי הסגירה",
-   "body": "Thor Industries תפרסם את הדוח הרבעוני מחר אחרי הסגירה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $0.16 והכנסות של $2.28 מיליארד.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-sail-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "SAIL"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "SailPoint מדווחת מחר לפני הפתיחה",
-   "body": "SailPoint תפרסם את הדוח הרבעוני מחר לפני הפתיחה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $0.08 והכנסות של $330 מיליון.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-olli-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "OLLI"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Ollie's Bargain Outlet מדווחת מחר לפני הפתיחה",
-   "body": "Ollie's Bargain Outlet תפרסם את הדוח הרבעוני מחר לפני הפתיחה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $0.79 והכנסות של $690 מיליון.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-aso-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "ASO"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Academy Sports and Outdoors מדווחת מחר לפני הפתיחה",
-   "body": "Academy Sports and Outdoors תפרסם את הדוח הרבעוני מחר לפני הפתיחה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $1.33 והכנסות של $1.46 מיליארד.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-cnm-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "CNM"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Core & Main מדווחת מחר לפני הפתיחה",
-   "body": "Core & Main תפרסם את הדוח הרבעוני מחר לפני הפתיחה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $0.90 והכנסות של $2.18 מיליארד.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-07-kfy-earnings-preview",
-   "date": "2026-12-07",
-   "t": [
-    "KFY"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Korn Ferry מדווחת מחר לפני הפתיחה",
-   "body": "Korn Ferry תפרסם את הדוח הרבעוני מחר לפני הפתיחה (יום שלישי, 8 בדצמבר). לפי Finnhub, התחזית הממוצעת של האנליסטים: רווח למניה של $1.38 והכנסות של $880 מיליון.",
-   "src": "Finnhub (לוח הדוחות)",
-   "url": "https://wallstreeter.co.il/",
-   "time": "15:55",
-   "k": "stock"
+   "title": "טראמפ חידש את האיום במכסים של עד 300% על חברות שלא יבנו מפעלים בארה״ב",
+   "body": "לפי The Korea Herald, טראמפ אמר בפורום ההגנה הלאומי על שם רייגן ביום שישי שחברות שמוכרות בארה״ב בלי לבנות בה מפעלים יחויבו במכסים של 100%, 200% או 300% לפי הענף, והזכיר את דרום קוריאה, סין, יפן, מקסיקו וקנדה; באותו יום השתתף בטקס הנחת אבן הפינה למפעל החדש של TSMC באריזונה.",
+   "src": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10960400",
+   "time": "06:45"
   },
   {
    "id": "2026-12-07-tesla-spacex-end-merger-talks",
