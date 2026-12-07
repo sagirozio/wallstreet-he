@@ -136029,6 +136029,37 @@
  },
  "news": [
   {
+   "id": "2026-12-06-taiwan-ai-servers-pause-5-markets",
+   "date": "2026-12-06",
+   "t": [
+    "NVDA",
+    "DELL",
+    "SMCI"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "יצרניות שרתי AI בטייוואן עצרו משלוחים לחמש מדינות בגלל כללי היצוא האמריקאיים",
+   "body": "לפי סוכנות הידיעות CNA וכלי תקשורת בטייוואן, Asustek, Gigabyte ו-ASRock Rack השהו משלוחי שרתי AI לתאילנד, סינגפור, מלזיה, אינדונזיה וברזיל, בעקבות כללי רישוי אמריקאיים שנכנסו לתוקף ב-19 בנובמבר ומחייבים רישיון יצוא לחומרת מחשוב מתקדמת לחמש המדינות. Asustek ו-Compal הכחישו בהודעות לבורסה בטייוואן ש-Nvidia הורתה להן לעצור, ולפי investingLive מדד הבורסה בטייוואן ירד ביותר מ-4% בבוקר.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/stocks/taiwan-ai-server-makers-pause-shipments-to-5-markets-but-deny-nvidia-ordered-it/",
+   "time": "02:31"
+  },
+  {
+   "id": "2026-12-06-lg-energy-solution-cyberattack",
+   "date": "2026-12-06",
+   "t": [
+    "TSLA",
+    "GM"
+   ],
+   "tag": "חברות",
+   "tone": "neg",
+   "title": "LG Energy Solution עצרה את ייצור הסוללות בכל העולם אחרי מתקפת סייבר",
+   "body": "יצרנית הסוללות הקוריאנית, ספקית של Tesla ו-General Motors, אמרה שזיהתה ״מתקפת סייבר חיצונית״ ביום ראשון וניתקה מערכות בכל פעילותה הגלובלית; היא לא מסרה מתי יחודש הייצור, שיחזור בהדרגה אחרי בדיקות בכל מפעל. לפי investingLive מניית החברה ירדה בסיאול בעד 5.5%.",
+   "src": "AP / investingLive",
+   "url": "https://www.ksl.com/article/51650257/south-korean-battery-maker-lg-energy-solution-halts-global-production-following-a-cyberattack",
+   "time": "06:14"
+  },
+  {
    "id": "2026-12-06-oil-third-decline-aramco",
    "date": "2026-12-06",
    "t": [],
@@ -150678,7 +150709,7 @@
    "body": "חבר מועצת בנק יפן טאמורה קרא לתגובה מהירה ונחרצת יותר לזעזועים, לפני שציפיות האינפלציה יתקבעו. השוק מגלם העלאת ריבית בדצמבר, והדולר ירד ל-159.00 ין, לעומת 160.20 ב-13 בנובמבר, השיא של חודשיים, לפי FXStreet.",
    "src": "FXStreet",
    "url": "https://finscans.com/news/2026/11/26/usdjpy-slides-to-15900-as-bojs-tamura-signals-swifter",
-   "time": "04:14"
+   "time": "06:14"
   },
   {
    "id": "2026-11-26-hang-seng-ends-losing-streak",
@@ -153227,7 +153258,7 @@
    "body": "לפי WSJ, ממצאי נציגות הסחר (USTR) עשויים להתפרסם השבוע, אך לפני מכסים סופיים יתקיימו מגעים עם השותפות, כך שהגבייה ״כנראה רחוקה חודשים״. שותפות עם הסכמים (יפן, האיחוד האירופי, דרום קוריאה) עשויות לקבל שיעור כולל של 15% או פחות, הודו וויאטנם יחס קשוח יותר וסין הקשוח ביותר. ההבנה הזמנית עם סין פוקעת ב-10 בינואר. עד הבוקר לא פורסמה הודעה רשמית.",
    "src": "WSJ via BigGo Finance",
    "url": "https://finance.biggo.com/news/59bcbe60-4c9d-4daf-b392-77b332e349f2",
-   "time": "04:14"
+   "time": "06:14"
   },
   {
    "id": "2026-11-25-asia-chips-plunge",
