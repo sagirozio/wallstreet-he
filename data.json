@@ -135989,6 +135989,65 @@
  },
  "news": [
   {
+   "id": "2026-12-07-vance-export-controls",
+   "date": "2026-12-07",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "ואנס: הקונגרס צריך להחמיר את מגבלות היצוא על שבבים; הואנג אינו נחקר",
+   "body": "סגן הנשיא ג׳יי.די ואנס אמר לכתבים ביום שני שעדות מנכ״ל Nvidia ג׳נסן הואנג מראה שהקונגרס צריך לפעול ברצינות לחיזוק מגבלות היצוא, והוסיף שהממשל אוכף אותן באופן אגרסיבי. לדבריו, להואנג נאמר שאינו נתון בחקירה ״כי הוא לא״.",
+   "src": "CNBC דרך Political Wire",
+   "url": "https://politicalwire.com/2026/12/07/vance-says-congress-should-strengthen-export-controls/",
+   "time": "21:31"
+  },
+  {
+   "id": "2026-12-07-lges-cyberattack",
+   "date": "2026-12-07",
+   "t": [
+    "TSLA",
+    "GM"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "מתקפת סייבר: LG Energy Solution עצרה את הייצור בכל 15 המפעלים שלה",
+   "body": "יצרנית הסוללות הקוריאנית, ספקית של Tesla ו-GM, זיהתה מתקפה חיצונית ביום ראשון ועצרה את הייצור במפעליה בקוריאה, ארה״ב, קנדה, פולין וסין. עד 15:00 שעון קוריאה חזרו לפעול 7 מפעלים, והשאר יחזרו בהדרגה אחרי בדיקות בטיחות; החברה לא מסרה אם המשלוחים ללקוחות נפגעו.",
+   "src": "The Register",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+   "time": "15:15"
+  },
+  {
+   "id": "2026-12-07-lly-dividend-buyback",
+   "k": "stock",
+   "date": "2026-12-07",
+   "t": [
+    "LLY"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Eli Lilly מעלה את הדיבידנד ב-15% ומאשרת תוכנית רכישה עצמית של $30 מיליארד",
+   "body": "הדיבידנד הרבעוני יעלה ל-$1.99 למניה מ-$1.73, וישולם ב-10 במרץ 2027. תוכנית הרכישה החדשה, עד $30 מיליארד, תחל לאחר מיצוי כ-$6 מיליארד שנותרו בתוכנית הקודמת.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000127/lly-20261207.htm",
+   "time": "19:48"
+  },
+  {
+   "id": "2026-12-07-coin-up",
+   "k": "stock",
+   "date": "2026-12-07",
+   "t": [
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Coinbase עולה כ-7.3%; הביטקוין סביב $47 אלף",
+   "body": "בכנס של Goldman Sachs אמרה סמנכ״לית הכספים של Coinbase, אלסיה האס, שהשדרוגים להגנה מפני מחשוב קוונטי צריכים להגיע מהר מאי פעם; מנכ״ל Circle אמר שהמעבר לא יהיה ״חד-פעמי״. מניית Circle עלתה כ-2.7%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+   "time": "21:09"
+  },
+  {
    "id": "2026-12-07-software-selloff",
    "date": "2026-12-07",
    "t": [
