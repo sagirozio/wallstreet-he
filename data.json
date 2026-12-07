@@ -136029,6 +136029,18 @@
  },
  "news": [
   {
+   "id": "2026-12-07-oil-rises-tanker-attacks",
+   "date": "2026-12-07",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט עולה ב-1.5% בפתיחת השבוע על רקע התקיפות במכליות במפרץ",
+   "body": "לפי Reuters ברנט עלה ב-1.55% ל-$93.05 לחבית ו-WTI ב-1.53% ל-$84.42, אחרי ירידה של כ-1.4% ביום שישי. שירות המודיעין הימי Marisks מעריך שעד שש מכליות הותקפו מול החוף המזרחי של איחוד האמירויות בתוך כ-48 שעות, והחות׳ים תקפו ביום ראשון תחנת כוח באי פרסאן שבסעודיה.",
+   "src": "Reuters (Arab News)",
+   "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+   "time": "07:51"
+  },
+  {
    "id": "2026-12-06-taiwan-ai-servers-pause-5-markets",
    "date": "2026-12-06",
    "t": [
