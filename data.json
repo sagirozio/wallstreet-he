@@ -136030,6 +136030,313 @@
  },
  "news": [
   {
+   "id": "2026-12-07-futures-lower-fed-week",
+   "date": "2026-12-07",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים בארה״ב יורדים בפתיחת שבוע הפד",
+   "body": "לפי IC Markets, בשעה 06:38 (UTC) ירדו החוזים על ה-S&P 500 ב-0.23%, על הנאסד״ק 100 ב-0.36% ועל הדאו ב-0.32%, ותשואת ה-10 שנים עמדה על 5.034%. ביום שישי ירד ה-S&P 500 ב-1.47% והנאסד״ק ב-2.37%; החלטת הפד ביום רביעי ומדד המחירים לצרכן ביום חמישי.",
+   "src": "IC Markets",
+   "url": "https://www.icmarkets.com.au/blog/stock-futures-decline-ahead-of-fed-decision-7th-december-2026-ic-markets/",
+   "time": "08:38"
+  },
+  {
+   "id": "2026-12-07-asia-taiwan-slumps-kospi-rebounds",
+   "date": "2026-12-07",
+   "t": [
+    "TSM"
+   ],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "טייוואן צונחת עד 5%, הקוספי מתאושש",
+   "body": "לפי Bloomberg מדד הטאייקס ירד ביום שני בעד 5%, אחרי ש-Nvidia הודיעה שהיא בודקת משלוחים של מוצרים מפוקחים לטייוואן. לפי Reuters הקוספי עלה ב-1.15% ל-5,301.85 נקודות אחרי ירידה של יותר מ-5% ביום הקודם, והניקיי ירד בכ-0.5%.",
+   "src": "Bloomberg (Yahoo Finance) / Reuters",
+   "url": "https://brecorder.com/news/40452426/south-koreas-kospi-rebounds-amid-ai-volatility-fed-decision-in-focus",
+   "time": "08:26"
+  },
+  {
+   "id": "2026-12-07-europe-opens-flat-central-banks",
+   "date": "2026-12-07",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neu",
+   "title": "אירופה נפתחת בירידה קלה לפני שבוע של החלטות ריבית",
+   "body": "לפי Investing.com מדד ה-STOXX 600 ירד ב-0.2% בתחילת המסחר, אחרי שעלה ב-2% בשבוע שעבר, וה-DAX הגרמני ירד ב-0.4%. חמישה בנקים מרכזיים מתכנסים השבוע ולפחות שלושה צפויים להעלות ריבית; ה-ECB מתכנס ב-17 בדצמבר.",
+   "src": "Investing.com",
+   "url": "https://au.investing.com/news/stock-market-news/european-shares-slip-as-nvidia-jitters-central-bank-ratehike-week-weigh-4816819",
+   "time": "10:10"
+  },
+  {
+   "id": "2026-12-07-23-hour-trading-launches",
+   "date": "2026-12-07",
+   "t": [
+    "NDAQ",
+    "ICE",
+    "CBOE"
+   ],
+   "tag": "שוק ההון",
+   "tone": "neu",
+   "title": "המסחר במניות האמריקאיות ב-23 שעות ביממה יצא לדרך",
+   "body": "המניות האמריקאיות נסחרו ביום שני לראשונה במתכונת של 23 שעות ביום, עם הפסקה של שעה אחת, במקום 16 שעות. המסחר מתקיים ב-NYSE Arca, נאסד״ק, EDGX של Cboe, MEMX ו-24X; לפי הדיווח, בכירים בוול סטריט מטילים ספק אם המוסדיים ישתתפו כבר בהתחלה.",
+   "src": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/07/us-stocks-launch-23-hour-trading-as-sp-500-futures-slip-0-1-and-doubts-linger/",
+   "time": "09:57"
+  },
+  {
+   "id": "2026-12-06-nsa-ai-cryptography-restrictions",
+   "date": "2026-12-06",
+   "t": [
+    "GOOGL",
+    "ANT"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "Reuters: ה-NSA שוקלת הגבלות על מחקר הצפנה מבוסס AI; Google השהתה עבודה",
+   "body": "לפי Reuters, שציטט שני מקורות, ה-NSA שוקלת לחייב סיווג ביטחוני לעובדים בתחום, להגביל את יכולת המודלים המסחריים לאתר חולשות באלגוריתמי הצפנה ולקבל ראשונה ממצאים משמעותיים. לפי הדיווח Google, OpenAI ו-Anthropic השהו מחקר כזה לבקשת הסוכנות; Google עצרה אותו בפועל בנובמבר.",
+   "src": "Reuters (The Block)",
+   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "time": "23:53"
+  },
+  {
+   "id": "2026-12-07-shutdown-deadline-friday",
+   "date": "2026-12-07",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "מימון הממשל הפדרלי פוקע ביום שישי, 11 בדצמבר",
+   "body": "החוק הזמני שנחתם ב-2 בספטמבר מממן את הממשל עד 11 בדצמבר. לפי ABC7 WJLA הבית הלבן ביקש לכלול בחוק זמני נוסף $5 מיליארד לתוכנית ההגנה מטילים Golden Dome ותוספת לתוכניות הצוללות, וסנאטורים דמוקרטים דורשים לאסור שימוש בכספים למלחמה באיראן.",
+   "src": "ABC7 WJLA",
+   "url": "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-07-bi-cuts-neocloud-capex",
+   "date": "2026-12-07",
+   "t": [
+    "CRWV",
+    "NBIS",
+    "IREN"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Bloomberg Intelligence חותכת ב-40% את תחזית ההשקעות של ספקיות הענן ל-AI",
+   "body": "לפי Bloomberg Intelligence ספקיות ״הניאו-ענן״ כמו CoreWeave ו-Nebius יוציאו $754.8 מיליארד על השקעות הון ב-2027–2030, לעומת $1.27 טריליון בתחזית הקודמת. האנליסט Mandeep Singh צופה שצמיחת ההשקעות תרד מכ-40% ב-2027 לשיעור חד-ספרתי גבוה ב-2028; ביום שישי ירדו CoreWeave, Nebius ו-IREN ביותר מ-11% כל אחת.",
+   "src": "StockAnalysis (Bloomberg Intelligence)",
+   "url": "https://stockanalysis.com/news/neocloud-spending-forecast-cut-40-percent/",
+   "time": "09:36"
+  },
+  {
+   "id": "2026-12-07-tsm-falls-taiwan-nvidia-review",
+   "date": "2026-12-07",
+   "t": [
+    "TSM"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "k": "stock",
+   "title": "TSMC יורדת ביותר מ-4% בטייוואן",
+   "body": "לפי Bloomberg מניית TSMC ירדה ביותר מ-4% במסחר בטייוואן ביום שני, אחרי ש-Nvidia הודיעה שהיא בודקת אם משלוחים של מוצרים מפוקחים לטייוואן עמדו בכללים האמריקאיים. Nvidia ציינה גם השלכות אפשריות על הדיווח הכספי והבקרה הפנימית.",
+   "src": "Bloomberg (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+   "time": "03:31"
+  },
+  {
+   "id": "2026-12-07-ant-falls-amodei-ai-pause",
+   "date": "2026-12-07",
+   "t": [
+    "ANT"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "k": "stock",
+   "title": "Anthropic יורדת כ-2.5% במסחר המוקדם אחרי דברי אמודיי על עצירת AI",
+   "body": "לפי Investing.com המניה ירדה ב-2.46% ל-$122.90 במסחר המוקדם ביום שני. המנכ״ל דריו אמודיי כתב ביום ראשון שיתמוך בעצירת פיתוח AI רק אם תהיה גלובלית, ניתנת לאימות וכוללת את סין, והעריך את הסיכוי לכך כנמוך מאוד. המניה עלתה ביותר מ-30% בשבוע שעבר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
+   "time": "07:54"
+  },
+  {
+   "id": "2026-12-07-mu-bernstein-downgrade",
+   "date": "2026-12-07",
+   "t": [
+    "MU"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "k": "stock",
+   "title": "Bernstein מורידה את Micron ל-Market-Perform",
+   "body": "לפי MarketWatch, האנליסט מארק לי מ-Bernstein הוריד את ההמלצה מ-Outperform ל-Market-Perform, וכתב שהוא צופה עליות מחירים ״מוגבלות״ ב-DRAM רגיל ושיא במחירי DRAM ו-NAND בתוך 6–12 חודשים. המניה ירדה בכ-1% במסחר הלילי.",
+   "src": "MarketWatch (Longbridge)",
+   "url": "https://longbridge.com/en/news/307884160",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-07-asml-deutsche-target-cut",
+   "date": "2026-12-07",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "k": "stock",
+   "title": "Deutsche Bank מורידה את מחיר היעד של ASML ל-€1,750",
+   "body": "Deutsche Bank הוריד את מחיר היעד של ASML ל-€1,750 מ-€2,150, במסגרת הורדת יעדים לשמונה חברות ציוד שבבים אירופיות. האנליסט רוברט סנדרס כתב שהענף נכנס ל״שלב עיכול״ אחרי שנה מחוממת.",
+   "src": "Cailian Press (Longbridge)",
+   "url": "https://longbridge.com/en/news/307874970",
+   "time": "03:16"
+  },
+  {
+   "id": "2026-12-07-spcx-trump-accounts-shares",
+   "date": "2026-12-07",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "IPO",
+   "tone": "neu",
+   "k": "stock",
+   "title": "מאסק: מניות SpaceX ראשונות עשויות להגיע ל-Trump Accounts בתוך שבוע",
+   "body": "לפי Seeking Alpha, אילון מאסק אמר ביום ראשון שמניות SpaceX ראשונות עשויות להיות מחולקות לחשבונות Trump Accounts בתוך שבוע. תקופת החסימה של 180 יום מההנפקה פוקעת ביום שלישי.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4679822-musk-says-first-spacex-shares-could-reach-trump-accounts-within-a-week",
+   "time": "07:59"
+  },
+  {
+   "id": "2026-12-07-msft-nadella-blog-ai-value",
+   "date": "2026-12-07",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "k": "stock",
+   "title": "נאדלה: ״השאלה היא כמה אינטליגנציה המשימה שווה״",
+   "body": "מנכ״ל Microsoft סאטיה נאדלה כתב בבלוג ביום ראשון שיש להתאים את השימוש ב-AI לערך ולעלות של כל משימה, והזהיר מבניית ״מסילת רכבת לשום מקום״. לפי Stocktwits המניה ירדה בשבוע שעבר ב-8.7%, השבוע החלש שלה מאז מרץ 2020.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm",
+   "time": "07:43"
+  },
+  {
+   "id": "2026-12-07-mod-samsung-no-final-decision",
+   "date": "2026-12-07",
+   "t": [
+    "MOD"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "k": "stock",
+   "title": "Samsung: טרם התקבלה החלטה סופית על רכישת Modexus",
+   "body": "Samsung מסרה בדיווח לרגולטור ביום שני שלא קיבלה החלטה סופית לגבי רכישת Modexus ושאין הסכם מחייב. לפי Investing.com המניה עלתה ב-52.88% ל-$217.99 במסחר הלילי, אחרי דיווח Bloomberg על מגעים לעסקה של כ-$15 מיליארד.",
+   "src": "WorldAttention / Investing.com",
+   "url": "https://worldattention.com/stories/samsung-electronics-proposed-acquisition-of-modexus-solutions-da2037f507",
+   "time": "08:39"
+  },
+  {
+   "id": "2026-12-07-shel-rbc-upgrade",
+   "date": "2026-12-07",
+   "t": [
+    "SHEL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "k": "stock",
+   "title": "RBC מעלה את Shell ל-Outperform",
+   "body": "RBC Capital Markets העלה את ההמלצה ל-Outperform מ-Sector Perform ואת מחיר היעד ל-£45 מ-£41, בנימוק שלחברה יש מקום להעלות את הדיבידנד. המניה עלתה ב-1.1% ל-£37.98 בלונדון.",
+   "src": "aktiencheck.de",
+   "url": "https://aktiencheck.de/artikel/shell-aktie-fuehrt-die-aex-gewinner-an-rbc-dreht-auf-outperform-wird-die",
+   "time": "10:46"
+  },
+  {
+   "id": "2026-12-07-tte-rbc-downgrade",
+   "date": "2026-12-07",
+   "t": [
+    "TTE"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "k": "stock",
+   "title": "RBC מורידה את TotalEnergies ל-Sector Perform",
+   "body": "RBC הוריד את ההמלצה על TotalEnergies ל-Sector Perform מ-Outperform והשאיר את מחיר היעד על €90. לפי הדיווח לא פורסם נימוק.",
+   "src": "Goldesel",
+   "url": "https://goldesel.de/aktien/news/totalenergies-aktie-rbc-senkt-rating-auf-sector-perform-kursziel-bleibt-bei-90-euro",
+   "time": "08:20"
+  },
+  {
+   "id": "2026-12-07-bhf-terminates-aquarian-merger",
+   "date": "2026-12-07",
+   "t": [
+    "BHF"
+   ],
+   "tag": "עסקאות",
+   "tone": "neg",
+   "k": "stock",
+   "title": "Brighthouse Financial ביטלה את עסקת המיזוג עם Aquarian",
+   "body": "לפי Reuters, Brighthouse ביטלה את ההסכם להימכר ל-Aquarian Capital תמורת $70 למניה במזומן (כ-$4.1 מיליארד), אחרי ש-Aquarian לא סיפקה התחייבויות מימון מחייבות עד המועד האחרון ב-6 בדצמבר. החברה מסרה שתמשיך לבחון מכירה אפשרית.",
+   "src": "Reuters (Wisevoter)",
+   "url": "https://wisevoter.com/world/us/2026/12/07/brighthouse-financial-ends-aquarian-merger",
+   "time": "09:14"
+  },
+  {
+   "id": "2026-12-07-hmc-shikama-president",
+   "date": "2026-12-07",
+   "t": [
+    "HMC"
+   ],
+   "tag": "הנהלה",
+   "tone": "pos",
+   "k": "stock",
+   "title": "Honda עולה ב-2.3% בטוקיו אחרי דיווח על מינוי נשיא חדש",
+   "body": "לפי Reuters, ה-Nikkei דיווח ש-Honda מתכננת למנות את מהיטו שיקמה, בן 49, לנשיא החל מ-1 באפריל במקום טושיהירו מיבה. המניה נסגרה בטוקיו בעלייה של 2.3% בזמן שהניקיי ירד ב-0.5%; Honda סירבה להגיב.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/honda-shares-rise-29-after-report-shikama-to-become-president-5069836",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-07-alc-goldman-downgrade",
+   "date": "2026-12-07",
+   "t": [
+    "ALC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "k": "stock",
+   "title": "Goldman Sachs מורידה את Alcon ל-Neutral",
+   "body": "Goldman Sachs הוריד את ההמלצה על Alcon ל-Neutral מ-Buy ואת מחיר היעד ל-67 פרנק מ-69, בנימוק של תחרות גוברת. המניה ירדה ב-1.6% במסחר המקדים בשווייץ.",
+   "src": "cash.ch",
+   "url": "https://www.cash.ch/insider-briefing/herunterstufung-privatbank-nicht-langer-heiss-auf-aktien-aus-der-schweiz-990820",
+   "time": "09:13"
+  },
+  {
+   "id": "2026-12-07-nvo-wegovy-pill-denmark",
+   "date": "2026-12-07",
+   "t": [
+    "NVO"
+   ],
+   "tag": "פארמה",
+   "tone": "neu",
+   "k": "stock",
+   "title": "Novo Nordisk תשיק את גלולת ה-Wegovy בדנמרק ב-21 בדצמבר",
+   "body": "לפי Reuters הגלולה תושק בדנמרק ב-21 בדצמבר ובשבדיה ב-24 בדצמבר. מנת הפתיחה של 1.5 מ״ג תעלה 1,374 כתר דני (כ-$201) ל-30 גלולות, מחיר זהה לזריקת ה-Wegovy לפי החברה.",
+   "src": "Reuters (KFGO)",
+   "url": "https://kfgo.com/2026/12/07/novo-nordisk-to-launch-its-wegovy-obesity-pill-in-denmark-on-december-21/",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-07-lly-innovation-day-today",
+   "date": "2026-12-07",
+   "t": [
+    "LLY"
+   ],
+   "tag": "פארמה",
+   "tone": "neu",
+   "k": "stock",
+   "title": "Eli Lilly מקיימת היום את יום המשקיעים Innovation Day",
+   "body": "Eli Lilly תקיים היום בין 16:00 ל-20:00 (שעון ישראל) את אירוע Innovation Day, שיעסוק באסטרטגיית המחקר והפיתוח ובהקצאת ההון, עם שידור פתוח. המניה עלתה בכ-28.7% מתחילת 2026.",
+   "src": "StockTitan / Yahoo Finance",
+   "url": "https://www.stocktitan.net/news/LLY/lilly-to-host-innovation-day-rym9w3ak8j4t.html",
+   "time": "10:55"
+  },
+  {
    "id": "2026-12-07-oil-rises-tanker-attacks",
    "date": "2026-12-07",
    "t": [],
