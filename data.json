@@ -135317,6 +135317,21 @@
  },
  "news": [
   {
+   "id": "2026-12-08-aten-cyber-rally",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "ATEN"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "A10 Networks עולה כ-11% בלי חדשות מהחברה, בהתאוששות מניות הסייבר",
+   "body": "לפי GuruFocus, המניה עלתה ב-6.5% ל-$38.98 כבר בשעה הראשונה של המסחר, בלי הודעה של החברה שמסבירה את המהלך, יחד עם עליות ב-Fortinet, CrowdStrike ו-Cloudflare. ביום שני B. Riley התחילה לסקר את המניה בהמלצת Buy ויעד $45.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9245105/why-a10-networks-aten-stock-is-up-today-cybersecurity-rally-lifts-shares",
+   "time": "17:30"
+  },
+  {
    "id": "2026-12-08-tsla-battery-chief",
    "date": "2026-12-08",
    "k": "stock",
