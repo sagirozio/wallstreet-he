@@ -135317,6 +135317,35 @@
  },
  "news": [
   {
+   "id": "2026-12-08-chtr-ceo-ubs-rally",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "CHTR"
+   ],
+   "tag": "הנהלה",
+   "tone": "pos",
+   "title": "Charter עולה בכ-9% ביום שני ברציפות אחרי דברי המנכ״ל על Starlink ו-Cox",
+   "body": "המניה נסחרה ב-$175 בתחילת המסחר, עלייה של 9.4% אחרי זינוק של כ-6% אתמול. בכנס UBS אמר המנכ״ל כריס וינפרי שהחברה לא רואה כרגע השפעה מהותית מ-Starlink של SpaceX, והצביע על כ-$1 מיליארד בתועלות ממיזוג Cox ועל $2 מיליארד בחיסכון נוסף בעלויות.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/charter-communications-stock-jumps-after-ceo-cox-starlink-comments-2026-12-08",
+   "time": "16:46"
+  },
+  {
+   "id": "2026-12-08-trump-nvidia-post",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ב-Truth Social: Nvidia \"אולי החברה החשובה בעולם\"",
+   "body": "בפוסט ב-Truth Social אימץ הנשיא טראמפ דברים של הסנטור טד קרוז וכתב: \"אנחנו במרוץ לסופר-אינטליגנציה, ו-Nvidia היא (הייתה!) אולי החברה החשובה ביותר בעולם\". לפי Yahoo Finance, המניה הייתה בדרך לפתוח בעלייה של כ-1% ולשבור רצף של ארבעה ימי ירידות שבהם איבדה כ-16%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+   "time": "15:38"
+  },
+  {
    "id": "2026-12-08-treasury-iran-shipping-sanctions",
    "date": "2026-12-08",
    "t": [],
