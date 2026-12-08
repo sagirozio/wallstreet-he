@@ -135019,6 +135019,35 @@
  },
  "news": [
   {
+   "id": "2026-12-08-us-futures-nasdaq-up-asia",
+   "date": "2026-12-07",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "החוזים על הנאסד״ק עולים ב-0.6%, Nvidia עולה כ-2% במסחר הלילה",
+   "body": "לפי Bloomberg, החוזים על נאסד״ק 100 עלו ב-0.6% והחוזים על ה-S&P 500 ב-0.2% נכון ל-13:39 שעון טוקיו, ו-Nvidia עלתה כ-2% במסחר הלילה אחרי ארבעה ימי ירידות. ההאנג סנג עלה ב-1% והשנגחאי ב-0.9%, הטופיקס ירד ב-0.2%; תשואת ה-10 שנים האמריקאית יציבה ב-4.99% וה-WTI ירד ב-0.4% ל-$81.27.",
+   "src": "Bloomberg (swissinfo)",
+   "url": "https://www.swissinfo.ch/eng/nasdaq-futures-rise-as-ai-trade-steadies,-oil-dips:-markets-wrap/92503536",
+   "time": "06:47"
+  },
+  {
+   "id": "2026-12-07-crwv-jane-street-3b",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "CRWV"
+   ],
+   "tag": "גיוס הון",
+   "tone": "neu",
+   "title": "CoreWeave מגייסת כ-$3 מיליארד מ-Jane Street במניות ובכתבי אופציה",
+   "body": "לפי התשקיף המקדמי, CoreWeave מוכרת ל-Jane Street יחידות ב-$60 ליחידה: 7 מיליון מניות ו-43 מיליון כתבי אופציה במימוש מוקדם, כל אחד עם כתב אופציה נוסף במימוש של $95 עד 2031. התמורה נטו כ-$2.96 מיליארד והדילול 8.8%, ועד 17.6% אם כל כתבי האופציה יומשו; לפי Bloomberg, הכסף יממן את פעילות החברה עד סוף השנה הבאה.",
+   "src": "StockAnalysis / Bloomberg",
+   "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/",
+   "time": "15:49"
+  },
+  {
    "id": "2026-12-07-china-nov-trade",
    "date": "2026-12-07",
    "t": [],
