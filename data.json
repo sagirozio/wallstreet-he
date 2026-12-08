@@ -4304,96 +4304,160 @@
  },
  "reports": [
   {
+   "id": "ASO-2026-12",
+   "t": "ASO",
+   "co": "Academy Sports and Outdoors",
+   "sector": "צריכה מחזורית",
+   "date": "2026-12-08",
+   "q": "Q3 FY26",
+   "epsAct": 1.29,
+   "epsEst": 1.33,
+   "epsYoy": 13.2,
+   "epsBasis": "מתואם",
+   "revAct": 1.4447,
+   "revEst": 1.46,
+   "revYoy": 4.4,
+   "guide": "raised",
+   "guideText": "לשנה: מכירות של $6.33–6.39 מיליארד (מ-$6.23–6.355 מיליארד), צמיחה של 1%–2% בחנויות זהות (מ-0%–2%) ורווח מתואם של $6.55–6.95 למניה (מ-$6.50–6.90).",
+   "note": "המכירות בחנויות זהות עלו ב-0.5% והרווח הגולמי ירד ל-35.3% מ-35.7%. הרווח לפי GAAP עלה ב-12.4% ל-$1.18 למניה. הצפי לפי Finnhub.",
+   "react": "",
+   "hook": "תחזית מוגבהת אחרי רבעון של צמיחה קלה.",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001817358/000181735826000160/exhibit991pressreleaseq320.htm"
+  },
+  {
+   "id": "THO-2026-12",
+   "t": "THO",
+   "co": "Thor Industries",
+   "sector": "צריכה מחזורית",
+   "date": "2026-12-08",
+   "q": "Q1 FY27",
+   "epsAct": 0.03,
+   "epsEst": null,
+   "epsYoy": -92.7,
+   "epsBasis": "GAAP",
+   "revAct": 2.1259,
+   "revEst": null,
+   "revYoy": -11.0,
+   "guide": "below",
+   "guideText": "לשנת 2027: הכנסות של $8.5–9.0 מיליארד ורווח של $2.00–3.00 למניה, בהנחה של כ-270 אלף קרוואנים שיימכרו בצפון אמריקה ב-2027; לפי GuruFocus הצפי היה $9.64 מיליארד ו-$3.51.",
+   "note": "ההכנסות מקרוואנים נגררים בצפון אמריקה ירדו ב-12.7%, ממונעים ב-14.0% ובאירופה ב-6.7%; הרווח הגולמי ירד ל-11.7% מ-13.4%. צבר ההזמנות בנגררים עלה ב-20.1%, ובממונעים ירד ב-42.5%. הצפי שונה בין המקורות ($0.19 לפי GuruFocus, $0.16 לפי Finnhub), ולכן לא הוצג; הרווח נמוך משניהם.",
+   "react": "",
+   "hook": "הרווח נמחק כמעט לגמרי, והתחזית לשנה מתחת לצפי.",
+   "call": [
+    "המנכ״ל בוב מרטין: שוק הקרוואנים הקמעונאי ״נשאר תחת לחץ״ ברבעון (לפי ההודעה לבורסה).",
+    "סמנכ״ל התפעול טוד וולפר: החברה מנהלת את הייצור בהתאם למלאי הסוחרים, שירד ב-8.8% עד 31 באוקטובר."
+   ],
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000038/thoq1fy27-earningsrelease.htm"
+  },
+  {
+   "id": "AZO-2026-12",
+   "t": "AZO",
+   "co": "AutoZone",
+   "sector": "צריכה מחזורית",
+   "date": "2026-12-08",
+   "q": "Q1 FY27",
+   "epsAct": 37.51,
+   "epsEst": null,
+   "epsYoy": 20.8,
+   "epsBasis": "GAAP",
+   "revAct": 4.9615,
+   "revEst": null,
+   "revYoy": 7.2,
+   "guide": "none",
+   "guideText": "החברה לא נותנת תחזית כספית; היא מתכננת לפתוח כ-350 חנויות נוספות בהמשך השנה.",
+   "note": "המכירות בחנויות זהות בארה״ב עלו ב-3.5%, ובחו״ל ב-7.8% (5.1% במטבע קבוע). הרווח הגולמי עלה ב-170 נקודות בסיס ל-52.7%, בעיקר בזכות השפעת LIFO, והרווח התפעולי עלה ב-14.7%. החברה רכשה מניות ב-$876.6 מיליון. הצפי שונה בין המקורות ($35.24 לפי Investing.com, $35.51 לפי GuruFocus), ולכן לא הוצג; הרווח מעל שניהם.",
+   "react": "המניה עלתה בכ-2.6% עד 4% במסחר המקדים (לפי Unusual Whales ו-Seeking Alpha).",
+   "hook": "ההאצה במכירות לצרכנים הפרטיים (DIY) הובילה לרווח מעל הצפי.",
+   "call": [
+    "המנכ״ל פיל דניאלי: שני המגזרים הציגו ביצועים טובים והאיצו לעומת הרבעון הקודם (לפי ההודעה לבורסה).",
+    "לדבריו, בפעילות ה-DIY בארה״ב נרשם שיפור במספר העסקאות, והחברה ממשיכה להתמקד בהגדלת נתח השוק."
+   ],
+   "delta": "המכירות בחנויות זהות בארה״ב עלו ב-3.5%, לעומת 4.8% ברבעון המקביל אשתקד, אבל ההנהלה מדווחת על האצה לעומת הרבעון הקודם.",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000866787/000117184326007951/exh_991.htm"
+  },
+  {
    "id": "CNM-2026-12",
    "t": "CNM",
-   "co": "Core & Main, Inc.",
+   "co": "Core & Main",
    "sector": "תעשייה",
    "date": "2026-12-08",
-   "q": "Q3 FY27",
+   "q": "Q3 FY26",
    "epsAct": 0.91,
    "epsEst": 0.9,
-   "epsYoy": null,
+   "epsYoy": 2.2,
    "epsBasis": "מתואם",
    "revAct": 2.125,
    "revEst": 2.1752,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "revYoy": 3.1,
+   "guide": "given",
+   "guideText": "ל-2026 (חזרה על התחזית שעודכנה בנובמבר): מכירות של $7.8–7.9 מיליארד, EBITDA מתואם של $950–960 מיליון ותזרים מפעילות של 60%–70% מה-EBITDA.",
+   "note": "הרווח הגולמי ירד ל-27.0% מ-27.2%, וה-EBITDA המתואם ירד מעט ל-$272 מיליון. החברה רכשה מניות ב-$171 מיליון ברבעון, השלימה שלוש רכישות ברבעון ועוד אחת אחריו.",
    "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/CNM",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001856525/000185652526000099/cnmq32026earningspressrele.htm",
+   "hook": "מכירות מתחת לצפי, רכישה עצמית בשיא."
   },
   {
    "id": "GIII-2026-12",
    "t": "GIII",
-   "co": "G-III Apparel Group, LTD.",
-   "sector": "",
+   "co": "G-III Apparel",
+   "sector": "צריכה מחזורית",
    "date": "2026-12-08",
-   "q": "Q3 FY26",
+   "q": "Q3 FY27",
    "epsAct": 1.53,
    "epsEst": 1.45,
-   "epsYoy": null,
+   "epsYoy": -19.5,
    "epsBasis": "מתואם",
    "revAct": 0.9326,
    "revEst": 0.8854,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "revYoy": -5.7,
+   "guide": "given",
+   "guideText": "לשנה: מכירות של כ-$2.85 מיליארד (כולל כ-$160 מיליון מ-Marc Jacobs) ורווח מתואם של $2.05–2.15 למניה; לפי GAAP $3.40–3.50.",
+   "note": "בלי Marc Jacobs המכירות הסתכמו ב-$868.7 מיליון. הרווח לפי GAAP ירד ל-$0.92 מ-$1.84. החברה צופה רבעון רביעי זהיר יותר בגלל ביקוש חלש למוצרי חורף.",
    "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/GIII",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000821002/000110465926135408/giii-ex99d1.htm",
+   "hook": "ביקוש חלש למוצרי חורף מעיב על הרבעון הרביעי."
   },
   {
    "id": "KFY-2026-12",
    "t": "KFY",
    "co": "Korn Ferry",
-   "sector": "",
+   "sector": "תעשייה",
    "date": "2026-12-08",
    "q": "Q2 FY27",
    "epsAct": 1.42,
    "epsEst": 1.38,
-   "epsYoy": null,
+   "epsYoy": 7,
    "epsBasis": "מתואם",
    "revAct": 0.8878,
    "revEst": 0.8813,
    "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "given",
+   "guideText": "לרבעון השלישי: הכנסות עמלות של $885–915 מיליון, רווח מתואם של $1.30–1.40 למניה ומרווח EBITDA מתואם של 17.4%–17.5%.",
+   "note": "הכנסות העמלות הסתכמו ב-$887.8 מיליון והרווח לפי GAAP ב-$0.80 למניה; מרווח ה-EBITDA המתואם 17.1%. החברה הכריזה על דיבידנד רבעוני של $0.55.",
    "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/KFY",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000056679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
+   "hook": "רווח מעל הצפי, תחזית נמוכה יותר לרבעון הבא."
   },
   {
    "id": "OLLI-2026-12",
    "t": "OLLI",
-   "co": "Ollie's Bargain Outlet Holdings",
-   "sector": "",
+   "co": "Ollie's Bargain Outlet",
+   "sector": "צריכה מחזורית",
    "date": "2026-12-08",
    "q": "Q3 FY26",
    "epsAct": 0.8,
-   "epsEst": 0.79,
-   "epsYoy": null,
+   "epsEst": null,
+   "epsYoy": 6.7,
    "epsBasis": "מתואם",
    "revAct": 0.6802,
-   "revEst": 0.6916,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/OLLI",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revEst": null,
+   "revYoy": 10.8,
+   "guide": "raised",
+   "guideText": "לשנה: מכירות של $2.942–2.949 מיליארד (מ-$2.928–2.941 מיליארד), צמיחה של 0.3%–0.6% בחנויות זהות (מ-0%–0.5%), רווח מתואם של $4.63–4.67 למניה (מ-$4.57–4.65) ורכישה עצמית של כ-$250 מיליון (מ-$175 מיליון). התחזית כוללת $28.4 מיליון החזרי מכסי IEEPA.",
+   "note": "המכירות בחנויות זהות עלו ב-1.1%, ונפתחו 33 חנויות חדשות (718 בסך הכול). הרווח הגולמי ירד ב-40 נקודות בסיס ל-40.9%. הצפי שונה בין המקורות (Investing.com: $0.77 ו-$677 מיליון; Finnhub: $0.79 ו-$692 מיליון), ולכן לא הוצג; הרווח מעל שניהם.",
+   "react": "המניה ירדה ביותר מ-10% במסחר המקדים (לפי Investing.com).",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001639300/000114036126047283/ef20087253_ex99-1.htm",
+   "hook": "העלאת תחזית שלא הספיקה: המניה יורדת 10%."
   },
   {
    "id": "SAIL-2026-12",
@@ -4404,65 +4468,70 @@
    "q": "Q3 FY27",
    "epsAct": 0.08,
    "epsEst": 0.08,
-   "epsYoy": null,
+   "epsYoy": 0,
    "epsBasis": "מתואם",
    "revAct": 0.3286,
    "revEst": 0.3349,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/SAIL",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revYoy": 16.6,
+   "guide": "given",
+   "guideText": "לרבעון הרביעי: הכנסות של $350.5–354.5 מיליון, ARR של $1.385–1.395 מיליארד ורווח מתואם של $0.10–0.11 למניה. לשנה: הכנסות של $1.268–1.272 מיליארד (צמצום הטווח מ-$1.265–1.275 מיליארד), רווח תפעולי מתואם של $245–246 מיליון (לעומת $239–244 מיליון) ורווח מתואם של $0.32–0.33 למניה.",
+   "note": "ה-ARR הכולל עלה ב-25% ל-$1.30 מיליארד, וה-ARR של ה-SaaS זינק ב-37% ל-$916 מיליון. ההכנסות ממנויים עלו ב-18% ל-$313.2 מיליון; ההפסד לפי GAAP היה $0.09 למניה, והתזרים החופשי $46.8 מיליון. ה-ARR מבוסס AI עבר את יעד ה-$100 מיליון לסוף השנה.",
+   "react": "לפי Unusual Whales המניה עלתה בכ-1.9% במסחר המקדים (07:44 שעון ניו יורק).",
+   "ir": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+   "hook": "ה-ARR של ה-SaaS האיץ לצמיחה של 37%.",
+   "call": [
+    "המנכ״ל מארק מקליין: אבטחת זהויות היא ״עמוד תווך מרכזי״ באבטחת AI (לפי ההודעה לבורסה).",
+    "לדבריו, אבטחת זהויות שאינן אנושיות הפכה להכרח עסקי עם האצת מתקפות הסייבר מבוססות AI, ומהווה רוח גבית לפלטפורמה.",
+    "החברה חזרה על יעדי שנת 2029 שהציגה ביום המשקיעים ביוני 2026."
+   ],
+   "delta": "החברה העלתה את תחזית הרווח התפעולי לשנה וצמצמה את טווח ההכנסות; מהרבעון הרביעי ה-ARR יחושב לפי שער החליפין ביום העסקה."
   },
   {
    "id": "SUNB-2026-12",
    "t": "SUNB",
-   "co": "Sunbelt Rentals Holdings, Inc.",
+   "co": "Sunbelt Rentals",
    "sector": "תעשייה",
    "date": "2026-12-08",
    "q": "Q2 FY27",
    "epsAct": 1.42,
    "epsEst": 1.3,
-   "epsYoy": null,
+   "epsYoy": 16.4,
    "epsBasis": "מתואם",
    "revAct": 3.341,
    "revEst": 3.2973,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/SUNB",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revYoy": 12.8,
+   "guide": "raised",
+   "guideText": "לשנה: צמיחה של 10.5%–12.5% בהכנסות (מ-6%–9%), 12%–14% בהכנסות מהשכרה (מ-7%–10%), EBITDA מתואם של $5.15–5.27 מיליארד (מ-$4.92–5.12 מיליארד) והשקעה נטו בציוד להשכרה של $2.8–3.2 מיליארד.",
+   "note": "ההכנסות מהשכרה עלו ב-13.8% ל-$3.14 מיליארד, וה-EBITDA המתואם ב-11.2% ל-$1.47 מיליארד (מרווח של 43.9% מול 44.5%). הרווח לפי GAAP עלה ל-$1.22 למניה מ-$1.03; התזרים החופשי מתחילת השנה ירד ל-$153 מיליון מ-$1.01 מיליארד.",
+   "react": "המניה עלתה בכ-1.8% במסחר המקדים (לפי Unusual Whales).",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0002083785/000162828026077802/sunbeltpressrelease-q2fy27.htm",
+   "hook": "רבעון שיא והעלאה חדה של תחזית ההכנסות.",
+   "call": [
+    "המנכ״ל ברנדן הורגן: הביקוש היה חזק במגוון שווקים, כולל פרויקטי ענק, אנרגיה ואירועים (לפי ההודעה לבורסה).",
+    "הבנייה המקומית שאינה למגורים הייתה יציבה עם ביקוש בריא."
+   ],
+   "delta": "זו העלאת התחזית השנייה ברציפות; ההשקעה בצי הציוד הוגדלה ב-$400 מיליון."
   },
   {
    "id": "UNFI-2026-12",
    "t": "UNFI",
-   "co": "United Natural Foods, Inc.",
+   "co": "United Natural Foods",
    "sector": "צריכה בסיסית",
    "date": "2026-12-08",
    "q": "Q1 FY27",
    "epsAct": 0.81,
    "epsEst": 0.69,
-   "epsYoy": null,
+   "epsYoy": 44.6,
    "epsBasis": "מתואם",
    "revAct": 7.777,
    "revEst": 7.9574,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "revYoy": -0.8,
+   "guide": "given",
+   "guideText": "ל-2027 (ללא שינוי): מכירות של $31.2–31.8 מיליארד, EBITDA מתואם של $730–780 מיליון ורווח מתואם של $3.00–3.50 למניה.",
+   "note": "ה-EBITDA המתואם עלה ב-7.8% ל-$180 מיליון, והרווח לפי GAAP היה $0.82 למניה מול הפסד של $0.06 לפני שנה.",
    "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/UNFI",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001020859/000102085926000037/unfi1q27-earningsrelease.htm",
+   "hook": "קפיצה ברווח למרות ירידה במכירות."
   },
   {
    "id": "TOL-2026-12",
@@ -46075,7 +46144,7 @@
   }
  ],
  "overview": {
-  "asOf": "08.12.2026 · 14:55",
+  "asOf": "08.12.2026 · 15:45",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46134,24 +46203,24 @@
   ],
   "brief": [
    {
-    "h": "לפני הפתיחה: החוזים בעליות לקראת הפד",
+    "h": "לפני הפתיחה: החוזים עולים, הפד מתכנס",
     "tone": "neu",
-    "t": "החוזים עולים בהובלת השבבים אחרי שה-S&P 500 נסגר ביום שני ב-7,222.56 נקודות; הפד פותח ישיבה בת יומיים, משרד האוצר מוכר היום אג״ח ל-10 שנים ב-$39 מיליארד, ובסנט יקיים ב-16:30 מסיבת עיתונאים על הסנקציות."
+    "t": "אחרי סגירה ב-7,222.56 נקודות ב-S&P 500, החוזים על המדד עולים בכ-0.4% ועל הנאסד״ק 100 בכ-0.6%, ו-Nvidia עולה בכ-2.4% אחרי ירידה של 16% בארבעה ימים; הפד פותח ישיבה בת יומיים, ונתוני הסחר והפריון מתפרסמים ב-15:30."
    },
    {
-    "h": "BKV ו-SailPoint מובילות במסחר המקדים",
+    "h": "AutoZone, SailPoint ו-Sunbelt עולות אחרי הדוחות",
     "tone": "pos",
-    "t": "BKV עולה אחרי שביטלה הנפקת מניות של $475 מיליון; SailPoint עולה בכ-11% אחרי דוח עם ARR של $1.30 מיליארד (+25%) ו-ARR של SaaS שזינק ב-37%."
+    "t": "AutoZone הרוויחה $37.51 למניה (+21%) והמניה עלתה בכ-2.6% במסחר המקדים; SailPoint דיווחה על ARR של $1.30 מיליארד (+25%), ו-Sunbelt העלתה את תחזית צמיחת ההכנסות ל-10.5%–12.5%."
    },
    {
-    "h": "Toll Brothers ו-J&J יורדות על תחזיות",
+    "h": "Toll, Ollie's ו-Thor יורדות",
     "tone": "neg",
-    "t": "Toll Brothers יורדת בכ-9% אחרי רווח למניה של $4.11 מול צפי של כ-$4.85; J&J יורדת אחרי תחזית רווח למניה ל-2027 של $10.90–$11.10 מול צפי של $11.55, ו-AutoZone עקפה את התחזיות עם $37.51 מול $35.24."
+    "t": "Toll Brothers יורדת בכ-9% אחרי החטאה ברווח, Ollie's ביותר מ-10% למרות העלאת תחזית, ו-Thor הרוויחה רק $0.03 למניה מול צפי של $0.19; J&J יורדת בכ-2.7% על תחזית 2027."
    },
    {
-    "h": "NFIB: אופטימיות העסקים הקטנים בשפל",
-    "tone": "neg",
-    "t": "מדד NFIB ירד בנובמבר ל-95.2 מ-97.8, מול תחזית של 98.4, הרמה הנמוכה ביותר מאז אוקטובר 2024."
+    "h": "הנפט מתהפך לעלייה על רקע הורמוז",
+    "tone": "neu",
+    "t": "ה-Brent עלה ב-0.85% ל-$90.65 אחרי דיווח על ארבע מכליות שעלו על מוקשים, ומלאי הנפט האסטרטגי של ארה״ב ירד ל-267.1 מיליון חביות, השפל מאז 1982."
    },
    {
     "h": "השבתת הממשל: הדדליין ביום שישי",
@@ -46228,7 +46297,7 @@
    "from": 21.96,
    "note": "לפי נתוני הסגירה, המדד עלה ל-23.26 מ-21.67 ביום שישי, הרמה הגבוהה מאז סוף נובמבר; לפי FRED הוא נסגר ב-21.96 ב-30.11."
   },
-  "rev": 202612081455,
+  "rev": 202612081545,
   "market": {
    "note": "סגירה ביום שני, 7.12.2026: הנאסד״ק ירד ב-1.49% בהובלת Tesla (כ-‎-10%, אחרי סיום מגעי המיזוג עם SpaceX) ו-Nvidia (כ-‎-5%, אחרי דחיית ה-10-Q). עשרה מ-11 הסקטורים ירדו – הטכנולוגיה ב-2.24% – ורק התקשורת עלתה. לפי Invezz ו-Investrade.",
    "idx": [
@@ -46412,7 +46481,7 @@
       "rev": 2.28
      }
     ],
-    "econ": ""
+    "econ": "15:30 מאזן הסחר (אוקטובר) ופריון ועלויות עבודה (רבעון 3); הפד פותח ישיבה בת יומיים; מכרז אג״ח ל-10 שנים"
    },
    {
     "d": "רביעי 9.12",
@@ -46472,7 +46541,7 @@
       "rev": 0.28
      }
     ],
-    "econ": ""
+    "econ": "21:00 החלטת הריבית של הפד ומסיבת עיתונאים של וורש"
    },
    {
     "d": "חמישי 10.12",
@@ -135225,7 +135294,95 @@
  },
  "news": [
   {
-   "id": "2026-12-08-olli-q3",
+   "id": "2026-12-08-eu-dma-aws-azure-gatekeepers",
+   "date": "2026-12-08",
+   "t": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "האיחוד האירופי הגדיר את AWS ו-Azure ״שומרי סף״ לפי חוק השווקים הדיגיטליים",
+   "body": "הנציבות האירופית הגדירה היום את שירותי הענן של Amazon ו-Microsoft כ״שומרי סף״ ראשונים בתחום הענן לפי ה-DMA, ונתנה להן שישה חודשים לעמוד בחובות החוק. Amazon הודיעה שתערער לבתי המשפט של האיחוד, ו-Microsoft טענה שההחלטה מתעלמת מהכוח הגובר של Google Cloud.",
+   "src": "European Commission, Reuters (StockAnalysis)",
+   "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+   "time": "12:52"
+  },
+  {
+   "id": "2026-12-08-oil-reverses-hormuz-mines",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט התהפך לעלייה: ה-Brent ב-$90.65 אחרי פגיעות במכליות בהורמוז",
+   "body": "לפי Reuters, ה-Brent עלה ב-0.85% ל-$90.65 וה-WTI ב-1.05% ל-$82.45 אחרי שירדו לשפל של שבועיים, לאחר שמשמרות המהפכה דיווחו שארבע מכליות עלו על מוקשים במצר הורמוז. מלאי השמירה האסטרטגי של ארה״ב ירד ב-3.4 מיליון חביות ל-267.1 מיליון, הרמה הנמוכה ביותר מאז 1982.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+   "time": "13:43"
+  },
+  {
+   "id": "2026-12-08-premarket-nvda-rebound-jnj-tol",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA",
+    "JNJ",
+    "TOL",
+    "TSLA"
+   ],
+   "tag": "טרום מסחר",
+   "tone": "neu",
+   "title": "טרום המסחר: Nvidia מתאוששת ב-2.4%, Toll Brothers יורדת 9%",
+   "body": "לפי Investing.com, Nvidia עלתה בכ-2.4% במסחר המקדים אחרי ירידה של יותר מ-16% בארבעה ימי מסחר; J&J ירדה בכ-2.7%, Tesla בכ-1.5% ו-Toll Brothers בכ-9% אחרי הדוח. החוזים על ה-S&P 500 עלו בכ-0.4% ועל הנאסד״ק 100 בכ-0.6% (Stocktwits).",
+   "src": "Investing.com, Stocktwits",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-rebounds-cogent-plunges-on-fda-safety-requirements-5073374",
+   "time": "14:14"
+  },
+  {
+   "id": "2026-12-08-new-street-upgrades-chip-equipment",
+   "date": "2026-12-08",
+   "t": [
+    "AMAT",
+    "LRCX",
+    "KLAC",
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "New Street מעלה את יצרניות ציוד השבבים ל-Buy; המניות עולות במסחר הלילה",
+   "body": "New Street Research העלתה את Applied Materials, Lam Research, KLA ו-ASML מ-Neutral ל-Buy, בטענה שהתמחור התנרמל, וצופה שההוצאה על ציוד לייצור שבבים תגדל יותר מפי שניים ל-$349 מיליארד עד 2029. מניות Lam, Applied ו-KLA עלו בכ-1.7%–3% במסחר הלילה.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/why-are-chip-equipment-stocks-lrcx-amat-klac-rising-overnight/cN50SK8R9uz",
+   "time": "10:56"
+  },
+  {
+   "id": "2026-12-08-nvidia-counsel-testimony-supermicro",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA",
+    "SMCI"
+   ],
+   "tag": "Nvidia",
+   "tone": "neg",
+   "title": "היועץ המשפטי של Nvidia העיד: חסמנו כמה עסקאות של Super Micro",
+   "body": "בעדות בפני שתי ועדות של בית הנבחרים, שפורסמה ביום שני, אמר טים טטר ש-Nvidia חסמה כמה עסקאות אפשריות של Super Micro בגלל חשש לגבי לקוחות הקצה, ושעדכן את ג׳נסן הואנג מיד אחרי ההחלטה מאוקטובר 2025 לחסום מכירות ל-Megaspeed. הדברים סותרים את גרסת הואנג, שאמר שאינו זוכר מתי עודכן.",
+   "src": "Seeking Alpha (TradingView)",
+   "url": "https://www.tradingview.com/news/seekingalpha:08866537c094b:0-nvidia-blocked-certain-super-micro-deals-over-end-user-concerns-top-lawyer-testifies/",
+   "time": "04:43"
+  },
+  {
+   "id": "2026-12-08-el-nino-household-costs",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "ארגון המטאורולוגיה: אל ניניו החזק ביותר מאז 1950; מודי׳ס מעריכה עלות של $2,340 למשק בית",
+   "body": "לפי TheStreet, ארגון המטאורולוגיה העולמי קבע שאירוע אל ניניו הנוכחי הוא החזק ביותר מאז תחילת הרישום ב-1950. מארק זנדי מ-Moody's Analytics מעריך את העלות הממוצעת למשק בית אמריקאי בכ-$2,340, לעומת $2,000 לפני חודשיים.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/portfolio/toll-brothers-big-miss-showcases-weak-housing-demand-8-key-items-shaping-the-stock-market-tuesday",
+   "time": "15:04"
+  },
+  {
+   "id": "2026-12-08-olli-q3-shares-sink",
    "date": "2026-12-08",
    "k": "stock",
    "t": [
@@ -135233,11 +135390,326 @@
    ],
    "tag": "דוחות",
    "tone": "neg",
-   "title": "Ollie's יורדת בכ-9.5% במסחר המקדים אחרי דוח הרבעון השלישי",
-   "body": "Ollie's Bargain Outlet דיווחה על הכנסות של $680.2 מיליון (+10.8%) ורווח מתואם של $0.80 למניה, לעומת צפי של $0.79 ו-$678 מיליון לפי GuruFocus; המכירות בחנויות זהות עלו ב-1.1%. החברה העלתה את תחזית הרווח השנתית ל-$4.63–$4.67 למניה (מ-$4.57–$4.65). לפי GuruFocus, לא פורסמה ידיעה שמסבירה את הירידה.",
-   "src": "Ollie's / GuruFocus",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001639300/000114036126047283/ef20087253_ex99-1.htm",
-   "time": "14:45"
+   "title": "Ollie's יורדת בכ-10% במסחר המקדים למרות העלאת התחזית",
+   "body": "Ollie's הרוויחה $0.80 למניה בהכנסות של $680.2 מיליון (+10.8%), מעל הצפי של $0.77 ו-$677 מיליון לפי Investing.com, והמכירות בחנויות זהות עלו ב-1.1%. היא העלתה את תחזית הרווח השנתית ל-$4.63–$4.67 (הצפי: $4.63) ואת הרכישה העצמית המתוכננת ל-כ-$250 מיליון; המניה ירדה ביותר מ-10% במסחר המקדים.",
+   "src": "Investing.com, SEC",
+   "url": "https://www.investing.com/news/earnings/ollies-shares-sink-10-premarket-as-raised-outlook-underwhelms-5073411",
+   "time": "14:20"
+  },
+  {
+   "id": "2026-12-08-tho-q1-profit-plunges",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "THO"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Thor Industries: הרווח צנח ל-3 סנט למניה, התחזית לשנה מתחת לצפי",
+   "body": "Thor הרוויחה $0.03 למניה ברבעון הראשון מול $0.41 לפני שנה, וההכנסות ירדו ב-11% ל-$2.13 מיליארד; לפי GuruFocus הצפי היה $0.19. החברה צופה לשנה הכנסות של $8.5–$9.0 מיליארד ורווח של $2.00–$3.00 למניה, מתחת לצפי של $9.64 מיליארד ו-$3.51, והמנכ״ל אמר ששוק הקרוואנים ״נשאר תחת לחץ״.",
+   "src": "SEC, GuruFocus",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000038/thoq1fy27-earningsrelease.htm",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-08-sunb-q2-raises-guidance",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "SUNB"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Sunbelt Rentals מעלה את תחזית השנה אחרי רבעון שיא",
+   "body": "ההכנסות של Sunbelt Rentals עלו ב-12.8% ל-$3.34 מיליארד והרווח המתואם ל-$1.42 למניה מ-$1.22. החברה העלתה את תחזית צמיחת ההכנסות לשנה ל-10.5%–12.5% (מ-6%–9%) ואת ה-EBITDA המתואם ל-$5.15–$5.27 מיליארד; המניה עלתה בכ-1.8% במסחר המקדים לפי Unusual Whales.",
+   "src": "SEC, Unusual Whales",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002083785/000162828026077802/sunbeltpressrelease-q2fy27.htm",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-08-cnm-q3-reaffirms",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "CNM"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Core & Main: מכירות של $2.13 מיליארד, החברה חוזרת על התחזית",
+   "body": "המכירות של Core & Main עלו ב-3.1% ל-$2.13 מיליארד והרווח המתואם ל-$0.91 למניה, והחברה חזרה על תחזית מכירות של $7.8–$7.9 מיליארד ל-2026. ברבעון היא רכשה מניות ב-$171 מיליון, שיא שלישי ברציפות; המנכ״ל ציין ביקוש עמיד מהרשויות המקומיות ונתח שוק במרכזי נתונים.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001856525/000185652526000099/cnmq32026earningspressrele.htm",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-08-kfy-q2-results",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "KFY"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Korn Ferry: רווח מתואם של $1.42 למניה, תחזית זהירה לרבעון הבא",
+   "body": "הכנסות העמלות של Korn Ferry הסתכמו ב-$887.8 מיליון והרווח המתואם ב-$1.42 למניה, עלייה של 7% לפי החברה. לרבעון השלישי היא צופה הכנסות עמלות של $885–$915 מיליון ורווח מתואם של $1.30–$1.40 למניה, והכריזה על דיבידנד רבעוני של $0.55.",
+   "src": "SEC, Fintel",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000056679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-08-unfi-q1-eps-jumps",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "UNFI"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "United Natural Foods: הרווח המתואם קפץ ב-45%, התחזית נשמרה",
+   "body": "UNFI הרוויחה $0.81 למניה במונחים מתואמים, מול $0.56 לפני שנה, אף שהמכירות ירדו ב-0.8% ל-$7.78 מיליארד. החברה חזרה על תחזית 2027: מכירות של $31.2–$31.8 מיליארד ורווח מתואם של $3.00–$3.50 למניה.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001020859/000102085926000037/unfi1q27-earningsrelease.htm",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-08-giii-cautious-q4",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "GIII"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "G-III צופה רבעון רביעי זהיר בגלל ביקוש חלש למוצרי חורף",
+   "body": "המכירות של G-III ירדו ב-5.7% ל-$932.6 מיליון והרווח המתואם ל-$1.53 למניה מ-$1.90. החברה צופה לשנה מכירות של כ-$2.85 מיליארד ורווח מתואם של $2.05–$2.15 למניה, והמנכ״ל מוריס גולדפרב הסביר את הזהירות בביקוש חלש יותר למוצרי מזג אוויר קר.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000821002/000110465926135408/giii-ex99d1.htm",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-08-aso-q3-raises-outlook",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "ASO"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Academy Sports מעלה את תחזית השנה",
+   "body": "המכירות של Academy Sports עלו ב-4.4% ל-$1.44 מיליארד, המכירות בחנויות זהות ב-0.5%, והרווח המתואם ב-13% ל-$1.29 למניה. החברה העלתה את תחזית המכירות ל-$6.33–$6.39 מיליארד ואת תחזית הרווח המתואם ל-$6.55–$6.95 למניה.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001817358/000181735826000160/exhibit991pressreleaseq320.htm",
+   "time": "15:40"
+  },
+  {
+   "id": "2026-12-08-aon-guidance-usi",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "AON"
+   ],
+   "tag": "תחזית",
+   "tone": "neg",
+   "title": "Aon מורידה את תחזית שיפור המרווח ותזרים המזומנים אחרי רכישת USI",
+   "body": "Aon מעריכה עכשיו שיפור של 40–50 נקודות בסיס במרווח התפעולי המתואם ב-2026, במקום 70–80, וצמיחה חד-ספרתית נמוכה או יותר בתזרים החופשי במקום צמיחה דו-ספרתית. תחזית הצמיחה האורגנית (חד-ספרתית בינונית או יותר) לא השתנתה; רכישת USI הושלמה ב-16 בנובמבר.",
+   "src": "Aon",
+   "url": "https://aon.mediaroom.com/2026-12-08-Aon-Provides-Update-to-Full-Year-2026-Guidance-Following-USI-Acquisition",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-08-anet-ai-revenue-7b",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "ANET"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Arista צופה שהכנסות ה-AI יוכפלו ל-$7 מיליארד ב-2027",
+   "body": "בכנס של Wells Fargo אמרה סמנכ״לית הכספים של Arista, שנטל ברייטהאופט, שהכנסות ה-AI צפויות להגיע לכ-$7 מיליארד ב-2027, פי שניים בערך, ושהחברה צופה צמיחה של 38%–40% בהכנסות.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-sees-ai-revenue-021208221.html",
+   "time": "04:12"
+  },
+  {
+   "id": "2026-12-08-smci-nvidia-blocked-deals",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "SMCI"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Super Micro ירדה ב-5.9%: Nvidia חסמה כמה מעסקאותיה",
+   "body": "Super Micro נסגרה ביום שני בירידה של 5.9% והוסיפה 1.9% במסחר המאוחר, אחרי שפורסמה עדות היועץ המשפטי של Nvidia, שאמר שהחברה חסמה כמה עסקאות של Super Micro בגלל חשש לגבי לקוחות הקצה. טטר כינה את Super Micro ״יצרנית אמריקאית מצוינת״.",
+   "src": "Seeking Alpha (TradingView)",
+   "url": "https://www.tradingview.com/news/seekingalpha:08866537c094b:0-nvidia-blocked-certain-super-micro-deals-over-end-user-concerns-top-lawyer-testifies/",
+   "time": "04:43"
+  },
+  {
+   "id": "2026-12-08-pltr-ukraine-mdp-round",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "PLTR"
+   ],
+   "tag": "ביטחון",
+   "tone": "neu",
+   "title": "Bloomberg: Palantir צפויה להוביל גיוס של $1 מיליארד לחברת הביטחון של פדורוב",
+   "body": "לפי Bloomberg, Mission Defense Partners של שר ההגנה האוקראיני לשעבר מיכאילו פדורוב מתכננת לגייס $1 מיליארד עד ינואר 2027, ו-Palantir תוביל את הסבב. לפי Forbes, החברה תוערך ביותר מ-$5 מיליארד ו-Palantir תשקיע יותר מ-$100 מיליון.",
+   "src": "Bloomberg, Forbes (FourWeekMBA)",
+   "url": "https://fourweekmba.com/ai-ukraines-ex-defense-chief-plans-1b-raise-palantir-leading/",
+   "time": "00:36"
+  },
+  {
+   "id": "2026-12-08-amat-new-street-buy",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "AMAT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "New Street מעלה את Applied Materials ל-Buy, יעד $463",
+   "body": "New Street Research העלתה את Applied Materials מ-Neutral ל-Buy והעלתה את מחיר היעד ל-$463 מ-$425.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/why-are-chip-equipment-stocks-lrcx-amat-klac-rising-overnight/cN50SK8R9uz",
+   "time": "10:56"
+  },
+  {
+   "id": "2026-12-08-lrcx-new-street-buy",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "LRCX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "New Street מעלה את Lam Research ל-Buy, יעד $270",
+   "body": "New Street Research העלתה את Lam Research מ-Neutral ל-Buy והעלתה את מחיר היעד ל-$270 מ-$255.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/why-are-chip-equipment-stocks-lrcx-amat-klac-rising-overnight/cN50SK8R9uz",
+   "time": "10:56"
+  },
+  {
+   "id": "2026-12-08-klac-new-street-buy",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "KLAC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "New Street מעלה את KLA ל-Buy אך מורידה את היעד ל-$171",
+   "body": "New Street Research העלתה את KLA מ-Neutral ל-Buy, והורידה את מחיר היעד ל-$171 מ-$175.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/why-are-chip-equipment-stocks-lrcx-amat-klac-rising-overnight/cN50SK8R9uz",
+   "time": "10:56"
+  },
+  {
+   "id": "2026-12-08-rddt-mcp-agents",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "RDDT"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Reddit עולה כ-2%: תשיק שרת MCP לסוכני AI",
+   "body": "לפי Stocktwits, Reddit עלתה ביותר מ-2% במסחר המקדים אחרי שהמנכ״ל סטיב הפמן תיאר תוכנית לשרת MCP שיאפשר לסוכני AI לפעול בפלטפורמה דרך ערוצים מורשים.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4",
+   "time": "13:40"
+  },
+  {
+   "id": "2026-12-08-avgo-premarket-ahead-of-report",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Broadcom עולה כ-1% במסחר המקדים לקראת הדוח של מחר",
+   "body": "לפי Stocktwits, Broadcom עלתה בכמעט 1% במסחר המקדים, יום לפני הדוח לרבעון הרביעי; המשקיעים מחפשים סימנים שצמיחת הכנסות ה-AI תימשך ב-2027.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4",
+   "time": "13:40"
+  },
+  {
+   "id": "2026-12-08-mu-premarket-buyback-talk",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "MU"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Micron עולה כ-2% במסחר המקדים",
+   "body": "לפי Stocktwits, Micron עלתה בכמעט 2% במסחר המקדים יום אחרי הורדת הדירוג של Bernstein; המשקיע רוס גרבר קרא לחברה לרכוש מניות, ולפי האתר ייתכן שתודיע על רכישה עצמית עם פקיעת מגבלות מימון ה-CHIPS Act.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4",
+   "time": "13:40"
+  },
+  {
+   "id": "2026-12-08-cytk-medison-deal",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "CYTK"
+   ],
+   "tag": "פארמה",
+   "tone": "pos",
+   "title": "Cytokinetics חותמת עם Medison על הפצת MYQORZO; $100 מיליון מראש",
+   "body": "Cytokinetics תקבל $100 מיליון מראש, עד $485 מיליון נוספים באבני דרך ותמלוגים על המכירות, ו-Medison תקבל זכויות בלעדיות למכור את התרופה למחלת לב MYQORZO בעשרות מדינות מחוץ לארה״ב, מערב אירופה, יפן וסין רבתי.",
+   "src": "GlobeNewswire (BioSpace)",
+   "url": "https://www.biospace.com/press-releases/cytokinetics-and-medison-announce-transformative-commercialization-collaboration-to-bring-myqorzo-aficamten-to-patients-across-global-markets",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-08-hsy-built-brands-usana",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "HSY"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Hershey רוכשת את אחזקת USANA ב-Built Brands",
+   "body": "לפי Investing.com, USANA Health Sciences צופה תמורה של כ-$180 מיליון לפני מס ממכירת אחזקתה ב-Built Brands ל-Hershey; מניית USANA זינקה בכ-17.7% במסחר המקדים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-rebounds-cogent-plunges-on-fda-safety-requirements-5073374",
+   "time": "14:14"
+  },
+  {
+   "id": "2026-12-08-amzn-to-appeal-dma",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Amazon תערער על הגדרת AWS כ״שומר סף״ באיחוד האירופי",
+   "body": "Amazon הודיעה שתערער לבתי המשפט של האיחוד על ההחלטה, וטענה שהיא עלולה להרתיע השקעות בתשתיות שאירופה צריכה ולייקר את העלויות לארגונים אירופיים. ל-AWS יש שישה חודשים לעמוד בחובות ה-DMA.",
+   "src": "Reuters (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/eu-designates-aws-azure-cloud-gatekeepers/",
+   "time": "12:52"
+  },
+  {
+   "id": "2026-12-08-msft-azure-dma-google",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Microsoft: החלטת האיחוד על Azure מתעלמת מ-Google Cloud",
+   "body": "אחרי שהנציבות הגדירה את Azure כ״שומר סף״ לפי ה-DMA, אמר דובר Microsoft ל-Reuters שההחלטה מתעלמת מהכוח הגובר של Google Cloud ועלולה לעוות את התחרות. לחברה יש שישה חודשים לעמוד בחובות החוק.",
+   "src": "Reuters (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/eu-designates-aws-azure-cloud-gatekeepers/",
+   "time": "12:52"
   },
   {
    "id": "2026-12-08-jnj-2032-growth-outlook",
@@ -177301,6 +177773,22 @@
   "FRHC": {
    "desc": "קבוצת פינטק וברוקראז׳ שבסיסה בקזחסטן, הנסחרת בנאסד״ק.",
    "about": "Freedom Holding מפעילה קבוצת שירותים פיננסיים עם פעילות ברוקראז׳ ובנקאות, בעיקר בקזחסטן ובמרכז אסיה, ונסחרת בנאסד״ק. המנכ״ל והמייסד הוא טימור טורלוב. ב-4 בדצמבר 2026 הגישה ה-SEC תביעה אזרחית נגד החברה ונגד טורלוב בטענה להונאה סביב פעילות הברוקראז׳ מחוץ לארה״ב, והחברה דוחה את הטענות. מוקדם יותר ב-2026 דיווחה החברה על צווי המצאת מסמכים ועל מכתב Wells שקיבלה מה-SEC."
+  },
+  "AZO": {
+   "desc": "רשת חנויות חלקי החילוף והאביזרים לרכב הגדולה בארה״ב.",
+   "about": "AutoZone מפעילה יותר מ-8,000 חנויות לחלקי חילוף ואביזרים לרכב בארה״ב, במקסיקו ובברזיל.\nהיא מוכרת לנהגים שמתקנים את הרכב בעצמם (DIY) וגם למוסכים וללקוחות מסחריים, ומפעילה אתר מכירות מקוון.\nהמכירות תלויות פחות במחזור הכלכלי, כי נהגים מתקנים רכבים ישנים במקום לקנות חדשים.\nהחברה ידועה ברכישות עצמיות גדולות של מניות לאורך שנים, ואינה מחלקת דיבידנד.\nשנת הכספים שלה מסתיימת בסוף אוגוסט."
+  },
+  "CPAY": {
+   "desc": "חברת תשלומים לעסקים: כרטיסי דלק, תשלומים חוצי גבולות ותשלומי ספקים.",
+   "about": "Corpay (לשעבר FleetCor) היא חברת תשלומים שעוזרת לעסקים לנהל ולשלם הוצאות.\nהפעילות המרכזית כוללת תשלומים תאגידיים: תשלומים בינלאומיים, כרטיסים וירטואליים ואוטומציה של תשלומים לספקים.\nהיא מספקת גם פתרונות לציי רכב: כרטיסי דלק, אגרות, חניה ותחזוקה, ופתרונות לינה לעובדים ולצוותי חברות תעופה.\nהחברה פועלת בעיקר בארה״ב, בברזיל ובבריטניה."
+  },
+  "NLST": {
+   "desc": "מפתחת מודולי זיכרון לשרתים ובעלת פטנטים בתחום הזיכרון.",
+   "about": "Netlist מתכננת ומשווקת מודולי זיכרון לשרתים, למחשוב עתיר ביצועים ולתקשורת.\nהיא מוכרת גם מוצרי זיכרון ו-SSD של יצרנים אחרים ללקוחות ענן ומרכזי נתונים.\nחלק גדול מהעניין במניה נובע מתביעות פטנטים נגד יצרניות זיכרון גדולות כמו Samsung ו-Micron.\nהחברה ממוקמת בקליפורניה."
+  },
+  "PUBM": {
+   "desc": "חברת פרסום דיגיטלי שמפעילה פלטפורמה למכירת שטחי פרסום של אתרים ואפליקציות.",
+   "about": "PubMatic מפעילה פלטפורמה טכנולוגית (SSP) שעוזרת לאתרים, לאפליקציות ולשירותי סטרימינג למכור את שטחי הפרסום שלהם במכרזים אוטומטיים.\nהיא מחברת בין בעלי התוכן לבין קונים של פרסום דיגיטלי, כולל טלוויזיה מחוברת (CTV) ומובייל.\nההכנסות מבוססות על עמלה מכל עסקת פרסום שעוברת בפלטפורמה."
   }
  },
  "movers": {
