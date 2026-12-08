@@ -135317,6 +135317,50 @@
  },
  "news": [
   {
+   "id": "2026-12-08-app-stifel-buy",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "APP"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "AppLovin עולה כ-10%: Stifel מתחילה לסקר את המניה בהמלצת Buy",
+   "body": "Stifel פתחה סיקור על AppLovin בהמלצת Buy ויעד מחיר של $550, ומניות הפרסום הדיגיטלי עלו יחד איתה (The Trade Desk כ-6%). לפי GuruFocus, בצהריים חשפה Culper Research פוזיציית שורט וטענה שצמיחת המסחר המקוון של החברה נשענת על חנויות מתחזות, והמניה נעשתה תנודתית.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9245625/why-applovin-app-stock-is-up-today-stifel-starts-at-buy",
+   "time": "21:30"
+  },
+  {
+   "id": "2026-12-08-meta-muse-ember-11",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "META"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Meta משיקה את Muse Ember 1.1 ומורידה את מחירי ה-API ב-30%",
+   "body": "מחירי הטוקנים של המודל הקטן של Meta יורדים ב-30% (קריאות מטמון ב-50%) ל-$0.07 למיליון טוקני קלט ו-$0.35 למיליון טוקני פלט, והתוספת על הקשר ארוך בוטלה. המודל זמין דרך ה-API של Meta ו-Google Cloud, Cloudflare ו-Oracle, בחינם עד 15 בדצמבר.",
+   "src": "Seeking Alpha",
+   "url": "https://www.tradingview.com/news/seekingalpha:348c01dc3094b:0-meta-releases-muse-ember-1-1-highly-efficient-model-that-bucks-tokenmaxxing-trend/",
+   "time": "19:21"
+  },
+  {
+   "id": "2026-12-08-doj-megaspeed-indictment",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "משרד המשפטים: כתב אישום נגד מנכ״ל סיני בפרשת הברחת שבבי Nvidia לסין",
+   "body": "משרד המשפטים האמריקאי חשף כתב אישום נגד Shuwei ״Sam״ Shao, מנכ״ל ובעלים של חברת אלקטרוניקה סינית הקשורה ל-Megaspeed מסינגפור, בחשד שקשר להעביר לסין שרתים עם שבבי AI של Nvidia בניגוד לפיקוח על היצוא. לפי Forbes, הנאשם מתווסף לתיק שנפתח במרץ.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/08/executive-working-on-behalf-of-megaspeed-indicted-for-diverting-nvidia-chips-to-china/",
+   "time": "18:37"
+  },
+  {
    "id": "2026-12-08-market-afternoon-vix",
    "date": "2026-12-08",
    "t": [
