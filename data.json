@@ -135019,6 +135019,36 @@
  },
  "news": [
   {
+   "id": "2026-12-07-amzn-teesside",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "דאטה סנטרים",
+   "tone": "pos",
+   "title": "ITV: Amazon המועמדת המובילה להקים את מרכז הנתונים הגדול בבריטניה",
+   "body": "לפי ITV, שצוטט ב-Reuters, Amazon מובילה על פני Google ו-OpenAI בתחרות על אתר של 220 אייקר במפעל הפלדה לשעבר ב-Redcar שבטיסייד. לפי הדיווח, Anthropic, שהייתה צפויה להוביל את הפרויקט, יצאה מהמגעים הבלעדיים, ו-Amazon עשויה להשכיר לה חלק מהקיבולת. הודעה על הזוכה המועדף עשויה להגיע כבר בסוף השבוע הבא.",
+   "src": "Reuters / ITV",
+   "url": "https://wkzo.com/2026/12/07/amazon-expected-to-build-uk-data-center-itv-news-reports/",
+   "time": "01:17"
+  },
+  {
+   "id": "2026-12-07-jpm-paul-ryan",
+   "date": "2026-12-07",
+   "k": "stock",
+   "t": [
+    "JPM"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "JPMorgan Chase מצרפת את פול ראיין לדירקטוריון",
+   "body": "JPMorgan Chase הודיעה כי פול ראיין, יו״ר בית הנבחרים לשעבר (2015–2019), נבחר לדירקטוריון בתוקף מיידי. ראיין שימש עד כה יועץ בכיר לבנק.",
+   "src": "JPMorgan Chase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019617/000001961726000424/jpmcpressrelease12072026.htm",
+   "time": "23:09"
+  },
+  {
    "id": "2026-12-07-asia-open-nikkei-kospi-lower",
    "date": "2026-12-07",
    "t": [],
