@@ -46167,7 +46167,7 @@
   }
  ],
  "overview": {
-  "asOf": "08.12.2026 · 19:00",
+  "asOf": "08.12.2026 · 20:02",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46226,9 +46226,9 @@
   ],
   "brief": [
    {
-    "h": "התוכנה והכבלים עולים לפני הפד",
+    "h": "הסייבר והכבלים עולים לפני הפד",
     "tone": "neu",
-    "t": "Charter עולה כ-12%, Datadog ו-Okta כ-10.5% ו-SailPoint כ-10% בהתאוששות מניות התוכנה והסייבר; הפד פותח ישיבה בת יומיים עם החלטה מחר ב-21:00."
+    "t": "Charter עולה כ-14%, Datadog, Okta ו-Fortinet כ-10% ו-Cisco כ-7% בראלי מניות התוכנה והסייבר; תשואת ה-10 שנים 5.01% והפד מחליט מחר ב-21:00."
    },
    {
     "h": "SailPoint ו-AutoZone עולות אחרי הדוחות",
@@ -46238,7 +46238,7 @@
    {
     "h": "Cogent, Thor ו-Tesla בירידות",
     "tone": "neg",
-    "t": "Cogent Biosciences יורדת כ-28% אחרי שה-FDA דרש תוכנית בטיחות לתרופה שלה; Thor יורדת כ-11% אחרי רווח של $0.03 למניה, Cytokinetics כ-10% בלי חדשות שמסבירות את הירידה, ו-Tesla כ-2.5% אחרי דיווח על עזיבת ראש ייצור הסוללות."
+    "t": "Cogent Biosciences יורדת כ-29% אחרי שה-FDA דרש תוכנית בטיחות לתרופה שלה; Thor יורדת כ-10% אחרי רווח של $0.03 למניה, Cytokinetics כ-11% בלי חדשות שמסבירות את הירידה, ו-Tesla כ-3% אחרי ביטול המיזוג עם SpaceX."
    },
    {
     "h": "בסנט: הלחץ על איראן יוחרף",
@@ -46320,7 +46320,7 @@
    "from": 21.96,
    "note": "לפי נתוני הסגירה, המדד עלה ל-23.26 מ-21.67 ביום שישי, הרמה הגבוהה מאז סוף נובמבר; לפי FRED הוא נסגר ב-21.96 ב-30.11."
   },
-  "rev": 202612081900,
+  "rev": 202612082002,
   "market": {
    "note": "סגירה ביום שני, 7.12.2026: הנאסד״ק ירד ב-1.49% בהובלת Tesla (כ-‎-10%, אחרי סיום מגעי המיזוג עם SpaceX) ו-Nvidia (כ-‎-5%, אחרי דחיית ה-10-Q). עשרה מ-11 הסקטורים ירדו – הטכנולוגיה ב-2.24% – ורק התקשורת עלתה. לפי Invezz ו-Investrade.",
    "idx": [
@@ -135317,6 +135317,79 @@
  },
  "news": [
   {
+   "id": "2026-12-08-midday-tesla-spacex",
+   "date": "2026-12-08",
+   "t": [
+    "TSLA",
+    "CSCO",
+    "CMCSA"
+   ],
+   "tag": "שוק",
+   "tone": "neu",
+   "title": "צהריים בניו יורק: המדדים סביב האפס, Tesla ממשיכה לרדת אחרי ביטול המיזוג עם SpaceX",
+   "body": "לפי Motley Fool, בשעה 11:31 בניו יורק הנאסד״ק ירד ב-0.03%, הדאו ב-0.13% וה-S&P 500 ב-0.18%. Tesla ירדה בעוד כ-3.3% אחרי ביטול המיזוג המוצע עם SpaceX, בעוד Cisco ו-Comcast עלו בכ-7%; תשואת אג״ח ה-10 שנים יציבה על 5.01% והזהב עלה ל-$3,801.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision",
+   "time": "19:10"
+  },
+  {
+   "id": "2026-12-08-canada-military-autos",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "דיווח: הפנטגון הכין תוכנית להוציא את קנדה מתרגילים צבאיים; איום המכס של 50% על רכב קנדי עומד בעינו",
+   "body": "לפי Yahoo Finance, בהסתמך על New York Times, משרד ההגנה ניסח תוכנית להוצאת כוחות קנדה מתרגילים בהובלת ארה״ב, בטענה שקנדה משקיעה מעט מדי בביטחון. טראמפ איים במכס של 50% על מכוניות וחלקי רכב מקנדה, אולי מ-1 בינואר; לפי הדיווח האיום פורסם עד כה רק ב-Truth Social, ללא צעד רשמי.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/trump-administration-moves-to-cut-military-ties-with-canada-as-50-auto-tariffs-loom-140658964.html",
+   "time": "16:06"
+  },
+  {
+   "id": "2026-12-08-ftnt-cyber-rally",
+   "date": "2026-12-08",
+   "t": [
+    "FTNT"
+   ],
+   "k": "stock",
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Fortinet עולה כ-8%–10% בלי חדשות מהחברה, עם ראלי במניות הסייבר",
+   "body": "לפי GuruFocus, Fortinet עלתה בכ-8% ל-$181.12 בבוקר בלי חדשות ספציפיות מהחברה, יחד עם Zscaler, Palo Alto, Check Point ו-Okta שעלו ב-3%–10%. המניה עלתה בכ-128% מתחילת השנה.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9245320/fortinet-ftnt-stock-jumps-8-as-cybersecurity-stocks-rally",
+   "time": "17:59"
+  },
+  {
+   "id": "2026-12-08-csco-pqc-rally",
+   "date": "2026-12-08",
+   "t": [
+    "CSCO"
+   ],
+   "k": "stock",
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Cisco עולה כ-7% עם מניות הסייבר וההצפנה הפוסט-קוונטית",
+   "body": "לפי Investing.com, העלייה מיוחסת בעיקר לנושא ההצפנה העמידה למחשבים קוונטיים אחרי הנחיה של ה-NSA ו-CISA, להשקת Splunk SecOps ב-AWS ולהמלצות Buy מ-HSBC ו-DZ Bank. המניה נסחרה סביב $119.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-rallying-today-93CH-5074071",
+   "time": "16:55"
+  },
+  {
+   "id": "2026-12-08-pfg-outage",
+   "date": "2026-12-08",
+   "t": [
+    "PFG"
+   ],
+   "k": "stock",
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "Principal Financial: שיבושים בשירות כמעט שבוע אחרי ניתוק המערכות",
+   "body": "Principal זיהתה ״פעילות חשודה״ ב-2 בדצמבר והורידה את המערכות, כולל האתר, האפליקציה ומוקדי השירות; לפי BleepingComputer החברה אמרה שלא נמצאה פגיעה בנתוני לקוחות. לפי Investing.com, ביום שלישי לקוחות עדיין היו מנותקים מחלק מהשירותים, ללא מועד התאוששות סופי.",
+   "src": "BleepingComputer / Investing.com",
+   "url": "https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline",
+   "time": "20:01"
+  },
+  {
    "id": "2026-12-08-aten-cyber-rally",
    "date": "2026-12-08",
    "k": "stock",
@@ -137012,7 +137085,7 @@
    "body": "Moody's הורידה את הדירוג של Flutter Entertainment מ-Ba1 ל-Ba2, בגלל רווחי 2026 שנמוכים מהצפי ומינוף גבוה לאורך זמן.",
    "src": "Investing.com",
    "url": "https://finnhub.io/api/news?id=1b03fe8584f8e50a52e97ee6997f2ba5336bd967f3f9004eed43809a05329538",
-   "time": "20:20"
+   "time": "20:01"
   },
   {
    "id": "2026-12-07-mtn-oasis",
