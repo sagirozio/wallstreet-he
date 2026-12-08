@@ -135317,6 +135317,45 @@
  },
  "news": [
   {
+   "id": "2026-12-08-trump-fed-hike-unhappy",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: אגיב בחוסר שביעות רצון אם הפד יעלה את הריבית",
+   "body": "הנשיא טראמפ אמר לכתבים שלא יהיה מרוצה אם הפדרל ריזרב יעלה את הריבית, לפי Investing.com. הפד בראשות קווין וורש פתח היום ישיבה בת יומיים, וההחלטה תפורסם מחר; השוק מתמחר העלאה של רבע נקודה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/nvidia-filing-uncertainty-fed-decision-and-oil-prices--whats-moving-markets-5072833",
+   "time": "11:02"
+  },
+  {
+   "id": "2026-12-08-hegseth-memo-ukraine-europe",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "WSJ: הגסת׳ מכין השעיית הסיוע לאוקראינה ונסיגת חיילים מאירופה אם הממשל יושבת",
+   "body": "לפי טיוטת מזכר של הפנטגון שדווחה ב-Wall Street Journal, שר ההגנה פיט הגסת׳ מתכונן להשעות את התמיכה באוקראינה ולהוציא אלפי חיילים מאירופה אם הקונגרס לא יגיע להסכם תקציב. המזכר טרם נחתם, ולפי הדיווח ייחתם מיד אם הממשל יושבת; המועד האחרון הוא 11 בדצמבר.",
+   "src": "Investing.com / WSJ",
+   "url": "https://www.investing.com/news/economy-news/nvidia-filing-uncertainty-fed-decision-and-oil-prices--whats-moving-markets-5072833",
+   "time": "11:02"
+  },
+  {
+   "id": "2026-12-08-syf-wayfair-card",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "SYF"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Synchrony תרכוש את תיק כרטיסי האשראי של Wayfair",
+   "body": "Synchrony תהפוך למנפיקת כרטיסי האשראי של Wayfair ותרכוש תיק של כ-$0.5 מיליארד בהלוואות, לפי דיווח ל-SEC. החברה צופה הפרשה של כ-$70 מיליון ברבעון הרביעי בגלל העסקה, וההשלמה צפויה במחצית השנייה של 2027.",
+   "src": "Synchrony (8-K)",
+   "url": "https://secwatch.observer/filing/0001601712-26-000049",
+   "time": "14:20"
+  },
+  {
    "id": "2026-12-08-us-trade-deficit-october",
    "date": "2026-12-08",
    "t": [],
