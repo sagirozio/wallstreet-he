@@ -135317,6 +135317,54 @@
  },
  "news": [
   {
+   "id": "2026-12-08-software-rebound",
+   "date": "2026-12-08",
+   "t": [
+    "DDOG",
+    "OKTA",
+    "SAIL",
+    "FTNT",
+    "CRWD"
+   ],
+   "tag": "תוכנה",
+   "tone": "pos",
+   "title": "מניות התוכנה והסייבר מתאוששות: Datadog ו-Okta עולות כ-10%",
+   "body": "מניות התוכנה והסייבר מתאוששות מהירידות של יום שני: Datadog עולה כ-10.5% ו-Okta כ-9%, ללא חדשות ספציפיות מהחברות; Fortinet עלתה כ-7.4% ו-CrowdStrike כ-5.8%, ו-SailPoint כ-11% אחרי הדוח. לפי IBTimes, המשקיעים עוקבים גם אחרי ישיבת הפד שנפתחה היום.",
+   "src": "IBTimes / GuruFocus",
+   "url": "https://www.ibtimes.com.au/okta-shares-surge-cybersecurity-stocks-rebound-1880087",
+   "time": "17:52"
+  },
+  {
+   "id": "2026-12-08-ddog-rebound",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "DDOG"
+   ],
+   "tag": "תוכנה",
+   "tone": "pos",
+   "title": "Datadog עולה כ-10% בלי חדשות מהחברה, בהתאוששות מניות התוכנה",
+   "body": "המניה עלתה ב-10.5% ל-$193 בתחילת המסחר. לפי IBTimes, החברה לא פרסמה חדשות והסיבה לגודל המהלך לא ברורה; המהלך מגיע בהתאוששות רחבה של מניות התוכנה אחרי הירידות של יום שני.",
+   "src": "IBTimes",
+   "url": "https://www.ibtimes.com.au/datadog-shares-rise-cloud-software-rebound-1880093",
+   "time": "17:36"
+  },
+  {
+   "id": "2026-12-08-okta-rebound",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "OKTA"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Okta עולה כ-9%–10% בלי חדשות מהחברה, בהתאוששות מניות הסייבר",
+   "body": "המניה עלתה ב-9% ל-$227.66 בתחילת המסחר. לפי IBTimes, Okta לא פרסמה מידע חדש והעלייה היא חלק מהתאוששות רחבה של מניות התוכנה והסייבר; SailPoint, גם היא מתחום ניהול הזהויות, עולה כ-11% אחרי הדוח.",
+   "src": "IBTimes",
+   "url": "https://www.ibtimes.com.au/okta-shares-surge-cybersecurity-stocks-rebound-1880087",
+   "time": "17:52"
+  },
+  {
    "id": "2026-12-08-bessent-economic-outcast-100-days",
    "date": "2026-12-08",
    "t": [],
