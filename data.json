@@ -135064,6 +135064,45 @@
  },
  "news": [
   {
+   "id": "2026-12-08-qatar-lng-tanker-attack",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neg",
+   "title": "קטאר מגנה תקיפה איראנית במכלית גז טבעי נוזלי במפרץ",
+   "body": "לפי Arab News, משרד החוץ של קטאר הודיע שמכלית ה-LNG ‏Umm Salal של Nakilat נפגעה מגוף לא מזוהה בזמן שעברה במפרץ, ואיש מאנשי הצוות לא נפגע. קטאר כינתה את התקיפה ״הסלמה חמורה״ ושמרה לעצמה את הזכות לנקוט צעדים; היא משמשת מתווכת מרכזית בין איראן לארה״ב.",
+   "src": "Arab News",
+   "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623",
+   "time": "10:01"
+  },
+  {
+   "id": "2026-12-08-bessent-iran-oil-income",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בסנט: איראן תאבד את כל הכנסותיה מנפט עד סוף החודש",
+   "body": "שר האוצר סקוט בסנט כתב בפוסט ברשתות החברתיות כי ״לראשונה מזה 47 שנה, איראן תאבד את כל הכנסותיה מנפט עד סוף החודש״, וייחס זאת למדיניות של טראמפ. לפי Dainik Jagran, משרד האוצר טען בנפרד שאיראן הפסיקה להעמיס נפט גולמי על מכליות יצוא.",
+   "src": "Dainik Jagran",
+   "url": "https://english.dainikjagranmpcg.com/international/iran-to-lose-oil-revenue-by-december-end-us-treasury-chief/article-49737",
+   "time": "07:52"
+  },
+  {
+   "id": "2026-12-08-nvda-board-lawsuit",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "משפטי",
+   "tone": "neg",
+   "title": "בעל מניות תובע את הדירקטוריון של Nvidia על החזרת הואנג לתפקיד המנכ״ל",
+   "body": "לפי Reuters, Rob Jennis, נאמן של The Jennis Trust, הגיש לבית המשפט לענייני חברות בדלאוור תביעה נגזרת שטוענת שהדירקטורים הפרו את חובת האמונים כשהחזירו את ג׳נסן הואנג לתפקיד. התביעה תוקפת גם את תוכנית הרכישה העצמית של $290 מיליארד שאושרה בשנה שעברה, ודורשת פיצוי לחברה מהואנג ומהדירקטורים.",
+   "src": "Reuters via Business Today",
+   "url": "https://businesstoday.in/technology/news/story/nvidia-board-sued-over-jensen-huangs-return-as-ceo-290-billion-share-buyback-under-scrutiny-571757-2026-12-08",
+   "time": "04:52"
+  },
+  {
    "id": "2026-12-08-bkv-withdraws-offering",
    "date": "2026-12-08",
    "k": "stock",
