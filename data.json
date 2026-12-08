@@ -135064,6 +135064,350 @@
  },
  "news": [
   {
+   "id": "2026-12-08-trump-troops-shutdown",
+   "date": "2026-12-07",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: אם הממשל ייסגר, ארה״ב ״תיאלץ״ להזיז כוחות מאסיה, אירופה ואפריקה",
+   "body": "בפוסט ב-Truth Social ביום שני כתב טראמפ שאם הדמוקרטים יכפו השבתה, ארה״ב תיאלץ להזיז כוחות מאסיה, מאירופה (כולל אוקראינה ונאט״ו) ומאפריקה, ולא תוכל לתת סיוע חוץ נוסף, כולל לאוקראינה. הוא לא פירט יחידות, מדינות או לוח זמנים. מימון הממשל הפדרלי פוקע בסוף יום שישי.",
+   "src": "Unbiased Headlines (The Hill, Fox News)",
+   "url": "https://unbiasedheadlines.com/article/trump-says-a-shutdown-would-force-troop-moves-from-asia-europe-and-africa",
+   "time": "21:46"
+  },
+  {
+   "id": "2026-12-08-asia-close-nikkei-60k",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה ננעלה בעליות: הניקיי מעל 60 אלף נקודות, הקוספי עלה ב-2%",
+   "body": "הניקיי עלה ב-0.7% ל-60,012.33 נקודות והקוספי עלה ב-2% ל-5,328.41, אחרי שבתחילת היום ירד בכ-2.1%. תשואת האג״ח היפנית ל-10 שנים ירדה ב-5.5 נקודות בסיס ל-2.68%, והדולר נסחר סביב 160.6 ין.",
+   "src": "Wallstreetcn via Longbridge",
+   "url": "https://longbridge.com/en/news/308043826",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-08-futures-nvda-rebound",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "החוזים על הנאסד״ק 100 עולים בכ-0.8%; Nvidia עולה כ-2% אחרי ארבעה ימי ירידות",
+   "body": "החוזים על הנאסד״ק 100 עלו בכ-0.8% לפני יום המסחר, ו-Nvidia עלתה ביותר מ-2% במסחר שאחרי שעות המסחר, אחרי ארבעה ימי ירידות רצופים. תשואת האג״ח האמריקאית ל-10 שנים עמדה על 4.99%.",
+   "src": "Wallstreetcn via Longbridge",
+   "url": "https://longbridge.com/en/news/308043826",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-08-europe-open-banks-thyssenkrupp",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה עולה ב-0.4% בהובלת הבנקים; Thyssenkrupp יורדת כ-5%",
+   "body": "מדד STOXX 600 עלה ב-0.4% ל-657.58 נקודות; מניות הבנקים עלו ב-1.1%, Societe Generale ב-2.6% ו-BNP Paribas ב-1.8%. Thyssenkrupp ירדה בכ-5% אחרי שצפתה תזרים מזומנים חופשי שלילי של 400 עד 700 מיליון אירו בשנת הכספים הנוכחית.",
+   "src": "IUX24 / Investing.com",
+   "url": "https://www.iux24.com/news/european-shares-rise-as-lower-oil-prices-boost-sentiment-and-thyssenkrupp-slips-20261208/",
+   "time": "10:29"
+  },
+  {
+   "id": "2026-12-08-oil-fourth-decline-gold",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט ממשיך לרדת: ה-Brent סביב $89.75; הזהב סביב $3,790",
+   "body": "ה-Brent ירד ל-$89.75 לחבית, ירידה של כמעט 6% בשלושה ימי מסחר, וה-WTI נסחר סביב $81.30. הזהב נסחר סביב $3,790 לאונקיה והביטקוין ירד ב-0.3% ל-$47,566.",
+   "src": "Wallstreetcn via Longbridge",
+   "url": "https://longbridge.com/en/news/308043826",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-08-fed-meeting-begins",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "הפד פותח היום ישיבה בת יומיים; השוק מתמחר העלאה של רבע נקודה בסבירות של 95%",
+   "body": "לפי XTB, החוזים מתמחרים סיכוי של 95% להעלאת ריבית של 0.25% בהחלטה ביום רביעי ו-5% להעלאה של חצי נקודה; זו תהיה ההעלאה השנייה בתקופת היו״ר קווין וורש. הבנק המרכזי של קנדה והבנק המרכזי של ניו זילנד מחליטים גם הם ביום רביעי, ומדד המחירים לצרכן לנובמבר יפורסם ביום חמישי.",
+   "src": "XTB",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-nvidia-and-tesla-troubles-sour-mood-on-wall-street-08-12-2026",
+   "time": "08:41"
+  },
+  {
+   "id": "2026-12-08-nvda-directors-10q-delay",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Semafor: חלק מחברי הדירקטוריון של Nvidia מעדיפים לדחות שוב את הגשת ה-10-Q",
+   "body": "לפי Semafor, חלק מהדירקטורים מעדיפים יותר זמן במקום להגיש עד יום רביעי, 9 בדצמבר, המועד האחרון אחרי הארכה של חמישה ימים; צוות הכספים עדיין מצפה להגיש ביום רביעי. המניה ירדה ב-5.7% ביום שני ועלתה ב-1.7% במסחר הלילי.",
+   "src": "Stock Analysis (Semafor, Reuters)",
+   "url": "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/",
+   "time": "09:48",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-chtr-ubs-winfrey",
+   "date": "2026-12-07",
+   "t": [
+    "CHTR"
+   ],
+   "tag": "תקשורת",
+   "tone": "pos",
+   "title": "Charter עלתה ב-6% אחרי שהמנכ״ל הציג תוכנית לחיסכון של $2 מיליארד",
+   "body": "המנכ״ל כריס וינפרי אמר בכנס UBS שהחברה מכוונת לקיצוץ של $2 מיליארד בעלויות, בנוסף לסינרגיות של כ-$1 מיליארד מ-Cox, ושההשקעות ההוניות יירדו מ-2027. לדבריו, אובדן מנויי האינטרנט באזורי Cox נחתך בחצי ומכירות המובייל שולשו.",
+   "src": "Seeking Alpha via TradingView",
+   "url": "https://www.tradingview.com/news/seekingalpha:b90c39ea2094b:0-charter-shares-jump-6-as-ceo-touts-broadband-turnaround-free-cash-flow-explosion/",
+   "time": "23:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-hrl-barclays-downgrade",
+   "date": "2026-12-08",
+   "t": [
+    "HRL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Barclays מורידה את Hormel ל-Equalweight ואת היעד ל-$22",
+   "body": "Barclays הורידה את ההמלצה מ-Overweight והוזילה את מחיר היעד מ-$28 ל-$22, אחרי רבעון רביעי חלש ותחזית ראשונית לשנת 2027 מתחת להערכות. לדבריה, מחירי חזיר נמוכים יותר יקוזזו בצרכן חלש ובעלויות דלק, לוגיסטיקה ואריזה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/barclays-cuts-hormel-foods-stock-rating-on-weak-fy27-outlook-93CH-5072686",
+   "time": "09:26",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-sfd-barclays-downgrade",
+   "date": "2026-12-08",
+   "t": [
+    "SFD"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Barclays מורידה את Smithfield Foods ל-Equalweight",
+   "body": "Barclays הורידה את ההמלצה מ-Overweight והוזילה את היעד מ-$23 ל-$21, בגלל חולשה מתמשכת במחירי החזיר, ביקוש עולמי חלש וחשש לעיכוב במתקן החדש ב-Sioux Falls בגלל היתרים. המניה ירדה בכמעט 25% בחצי השנה האחרונה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/barclays-cuts-smithfield-foods-stock-rating-on-pork-market-weakness-93CH-5072689",
+   "time": "09:27",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-zts-ms-downgrade",
+   "date": "2026-12-08",
+   "t": [
+    "ZTS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Morgan Stanley מורידה את Zoetis ל-Equalweight",
+   "body": "Morgan Stanley הורידה את ההמלצה מ-Overweight והעלתה את היעד מ-$82 ל-$87. הבנק צופה שנה נוספת של ירידה ברווח למניה, ומציין תחרות גוברת מתרופות ממותגות וגנריות, קשיים בהשקת Librela ותחלופה בהנהלה. המניה ירדה בכ-32% מתחילת השנה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/zoetis-stock-rating-cut-by-morgan-stanley-on-growth-uncertainty-price-target-raised-to-87-93CH-5072577",
+   "time": "08:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-bah-ms-initiate",
+   "date": "2026-12-08",
+   "t": [
+    "BAH"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Morgan Stanley מתחילה לסקר את Booz Allen ב-Overweight, יעד $123",
+   "body": "המניה נסחרה סביב $105.71. הבנק צופה צמיחה אורגנית שנתית של 5% עד שנת הכספים 2030, לעומת ירידה צפויה של 3% בשנים 2025–2027, ומציין שהחברה נפגעה במיוחד מקיצוצי DOGE.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/booz-allen-hamilton-stock-gets-overweight-rating-from-morgan-stanley-on-growth-outlook-93CH-5072642",
+   "time": "08:53",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-psn-ms-initiate",
+   "date": "2026-12-08",
+   "t": [
+    "PSN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Morgan Stanley מתחילה לסקר את Parsons ב-Overweight, יעד $70",
+   "body": "המניה נסחרה ב-$56.87. הבנק מציין את מגזר התשתיות הקריטיות, כמחצית מההכנסות, ואת הצמיחה בסעודיה סביב אקספו 2030 ומונדיאל 2034, אך מזהיר מרוחות נגדיות אפשריות במזרח התיכון ב-2027.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/parsons-stock-initiated-at-overweight-by-morgan-stanley-with-70-target-93CH-5072637",
+   "time": "08:47",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-lth-offering",
+   "date": "2026-12-08",
+   "t": [
+    "LTH"
+   ],
+   "tag": "הנפקה",
+   "tone": "neg",
+   "title": "Life Time תמחרה הנפקה של 8.5 מיליון מניות ב-$47.85",
+   "body": "ההנפקה מסתכמת בכ-$406.7 מיליון ברוטו. המניה ירדה בכ-3.8% במסחר המאוחר.",
+   "src": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026",
+   "time": "02:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-cogt-fda-rems",
+   "date": "2026-12-08",
+   "t": [
+    "COGT"
+   ],
+   "tag": "FDA",
+   "tone": "neg",
+   "title": "Cogent Biosciences צנחה בכ-30% במסחר המאוחר: ה-FDA דורש תוכנית בטיחות לתרופה",
+   "body": "ה-FDA ידרוש תוכנית REMS עם אמצעי בטיחות (ETASU) עבור bezuclastinib במסטוציטוזיס סיסטמית לא מתקדמת, והחברה צופה שמועד ההחלטה, 30 בדצמבר, יידחה. המניה ירדה ב-31% במסחר המאוחר.",
+   "src": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026",
+   "time": "01:03",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-rmbs-susquehanna-upgrade",
+   "date": "2026-12-07",
+   "t": [
+    "RMBS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Susquehanna מעלה את Rambus ל-Positive, יעד $135",
+   "body": "Susquehanna העלתה את ההמלצה מ-Neutral והעלתה את היעד מ-$103 ל-$135, בזכות ביקוש חזק יותר לשבבי באפר ל-DIMM ואפשרות לצמיחה בפעילות האבטחה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/susquehanna-upgrades-rambus-stock-rating-raises-price-target-to-135-93CH-5070430",
+   "time": "13:12",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-msi-truist-downgrade",
+   "date": "2026-12-07",
+   "t": [
+    "MSI"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Truist מורידה את Motorola Solutions ל-Hold בגלל התמחור",
+   "body": "Truist הורידה את ההמלצה מ-Buy והעלתה את היעד מ-$555 ל-$565. לדבריה המניה, שעלתה בכ-49% מתחילת השנה, נסחרת ב-29 פעמים הרווח הצפוי ל-2027, ואין מספיק פוטנציאל שמצדיק המלצת קנייה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/truist-securities-downgrades-motorola-solutions-stock-rating-on-valuation-93CH-5070072",
+   "time": "09:54",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-ew-tdcowen-target",
+   "date": "2026-12-07",
+   "t": [
+    "EW"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "TD Cowen מעלה את היעד של Edwards Lifesciences ל-$135",
+   "body": "TD Cowen העלתה את היעד מ-$121 ל-$135, השאירה המלצת Buy ובחרה ב-Edwards כמניה המועדפת שלה בין החברות הגדולות ל-2027, אחרי יום המשקיעים. הבנק צופה צמיחה דו-ספרתית בהכנסות מ-2028.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/edwards-lifesciences-stock-price-target-raised-to-135-by-td-cowen-on-2027-outlook-93CH-5071029",
+   "time": "15:34",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-tko-ubs-partnerships",
+   "date": "2026-12-07",
+   "t": [
+    "TKO"
+   ],
+   "tag": "תחזית",
+   "tone": "pos",
+   "title": "TKO העלתה את יעד הכנסות השותפויות ל-$1.2 מיליארד עד 2030",
+   "body": "נשיא החברה מארק שפירו אמר בכנס UBS שהיעד עלה מ-$1 מיליארד, ושב-2026 ההכנסות צפויות לעלות ביותר מ-20% וה-EBITDA ביותר מ-40%, עם שולי רווח של כ-40%.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/transcripts/tko-at-ubs-media-conference-growth-rights-and-boxing-push-93CH-5071420",
+   "time": "18:16",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-mco-tassnief",
+   "date": "2026-12-07",
+   "t": [
+    "MCO"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Moody's רוכשת אחזקת מיעוט בחברת דירוג האשראי הסעודית Tassnief",
+   "body": "Tassnief היא חברת הדירוג המקומית הראשונה שקיבלה רישיון בסעודיה. היקף האחזקה והמחיר לא נמסרו, והעסקה טעונה אישורי רגולציה.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/07/moodys-to-buy-stake-in-saudi-arabias-first-domestic-credit-rating-agency/",
+   "time": "17:57",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-07-ice-usdc-margin",
+   "date": "2026-12-07",
+   "t": [
+    "ICE"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "ICE תקבל את המטבע היציב USDC כבטוחה בחוזים עתידיים",
+   "body": "ICE Futures U.S. הגישה ל-CFTC שינוי שמאפשר לברוקרים לקבל USDC כבטוחה מלקוחות, תחילה בחוזים על נכסים דיגיטליים. ה-USDC ייחשב לכל היותר ל-98% מערכו, והשינוי ייכנס לתוקף ב-21 בדצמבר אם ה-CFTC לא יתערב.",
+   "src": "Bankless via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-owners-futures-exchange-moves-190618338.html",
+   "time": "21:06",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-epam-dobkin-board",
+   "date": "2026-12-08",
+   "t": [
+    "EPAM"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "מייסד EPAM ארקדי דובקין יעזוב את הדירקטוריון בסוף השנה",
+   "body": "דובקין, יו״ר פעיל, יעזוב ב-31 בדצמבר אחרי יותר מ-33 שנים בחברה, וצ׳נדרה מקמהון תמונה ליו״רית מ-1 בינואר 2027. המנכ״ל בלאז׳ פייש נשאר בתפקידו.",
+   "src": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/epam-announces-principal-founder-arkadiy-dobkin-to-step-down-from-the-board-after-more-than-33-years-with-the-company-302959697.html",
+   "time": "01:03",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-dan-eaton-vote",
+   "date": "2026-12-08",
+   "t": [
+    "DAN"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "בעלי המניות של Dana אישרו את המיזוג עם פעילות ה-Mobility של Eaton",
+   "body": "כ-84.6% מהמניות בעלות זכות ההצבעה תמכו בעסקה. הסגירה צפויה בסוף הרבעון הראשון של 2027; התקבלו כל אישורי הרגולציה מלבד אחד.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000026780/000119312526489709/d174425dex991.htm",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-alb-kemerton-writeoff",
+   "date": "2026-12-08",
+   "t": [
+    "ALB"
+   ],
+   "tag": "מחיקה",
+   "tone": "neg",
+   "title": "Albemarle לא תפעיל מחדש את מפעל הליתיום Kemerton; חיובים של עד $2.6 מיליארד",
+   "body": "החברה צופה חיובי ארגון מחדש של $2.3 עד $2.6 מיליארד ברבעון הרביעי, רובם מחיקה חד-פעמית שאינה במזומן של המתקן במערב אוסטרליה. לדבריה, היקפי המכירות הצפויים ל-2027 לא ייפגעו.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000136/exhibit991pressrelease12-0.htm",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-07-trump-fed-unhappily",
    "date": "2026-12-07",
    "t": [],
