@@ -40,6 +40,9 @@ exch = themes.get("ex") or {}
 profiles = data.get("profiles") or {}
 earn = data.get("earnDates") or {}
 reports = data.get("reports") or []
+# a push race can leave an automatic card next to the written card with the same id: show the written one only
+_wid = {r.get("id") for r in reports if not r.get("auto")}
+reports = [r for r in reports if not (r.get("auto") and r.get("id") in _wid)]
 news = data.get("news") or []
 # publication time of each news item: the first build that saw it (Israel time), kept in news_times.json
 import datetime as _dtn, zoneinfo as _zi
