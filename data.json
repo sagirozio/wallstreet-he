@@ -134538,6 +134538,356 @@
  },
  "news": [
   {
+   "id": "2026-12-09-japan-protests-us-smr-minerals-funding",
+   "date": "2026-12-09",
+   "t": [
+    "GEV"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "יפן מוחה על דרישת ממשל טראמפ לממן כורים גרעיניים ופרויקטי מינרלים",
+   "body": "לפי Reuters, שמצטטת את ה-Financial Times, שר הסחר של יפן ריוסיי אקזאווה שלח שני מכתבים למזכיר המסחר האוורד לוטניק ודרש לבטל את הבקשה לממן כורים גרעיניים קטנים (SMR) ופרויקטים של מינרלים קריטיים במסגרת התחייבות ההשקעה של $550 מיליארד. ארה״ב ביקשה תשלום תוך 45 יום; הקמת הכורים של GE Vernova Hitachi בטנסי ובאלבמה מוערכת בעד $40 מיליארד. הבית הלבן ומשרד המסחר לא הגיבו.",
+   "src": "Reuters / FT (Arab News Japan)",
+   "url": "https://www.arabnews.jp/en/japan/japan-protests-us-demands-to-fund-nuclear-reactors-mineral-projects-ft-reports-3001823",
+   "time": "08:13"
+  },
+  {
+   "id": "2026-12-09-ndaa-blackwell-china-ban",
+   "date": "2026-12-09",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "קונגרס",
+   "tone": "neg",
+   "title": "חוק התקציב הביטחוני: איסור על מכירת שבבי Blackwell לסין ל-18 חודשים",
+   "body": "לפי Reuters, טיוטת חוק התקציב הביטחוני (NDAA), בהיקף של יותר מ-4,000 עמודים, תאסור לפי כריס מקגוויר, לשעבר במועצה לביטחון לאומי, ייצוא של שבבי Blackwell של Nvidia לסין ל-18 החודשים הבאים, תחייב מעקב אחר שבבים נגד הברחות ותדרוש רישיון לגישה מרחוק לשבבי AI. החוק גם יעגן איסור על רכבים סיניים בארה״ב עד 2042 לפחות; בית הנבחרים עשוי להצביע עליו כבר השבוע.",
+   "src": "Reuters (Yahoo Finance)",
+   "url": "https://ca.finance.yahoo.com/news/us-house-set-consider-defense-032748530.html",
+   "time": "05:27"
+  },
+  {
+   "id": "2026-12-09-ai-task-force-cyber-roundtable",
+   "date": "2026-12-09",
+   "t": [
+    "JPM",
+    "GS",
+    "IBM",
+    "FDX"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "כוח המשימה ל-AI של טראמפ מארח את מנכ״לי JPMorgan, Goldman, IBM ו-FedEx",
+   "body": "לפי Politico, כוח המשימה ל-AI של הבית הלבן מקיים שולחן עגול על אבטחת סייבר ותשתיות קריטיות מול איומים מבוססי AI, בהשתתפות סגן הנשיא ג׳יי די ואנס ומנכ״לי JPMorgan, Goldman Sachs, IBM ו-FedEx.",
+   "src": "Politico (SBS)",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008884361",
+   "time": "03:08"
+  },
+  {
+   "id": "2026-12-09-oil-flat-api-build-houthi",
+   "date": "2026-12-09",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט יציב: עלייה במלאים בארה״ב מול תקיפת החות׳ים בריאד",
+   "body": "לפי Reuters, נכון ל-09:11 (שעון ישראל) הברנט נסחר ב-$90.72 לחבית וה-WTI ב-$82.28, כמעט ללא שינוי. לפי נתוני ה-API, מלאי הנפט הגולמי בארה״ב עלה בשבוע שהסתיים ב-4 בדצמבר ב-2.23 מיליון חביות (צפי: 1.3 מיליון), ומלאי הבנזין והתזקיקים עלו בכ-5 מיליון חביות כל אחד. מנגד, תקיפה של החות׳ים פגעה הבוקר במגדל הממלכה בריאד ופצעה 13 בני אדם; נתוני ה-EIA יפורסמו היום ב-17:30.",
+   "src": "Reuters (AOL)",
+   "url": "https://www.aol.com/articles/oil-edges-lower-us-crude-013159000.html",
+   "time": "09:16"
+  },
+  {
+   "id": "2026-12-09-europe-open-defence-banks-tui",
+   "date": "2026-12-09",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה נפתחה בעליות: ה-STOXX 600 עולה 0.4%, הטכנולוגיה יורדת",
+   "body": "לפי Reuters, נכון ל-10:17 (שעון ישראל) ה-STOXX 600 עלה ב-0.38% ל-655.68 נקודות, בהובלת התיירות והפנאי (1.3%+), הביטחון (1.1%+) והבנקים (0.7%+). הטכנולוגיה הייתה המגזר היחיד בירידה (0.5%-), עם ASML ב-2.8%- ו-BE Semiconductor ב-3%-, על רקע הדאגות סביב Nvidia; TUI זינקה ב-13.4% אחרי תוצאות שנתיות מעט מעל הצפי.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-defence-banks-fed-in-focus-5075601",
+   "time": "10:17"
+  },
+  {
+   "id": "2026-12-09-gdpnow-q4-1-6",
+   "date": "2026-12-09",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "מודל GDPNow של הפד באטלנטה: צמיחה של 1.6% ברבעון הרביעי",
+   "body": "לפי עדכון הפד של אטלנטה מ-8 בדצמבר, מודל GDPNow צופה צמיחה שנתית של 1.6% בתמ״ג ברבעון הרביעי של 2026; לפי Newsquawk, האומדן הקודם עמד על 3.1%. העדכון הבא מתוכנן להיום.",
+   "src": "Atlanta Fed / Newsquawk",
+   "url": "https://www.atlantafed.org/en/research-and-data/data/gdpnow",
+   "time": "10:58"
+  },
+  {
+   "id": "2026-12-08-volkswagen-cuts-outlook-job-cuts",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "Volkswagen מורידה את תחזית ההכנסות ל-€310 מיליארד ורושמת €3.5 מיליארד על פיטורים",
+   "body": "לפי Reuters, Volkswagen תרשום ב-2026 הוצאה של €3.5 מיליארד על קיצוץ של כ-15,000 משרות ב-Volkswagen וב-Audi, ומורידה את תחזית ההכנסות לשנה ל-כ-€310 מיליארד (מ-€315 מיליארד) ואת התשואה התפעולית לפני פריטים מיוחדים ל-3.5% (מ-4%). המניה ירדה ב-1.8% בפרנקפורט ו-Porsche SE ב-2.1%.",
+   "src": "Reuters (bdnews24)",
+   "url": "https://bdnews24.com/business/flqgb40ma6",
+   "time": "21:58"
+  },
+  {
+   "id": "2026-12-09-br-raises-fy27",
+   "date": "2026-12-09",
+   "t": [
+    "BR"
+   ],
+   "tag": "תחזית",
+   "tone": "pos",
+   "title": "Broadridge מעלה את תחזית שנת 2027 ומציגה יעדים עד 2029",
+   "body": "לפי דיווח ל-SEC לקראת יום המשקיעים, Broadridge העלתה את תחזית הצמיחה בהכנסות החוזרות בשנת הכספים 2027 ל-7%–9% (מ-6%–8%) ואת צמיחת הרווח המתואם למניה ל-9%–13% (מ-8%–12%); תחזית המכירות הסגורות נותרה $290–330 מיליון. ליעדי 2027–2029: צמיחה אורגנית של 5%–8% בהכנסות החוזרות והרחבה של יותר מ-150 נקודות בסיס בשולי הרווח התפעולי המתואם.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001383312/000114036126047409/ef20087354_ex99-1.htm",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-fnv-kennecott-silver-stream",
+   "date": "2026-12-09",
+   "t": [
+    "FNV"
+   ],
+   "tag": "עסקה",
+   "tone": "neu",
+   "title": "Franco-Nevada תשלם $2.75 מיליארד על זרם הכסף ממכרה Kennecott של Rio Tinto",
+   "body": "לפי הודעת החברה, Franco-Nevada תשלם $2.75 מיליארד מראש ותקבל 95% מהכסף בתוצרי המכרה ביוטה עד אספקה של 95 מיליון אונקיות, ואחר כך 63.3% לאורך חיי המכרה, תמורת תשלום שוטף של 15% ממחיר הכסף. העסקה תמומן ממזומנים, מהלוואה חדשה של $1.0 מיליארד ל-3 שנים ומרכישה חוזרת חלקית של תמלוג Côté; תחילת התוקף ב-1 בינואר 2027.",
+   "src": "SEC (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001456346/000110465926135643/fnv-ex99d1.htm",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-txt-atherton-chair",
+   "date": "2026-12-08",
+   "t": [
+    "TXT"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Textron: יו״ר הדירקטוריון סקוט דונלי פורש; המנכ״לית ליסה את׳רטון תחליף אותו",
+   "body": "לפי דיווח ל-SEC, סקוט דונלי יפרוש מתפקיד היו״ר הפעיל ומהדירקטוריון ב-31 בדצמבר 2026, והמנכ״לית ליסה את׳רטון, שהחליפה אותו כמנכ״לית בינואר 2026, תכהן כיו״ר מ-1 בינואר 2027. Textron הסכימה לאחרונה למכור את מגזר התעשייה ועוברת להתמקד בתעופה וביטחון.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000217346/000110465926135585/tm2631393d1_ex99-1.htm",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-hii-new-cfo",
+   "date": "2026-12-08",
+   "t": [
+    "HII"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "HII ממנה את ניקולס שוק לסמנכ״ל הכספים; טום סטיהל פורש",
+   "body": "לפי הודעת החברה, ניקולס שוק, החשב הראשי של HII מאז 2015, יכהן כסמנכ״ל בכיר וסמנכ״ל הכספים מ-1 במרץ 2027, במקום טום סטיהל שפורש אחרי 40 שנות עבודה.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417785/14858/en/hii-elects-nicolas-schuck-as-executive-vice-president-and-chief-financial-officer.html",
+   "time": "23:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-rklb-nasa-gdc",
+   "date": "2026-12-09",
+   "t": [
+    "RKLB"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Rocket Lab זכתה בחוזה של עד $36.8 מיליון מנאס״א",
+   "body": "Rocket Lab תבנה, תשגר ותפעיל את חללית ה-Photon החשמלית הראשונה שלה עבור משימת Geospace Dynamics Constellation של נאס״א לחקר מזג האוויר בחלל. השיגור, ברקטת Electron מניו זילנד, מתוכנן לא לפני סוף 2027.",
+   "src": "Interesting Engineering",
+   "url": "https://interestingengineering.com/space/rocket-lab-nasa-all-electric-photon-space-weather-mission",
+   "time": "05:28",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-spot-cuts-5pct",
+   "date": "2026-12-09",
+   "t": [
+    "SPOT"
+   ],
+   "tag": "פיטורים",
+   "tone": "neu",
+   "title": "Spotify מקצצת כ-5% מעובדיה",
+   "body": "לפי Reuters, Spotify הודיעה היום על קיצוץ של כ-5% מכוח האדם, כ-400 עובדים, במסגרת ארגון מחדש רחב יותר.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/spotify-cuts-5-of-its-jobs-5075513",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-ba-layoff-notices",
+   "date": "2026-12-09",
+   "t": [
+    "BA"
+   ],
+   "tag": "פיטורים",
+   "tone": "neg",
+   "title": "Reuters: Boeing תחלק היום הודעות פיטורים בחטיבת המטוסים המסחריים",
+   "body": "לפי Reuters, Boeing מתכננת לקצץ כ-5% מהמשרות בחטיבת המטוסים המסחריים, כ-2,500 משרות, בפיטורים ובעזיבה טבעית. לפי Jefferies, החברה ייצרה בשלושת החודשים האחרונים 43 מטוסי 737 בחודש בממוצע, לעומת יעד של 47 בתחילת 2027.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/boeing-prepares-to-issue-layoff-notices-amid-737-production-problems-5075561",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-qbts-davidson",
+   "date": "2026-12-08",
+   "t": [
+    "QBTS"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "D-Wave תרכוש את קבלנית הביטחון Davidson Technologies",
+   "body": "לפי דיווח ל-SEC, D-Wave חתמה על הסכם לרכישת Davidson Technologies מהאנטסוויל, אלבמה, שמשרתת את משרד ההגנה וקהילת המודיעין וצפויה להכנסות של יותר מ-$100 מיליון ב-2026 עם EBITDA חיובי. מחיר העסקה לא פורסם; ההשלמה צפויה ברבעון הראשון של 2027.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000194/exhibit991pressrelease1.htm",
+   "time": "14:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-aep-finance-changes",
+   "date": "2026-12-08",
+   "t": [
+    "AEP"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "AEP משנה את הנהלת הכספים לקראת תוכנית השקעות של $100 מיליארד",
+   "body": "לפי דיווח ל-SEC, מיה דה-מונטיני מונתה לסמנכ״לית בכירה, חשבת ראשית ומנהלת חשבונות ראשית, וקייט דיקסון קודמה לסמנכ״לית בכירה לכספים, תפקיד חדש שכולל תכנון ותקציב וקשרי משקיעים. AEP מתכננת השקעות של $100 מיליארד ב-2027–2031.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000004904/000000490426000074/ex991-aep8k12x2026.htm",
+   "time": "23:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-nee-sc-settlement",
+   "date": "2026-12-08",
+   "t": [
+    "NEE"
+   ],
+   "tag": "מיזוג",
+   "tone": "pos",
+   "title": "NextEra ו-Dominion הגיעו להסדר בדרום קרוליינה על המיזוג",
+   "body": "לפי הודעת החברות, ההסדר כולל הטבות במימון בעלי המניות בהיקף של $499 מיליון, מתוכן $494 מיליון להפסקה מוקדמת של היטל V.C. Summer ללקוחות החשמל. ההסדר עדיין טעון אישור ועדת השירותים הציבוריים של דרום קרוליינה, שהחלטתה צפויה עד 29 בינואר 2027.",
+   "src": "Business Wire (FinancialContent)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-vc-summer-surcharge-early-and-restore-sce-and-g",
+   "time": "16:46",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-kmi-2027-outlook",
+   "date": "2026-12-08",
+   "t": [
+    "KMI"
+   ],
+   "tag": "תחזית",
+   "tone": "neu",
+   "title": "Kinder Morgan צופה ל-2027 רווח מתואם של $1.50 למניה והשקעות של $4.4 מיליארד",
+   "body": "לפי Reuters, Kinder Morgan צופה ל-2027 EBITDA מתואם של כמעט $9.2 מיליארד (לעומת $9.1 מיליארד ב-2026) ורווח מתואם של $1.50 למניה, לעומת כ-$1.56 הצפויים ל-2026, שכללו רווחים חד-פעמיים של כ-$260 מיליון. ההשקעות ההוניות יעלו לכ-$4.4 מיליארד מ-$3.4 מיליארד.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/kinder-morgan-forecasts-higher-2027-capital-spending-on-gas-infrastructure-demand-5074848",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-amd-leadership",
+   "date": "2026-12-08",
+   "t": [
+    "AMD"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "AMD ממנה את מארק פייפרמאסטר לנשיא; פיי-פיי לי תוביל את המחקר",
+   "body": "לפי הודעת החברה, מארק פייפרמאסטר קודם לנשיא ומנהל הטכנולוגיה הראשי, ופרופ׳ פיי-פיי לי תעמוד בראש AMD Research כסמנכ״לית בכירה ומדענית ראשית. פורסט נוראוד, ראש מרכזי הנתונים, יפרוש בספטמבר 2027 ויעביר את הניהול השוטף לדן מקנמרה בינואר.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417771/0/en/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth.html",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-laz-nov-aum",
+   "date": "2026-12-08",
+   "t": [
+    "LAZ"
+   ],
+   "tag": "נכסים",
+   "tone": "neg",
+   "title": "הנכסים המנוהלים של Lazard ירדו ב-2.6% בנובמבר ל-$275.1 מיליארד",
+   "body": "לפי הודעת החברה, הנכסים המנוהלים ירדו מ-$282.4 מיליארד בסוף אוקטובר ל-$275.1 מיליארד ב-30 בנובמבר: $3.3 מיליארד בגלל שערי מטבע, $3.1 מיליארד בגלל ירידות בשווקים ו-$0.9 מיליארד בפדיונות נטו.",
+   "src": "Business Wire (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lazard-reports-november-2026-assets-114500098.html",
+   "time": "13:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-08-o-dividend-raise",
+   "date": "2026-12-08",
+   "t": [
+    "O"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Realty Income מעלה שוב את הדיבידנד החודשי ל-$0.2745",
+   "body": "Realty Income הכריזה על דיבידנד חודשי של $0.2745 למניה, לעומת $0.2740 קודם (עלייה של 0.2%), שישולם ב-15 בינואר.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9245762/realty-income-o-declares-02745-monthly-dividend-exdate-december-31",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-asml-falls-europe",
+   "date": "2026-12-09",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "ASML יורדת כ-2.8% באירופה עם הדאגות סביב Nvidia",
+   "body": "לפי Reuters, ASML ירדה ב-2.8% בפתיחת המסחר באירופה ו-BE Semiconductor ב-3%, כשהטכנולוגיה הייתה המגזר היחיד בירידה ב-STOXX 600, על רקע הדאגות לקראת הגשת הדוח המעוכב של Nvidia ועדות המנכ״ל ג׳נסן הואנג בקונגרס ביום חמישי.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-defence-banks-fed-in-focus-5075601",
+   "time": "10:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-gfi-drops-northern-star",
+   "date": "2026-12-09",
+   "t": [
+    "GFI"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Gold Fields מוותרת על הצעת הרכש ל-Northern Star",
+   "body": "Gold Fields הודיעה שהיא מושכת את ההצעה המשופרת לרכישת Northern Star, בשווי 39.3 מיליארד דולר אוסטרלי ($9.75 במזומן ו-0.3125 מניות Gold Fields לכל מניה), אחרי שהדירקטוריון של Northern Star דחה אותה פה אחד וסירב לפתוח במגעים. מניית Northern Star ירדה בסידני בכמעט 10% ל-23.65 דולר אוסטרלי.",
+   "src": "Yahoo Finance Australia",
+   "url": "https://au.finance.yahoo.com/news/northern-star-shares-tumble-nearly-005800427.html",
+   "time": "02:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-09-nvda-10q-deadline-huang-testimony",
+   "date": "2026-12-09",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "היום המועד האחרון לדוח הרבעוני של Nvidia; הואנג יעיד ביום חמישי",
+   "body": "היום מסתיימת תקופת הארכה של חמישה ימים להגשת ה-10-Q המעוכב של Nvidia. לפי Reuters, המנכ״ל ג׳נסן הואנג, שהכחיש בשבוע שעבר בקונגרס שחשף מידע רגיש, יעיד ביום חמישי בדלתיים סגורות בדיון של ועדת המודיעין של בית הנבחרים.",
+   "src": "Reuters (Yahoo Finance)",
+   "url": "https://ca.finance.yahoo.com/news/us-house-set-consider-defense-032748530.html",
+   "time": "05:27",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-09-asia-close-chips-fall",
    "date": "2026-12-09",
    "t": [],
