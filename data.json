@@ -134601,6 +134601,37 @@
  },
  "news": [
   {
+   "id": "2026-12-09-purr-crypto-rally",
+   "date": "2026-12-09",
+   "k": "stock",
+   "t": [
+    "PURR"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Hyperliquid Strategies עולה כ-11% עם הזינוק בביטקוין ובטוקן HYPE",
+   "body": "לפי Tickeron, המניה עלתה בבוקר ב-12.8% ל-$8.03. העלייה מיוחסת להתאוששות בשוק הקריפטו, כשהביטקוין עלה בכ-5% לעבר $50,000, ולעלייה של יותר מ-7% בטוקן HYPE שהחברה מחזיקה בקופתה; לפי הכתבה, לא פורסמה הודעה של החברה עצמה.",
+   "src": "Tickeron",
+   "url": "https://tickeron.com/blogs/why-is-hyperliquid-strategies-inc-purr-stock-up-12-78-today-58909/",
+   "time": "17:10"
+  },
+  {
+   "id": "2026-12-09-midmorning-chips-lead",
+   "date": "2026-12-09",
+   "t": [
+    "NVDA",
+    "MSFT",
+    "TSLA"
+   ],
+   "tag": "מסחר",
+   "tone": "neu",
+   "title": "וול סטריט עולה: השבבים מובילים, Microsoft ו-Tesla יורדות",
+   "body": "לפי Reuters, ב-10:01 בניו יורק ה-S&P 500 עלה ב-0.35% ל-7,282.03 נקודות; מדד השבבים של פילדלפיה עלה ב-2% ו-Nvidia ב-1.8%, אחרי ירידה בתחילת המסחר. Microsoft ירדה ב-2.2% ו-Tesla ב-2.1%, ומניות התעשייה עלו ב-1%.",
+   "src": "Reuters (MarketScreener)",
+   "url": "https://www.marketscreener.com/news/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited-ce7850dbdb89f321",
+   "time": "17:29"
+  },
+  {
    "id": "2026-12-09-mu-buyback-jump",
    "date": "2026-12-09",
    "k": "stock",
