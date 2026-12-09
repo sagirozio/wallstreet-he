@@ -134271,6 +134271,35 @@
  },
  "news": [
   {
+   "id": "2026-12-08-kospi-opens-lower-fed-nvidia",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "סיאול נפתחה בירידות לקראת החלטת הפד והדוח המעוכב של Nvidia",
+   "body": "הקוספי נפתח בירידה של 1.63% ובהמשך ירד ב-0.9% ל-5,280.27 נקודות, בהובלת מניות הטכנולוגיה: Samsung Electronics ירדה ב-2.09% ו-SK hynix ב-1.65%. לפי Korea Times, המשקיעים זהירים לפני החלטת הריבית של הפד והדוח הרבעוני המעוכב של Nvidia, ובשל חשש אם ההשקעות הכבדות ב-AI יניבו רווח מספק; Hyundai Motor עלתה ב-2.03%.",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261209/seoul-shares-open-lower-ahead-of-nvidias-earnings-fed-rate-decision",
+   "time": "02:13"
+  },
+  {
+   "id": "2026-12-08-gme-sold-all-bitcoin",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "GME"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "GameStop מכרה את כל הביטקוין שלה ברבעון השלישי",
+   "body": "לפי דוח ה-10-Q, GameStop מכרה 3,858 ביטקוין תמורת $328.7 מיליון במזומן ומסרה עוד 863.6 ביטקוין לסילוק אופציות Call; ב-31 באוקטובר לא החזיקה עוד ביטקוין. החברה רשמה ברבעון רווח של $106.7 מיליון על נכסים דיגיטליים, לפי Investing.com.",
+   "src": "Investing.com",
+   "url": "https://za.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-4618301",
+   "time": "01:36"
+  },
+  {
    "id": "2026-12-08-ormat-offering",
    "date": "2026-12-08",
    "k": "stock",
