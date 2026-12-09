@@ -4837,7 +4837,24 @@ function newsShotBlob(){ return new Promise((res,rej)=>{ (async()=>{
       z.h.forEach((l,k)=>tx(l,xr,y+k*20,'14px '+F,INK,'right',he(l))); tx(z.w,P,y,'11.5px '+M,MUT,'left'); y+=(z.h.length-1)*20; }); }
   const H2=Math.min(H,Math.ceil(y+50)); tx('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H2-16,'11px '+F,MUT,'center','rtl');
   const out=document.createElement('canvas'); out.width=cv.width; out.height=Math.round(H2*S); out.getContext('2d').drawImage(cv,0,0); out.toBlob(b=>b?res(b):rej(new Error('blob')),'image/png'); })().catch(rej); }); }
-function newsShot(){ const pb=newsShotBlob(); let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
+/* the news page as the site draws it: the page itself is copied into a picture by modern-screenshot (msnap.js, loaded on the first use), without the tabs,
+   the search box and the "more" buttons, inside the site's frame (logo, date, footer). If the library can't load, the drawn version above is used */
+let MSNAP=null; const msnapLoad=()=>MSNAP||(MSNAP=new Promise((ok,no)=>{ if(window.modernScreenshot) return ok(window.modernScreenshot); const sc=document.createElement('script'); sc.src='msnap.js'; sc.onload=()=>window.modernScreenshot?ok(window.modernScreenshot):no(new Error('lib')); sc.onerror=()=>{ MSNAP=null; no(new Error('load')); }; document.head.appendChild(sc); }));
+async function newsDomBlob(){ const el=$('newsAll'); if(!el||!el.children.length) throw new Error('empty'); const ms=await msnapLoad(); await (document.fonts&&document.fonts.ready);
+  const light=document.documentElement.classList.contains('light'), BG=getComputedStyle(document.body).backgroundColor||(light?'#ffffff':'#121418'), INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', F='Heebo, Arial, Helvetica, sans-serif';
+  const w=el.getBoundingClientRect().width, S=Math.max(2,Math.min(3,Math.ceil(2400/w)));
+  const img=await ms.domToCanvas(el,{scale:S,backgroundColor:BG,filter:n=>!(n.classList&&(n.classList.contains('ewmore')||n.hasAttribute&&n.hasAttribute('data-nshot')))});
+  const P=20, HD=96, FT=40, W=Math.round(w+2*P), H=Math.round(HD+img.height/S+FT), cv=document.createElement('canvas'); cv.width=W*S; cv.height=H*S; const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H);
+  const lg=document.querySelector('.logo .lgi'), lc=lg?lg.cloneNode(true):null; if(lc){ lc.setAttribute('width',64); lc.setAttribute('height',64); lc.removeAttribute('class'); }
+  const logo=await new Promise(r=>{ if(!lc) return r(null); const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(lc)); });
+  const tx=(t,xx,yy,f,c,al,dir)=>{ x.font=f; x.fillStyle=c; x.textAlign=al; x.direction=dir||'ltr'; x.fillText(t,xx,yy); };
+  let rx=W-P; if(logo){ x.drawImage(logo,rx-30,12,30,30); rx-=38; } tx('Wallstreeter',rx,28,'700 17px '+F,INK,'right'); tx('wallstreeter.co.il',rx,42,'11px '+F,MUT,'right');
+  const dd=String(nyToday()).split('-'); tx(dd.length===3?`${+dd[2]}.${+dd[1]}.${dd[0]}`:'',P,28,'12px '+F,MUT,'left'); x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(0,56.5); x.lineTo(W,56.5); x.stroke();
+  const q=($('nq')||{}).value?$('nq').value.trim():'', ttl={all:'חדשות',main:'חדשות · שוק ומאקרו',trump:'חדשות · טראמפ וממשל',stock:'חדשות · מניות',watch:'חדשות · המניות שלי'}[NVIEW]||'חדשות';
+  tx(ttl,W-P,86,'800 22px '+F,INK,'right','rtl'); if(q) tx('חיפוש: '+q,P,86,'12.5px '+F,MUT,'left','rtl');
+  x.drawImage(img,P,HD,img.width/S,img.height/S); tx('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H-15,'11px '+F,MUT,'center','rtl');
+  return await new Promise((ok,no)=>cv.toBlob(b=>b?ok(b):no(new Error('blob')),'image/png')); }
+function newsShot(){ const pb=newsDomBlob().catch(()=>newsShotBlob()); let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
   pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'news'},blob,!!ok,{name:'news',alt:'צילום דף החדשות',label:'צילום דף החדשות',title:'חדשות'}))).catch(()=>toast('אין ידיעות לצילום.')); }
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-nshot]'); if(b){ e.preventDefault(); newsShot(); } });
 /* the whole week's earnings calendar as one picture: a column per day (the first day on the right), in each the reports before the open, after the close and
