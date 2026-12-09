@@ -134271,6 +134271,44 @@
  },
  "news": [
   {
+   "id": "2026-12-08-trump-truth-fed-rates-should-go-down",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ לפד ערב ההחלטה: הריבית צריכה לרדת ולא לעלות",
+   "body": "בפוסט ב-Truth Social ביום שלישי, שהופנה לחברי מועצת הפד, כתב טראמפ שהריבית צריכה לרדת כשהכלכלה מצליחה, ש״אין אינפלציה״ ושכל נקודת אחוז של ריבית עולה 660 מיליארד דולר. לפי CME FedWatch, השוק מתמחר כ-95% להעלאה של 25 נקודות בסיס ל-4%–4.25% בהחלטה היום ב-21:00 (שעון ישראל).",
+   "src": "Daily Wire",
+   "url": "https://www.dailywire.com/news/its-ridiculous-trump-takes-aim-at-the-fed-before-key-decision",
+   "time": "04:19"
+  },
+  {
+   "id": "2026-12-08-asia-chip-stocks-tokyo-electron-slump",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "מניות השבבים באסיה נופלות: Tokyo Electron יורדת יותר מ-7%",
+   "body": "ה-Nikkei וה-Kospi ירדו כ-1% ומדד MSCI לאסיה-פסיפיק בלי יפן ירד ב-0.7%; Tokyo Electron ירדה ביותר מ-7% ו-Samsung Electronics ו-SK Hynix כ-2% כל אחת. לפי Business Recorder, הירידות במניות הטכנולוגיה קשורות לאי-הוודאות סביב Nvidia, שהמועד האחרון להגשת הדוח הרבעוני המעוכב שלה הוא היום. הדולר נסחר סביב 160.9 ין.",
+   "src": "Business Recorder",
+   "url": "https://brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
+   "time": "04:41"
+  },
+  {
+   "id": "2026-12-08-rbnz-hikes-to-3pct",
+   "date": "2026-12-08",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "הבנק המרכזי של ניו זילנד העלה את הריבית ל-3% ורומז על העלאות נוספות",
+   "body": "לפי Reuters, ה-RBNZ העלה את הריבית ב-25 נקודות בסיס מ-2.75% ל-3.0%, בתמיכת כל חברי הוועדה, וכתב ש״כנראה יידרשו העלאות נוספות״. הבנק צופה שהאינפלציה תגיע לשיא של 4.3% ברבעון הרביעי (לעומת 3.9% בתחזית הקודמת) ותחזור לטווח היעד של 1%–3% ברבעון השני של 2027.",
+   "src": "Reuters / WKZO",
+   "url": "https://wkzo.com/2026/12/08/new-zealand-central-bank-raises-cash-rate-25-basis-points-to-3-0-flags-further-hikes/",
+   "time": "03:24"
+  },
+  {
    "id": "2026-12-08-asia-futures-dip-before-fed",
    "date": "2026-12-08",
    "t": [
