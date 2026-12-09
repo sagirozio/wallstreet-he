@@ -134271,6 +134271,35 @@
  },
  "news": [
   {
+   "id": "2026-12-08-asia-futures-dip-before-fed",
+   "date": "2026-12-08",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אסיה בירידות והחוזים על וול סטריט יורדים לפני החלטת הפד",
+   "body": "לפי Bloomberg, מדד MSCI לאסיה-פסיפיק ירד ב-0.7% בתחילת המסחר, ה-Topix ביפן ב-0.6%; החוזים על הנאסד״ק 100 ירדו ב-0.5% ועל ה-S&P 500 ב-0.3%. התשואה על אג״ח ארה״ב ל-10 שנים עמדה על 5.01%, ה-WTI ירד ב-0.2% ל-$82.13 והביטקוין נסחר סביב $47,400. המשקיעים ממתינים להחלטת הפד ולהגשת הדוח הרבעוני המעוכב של Nvidia, שהמועד האחרון לה הוא היום.",
+   "src": "Bloomberg / swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks,-treasury-futures-dip-in-runup-to-fed:-markets-wrap/92509541",
+   "time": "02:06"
+  },
+  {
+   "id": "2026-12-08-rio-kennecott-2-9b",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "RIO"
+   ],
+   "tag": "השקעות",
+   "tone": "pos",
+   "title": "Rio Tinto תשקיע $2.9 מיליארד בהרחבת מכרה הנחושת Kennecott ביוטה",
+   "body": "ההשקעה תיפרס על פני תשע שנים ותאריך את פעילות המכרה עד 2041 לפחות. לפי החברה, הפרויקט יוסיף כמיליון טונות נחושת, 1.6 מיליון אונקיות זהב ו-15 מיליון אונקיות כסף על פני שבע שנים, בתשואה פנימית מוערכת של כ-18%; Kennecott מספק כ-17% מתפוקת הנחושת המזוקקת בארה״ב.",
+   "src": "Business Wire / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/rio-tinto-invests-2-9-222600561.html",
+   "time": "00:26"
+  },
+  {
    "id": "2026-12-08-kospi-opens-lower-fed-nvidia",
    "date": "2026-12-08",
    "t": [
