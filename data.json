@@ -46388,7 +46388,7 @@
   }
  ],
  "overview": {
-  "asOf": "09.12.2026 · 15:25",
+  "asOf": "09.12.2026 · 15:40",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46457,9 +46457,9 @@
     "t": "Samsung תרכוש את Modexus ב-$267.35 למניה במזומן, שווי הון של כ-$14.5 מיליארד; המניה עלתה בכ-23% במסחר הלילי."
    },
    {
-    "h": "Dianthus, AeroVironment, Navan ו-Chewy עולות",
+    "h": "Dianthus, Chewy, AeroVironment ו-Navan עולות",
     "tone": "pos",
-    "t": "Dianthus מזנקת כ-21% אחרי תוצאות חיוביות בניסוי שלב 2 ב-MMN; AeroVironment כ-14% אחרי הכנסות שיא של $549 מיליון והעלאת התחזית; Navan כ-12% אחרי הכנסות של $273 מיליון (צפי: $254.4 מיליון); Chewy כ-10% אחרי הכנסות של $3.38 מיליארד, מעל הצפי."
+    "t": "Dianthus עולה כ-21% אחרי תוצאות חיוביות בניסוי שלב 2 ב-MMN; Chewy כ-15% אחרי הכנסות של $3.38 מיליארד, מעל הצפי; AeroVironment כ-13% אחרי הכנסות שיא של $549 מיליון והעלאת התחזית; Navan כ-13% אחרי הכנסות של $273 מיליון (צפי: $254.4 מיליון); Nurix כ-11% אחרי שתקבל חזרה מ-Sanofi את הזכויות לתוכנית STAT6."
    },
    {
     "h": "Lululemon יורדת אחרי הורדת התחזית",
@@ -46541,7 +46541,7 @@
    "from": 21.96,
    "note": "לפי נתוני הסגירה, המדד ירד ל-21.83 מ-23.26 ביום שני (‎-1.43 נקודות), ערב החלטת הפד; לפי FRED הוא נסגר ב-21.96 ב-30.11."
   },
-  "rev": 202612091525,
+  "rev": 202612091540,
   "market": {
    "note": "סגירה ביום שלישי, 8.12.2026: המדדים הגדולים עלו לפני החלטת הפד מחר, בהובלת התקשורת (+1.69%) והטכנולוגיה (+1.48%); Microsoft עלתה כ-4%. חומרי הגלם (‎-1.14%) והתשתיות (‎-1.0%) ירדו, ומניות הבנייה למגורים נחלשו אחרי הדוח של Toll Brothers. הראסל 2000 ירד ב-0.34%. לפי Reuters ו-ChainCatcher.",
    "idx": [
@@ -134601,495 +134601,34 @@
  },
  "news": [
   {
-   "id": "2026-12-09-fed-preview-2027-hikes",
+   "id": "2026-12-09-roiv-investor-day",
    "date": "2026-12-09",
-   "t": [],
-   "tag": "ריבית",
-   "tone": "neu",
-   "title": "לפני ההחלטה: המשקיעים מתמחרים עוד שתי העלאות ריבית ב-2027",
-   "body": "לפי Reuters, השוק מצפה להעלאה של רבע נקודה היום ולעוד שתי העלאות של רבע נקודה ב-2027; האינפלציה גבוהה ביותר מנקודת אחוז מהיעד של 2%, והצמיחה נמדדה לאחרונה בקצב שנתי של 4.3%. Goldman Sachs צופה העלאה נוספת במרץ. ההחלטה ב-21:00 ומסיבת העיתונאים של וורש ב-21:30.",
-   "src": "Reuters",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fed-poised-unveil-rate-hike-110544761.html",
-   "time": "13:23"
-  },
-  {
-   "id": "2026-12-09-kkr-blackstone-tepco",
-   "date": "2026-12-09",
-   "t": [
-    "KKR",
-    "BX"
-   ],
-   "tag": "יפן",
-   "tone": "neu",
-   "title": "Reuters: KKR ו-Blackstone מובילות במרוץ להפוך לשותפות האסטרטגיות של Tepco",
-   "body": "לפי Reuters, שציטטה שלושה מקורות, KKR ו-Blackstone הן המועמדות המובילות לשותפות אסטרטגית עם Tokyo Electric Power. עסקה כזו תהיה הבעלות הזרה הגדולה הראשונה בתשתיות חשמל מרכזיות ביפן.",
-   "src": "Reuters via Investing.com",
-   "url": "https://finnhub.io/api/news?id=f3fe74e1da5d2956de74ca88ea8092d9e1388e2720df7962d6c983ed32e85b16",
-   "time": "08:19"
-  },
-  {
-   "id": "2026-12-09-ms-cuts-brent-q1-2027",
-   "date": "2026-12-09",
-   "t": [
-    "MS"
-   ],
-   "tag": "נפט",
-   "tone": "neg",
-   "title": "Morgan Stanley מורידה את תחזית הברנט לרבעון הראשון של 2027 ל-$95",
-   "body": "Morgan Stanley הורידה את תחזית מחיר הברנט לרבעון הראשון של 2027 מ-$100 ל-$95 לחבית, בגלל עודף היצע עולמי צפוי, למרות הסיכונים בשיט במזרח התיכון.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=e849d4efe9f2db2d8f47fc112777ba912bc750483ba4efd329b7567e0af62cd3",
-   "time": "09:45"
-  },
-  {
-   "id": "2026-12-09-truist-ceo-review",
-   "date": "2026-12-09",
-   "t": [
-    "TFC"
-   ],
-   "tag": "בנקים",
-   "tone": "neu",
-   "title": "מנכ״ל Truist: בוחנים את הפעילויות וההוצאות; יעד תשואה של 15%",
-   "body": "מנכ״ל Truist, מייק ליונס, אמר בכנס פיננסי שהבנק בוחן את פעילויותיו והוצאותיו כדי לחזק את המאזן, לממן השקעות ולשפר את התשואות. לפי הדיווח, הבנק מכוון לתשואה של 15%, מוכר נכסים ומתכנן קיצוצים. ליונס נכנס לתפקיד ב-1 בספטמבר.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=d1addba49a6bd5cb6575fd67fd7496cc23b82f4725a96ba08633c17bbe1a685c",
-   "time": "10:12",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-amex-2027-eps",
-   "date": "2026-12-09",
-   "t": [
-    "AXP"
-   ],
-   "tag": "כרטיסי אשראי",
-   "tone": "pos",
-   "title": "American Express מכוונת לצמיחה של ״mid-teens״ ברווח למניה ב-2027",
-   "body": "המנכ״ל סטיבן סקווירי אמר שהחברה מתכוונת להשיג ב-2027 צמיחה בשיעור של כ-15% ברווח למניה, אך לא נתן תחזית רשמית לפני פרסום התחזית בינואר.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=545522e5376e6c91f42b5de541e76df06c606e073d5318dc51f5d5decc71eedf",
-   "time": "09:12",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-wdc-no-slowdown",
-   "date": "2026-12-09",
-   "t": [
-    "WDC"
-   ],
-   "tag": "אחסון",
-   "tone": "pos",
-   "title": "Western Digital: אין האטה בביקוש; לקוחות מבקשים חוזים עד 2031",
-   "body": "המנכ״ל אירווינג טאן אמר בכנס בלונדון שלא ראה שינוי בביקוש מצד הלקוחות הגדולים, למרות החשש מהאטה בהשקעות במרכזי נתונים. חמשת הלקוחות הגדולים אחראים ליותר ממחצית ההכנסות, ולקוחות מבקשים הסכמים עד 2031.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=2be3b5d13cd8bca04eb7ce6c8dc7980aaea3ac872534a2f4b1e0942bdfb06784",
-   "time": "11:12",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-paypal-branded-checkout",
-   "date": "2026-12-09",
-   "t": [
-    "PYPL"
-   ],
-   "tag": "תשלומים",
-   "tone": "neg",
-   "title": "מנכ״ל PayPal: הצמיחה בתשלומים הממותגים תהיה קרובה ל-1%",
-   "body": "בכנס TMT של Wells Fargo אמר המנכ״ל אנריקה לורס שהצמיחה ב-branded checkout תהיה ככל הנראה קרובה ל-1%, ותיאר מהלך שיפור רב-שנתי.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=5170c9a0572d12c4d7a7615de662bc7147b1ccc05c67293708250c0fab7e67b3",
-   "time": "07:20",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-l3harris-1b-contracts",
-   "date": "2026-12-09",
-   "t": [
-    "LHX"
-   ],
-   "tag": "ביטחון",
-   "tone": "pos",
-   "title": "L3Harris זכתה בחוזים של כמיליארד דולר בלוחמה אלקטרונית ונגד רחפנים",
-   "body": "L3Harris קיבלה חוזה של $544 מיליון מ-Lockheed Martin למערכות לוחמה אלקטרונית Viper Shield למטוסי F-16 של מדינות שותפות, בהן פולין ופרו, וחוזה מסגרת של $500 מיליון מצבא ארה״ב למערכות WESCAM.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=221c9b3fc96239eb33b1415ecaa7082b33897a5c09530c03464a36644f0b5bad",
-   "time": "05:41",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-celanese-5y-targets",
-   "date": "2026-12-09",
-   "t": [
-    "CE"
-   ],
-   "tag": "כימיקלים",
-   "tone": "pos",
-   "title": "Celanese מציגה יעדים לחמש שנים: צמיחה של יותר מ-15% ברווח המתואם למניה",
-   "body": "ביום המשקיעים הציגה Celanese יעד צמיחה שנתית ממוצעת של יותר מ-10% בתזרים החופשי ויותר מ-15% ברווח המתואם למניה. החברה צופה לסיים את 2026 ביחס חוב נטו ל-EBITDA של כ-4.7 ותפרע בדצמבר חוב שמועד פירעונו בקיץ 2027.",
-   "src": "Celanese (8-K)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001306830/000130683026000143/ex991investoreventpressrel.htm",
-   "time": "12:19",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-roivant-investor-day",
-   "date": "2026-12-09",
+   "k": "stock",
    "t": [
     "ROIV"
    ],
    "tag": "ביוטק",
    "tone": "pos",
-   "title": "Roivant ביום המשקיעים: נתונים ראשונים חיוביים ב-PHactor ויעד ל-6 השקות עד 2030",
-   "body": "לפי Roivant, אצל חמשת המטופלים הראשונים במחקר PHactor השילוב של mosliciguat עם treprostinil בשאיפה נסבל היטב, עם ירידה ממוצעת של כ-59% בתנגודת כלי הדם הריאתיים. הגיוס לתוכנית IMVT-1402 במחלת גרייבס הושלם.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=3472b2582c3f8ce809685e6879e7aea2d35dd5bef1285065542f30f382b2193b",
-   "time": "12:00",
-   "k": "stock"
+   "title": "Roivant ביום המשקיעים: נתונים מוקדמים חיוביים ל-mosliciguat ויעד של 6+ השקות עד 2030",
+   "body": "בחמשת המטופלים הראשונים בניסוי PHactor נרשמה ירידה ממוצעת של כ-59% בהתנגדות כלי הדם הריאתיים ושיפור של כ-39 מטר במבחן ההליכה של 6 דקות בשבוע 16. שני הניסויים של IMVT-1402 במחלת גרייבס גויסו במלואם, עם תוצאות צפויות באמצע ובסוף 2027.",
+   "src": "Roivant / Quiver Quantitative",
+   "url": "https://www.quiverquant.com/news/Roivant+Reports+Early+Positive+Mosliciguat+Data,+Advances+IMVT-1402+and+Brepocitinib+Programs+at+Investor+Day",
+   "time": "14:00"
   },
   {
-   "id": "2026-12-09-motion-investor-day",
+   "id": "2026-12-09-ce-targets",
    "date": "2026-12-09",
+   "k": "stock",
    "t": [
-    "GPC"
+    "CE"
    ],
-   "tag": "הפרדה",
-   "tone": "neu",
-   "title": "Motion מציגה אסטרטגיה עצמאית לפני ההפרדה מ-Genuine Parts",
-   "body": "Motion, מפיצת חלפים תעשייתיים, מקיימת היום בניו יורק יום משקיעים ראשון ותציג את האסטרטגיה והיעדים הפיננסיים שלה, לקראת ההפרדה המתוכננת מ-Genuine Parts.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=d58e7c1fed0b7373e56c0471a1656352e91cc2e9edda778937c6861a88c75bfc",
-   "time": "12:00",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-lowes-investor-conference",
-   "date": "2026-12-09",
-   "t": [
-    "LOW"
-   ],
-   "tag": "קמעונאות",
-   "tone": "neu",
-   "title": "Lowe's תציג היום תוכנית להגדלת נתח השוק בשוק שיפוצי הבית של טריליון דולר",
-   "body": "Lowe's מקיימת היום כנס אנליסטים ומשקיעים בניו יורק, שבו ההנהלה תציג את אסטרטגיית Total Home ואת הדרך להגדיל נתח שוק בשוק שיפוצי הבית, שהחברה מעריכה ב-$1 טריליון.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=9210a593fcc8159e0119c8be1cd156bde1d817e27d23f977f432163399ae15a2",
-   "time": "11:00",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-ase-november-revenue",
-   "date": "2026-12-09",
-   "t": [
-    "ASX"
-   ],
-   "tag": "שבבים",
-   "tone": "neu",
-   "title": "ASE: ההכנסות בנובמבר הסתכמו ב-95.03 מיליארד דולר טייוואני",
-   "body": "ASE Technology, חברת האריזה והבדיקה של שבבים, דיווחה על הכנסות מאוחדות נטו של NT$95,030 מיליון בנובמבר 2026.",
-   "src": "Fintel",
-   "url": "https://finnhub.io/api/news?id=6fda79f34a674e10a1620187d39a07af9d387fcfe522ebc1d646f43ae8a5f703",
-   "time": "11:19",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-cloudflare-nebius",
-   "date": "2026-12-09",
-   "t": [
-    "NET"
-   ],
-   "tag": "סייבר",
+   "tag": "תחזית",
    "tone": "pos",
-   "title": "Cloudflare ו-Nebius ישלבו כלי אבטחה בענן ה-AI",
-   "body": "לפי ההסכם, כלי האבטחה וההפצה של Cloudflare ישולבו ישירות במסוף הענן של Nebius לעומסי עבודה של AI.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=b044ac0924931e78d2335779dda46245711d0c099458af1e10bf6d5ca6b3a5c3",
-   "time": "09:01",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-kratos-elroy-air",
-   "date": "2026-12-09",
-   "t": [
-    "KTOS"
-   ],
-   "tag": "ביטחון",
-   "tone": "pos",
-   "title": "Kratos נבחרה ליצרנית הבלעדית בארה״ב של מטוס המטען האוטונומי של Elroy Air",
-   "body": "Elroy Air בחרה ב-Kratos כשותפת הייצור הבלעדית בארה״ב למטוס המטען האוטונומי Chaparral. לאחרונה זכתה Kratos גם בחוזה של $446.8 מיליון מחיל החלל האמריקאי.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=93974389cf89e613a9781bb3153503b7b74b368e962bf512a404f9679124a564",
-   "time": "09:13",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-ares-cip-partnership",
-   "date": "2026-12-09",
-   "t": [
-    "ARES"
-   ],
-   "tag": "השקעות",
-   "tone": "pos",
-   "title": "Ares ו-Copenhagen Infrastructure Partners מקימות שותפות ארוכת טווח",
-   "body": "Ares ו-CIP הודיעו על שותפות אסטרטגית ארוכת טווח בתחום תשתיות האנרגיה, בתיווך Vestas.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=28855ac88c2473b58b8dc01bc53c3afdf5dc925ef56bba7ea8976171efb508e5",
-   "time": "09:18",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-weatherford-inflowcontrol",
-   "date": "2026-12-09",
-   "t": [
-    "WFRD"
-   ],
-   "tag": "רכישה",
-   "tone": "pos",
-   "title": "Weatherford תרכוש את InflowControl הנורבגית במזומן",
-   "body": "Weatherford הסכימה לרכוש במזומן את InflowControl, שמפתחת שסתום אוטונומי שנועד להגדיל תפוקת נפט וגז על ידי הגבלת הפקת מים לא רצויה. הסכום לא פורסם בדיווח.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=2dd426cc5a76c7e9efcdb53b98fdb610a98ad78b8db65843e9269c0db61f872a",
-   "time": "10:14",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-08-applied-digital-notes",
-   "date": "2026-12-08",
-   "t": [
-    "APLD"
-   ],
-   "tag": "מרכזי נתונים",
-   "tone": "neg",
-   "title": "Applied Digital גייסה $1.49 מיליארד באג״ח למרכז נתונים בלואיזיאנה; המניה ירדה",
-   "body": "Applied Digital תמחרה אג״ח מובטחות בהיקף של $1.49 מיליארד למימון מרכז הנתונים Delta Forge 1. המניה ירדה במסחר הלילי.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=353c3a47aa63405658d35e572a53703ae47c6dcad1976dbe91ad11ace537b7ab",
-   "time": "21:40",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-slb-chevron-venezuela",
-   "date": "2026-12-09",
-   "t": [
-    "SLB"
-   ],
-   "tag": "אנרגיה",
-   "tone": "pos",
-   "title": "SLB זכתה בחוזי קידוח למיזמים של Chevron בוונצואלה",
-   "body": "החוזים כוללים עבודות במערב ובמזרח ונצואלה, בכפוף להמשך האישור האמריקאי במסגרת משטר הסנקציות.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=723e647c385115e0be6f8d5dcca0c0008619daad257d0ab01b66c2f579515b27",
-   "time": "08:30",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-snowflake-new-cfo",
-   "date": "2026-12-09",
-   "t": [
-    "SNOW"
-   ],
-   "tag": "הנהלה",
-   "tone": "neu",
-   "title": "Snowflake ממנה את בראד פלורינג לסמנכ״ל הכספים",
-   "body": "פלורינג, שמילא תפקידי כספים בכירים ב-Snowflake, מחליף את בריאן רובינס, שעזב מסיבות אישיות.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=5ed8aa2f6e6b1c85240b11658877617b8771a212e9421484ca2a833fe98ddf57",
-   "time": "02:07",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-mtb-q4-nii",
-   "date": "2026-12-09",
-   "t": [
-    "MTB"
-   ],
-   "tag": "בנקים",
-   "tone": "neu",
-   "title": "M&T Bank צופה הכנסות ריבית נטו של $1.83–1.85 מיליארד ברבעון הרביעי",
-   "body": "M&T Bank פרסמה תחזית להכנסות ריבית נטו של $1.83–1.85 מיליארד ברבעון הרביעי של 2026.",
-   "src": "Fintel",
-   "url": "https://finnhub.io/api/news?id=bcce5cd38bcf59fc18dd7f084f61d8cca2ec064a76cac2a1b20b344691355002",
-   "time": "01:18",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-08-visa-us-volume",
-   "date": "2026-12-08",
-   "t": [
-    "V"
-   ],
-   "tag": "תשלומים",
-   "tone": "pos",
-   "title": "מנכ״ל Visa: נפח התשלומים בארה״ב עולה בכ-10% ברבעון",
-   "body": "המנכ״ל ריאן מקינרני אמר בכנס TMT של Wells Fargo שהצריכה בארה״ב נשארת יציבה, ושנפח התשלומים צומח בכ-10% לעומת השנה שעברה ברבעון הנוכחי.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=a87ded6a10cc8990334600053fe8f1052d011d0ae308864f03a31cb72e3f72f6",
-   "time": "23:12",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-08-monday-buyback",
-   "date": "2026-12-08",
-   "t": [
-    "MNDY"
-   ],
-   "tag": "רכישה עצמית",
-   "tone": "pos",
-   "title": "monday.com מאשרת תוכנית רכישה עצמית של $500 מיליון",
-   "body": "הדירקטוריון של monday.com אישר רכישה עצמית של מניות בהיקף של עד $500 מיליון.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=40aa7f0135a55fdd9405aded02c94b54edbb1cc5d7a27bcd8c2a7680d8fd42e3",
-   "time": "23:24",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-jacobs-oregon",
-   "date": "2026-12-09",
-   "t": [
-    "J"
-   ],
-   "tag": "חוזים",
-   "tone": "pos",
-   "title": "Jacobs תתכנן, תבנה ותפעיל מתקן טיהור שפכים חדש באורגון",
-   "body": "Jacobs הודיעה שתתכנן, תקים ותפעיל מתקן חדש לטיהור שפכים באורגון, שיגדיל את הקיבולת וישפר את איכות המים.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=8d07d0c4bbd5ed5df9d10936b9f54b10c80d704c56896906d449116113f8fb71",
-   "time": "11:45",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-dlr-neuss",
-   "date": "2026-12-09",
-   "t": [
-    "DLR"
-   ],
-   "tag": "מרכזי נתונים",
-   "tone": "pos",
-   "title": "Digital Realty רכשה קרקע של 65 אייקר בגרמניה לקמפוס מרכזי נתונים",
-   "body": "Digital Realty רכשה חלקה של 65 אייקר בנויס שבאזור הריין-רוהר, באתר של מפעל אלומיניום לשעבר, ותקים בה קמפוס מרכזי נתונים ל-AI ולענן.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=2b8f8694f77ea31923495c19e923f4df089a69741a24766c11dad49ee29e7e43",
-   "time": "11:37",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-hyatt-mexico",
-   "date": "2026-12-09",
-   "t": [
-    "H"
-   ],
-   "tag": "מלונאות",
-   "tone": "pos",
-   "title": "Hyatt מוסיפה שלושה אתרי נופש במקסיקו תחת המותג Unscripted",
-   "body": "לאתרים, בקנקון, באזור פוארטו ויארטה וברביירה נאיאריט, יש יחד 1,297 חדרים.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=f573e4a623be2aa90ccf61bdcce1c8fd4b84e5cf31caabaaf2d9866892021300",
-   "time": "08:36",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-08-tenaris-artrom",
-   "date": "2026-12-08",
-   "t": [
-    "TS"
-   ],
-   "tag": "פלדה",
-   "tone": "neu",
-   "title": "Tenaris השלימה את רכישת Artrom Steel Tubes ברומניה",
-   "body": "הרכישה הושלמה אחרי אישור רשויות התחרות של האיחוד האירופי והאישורים הנדרשים ברומניה.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=03cb26890176a9c4f8b67adfc5320b99e3e74d4a3c9ada05d72892bbdb7c92e4",
-   "time": "21:30",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-08-hudbay-copper-world",
-   "date": "2026-12-08",
-   "t": [
-    "HBM"
-   ],
-   "tag": "נחושת",
-   "tone": "pos",
-   "title": "Hudbay החלה בהקמת מכרה הנחושת Copper World באריזונה",
-   "body": "Hudbay ושותפתה למיזם Mitsubishi ציינו את תחילת העבודות בפרויקט Copper World במחוז פימה שבאריזונה.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=b09479e3172dff0d196b9396ee4a13d6e714cd80a7f3c2a6a2d33ca9f4b65662",
-   "time": "22:15",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-08-brookdale-occupancy",
-   "date": "2026-12-08",
-   "t": [
-    "BKD"
-   ],
-   "tag": "בריאות",
-   "tone": "neg",
-   "title": "Brookdale ירדה ב-2.7% במסחר המאוחר אחרי נתוני התפוסה לנובמבר",
-   "body": "לפי Investing.com, המניה ירדה ב-2.7% אחרי שנתוני התפוסה בדיור המוגן לנובמבר היו נמוכים מהציפיות.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=2ad07b8aa2bac5753501b0b7900dd306c69c66cc11b90a9f4701a865d5119ec2",
-   "time": "23:00",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-doximity-payerproof",
-   "date": "2026-12-09",
-   "t": [
-    "DOCS"
-   ],
-   "tag": "בריאות דיגיטלית",
-   "tone": "neu",
-   "title": "Doximity משיקה כלי לבדיקת התאמה לדרישות חברות הביטוח",
-   "body": "PayerProof, פיצ׳ר חינמי בכלי התיעוד Doximity Scribe, משווה את רשומות המטופל למדיניות המבטחים כדי לצמצם שגיאות באישורים מוקדמים.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=31c78dfb3e3bc834571fd050b12f7f83a97c8e8f63e26e802f6eb9f9952c557a",
-   "time": "11:00",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-instacart-freshdirect",
-   "date": "2026-12-09",
-   "t": [
-    "CART"
-   ],
-   "tag": "קמעונאות",
-   "tone": "pos",
-   "title": "Instacart ו-FreshDirect בשותפות למשלוחים באותו יום",
-   "body": "לפי ההסכם, קטלוג המוצרים של FreshDirect זמין עכשיו באפליקציה ובאתר של Instacart.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=1c4b4c89a5b3596824780aad6f59a34b17ba673366eb102c7fa79d26a2019d8e",
-   "time": "09:46",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-ford-hands-free",
-   "date": "2026-12-09",
-   "t": [
-    "F"
-   ],
-   "tag": "רכב",
-   "tone": "neu",
-   "title": "Ford תציע נהיגה בלי ידיים בכבישים מהירים בטנדר החשמלי Fathom",
-   "body": "המערכת, שפותחה בחברת הבת Latitude AI, תאפשר נסיעה בלי ידיים מהעלייה לכביש המהיר ועד הירידה ממנו בכבישים מוגדרים, בטנדר החשמלי Fathom של 2027.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=9884cf5e0f03146b414bb479455d6fd18f327743f441210622e58cf53f12b91b",
-   "time": "01:30",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-09-emerson-linxon",
-   "date": "2026-12-09",
-   "t": [
-    "EMR"
-   ],
-   "tag": "תעשייה",
-   "tone": "pos",
-   "title": "Emerson ו-Linxon חתמו על הסכם לפתרונות יציבות רשת",
-   "body": "ההסכם הוא חלק מגישת ההקמה Mission Ready של Linxon.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=8692a701f14cc00bb975dd399edd27972045918f38a4b2600f59fb824922db21",
-   "time": "09:50",
-   "k": "stock"
+   "title": "Celanese מציגה יעדים לחמש שנים: צמיחה של 15%+ ברווח המתואם למניה",
+   "body": "החברה מכוונת לצמיחה שנתית ממוצעת של יותר מ-15% ברווח המתואם למניה ויותר מ-10% בתזרים המזומנים החופשי בחמש השנים הקרובות. לפי Celanese, יחס החוב נטו ל-EBITDA צפוי לרדת לכ-4.7 בסוף 2026, והיא תפרע כבר בדצמבר חוב שמועד פירעונו בקיץ 2027.",
+   "src": "Celanese (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001306830/000130683026000143/ex991investoreventpressrel.htm",
+   "time": "14:19"
   },
   {
    "id": "2026-12-09-trump-harp-fed-email",
