@@ -134271,6 +134271,35 @@
  },
  "news": [
   {
+   "id": "2026-12-09-nasdaq-futures-ai-worries",
+   "date": "2026-12-09",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים על הנאסד״ק מעמיקים את הירידה ל-1.1% לפני החלטת הפד",
+   "body": "לפי Bloomberg, נכון ל-06:39 (שעון ישראל) החוזים על הנאסד״ק 100 ירדו ב-1.1% ועל ה-S&P 500 ב-0.6%, ו-Nvidia ירדה עד 1.8% במסחר הלילי; המועד האחרון להגשת הדוח הרבעוני המעוכב שלה הוא היום. מדד MSCI לאסיה-פסיפיק ירד ב-0.9%, בהובלת דרום קוריאה וטייוואן, ותשואת האג״ח ל-10 שנים ירדה ב-3 נקודות בסיס לכ-5.00%. הזהב עלה ב-0.6% ל-$3,783 לאונקיה.",
+   "src": "Bloomberg / swissinfo",
+   "url": "https://www.swissinfo.ch/eng/nasdaq-futures-fall-on-ai-worries,-treasuries-gain:-markets-wrap/92509541",
+   "time": "06:39"
+  },
+  {
+   "id": "2026-12-08-mod-samsung-definitive",
+   "date": "2026-12-08",
+   "k": "stock",
+   "t": [
+    "MOD"
+   ],
+   "tag": "רכישה",
+   "tone": "pos",
+   "title": "Samsung חתמה על רכישת Modexus ב-$267.35 למניה במזומן",
+   "body": "Modexus Solutions ו-Samsung Electronics הודיעו על הסכם מחייב לרכישת Modexus ב-$267.35 למניה במזומן, שווי הון של כ-$14.5 מיליארד. העסקה אושרה פה אחד בדירקטוריונים, תמומן ממזומנים של Samsung וצפויה להיסגר באמצע 2027, בכפוף לאישור של שני שלישים מבעלי המניות, לאישור ההגבלים העסקיים ול-CFIUS.",
+   "src": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
+   "time": "00:56"
+  },
+  {
    "id": "2026-12-08-harp-email-fed-governors",
    "date": "2026-12-08",
    "t": [],
