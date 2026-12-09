@@ -134242,6 +134242,30 @@
  },
  "news": [
   {
+   "id": "2026-12-09-trump-fed-kill-economy",
+   "date": "2026-12-09",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ אחרי העלאת הריבית: ״הפד עושה הכול כדי להרוג את הכלכלה״",
+   "body": "בפוסטים ב-Truth Social אחרי ההחלטה כתב הנשיא טראמפ שלפד יש ״yips של אינפלציה״ ושבמקום להעלות את הריבית היה צריך להוריד אותה. לפי Forbes, הפוסט לא הזכיר את יו״ר הפד וורש; לפי CME FedWatch, הסוחרים מעריכים ב-73.6% העלאה נוספת של 25 נקודות בסיס בינואר.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/trump-says-fed-has-inflation-yips-after-defying-him-on-interest-rate-hike/",
+   "time": "23:47"
+  },
+  {
+   "id": "2026-12-09-house-passes-stopgap",
+   "date": "2026-12-09",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בית הנבחרים אישר תקציב ביניים עד 19 במרץ; הסנאט טרם הכריע",
+   "body": "בית הנבחרים העביר ברוב של 344 מול 74 הצעה שמממנת את רוב הממשל עד 19 במרץ. לפי USA TODAY, המימון פוקע ביום שישי, 11 בדצמבר, בחצות; בסנאט נמשך המשא ומתן על חבילה רחבה יותר, והצבעה פרוצדורלית נדחתה.",
+   "src": "USA TODAY",
+   "url": "https://www.aol.com/articles/house-votes-avert-shutdown-daring-184130000.html",
+   "time": "20:41"
+  },
+  {
    "id": "2026-12-09-close-flat-fed",
    "date": "2026-12-09",
    "t": [
