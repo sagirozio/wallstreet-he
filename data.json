@@ -134023,6 +134023,21 @@
  },
  "news": [
   {
+   "id": "2026-12-10-tgt-goldman-sell",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "TGT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Goldman Sachs מורידה את Target ל-Sell; המניה יורדת כ-2.5% במסחר המקדים",
+   "body": "Goldman Sachs הורידה את ההמלצה על Target מ-Neutral ל-Sell והפחיתה את מחיר היעד ל-$138 מ-$168, בשל עלויות גבוהות והגדלת ההשקעות ההוניות: Target מתכננת $5–6 מיליארד ב-2027, עלייה של כ-10% באמצע הטווח. לפי Investing.com, המניה ירדה כ-2.5% במסחר המקדים.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/goldman-sachs-downgrades-target-stock-rating-to-sell-on-cost-concerns-93CH-5006328",
+   "time": "12:16"
+  },
+  {
    "id": "2026-12-10-cpi-november",
    "date": "2026-12-10",
    "t": [],
