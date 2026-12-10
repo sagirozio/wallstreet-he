@@ -134023,6 +134023,21 @@
  },
  "news": [
   {
+   "id": "2026-12-10-ant-lockup-dec15",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "הנפקה",
+   "tone": "neu",
+   "title": "Anthropic: כ-303 מיליון מניות ישתחררו מתקופת החסימה ב-15 בדצמבר",
+   "body": "לפי 22V Research, שצוטטה ב-Yahoo Finance, כ-303 מיליון מניות של Anthropic יהיו זמינות למכירה ביום שני, 15 בדצמבר, עם תום תקופת החסימה הראשונה מאז ההנפקה. המהלך עשוי להגדיל את כמות המניות הנסחרות בכ-21%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+   "time": "17:00"
+  },
+  {
    "id": "2026-12-10-basel-final-rules-adopted",
    "date": "2026-12-10",
    "t": [
