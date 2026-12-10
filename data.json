@@ -46477,7 +46477,7 @@
   }
  ],
  "overview": {
-  "asOf": "10.12.2026 · 05:20",
+  "asOf": "10.12.2026 · 11:00",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46556,9 +46556,9 @@
     "t": "לפי AP, חציון התחזיות מציב את הריבית על 4.6% בסוף 2027; שמונה מחברי הוועדה צופים לפחות שלוש העלאות בשנה הבאה, תשעה צופים שתיים ואחד צופה שתי הורדות."
    },
    {
-    "h": "מחר: מדד המחירים לצרכן, Costco ו-Ciena",
+    "h": "היום: מדד המחירים לצרכן, Costco ו-Ciena",
     "tone": "neu",
-    "t": "מדד המחירים לצרכן (CPI) לנובמבר יתפרסם מחר; Ciena תדווח לפני הפתיחה ו-Costco אחרי הסגירה."
+    "t": "מדד המחירים לצרכן (CPI) לנובמבר יתפרסם ב-15:30 (שעון ישראל), עם צפי לאינפלציה שנתית של 3.7% (Dow Jones); Ciena תדווח לפני הפתיחה ו-Costco אחרי הסגירה."
    }
   ],
   "macro": {
@@ -46630,7 +46630,7 @@
    "from": 18.21,
    "note": "המדד ירד ל-20.73 מ-21.83 ביום שלישי (‎-1.10 נקודות) ביום החלטת הפד; לפני שבוע, ב-2.12, הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612100520,
+  "rev": 202612101100,
   "market": {
    "note": "סגירה ביום רביעי, 9.12.2026: הפד העלה את הריבית ב-25 נקודות בסיס ל-4%–4.25% וסימן שתי העלאות נוספות ב-2027. המניות ירדו אחרי ההחלטה והתאוששו אחרי שוורש אמר שהאינפלציה גבוהה אך אינה מחמירה, וה-S&P 500 סיים כמעט ללא שינוי. Micron עלתה כ-11% עם פקיעת מגבלת הרכישה העצמית, ומניות הקריפטו עלו עם הביטקוין מעל $50,000. חומרי הגלם (+1.25%) והתעשייה (+1.09%) הובילו; הבריאות (‎-0.7%) והצריכה הבסיסית (‎-0.64%) ירדו. לפי Invezz/Finwire ו-Reuters.",
    "idx": [
@@ -134241,6 +134241,432 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-10-futures-fall-before-cpi",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים בוול סטריט יורדים לפני מדד המחירים; הנאסד״ק 100 יורד בכ-1.1%",
+   "body": "לפי CNBC, ב-07:05 (שעון גריניץ׳) החוזים על ה-S&P 500 ירדו ב-0.72%, על הנאסד״ק 100 ב-1.12% ועל הדאו ג׳ונס ביותר מ-0.65%. מדד המחירים לצרכן לנובמבר יתפרסם ב-15:30 (שעון ישראל); לפי סקר Dow Jones, הצפי הוא ירידה של 0.1% בחודש ואינפלציה שנתית של 3.7%, ועלייה של 0.2% במדד הליבה.",
+   "src": "CNBC, FinanceFeeds",
+   "url": "https://www.byteseu.com/2578088/",
+   "time": "09:05"
+  },
+  {
+   "id": "2026-12-10-kospi-close-chips",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "סיאול: הקוספי נסגר בעלייה של 1.71%; Samsung ו-SK hynix עלו אחרי Broadcom",
+   "body": "לפי Seoul Economic Daily, הקוספי נסגר ב-5,351.09 נקודות אחרי שנפתח מעל 5,400. Samsung Electronics עלתה ב-2.47% ו-SK hynix ב-3.17%, על רקע הכנסות ה-AI של Broadcom; המשקיעים הזרים סיימו כמוכרים נטו בהיקף של 459.2 מיליארד וון.",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/10/kospi-tops-5400-on-samsung-sk-hynix-gains-before-closing-at",
+   "time": "09:40"
+  },
+  {
+   "id": "2026-12-10-europe-slips-asml-match-act",
+   "date": "2026-12-10",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה בירידות אחרי הפד; ASML יורדת על רקע הצעת החוק האמריקאית על ייצוא לסין",
+   "body": "לפי Reuters, ה-STOXX 600 ירד ב-0.27% ל-654.22 נקודות, ומדד הטכנולוגיה ירד ב-1.1%. ASML ירדה ב-1.2% אחרי שאמרה ביום רביעי שהיא ״מודאגת מההשלכות הלא מכוונות״ של חוק MATCH, שצורף לחוק תקציב הביטחון ועלול להגביל את מכירת מכונות ה-DUV שלה לסין; כ-20% ממכירות החברה הן בסין.",
+   "src": "Reuters",
+   "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs",
+   "time": "10:19"
+  },
+  {
+   "id": "2026-12-10-snb-holds-zero",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "הבנק המרכזי של שווייץ השאיר את הריבית על 0% והעלה את תחזית האינפלציה",
+   "body": "הבנק המרכזי השווייצרי העלה את תחזית האינפלציה ל-2027 ול-2028 ל-0.9% מ-0.8%, וציין ״סימנים ראשונים לדינמיקה אינפלציונית רחבה יותר״; האינפלציה בשווייץ עלתה ל-1.4% בנובמבר. הפרנק נחלש מעט מול האירו אחרי ההודעה.",
+   "src": "SNB, MLQ",
+   "url": "https://mlq.ai/news/swiss-national-bank-holds-at-0-raises-2027-and-2028-inflation-forecast/",
+   "time": "10:30"
+  },
+  {
+   "id": "2026-12-10-us-urges-shipowners-hormuz",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "FT: גורמים אמריקאיים קראו לבעלי האוניות לחדש את המעבר במצר הורמוז",
+   "body": "לפי Financial Times, בפגישה סגורה בלונדון עם כ-100 נציגים של חברות נפט, סוחרים, ספנות וביטוח, אמר האדמירל אדן קרוז מפיקוד המרכז (CENTCOM) שהצבא יגביר את ההגנה על העברות נפט בין מכליות במפרץ עומאן. ג׳ון אדיסון, חבר בוועדה המייעצת של שר האנרגיה, אמר שארה״ב רוצה לשכנע את בעלי האוניות לחזור למעבר; לפי CENTCOM, כ-4,500 כלי שיט עברו במצר בליווי צבאי בחודשים האחרונים.",
+   "src": "Business Standard (FT)",
+   "url": "https://www.business-standard.com/world-news/take-risk-and-get-oil-through-strait-of-hormuz-us-tells-shipowners-126121000223_1.html",
+   "time": "06:58"
+  },
+  {
+   "id": "2026-12-10-rubio-iran-economic-pressure",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "רוביו: הלחץ הכלכלי על איראן יימשך; הבית הלבן יתנגד להגבלת סמכויות התקיפה של טראמפ",
+   "body": "מזכיר המדינה מרקו רוביו אמר לכתבים ביום רביעי שאם איראן לא תפסיק לממן טרור ותוותר על שאיפותיה הגרעיניות, יהיו לה פחות כסף ופחות משאבים. לפי Bloomberg, הברנט נסחר סביב $90 לחבית וה-WTI סביב $82, אחרי ירידה של 1.2% ביום הקודם.",
+   "src": "Gulf News, Bloomberg",
+   "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
+   "time": "07:32"
+  },
+  {
+   "id": "2026-12-09-usda-probe-jbs-national-beef",
+   "date": "2026-12-09",
+   "t": [
+    "JBS"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "משרד החקלאות פתח בחקירת הגבלים נגד JBS ו-National Beef; המניה ירדה כ-3.7%",
+   "body": "לפי The Wall Street Journal, משרד החקלאות האמריקאי בודק אם החברות עומדות בחוק Packers and Stockyards, המגן על מגדלי בעלי חיים. לפי Investing.com, הבדיקה קשורה למאמץ של ממשל טראמפ להוריד את מחירי הבקר, שנמצאים בשיא; החברות לא הואשמו בעבירה.",
+   "src": "Investing.com (WSJ)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jbs-stock-falls-3-7-205744447.html",
+   "time": "22:57"
+  },
+  {
+   "id": "2026-12-09-doe-loan-hawaiian-electric",
+   "date": "2026-12-09",
+   "t": [
+    "HE"
+   ],
+   "tag": "ממשל",
+   "tone": "pos",
+   "title": "משרד האנרגיה הציע ל-Hawaiian Electric הלוואה של $3 מיליארד לשדרוג הרשת",
+   "body": "לפי GuruFocus, משרד האנרגיה האמריקאי הציע הלוואה של $3 מיליארד לשדרוג רשת החשמל ותחנות הכוח של החברה; תנאי ההלוואה לא פורסמו. המניה עלתה ב-3.7% ל-$8.13, בזמן שמדד חברות התשתית ירד ב-0.9%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9248465/hawaiian-electric-he-stock-is-up-37-today-3-billion-doe-loan-proposal",
+   "time": "22:00"
+  },
+  {
+   "id": "2026-12-10-house-passes-china-vehicle-ban",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "בית הנבחרים אישר איסור על רכבים מסין, רוסיה, איראן וצפון קוריאה עד 2042",
+   "body": "החוק Connected Vehicle Security Act אושר בהצבעה קולית, ויאסור ייבוא, ייצור ומכירה של רכבים שתוכננו או יוצרו במדינות האלה, וכן תוכנה ורכיבי תקשורת לרכב שקשורים אליהן; ההגבלות על הרכבים והתוכנה יחולו מ-2027 ועל החומרה מ-2030. החוק צריך עוד את אישור הסנאט וחתימת הנשיא, והסנאטור ראנד פול מתנגד לו.",
+   "src": "Yahoo News (Reuters)",
+   "url": "https://www.yahoo.com/news/politics/articles/chinese-vehicle-restrictions-clear-house-225318924.html",
+   "time": "00:53"
+  },
+  {
+   "id": "2026-12-10-trump-signs-six-bills",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ חתם על שישה חוקים, ביניהם תקני בטיחות לסוללות ליתיום-יון",
+   "body": "לפי הבית הלבן, הנשיא חתם ב-9 בדצמבר על שישה חוקים, ביניהם חוק שמחייב תקני צרכנות לסוללות ליתיום-יון באופניים חשמליים ובכלי תחבורה קלים, וחוק שמאפשר לדחות תשלום על ניירות ערך מסוימים כשאדם פגיע הוא קורבן לניצול כלכלי.",
+   "src": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261209-whbills1.html",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-tsm-71004",
+   "date": "2026-12-10",
+   "t": [
+    "TSM"
+   ],
+   "k": "stock",
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "TSMC: ההכנסות בנובמבר זינקו ב-63.5% ל-NT$561.9 מיליארד",
+   "body": "ההכנסות ירדו ב-4.3% לעומת אוקטובר, החודש החזק ביותר של החברה, אבל זה השיא לחודש נובמבר. מתחילת השנה הסתכמו ההכנסות ב-NT$5.05 טריליון, עלייה של 45.3%.",
+   "src": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612100011",
+   "time": "09:18"
+  },
+  {
+   "id": "2026-12-10-tsla-39511",
+   "date": "2026-12-10",
+   "t": [
+    "TSLA"
+   ],
+   "k": "stock",
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Morgan Stanley על מיזוג עם SpaceX: ייתכן שיידרש פער שווי של $1 טריליון; Tesla ירדה 4.1%",
+   "body": "האנליסט אדם ג׳ונאס כתב שייתכן שפער שווי השוק בין SpaceX ל-Tesla יצטרך לחזור לכ-$1 טריליון לפני שהנושא יעלה שוב. המניה ירדה ב-4.1% ביום רביעי; יום קודם הורידה BNP Paribas Exane את Tesla ל-Underperform.",
+   "src": "TIKR (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-falls-4-morgan-stanley-010539246.html",
+   "time": "03:05"
+  },
+  {
+   "id": "2026-12-09-rivn-39381",
+   "date": "2026-12-09",
+   "t": [
+    "RIVN"
+   ],
+   "k": "stock",
+   "tag": "רכב",
+   "tone": "neg",
+   "title": "Rivian ירדה כ-7.2% אחרי יום ה-AI והאוטונומיה",
+   "body": "החברה הציגה מערכת נהיגה מנקודה לנקודה בפיקוח נהג, שתגיע לקבוצת לקוחות מצומצמת בשבוע הבא ולכלל הלקוחות באמצע 2027, ורכב שיתופי ללא נהג שיושק באופן בלעדי ב-Uber; השלב הראשון של פריסה ב-25 ערים צפוי ב-2028. המניה נסחרה ב-$10.98 לקראת הסגירה.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/rivian-stock-falls-autonomy-ai-day-driverless-uber-2026-12-09",
+   "time": "22:32"
+  },
+  {
+   "id": "2026-12-10-low-45669",
+   "date": "2026-12-10",
+   "t": [
+    "LOW"
+   ],
+   "k": "stock",
+   "tag": "אסטרטגיה",
+   "tone": "neu",
+   "title": "Lowe's ביום המשקיעים: שותפות למכירת מוצרי חשמל עם Walmart ו-$2 מיליארד בהתייעלות",
+   "body": "החברה תמכור מוצרי חשמל ב-Walmart Marketplace מהרבעון הראשון של 2027, עם שירותי המשלוח וההתקנה שלה. Lowe's מתכננת שיפור פריון של כ-$2 מיליארד בשלוש שנים, ושואפת לצמוח בכ-100 נקודות בסיס מעל שוק שיפוץ הבית; את תחזית 2026 היא אישרה מחדש.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/small-business/articles/lowes-companies-unveils-walmart-partnership-011307460.html",
+   "time": "03:13"
+  },
+  {
+   "id": "2026-12-09-bac-68478",
+   "date": "2026-12-09",
+   "t": [
+    "BAC"
+   ],
+   "k": "stock",
+   "tag": "בנקים",
+   "tone": "neg",
+   "title": "מנכ״ל Bank of America: עמלות בנקאות ההשקעות ירדו בכ-10% ברבעון הרביעי",
+   "body": "בריאן מויניהן אמר בכנס של Goldman Sachs שהכנסות המסחר צפויות להיות ללא שינוי עד עלייה של 1%–2% ברבעון; לדבריו, הירידה בעמלות בענף כולו היא כ-12%–13%. המניה ירדה ב-0.9%.",
+   "src": "Reuters",
+   "url": "https://whbl.com/2026/12/09/bank-of-america-ceo-sees-10-drop-in-fourth-quarter-investment-banking-fees/",
+   "time": "20:08"
+  },
+  {
+   "id": "2026-12-10-avgo-24737",
+   "date": "2026-12-10",
+   "t": [
+    "AVGO"
+   ],
+   "k": "stock",
+   "tag": "תחזית",
+   "tone": "pos",
+   "title": "Broadcom מעלה את תחזית הכנסות ה-AI לשנה הבאה ל-$125 מיליארד ומאשרת רכישה עצמית של $20 מיליארד",
+   "body": "לפי Newsquawk, תחזית הכנסות ה-AI לשנת הכספים 2027 עלתה ל-$125 מיליארד מ-$115 מיליארד, והחברה אישרה תוכנית רכישה עצמית חדשה של $20 מיליארד; המניה עלתה בכ-1.5% במסחר המאוחר.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lokz5a7ciz1y2422q9dd6p5u/newsquawk-daily-european-equity-opening-news-10th-december-2026",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-azn-81656",
+   "date": "2026-12-10",
+   "t": [
+    "AZN"
+   ],
+   "k": "stock",
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "HSBC מעלה את AstraZeneca להמלצת Buy",
+   "body": "כך לפי סקירת הפתיחה של Newsquawk לבורסות אירופה.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lokz5a7ciz1y2422q9dd6p5u/newsquawk-daily-european-equity-opening-news-10th-december-2026",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-gsk-57541",
+   "date": "2026-12-10",
+   "t": [
+    "GSK"
+   ],
+   "k": "stock",
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BNP Paribas מורידה את GSK ל-Underperform",
+   "body": "כך לפי סקירת הפתיחה של Newsquawk לבורסות אירופה.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lokz5a7ciz1y2422q9dd6p5u/newsquawk-daily-european-equity-opening-news-10th-december-2026",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-nvs-19043",
+   "date": "2026-12-10",
+   "t": [
+    "NVS"
+   ],
+   "k": "stock",
+   "tag": "ביוטק",
+   "tone": "neu",
+   "title": "Novartis: שלושה מקרי מוות בניסויי CAR-T לא נגרמו מתהליך הייצור",
+   "body": "לפי Newsquawk, שציטטה את STAT News, החברה אמרה ששלושת מקרי המוות בניסויים לא נגרמו מבעיה בייצור הטיפול.",
+   "src": "Newsquawk (STAT)",
+   "url": "https://stocknow.ai/en/breaking-news/lokz5a7ciz1y2422q9dd6p5u/newsquawk-daily-european-equity-opening-news-10th-december-2026",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-bhp-81625",
+   "date": "2026-12-10",
+   "t": [
+    "BHP"
+   ],
+   "k": "stock",
+   "tag": "כרייה",
+   "tone": "pos",
+   "title": "BHP חתמה על הסכם חדש עם המפקחים במכרה הנחושת Spence בצ׳ילה",
+   "body": "לפי Newsquawk, ההסכם מונע שביתה במכרה.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lokz5a7ciz1y2422q9dd6p5u/newsquawk-daily-european-equity-opening-news-10th-december-2026",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-ares-27796",
+   "date": "2026-12-10",
+   "t": [
+    "ARES"
+   ],
+   "k": "stock",
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Ares רכשה מ-Vestas אחזקה של 2.5% ב-Copenhagen Infrastructure Partners",
+   "body": "לפי HDFC Sky, החברות יפתחו יחד מוצרי השקעה בתשתיות אנרגיה; תנאי העסקה לא פורסמו. המניה עלתה ב-0.26% ביום רביעי.",
+   "src": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/earnings-lift-aerovironment-30percent-chewy-29percent-nu-skin-surges-42percent-on-buyout-buyback-boosts-micron-9percent-dec-10-2026",
+   "time": "11:00"
+  },
+  {
+   "id": "2026-12-10-bep-45793",
+   "date": "2026-12-10",
+   "t": [
+    "BEP"
+   ],
+   "k": "stock",
+   "tag": "תאגידי",
+   "tone": "pos",
+   "title": "Brookfield Renewable עולה כ-1.7% במסחר המאוחר אחרי אישור פישוט המבנה",
+   "body": "לפי Investing.com, בעלי היחידות אישרו סופית את איחוד השותפות והחברה הנסחרות בנפרד למבנה אחד.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=f29b8a787244f3125941c8725823c61b4516c8dd387990ae05659675667b3610",
+   "time": "00:41"
+  },
+  {
+   "id": "2026-12-09-ste-72162",
+   "date": "2026-12-09",
+   "t": [
+    "STE"
+   ],
+   "k": "stock",
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "STERIS השלימה את רכישת Xodus Medical ועדכנה את תחזית השנה",
+   "body": "Xodus מייצרת מוצרים כירורגיים לבטיחות מטופלים וצוות בחדר הניתוח; היקף העסקה שהוכרז הוא כ-$2.1 מיליארד. החברה משכה הלוואה לטווח למימון הרכישה.",
+   "src": "GlobeNewswire",
+   "url": "https://finnhub.io/api/news?id=fb8753a39a46dd617ad5e4d389a12270e80ddfdf5042b16a4f2ca78a425678d2",
+   "time": "23:30"
+  },
+  {
+   "id": "2026-12-10-cme-82845",
+   "date": "2026-12-10",
+   "t": [
+    "CME"
+   ],
+   "k": "stock",
+   "tag": "מוצרים",
+   "tone": "neu",
+   "title": "CME תשיק בחודש הבא חוזים עתידיים על גופרית ואמוניום סולפט בסין",
+   "body": "שני חוזי הדשנים החדשים נועדו לגידור סיכוני מחיר באסיה-פסיפיק.",
+   "src": "CME Group",
+   "url": "https://finnhub.io/api/news?id=22ec0fabfbf087d21467b5dcec854264f34801f48a640e8c90b0c03f99366002",
+   "time": "03:00"
+  },
+  {
+   "id": "2026-12-10-msft-42459",
+   "date": "2026-12-10",
+   "t": [
+    "MSFT"
+   ],
+   "k": "stock",
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Microsoft: מספר הפריסות הגדולות של Copilot גדל פי שמונה",
+   "body": "כך אמר קירק קניגסבאואר, סמנכ״ל ומנהל התפעול של קבוצת Experiences and Devices, על רקע מעבר של חברות מניסויים לפריסה רחבה.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=2ec360a0a4da3ed0a49fb23dc0dcb3d3d31d58732ab8bdd1629526e967768a8d",
+   "time": "02:13"
+  },
+  {
+   "id": "2026-12-10-ttwo-45813",
+   "date": "2026-12-10",
+   "t": [
+    "TTWO"
+   ],
+   "k": "stock",
+   "tag": "גיימינג",
+   "tone": "neu",
+   "title": "GTA VI תגיע לטלוויזיות החכמות של Samsung דרך Xbox Cloud",
+   "body": "המשחק יוזרם בענן של Microsoft דרך Samsung Gaming Hub, בלי צורך בקונסולה, למנויי Game Pass או בתשלום לפי שימוש.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=2c749d06b3be963b97ae60fe6658099703477929aff973ecd8ccb15d6014abf5",
+   "time": "03:17"
+  },
+  {
+   "id": "2026-12-10-zim-59497",
+   "date": "2026-12-10",
+   "t": [
+    "ZIM"
+   ],
+   "k": "stock",
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "נציבות הספנות האמריקאית פתחה בהליך אכיפה נגד ZIM",
+   "body": "לפי Yahoo Finance, ה-FMC טוענת ש-ZIM לא דיווחה על ״הסכם מסגרת״ שכלל סמכות לתיאום קיבולת וכללי חירום, כנדרש בהסכמים שמוגשים לרגולטור.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=31ff488bb2c178429b2801e40a5b45cf46aa754c0dd71f23f92134ff1b2d5f0a",
+   "time": "03:15"
+  },
+  {
+   "id": "2026-12-10-glxy-51873",
+   "date": "2026-12-10",
+   "t": [
+    "GLXY"
+   ],
+   "k": "stock",
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Galaxy Digital ו-UBS: לקוחות הבנק יוכלו להלוות קריפטו ולהמיר אותו לתעודות סל",
+   "body": "לפי ההסכם, לקוחות זכאים של UBS יוכלו להלוות נכסים דיגיטליים כמו ביטקוין ולהמיר אחזקות לתעודות סל עם חשיפה ישירה לקריפטו.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=a663d44fb68ff07ff1df7432ce6233f11bc3cebafa63b4737fd89f093f429a4b",
+   "time": "03:17"
+  },
+  {
+   "id": "2026-12-10-bkng-24258",
+   "date": "2026-12-10",
+   "t": [
+    "BKNG"
+   ],
+   "k": "stock",
+   "tag": "משקיעים",
+   "tone": "neu",
+   "title": "מייקל ברי: לקחתי פוזיציה מלאה ב-Booking",
+   "body": "ברי כתב שחזר להשקיע במניה, ש״כמעט תמיד זולה״ לדבריו, ושהוסיף ״עוד קצת״ למניית Adobe לפני הדוח.",
+   "src": "Benzinga (Yahoo)",
+   "url": "https://finnhub.io/api/news?id=8a6af14e1eb23ff6baf0cdacb7fb7abbbe8be91a3837b6d508dd1b452db9284e",
+   "time": "01:31"
+  },
+  {
+   "id": "2026-12-09-lulu-46177",
+   "date": "2026-12-09",
+   "t": [
+    "LULU"
+   ],
+   "k": "stock",
+   "tag": "מוצרים",
+   "tone": "neu",
+   "title": "Lululemon תפסיק למכור נעליים במחצית הראשונה של 2027",
+   "body": "כך לפי Yahoo Finance; החברה תצא מתחום ההנעלה.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=755264dbb816c0215c13277a2a7db260769ca09e6942405fec33956e16f2d28c",
+   "time": "22:09"
+  },
   {
    "id": "2026-12-10-treasuries-bitcoin-gold-overnight",
    "date": "2026-12-10",
