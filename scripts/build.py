@@ -177,9 +177,9 @@ import hashlib as _hl
 core_v = _hl.sha1(core_txt.encode()).hexdigest()[:10]
 write("corev.json", js({"v": core_v}))
 # ---- S&P 500 earnings, quarter by quarter (spxe.json, market page): the net income of the current members from their SEC filings (fund/),
-# summed over 12 months. A company's fiscal quarter counts in the calendar quarter that holds most of it (a quarter ending in Jan / Apr / Jul / Oct
-# goes to the quarter before, one ending in Feb / May / Aug / Nov to the quarter after). Only companies with every quarter of the range are
-# summed, so a company with missing filings does not make a jump. The page compares it in % with the index itself (SPY).
+# each quarter against the same quarter a year before. A company's fiscal quarter counts in the calendar quarter that holds most of it (a quarter ending in Jan / Apr / Jul / Oct
+# goes to the quarter before, one ending in Feb / May / Aug / Nov to the quarter after). "ye" = all members (the index's earnings growth),
+# "ys" = one series per sector fund; "b" = the two sums of the newest quarter in $ billions (year ago, now).
 def _cq(d):
     y, m = int(d[:4]), int(d[5:7])
     if int(d[8:10]) <= 7: m -= 1                       # a period ending in the first days of a month belongs to the month before
@@ -201,33 +201,33 @@ for _t in _mem:
     for _d, _n in zip(_f.get("q") or [], _f.get("ni") or []):
         if _n is not None: _m[_cq(_d)] = _n
     if _m: _E[_t] = _m
+# two share classes of one company (GOOGL / GOOG, FOXA / FOX, NWSA / NWS) report the same filings: count the company once
+_one = {}
+for _t in sorted(_E): _one.setdefault(json.dumps(sorted(_E[_t].items())), _t)
+_dup = len(_E) - len(_one); _E = {t: _E[t] for t in _one.values()}
 if _E:
-    # 12-month sums per company (4 calendar quarters in a row), then the growth from one quarter to the next over the companies that have
-    # both, chained: a company joins as soon as it has 4 quarters and a missing filing does not make a jump (chain-linking, as indices do)
+    # year over year, quarter by quarter: the quarter's net income against the same quarter a year before, in %, summed over the companies that
+    # have both quarters (so a company with a missing filing does not make a jump). No value when the year-ago sum is zero or negative (a %
+    # change from a loss says nothing) or when fewer than 5 companies have both
     _qs = sorted({q for m in _E.values() for q in m})
     _cov = lambda q: sum(1 for m in _E.values() if q in m) / len(_E)
     while _qs and _cov(_qs[-1]) < 0.85: _qs.pop()          # the newest quarter only when 85% of the members have reported it
     while _qs and _cov(_qs[0]) < 0.9: _qs.pop(0)
-    _T = {t: {_qs[i]: sum(m[_qs[k]] for k in range(i - 3, i + 1)) for i in range(3, len(_qs)) if all(_qs[k] in m for k in range(i - 3, i + 1))} for t, m in _E.items()}
-    _q4 = _qs[3:]; _lvl = [100.0]; _used = []
-    for a, b in zip(_q4, _q4[1:]):
-        both = [t for t, v in _T.items() if a in v and b in v]
-        sa, sb = sum(_T[t][a] for t in both), sum(_T[t][b] for t in both)
-        _lvl.append(_lvl[-1] * sb / sa if sa > 0 else _lvl[-1]); _used.append(len(both))
-    _last = [_T[t][_q4[-1]] for t in _T if _q4[-1] in _T[t]]
-    # the same chained 12-month index for each of the 11 sectors (members by the sector funds). A sector whose 12-month sum is
-    # zero or negative at any quarter is left out: a % change from a loss says nothing
-    _sec = {}; _secn = {}
+    def _yoy(ms):
+        out, used, last = [], [], None
+        for k in range(4, len(_qs)):
+            a, b = _qs[k - 4], _qs[k]; both = [t for t in ms if a in _E[t] and b in _E[t]]
+            sa, sb = sum(_E[t][a] for t in both), sum(_E[t][b] for t in both)
+            out.append(round((sb / sa - 1) * 100, 1) if sa > 0 and len(both) >= 5 else None); used.append(len(both)); last = [sa, sb]
+        return out, used, last
+    _ye, _yn, _yl = _yoy(list(_E))
+    _ys = {}; _ysn = {}
     for _k, _l in ((data.get("sectors") or {}).get("mem") or {}).items():
-        _ms = [t for t in _l if t in _T]; lv = [100.0]; ok = len(_ms) >= 5; used = 0
-        for a, b in zip(_q4, _q4[1:]):
-            both = [t for t in _ms if a in _T[t] and b in _T[t]]
-            sa, sb = sum(_T[t][a] for t in both), sum(_T[t][b] for t in both)
-            if sa <= 0 or sb <= 0 or len(both) < 5: ok = False; break
-            lv.append(lv[-1] * sb / sa); used = len(both)
-        if ok and len(lv) == len(_q4): _sec[_k] = [round(v, 2) for v in lv]; _secn[_k] = [used, len(_l)]
-    write("spxe.json", js({"q": _q4, "e": [round(v, 2) for v in _lvl], "n": _used[-1] if _used else 0, "nmin": min(_used) if _used else 0,
-                           "of": len(_mem), "ttm": round(sum(_last) / 1e9), "src": "SEC EDGAR", "s": _sec, "sn": _secn}))
+        _v, _u, _ = _yoy([t for t in _l if t in _E])
+        if _v and any(x is not None for x in _v): _ys[_k] = _v; _ysn[_k] = [_u[-1], len(_l)]
+    if len(_ye) >= 2 and _yl:
+        write("spxe.json", js({"yq": _qs[4:], "ye": _ye, "ys": _ys, "ysn": _ysn, "n": _yn[-1], "of": len(_mem) - _dup,
+                               "b": [round(_yl[0] / 1e9), round(_yl[1] / 1e9)], "src": "SEC EDGAR"}))
 
 
 # ---------- stock universe ----------

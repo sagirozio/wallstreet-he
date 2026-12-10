@@ -1658,7 +1658,7 @@ html.light header{background:linear-gradient(180deg,#f5f5f6,#f7f7f8)}html.light 
 </section>
 <section id="spxEarn" data-pg="market">
   <h2>רווחי הסקטורים מול המדד</h2>
-  <p class="sub">באיזה סקטור של S&amp;P 500 הרווחים עלו הכי הרבה, וכמה עלה המדד עצמו, מאותה נקודת התחלה. לחיצה על שורה בדירוג מדגישה אותה בגרף.</p>
+  <p class="sub">בכמה עלו או ירדו הרווחים של כל סקטור ב-S&amp;P 500 מול אותו רבעון בשנה הקודמת, ליד השינוי ברווחים של כל חברות המדד. לחיצה על שורה בדירוג מדגישה אותה בגרף.</p>
   <div class="ernb" id="sxeBox"></div>
   <p class="legend" id="sxeNote"></p>
 </section>
@@ -3358,60 +3358,54 @@ document.addEventListener('click',e=>{ const x=e.target.closest&&e.target.closes
   const t=e.target.closest&&e.target.closest('[data-f13fl],[data-f13all],[data-f13more]'); if(!t) return;
   if(t.dataset.f13fl){ F13S.fl=t.dataset.f13fl; F13S.all=false; } else if(t.hasAttribute('data-f13all')) F13S.all=true; else F13S.more[t.dataset.f13more]=1;
   renderFunds(F13S.cur); });
-/* ---------- S&P 500 earnings by sector vs the index (research area): spxe.json <- build.py (net income of the members, SEC filings, 12 months;
-   "e" = all members, "s" = one chained index per sector fund) and the index from SPY's daily closes at each quarter's end; every line starts at 0%.
-   Eleven sectors are more lines than colours can tell apart, so the sectors are grey, one of them (the pick in the ranked list below) is gold,
-   and the index is blue. The list under the chart is the answer to "which sector's earnings rose most": sorted, with the index's return among them ---------- */
-let SXE=null;
-const sxeNm=k=>k==='ALL'?'כל חברות המדד':(((FALLBACK.sectors||{}).rows||[]).find(r=>r.t===k)||{}).name||k;
+/* ---------- S&P 500 earnings by sector vs the index, year over year (market area): spxe.json <- build.py. Every point is one quarter's net income
+   (the members' SEC filings) against the same quarter a year before, in %, summed over the companies that have both quarters: "ye" = all the
+   members (the index's earnings growth), "ys" = one series per sector fund. Eleven sectors are more lines than colours can tell apart, so the
+   sectors are grey, one of them (the pick in the ranked list below) is gold, and the index is blue. A one-off item can make a sector's quarter
+   jump by hundreds of %: the chart is cut at SXC so one such quarter does not flatten the rest; the tooltip and the list show the full number ---------- */
+let SXE=null; const SXC=[-100,150];
+const sxeNm=k=>(((FALLBACK.sectors||{}).rows||[]).find(r=>r.t===k)||{}).name||k, sxeQ=(q,y4)=>`Q${Math.ceil(+q.slice(5,7)/3)} ${y4?q.slice(0,4):q.slice(2,4)}`, sxePy=q=>(+q.slice(0,4)-1)+q.slice(4);
 async function renderSpxEarn(){ const box=$('sxeBox'); if(!box) return;
   if(!SXE){ if(!box.firstChild) box.innerHTML=skRows(1,300); try{ SXE=await (await fetch('spxe.json',{cache:'no-cache'})).json(); }catch(e){ SXE=null; } }
-  const D=SXE, j=await ocEnsure('SPY'); if(!D||!D.q||D.q.length<2||!j||!j.d){ box.innerHTML='<div class="empty">הנתונים לא זמינים כרגע.</div>'; return; }
-  const qEnd=q=>{ const y=+q.slice(0,4), m=+q.slice(5,7); return new Date(Date.UTC(y,m,0)).toISOString().slice(0,10); };
-  const px=q=>{ const e=qEnd(q); let k=-1; for(let i=0;i<j.d.length&&j.d[i]<=e;i++) k=i; return k<0?null:j.c[k]; };
-  const P=D.q.map(px), ok=P.every(v=>v!=null), ch=a=>a.map(v=>(v/a[0]-1)*100);
-  const E=ch(D.e), I=ok?ch(P):null, S={}; Object.keys(D.s||{}).forEach(k=>{ if((D.s[k]||[]).length===D.q.length) S[k]=ch(D.s[k]); });
-  /* today's point for the index only (the earnings of the current quarter are not reported yet) */
-  const L=liveQ('SPY'), last=L&&L[0]?L[0]:j.c[j.c.length-1], Inow=ok?(last/P[0]-1)*100:null, n=D.q.length;
+  const D=SXE; if(!D||!D.yq||D.yq.length<2||!D.ye||D.ye.length!==D.yq.length){ box.innerHTML='<div class="empty">הנתונים לא זמינים כרגע.</div>'; return; }
+  const n=D.yq.length, E=D.ye, S={}, out=[]; Object.keys(D.ys||{}).forEach(k=>{ const a=D.ys[k]||[]; if(a.length===n&&a[n-1]!=null) S[k]=a; else out.push(sxeNm(k)); });   /* no value in the newest quarter (a loss a year ago): not in the list */
   const rank=Object.keys(S).sort((a,b)=>S[b][n-1]-S[a][n-1]);
-  if(!SXE.sel||(SXE.sel!=='ALL'&&!S[SXE.sel])) SXE.sel=rank[0]||'ALL';      /* first view: the sector whose earnings rose most */
-  SXE.v={E,I,Inow,P,S,rank};
-  box.innerHTML=`<div class="ernqs" id="sxeTop"></div><div class="ernc" id="sxeChart"></div><div class="sxrk" id="sxeRank" role="group" aria-label="דירוג הסקטורים לפי השינוי ברווחים. לחיצה על שורה מדגישה אותה בגרף"></div>`;
+  if(!SXE.sel||!S[SXE.sel]) SXE.sel=rank[0]||null;      /* first view: the sector whose earnings rose most */
+  SXE.v={E,S,rank};
+  box.innerHTML=`<div class="ernqs" id="sxeTop"></div><div class="ernc" id="sxeChart"></div><div class="sxrk" id="sxeRank" role="group" aria-label="דירוג הסקטורים לפי השינוי ברווחים מול הרבעון המקביל. לחיצה על שורה מדגישה אותה בגרף"></div>`;
   sxeTop(); sxePaint(); sxeRank();
-  const part=rank.filter(k=>D.sn&&D.sn[k]&&D.sn[k][0]<D.sn[k][1]*.6).map(sxeNm);
-  $('sxeNote').innerHTML=`רווחים: הרווח הנקי המדווח של חברות המדד ב-12 חודשים, מהדוחות ל-SEC (${D.n} חברות ברבעון האחרון, כ-$${(D.ttm/1000).toFixed(1)} טריליון), מחולק לפי 11 הסקטורים. השינוי מרבעון לרבעון מחושב על החברות שיש להן נתון בשניהם.${part.length?` * נתון חלקי (פחות מ-60% מחברות הסקטור): ${part.join(', ')}.`:''} מדד: SPY, שינוי במחיר. מידע בלבד, לא ייעוץ השקעות.`; }
-function sxeSer(k){ const v=SXE.v; return k==='ALL'?v.E:v.S[k]; }
-function sxeTop(){ const b=$('sxeTop'); if(!b||!SXE||!SXE.v) return; const D=SXE, {Inow}=SXE.v, n=D.q.length, A=sxeSer(SXE.sel), ql=q=>`Q${Math.ceil(+q.slice(5,7)/3)} ${q.slice(2,4)}`;
-  const big=(l,v,c)=>`<div class="ernq"><span><i style="background:${c}"></i>${l}</span><b class="num ${v>=0?'up':'down'}">${pct(v,1)}</b></div>`;
-  b.innerHTML=big('רווחים: '+esc(sxeNm(SXE.sel)),A[n-1],'var(--sxg)')+(Inow!=null?big('מדד S&amp;P 500',Inow,'#5b8cff'):'')+`<div class="ernp">מ-<bdi>${ql(D.q[0])}</bdi> עד היום</div>`; }
-function sxeRank(){ const b=$('sxeRank'); if(!b||!SXE||!SXE.v) return; const D=SXE, {E,Inow,S,rank}=SXE.v, n=D.q.length;
-  const rows=rank.map(k=>({k,v:S[k][n-1]})).concat([{k:'ALL',v:E[n-1]}]); if(Inow!=null) rows.push({k:'IDX',v:Inow}); rows.sort((x,y)=>y.v-x.v);
-  const lo=Math.min(0,...rows.map(r=>r.v)), hi=Math.max(0,...rows.map(r=>r.v)), sp=(hi-lo)||1, z=(0-lo)/sp*100;
-  b.innerHTML=rows.map(r=>{ const w=Math.abs(r.v)/sp*100, bar=`<span class="sxb" dir="ltr"><i style="left:${(r.v>=0?z:z-w).toFixed(2)}%;width:${Math.max(.6,w).toFixed(2)}%"></i>${lo<0?`<u style="left:${z.toFixed(2)}%"></u>`:''}</span>`, val=`<b class="num ${r.v>=0?'up':'down'}" dir="ltr">${pct(r.v,0)}</b>`;
-    if(r.k==='IDX') return `<div class="sxeRw idx"><span class="sxn2">מדד S&amp;P 500</span>${bar}${val}</div>`;
-    const pt=r.k!=='ALL'&&D.sn&&D.sn[r.k]&&D.sn[r.k][0]<D.sn[r.k][1]*.6;
-    return `<button type="button" class="sxeRw${r.k==='ALL'?' all':''}${SXE.sel===r.k?' on':''}" data-sxs="${r.k}" aria-pressed="${SXE.sel===r.k}"><span class="sxn2">${esc(sxeNm(r.k))}${pt?' *':''}</span>${bar}${val}</button>`; }).join(''); }
-function sxePaint(){ const box=$('sxeChart'); if(!box||!SXE||!SXE.v) return; const D=SXE, {E,I,Inow,S,rank}=SXE.v, n=D.q.length, sel=SXE.sel, A=sxeSer(sel);
-  const W=Math.max(300,Math.round(box.clientWidth||640)), sm=W<560, H=sm?230:290, L=sm?18:24, R=sm?48:58, T=14, B=26;
-  const xs=[].concat(E,...rank.map(k=>S[k]),I?[...I,Inow]:[]), lo=Math.min(0,...xs), hi=Math.max(0,...xs), pad=(hi-lo)*.06||1, mn=lo-pad, mx=hi+pad;
-  const nx=n-1+(I?0.6:0), X=i=>L+(W-L-R)*i/nx, Y=v=>T+(H-T-B)*(1-(v-mn)/(mx-mn)), f=x=>x.toFixed(1);
-  const step=[5,10,20,25,50,100,200].find(s=>(mx-mn)/s<=5)||500; let g='';
+  const part=rank.filter(k=>D.ysn&&D.ysn[k]&&D.ysn[k][0]<D.ysn[k][1]*.6).map(sxeNm), q=D.yq[n-1];
+  $('sxeNote').innerHTML=`רווחים: הרווח הנקי המדווח (GAAP) של חברות המדד בכל רבעון, מהדוחות ל-SEC, מול אותו רבעון בשנה הקודמת. בכל רבעון נספרות רק חברות שיש להן נתון בשני הרבעונים (${D.n} מתוך ${D.of} ב-<bdi>${sxeQ(q,1)}</bdi>).${D.b?` הרווח שלהן ברבעון הזה: $${D.b[1]} מיליארד, מול $${D.b[0]} מיליארד שנה קודם.`:''} זה הרווח הכולל של החברות ולא הרווח למניה (EPS) של המדד, שמושפע גם מרכישות עצמיות של מניות. סעיף חד-פעמי יכול להקפיץ רבעון בודד: הגרף מציג רק את הטווח שבין <bdi dir="ltr">${SXC[0]}%</bdi> לבין <bdi dir="ltr">+${SXC[1]}%</bdi>, והמספר המלא מופיע בריחוף ובדירוג.${part.length?` * נתון חלקי (פחות מ-60% מחברות הסקטור): ${part.join(', ')}.`:''}${out.length?` בלי נתון ברבעון האחרון (הפסד ברבעון המקביל): ${out.join(', ')}.`:''} מידע בלבד, לא ייעוץ השקעות.`; }
+function sxeTop(){ const b=$('sxeTop'); if(!b||!SXE||!SXE.v) return; const D=SXE, {E,S}=SXE.v, n=D.yq.length, A=S[SXE.sel], q=D.yq[n-1];
+  const big=(l,v,c)=>`<div class="ernq"><span><i style="background:${c}"></i>${l}</span><b class="num ${v>=0?'up':'down'}">${v==null?'—':pct(v,1)}</b></div>`;
+  b.innerHTML=(A?big('רווחי '+esc(sxeNm(SXE.sel)),A[n-1],'var(--sxg)'):'')+big('רווחי S&amp;P 500',E[n-1],'#5b8cff')+`<div class="ernp"><bdi>${sxeQ(q)}</bdi> מול <bdi>${sxeQ(sxePy(q))}</bdi></div>`; }
+function sxeRank(){ const b=$('sxeRank'); if(!b||!SXE||!SXE.v) return; const D=SXE, {E,S,rank}=SXE.v, n=D.yq.length, cl=v=>Math.max(SXC[0],Math.min(200,v));   /* a bar is never longer than 200% */
+  const rows=rank.map(k=>({k,v:S[k][n-1]})); if(E[n-1]!=null) rows.push({k:'IDX',v:E[n-1]}); rows.sort((x,y)=>y.v-x.v);
+  const lo=Math.min(0,...rows.map(r=>cl(r.v))), hi=Math.max(0,...rows.map(r=>cl(r.v))), sp=(hi-lo)||1, z=(0-lo)/sp*100;
+  b.innerHTML=rows.map(r=>{ const w=Math.abs(cl(r.v))/sp*100, bar=`<span class="sxb" dir="ltr"><i style="left:${(r.v>=0?z:z-w).toFixed(2)}%;width:${Math.max(.6,w).toFixed(2)}%"></i>${lo<0?`<u style="left:${z.toFixed(2)}%"></u>`:''}</span>`, val=`<b class="num ${r.v>=0?'up':'down'}" dir="ltr">${pct(r.v,0)}</b>`;
+    if(r.k==='IDX') return `<div class="sxeRw idx"><span class="sxn2">S&amp;P 500</span>${bar}${val}</div>`;
+    const pt=D.ysn&&D.ysn[r.k]&&D.ysn[r.k][0]<D.ysn[r.k][1]*.6;
+    return `<button type="button" class="sxeRw${SXE.sel===r.k?' on':''}" data-sxs="${r.k}" aria-pressed="${SXE.sel===r.k}"><span class="sxn2">${esc(sxeNm(r.k))}${pt?' *':''}</span>${bar}${val}</button>`; }).join(''); }
+function sxePaint(){ const box=$('sxeChart'); if(!box||!SXE||!SXE.v) return; const D=SXE, {E,S,rank}=SXE.v, n=D.yq.length, sel=SXE.sel, A=S[sel]||null;
+  const W=Math.max(300,Math.round(box.clientWidth||640)), sm=W<560, H=sm?230:290, L=sm?18:24, R=sm?48:58, T=14, B=26, cl=v=>Math.max(SXC[0],Math.min(SXC[1],v));
+  const xs=[].concat(E,...rank.map(k=>S[k])).filter(v=>v!=null).map(cl), lo=Math.min(0,...xs), hi=Math.max(0,...xs), pad=(hi-lo)*.06||1, mn=lo-pad, mx=hi+pad;
+  const nx=n-1, X=i=>L+(W-L-R)*i/nx, Y=v=>T+(H-T-B)*(1-(v-mn)/(mx-mn)), f=x=>x.toFixed(1), cv=v=>Math.max(mn,Math.min(mx,v));   /* cv: a dot stays inside the plot */
+  const step=[5,10,20,25,50,100,200].find(s=>(mx-mn)/s<=6)||500; let g='';
   for(let v=Math.ceil(mn/step)*step; v<=mx; v+=step){ const y=Math.round(Y(v))+.5; g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" class="${Math.abs(v)<1e-9?'z':'gl'}"/><text x="${W-R+6}" y="${y+4}" class="ax">${v>0?'+':''}${v}%</text>`; }
-  let lx=-99; D.q.forEach((q,i)=>{ const x=X(i); if(x-lx<(sm?44:54)||(lx>=0&&lx===X(0)&&x-lx<(sm?56:64))) return; lx=x; g+=`<text x="${f(x)}" y="${H-8}" class="ax" text-anchor="${i?'middle':'start'}">Q${Math.ceil(+q.slice(5,7)/3)} ${q.slice(2,4)}</text>`; });
-  const line=(a,cls,ex)=>`<polyline fill="none" class="${cls}" stroke-linejoin="round" stroke-linecap="round" points="${a.map((v,i)=>f(X(i))+','+f(Y(v))).join(' ')}${ex||''}"/>`;
-  rank.forEach(k=>{ if(k!==sel) g+=line(S[k],'sxeLs'); });                      /* the other sectors: context */
-  if(I) g+=line(I,'sxeLi',` ${f(X(nx))},${f(Y(Inow))}`);
-  g+=line(A,'sxeLa');
+  let lx=-99; D.yq.forEach((q,i)=>{ const x=X(i); if(x-lx<(sm?44:54)||(lx>=0&&lx===X(0)&&x-lx<(sm?56:64))) return; lx=x; g+=`<text x="${f(x)}" y="${H-8}" class="ax" text-anchor="${i?'middle':'start'}">${sxeQ(q)}</text>`; });
+  const line=(a,cls)=>{ let o='', seg=[]; const end=()=>{ if(seg.length>1) o+=`<polyline fill="none" class="${cls}" stroke-linejoin="round" stroke-linecap="round" points="${seg.join(' ')}"/>`; seg=[]; }; a.forEach((v,i)=>{ if(v==null) end(); else seg.push(f(X(i))+','+f(Y(v))); }); end(); return o; };   /* a quarter with no value breaks the line */
+  g+=`<clipPath id="sxeCp"><rect x="${L-3}" y="${T-8}" width="${W-L-R+6}" height="${H-T-B+12}"/></clipPath><g clip-path="url(#sxeCp)">${rank.filter(k=>k!==sel).map(k=>line(S[k],'sxeLs')).join('')}${line(E,'sxeLi')}${A?line(A,'sxeLa'):''}</g>`;   /* the other sectors: context */
+  if(A) A.forEach((v,i)=>{ if(v==null||(v<=mx&&v>=mn)) return; g+=`<text x="${f(Math.max(L+24,Math.min(W-R-24,X(i))))}" y="${v>mx?T+9:H-B-5}" class="ax" text-anchor="middle" style="fill:var(--sxg);font-weight:600">${v>mx?'▲':'▼'} ${pct(v,0)}</text>`; });   /* the picked sector's quarters beyond the cut: the full number at the edge */
   const tag=(v,c,yy)=>`<rect x="${W-R+3}" y="${f(yy-9)}" width="${R-4}" height="18" rx="4" style="fill:${c}"/><text x="${W-R+3+(R-4)/2}" y="${f(yy+4)}" class="el" text-anchor="middle">${v>=0?'+':''}${Math.round(v)}%</text>`;
-  let ye=Y(A[n-1]), yi=I?Y(Inow):null; if(I&&Math.abs(ye-yi)<19){ if(ye<yi){ ye-=(19-(yi-ye))/2; yi=ye+19; } else { yi-=(19-(ye-yi))/2; ye=yi+19; } }
-  g+=`<circle cx="${f(X(n-1))}" cy="${f(Y(A[n-1]))}" r="3.5" style="fill:var(--sxg)"/>`+tag(A[n-1],'var(--sxg)',ye)+(I?`<circle cx="${f(X(nx))}" cy="${f(Y(Inow))}" r="3.5" style="fill:#5b8cff"/>`+tag(Inow,'#5b8cff',yi):'');
-  g+=`<g id="sxeH" visibility="hidden"><line id="sxeX" y1="${T}" y2="${H-B}" class="hv"/><circle id="sxeE" r="4" style="fill:var(--sxg)" class="hd"/>${I?'<circle id="sxeI" r="4" style="fill:#5b8cff" class="hd"/>':''}</g>`;
-  box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="שינוי באחוזים: רווחי 11 הסקטורים של S&amp;P 500 מול המדד. מודגש: ${esc(sxeNm(sel))}">${g}</svg><div class="cmptt" id="sxeTT" hidden></div>`;
-  const svg=box.querySelector('svg'), tt=$('sxeTT'), hv=$('sxeH');
-  const show=cx=>{ const r=svg.getBoundingClientRect(), x=(cx-r.left)/r.width*W, i=Math.max(0,Math.min(n-1,Math.round((x-L)/(W-L-R)*nx))), px=X(i);
-    hv.setAttribute('visibility','visible'); $('sxeX').setAttribute('x1',px); $('sxeX').setAttribute('x2',px); $('sxeE').setAttribute('cx',px); $('sxeE').setAttribute('cy',Y(A[i])); if(I){ $('sxeI').setAttribute('cx',px); $('sxeI').setAttribute('cy',Y(I[i])); }
-    const top=rank.map(k=>[k,S[k][i]]).sort((a,b)=>b[1]-a[1]), pos=sel==='ALL'?0:top.findIndex(t=>t[0]===sel)+1;
-    tt.innerHTML=`<b>Q${Math.ceil(+D.q[i].slice(5,7)/3)} ${D.q[i].slice(0,4)}</b><div><i style="background:var(--sxg)"></i><bdi>${esc(sxeNm(sel))}</bdi><span class="num ${A[i]>=0?'up':'down'}">${pct(A[i],1)}</span></div>${I?`<div><i style="background:#5b8cff"></i><bdi>המדד</bdi><span class="num ${I[i]>=0?'up':'down'}">${pct(I[i],1)}</span></div>`:''}${pos&&i?`<div class="sxtp">מקום ${pos} מתוך ${top.length} ברווחים</div>`:''}`;
+  const aN=A?A[n-1]:null, eN=E[n-1]; let ye=aN!=null?Y(cv(aN)):null, yi=eN!=null?Y(cv(eN)):null; if(ye!=null&&yi!=null&&Math.abs(ye-yi)<19){ if(ye<yi){ ye-=(19-(yi-ye))/2; yi=ye+19; } else { yi-=(19-(ye-yi))/2; ye=yi+19; } }
+  g+=(aN!=null?`<circle cx="${f(X(n-1))}" cy="${f(Y(cv(aN)))}" r="3.5" style="fill:var(--sxg)"/>`+tag(aN,'var(--sxg)',ye):'')+(eN!=null?`<circle cx="${f(X(n-1))}" cy="${f(Y(cv(eN)))}" r="3.5" style="fill:#5b8cff"/>`+tag(eN,'#5b8cff',yi):'');
+  g+=`<g id="sxeH" visibility="hidden"><line id="sxeX" y1="${T}" y2="${H-B}" class="hv"/><circle id="sxeE" r="4" style="fill:var(--sxg)" class="hd"/><circle id="sxeI" r="4" style="fill:#5b8cff" class="hd"/></g>`;
+  box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="שינוי באחוזים מול הרבעון המקביל בשנה הקודמת: רווחי 11 הסקטורים של S&amp;P 500 ורווחי כל חברות המדד.${sel?' מודגש: '+esc(sxeNm(sel)):''}">${g}</svg><div class="cmptt" id="sxeTT" hidden></div>`;
+  const svg=box.querySelector('svg'), tt=$('sxeTT'), hv=$('sxeH'), dot=(id,v,px)=>{ const c=$(id); c.setAttribute('visibility',v==null?'hidden':'inherit'); if(v!=null){ c.setAttribute('cx',px); c.setAttribute('cy',Y(cv(v))); } };
+  const show=cx=>{ const r=svg.getBoundingClientRect(), x=(cx-r.left)/r.width*W, i=Math.max(0,Math.min(n-1,Math.round((x-L)/(W-L-R)*nx))), px=X(i), q=D.yq[i];
+    hv.setAttribute('visibility','visible'); $('sxeX').setAttribute('x1',px); $('sxeX').setAttribute('x2',px); dot('sxeE',A?A[i]:null,px); dot('sxeI',E[i],px);
+    const top=rank.filter(k=>S[k][i]!=null).map(k=>[k,S[k][i]]).sort((a,b)=>b[1]-a[1]), pos=top.findIndex(t=>t[0]===sel)+1, row=(c,nm,v)=>`<div><i style="background:${c}"></i><bdi>${nm}</bdi><span class="num ${v>=0?'up':'down'}">${v==null?'—':pct(v,1)}</span></div>`;
+    tt.innerHTML=`<b dir="rtl"><bdi>${sxeQ(q,1)}</bdi> מול <bdi>${sxeQ(sxePy(q),1)}</bdi></b>${A?row('var(--sxg)',esc(sxeNm(sel)),A[i]):''}${row('#5b8cff','S&amp;P 500',E[i])}${pos?`<div class="sxtp">מקום ${pos} מתוך ${top.length} בצמיחת הרווחים</div>`:''}`;
     tt.hidden=false; const tw=tt.offsetWidth; tt.style.left=Math.max(2,px+14+tw>W-R?px-14-tw:px+14)+'px'; tt.style.top=(T+4)+'px'; };
   svg.addEventListener('mousemove',e=>show(e.clientX)); svg.addEventListener('mouseleave',()=>{ hv.setAttribute('visibility','hidden'); tt.hidden=true; });
   svg.addEventListener('touchstart',e=>show(e.touches[0].clientX),{passive:true}); svg.addEventListener('touchmove',e=>show(e.touches[0].clientX),{passive:true}); svg.addEventListener('touchend',()=>{ hv.setAttribute('visibility','hidden'); tt.hidden=true; },{passive:true}); }
