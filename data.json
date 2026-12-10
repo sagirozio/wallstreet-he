@@ -134242,6 +134242,30 @@
  },
  "news": [
   {
+   "id": "2026-12-10-treasuries-bitcoin-gold-overnight",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neg",
+   "title": "האג״ח ממשיכות להתחזק אחרי הפד; הביטקוין יורד כ-2.9% והזהב כ-1.3%",
+   "body": "לפי FinancialJuice, תשואת האג״ח האמריקאית ל-10 שנים ירדה בנקודת בסיס ל-4.94%, אחרי ירידה של 7 נקודות בסיס ביום הקודם. הביטקוין ירד ב-2.9% לכ-$48,560 והזהב ירד ב-1.3% לכ-$3,785 לאונקיה; תעודת הסל של השבבים iShares Semiconductor ירדה בשיא בעד 2.7%.",
+   "src": "FinancialJuice",
+   "url": "https://features.financialjuice.com/2026/12/10/stocks-fluctuate-bonds-gain-asia-market-wrap/",
+   "time": "08:46"
+  },
+  {
+   "id": "2026-12-10-nikkei-close-softbank",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "טוקיו: ניקיי נסגר בעלייה של 0.77%, SoftBank עלתה כ-4.8%",
+   "body": "לפי Business Recorder, מדד ניקיי נסגר ב-59,814.04 נקודות אחרי שעלה במהלך היום בעד 1.84%, ומדד Topix עלה ב-0.61%. SoftBank Group עלתה ב-4.79% ו-Kioxia ב-1.59%; לפי Nomura, העליות בשבבים קשורות להגשת הדוח הרבעוני של Nvidia. Sony ירדה ב-1.95%.",
+   "src": "Business Recorder",
+   "url": "https://brecorder.com/news/40452974/japans-nikkei-ends-higher-as-investors-look-past-fed-rate-hike",
+   "time": "09:33"
+  },
+  {
    "id": "2026-12-09-trump-pickaxe-mountain",
    "date": "2026-12-09",
    "t": [],
