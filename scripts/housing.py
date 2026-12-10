@@ -3,6 +3,10 @@ Central Bureau of Statistics (CBS) public API.
 - price indices, api.cbs.gov.il: 40010 dwellings prices (two-month periods; the month is the period's FIRST month: 8 = August-September), 120460 rent (private, public and
   long-term regulated rent, a CPI item), 120010 CPI. With coef=true every value comes also on the 1993-average base, so one series runs across base changes.
 - time series, apis.cbs.gov.il: 613004 average monthly wage per employee post, all employees, seasonally adjusted, current prices (National Insurance data).
+- 70000 new dwellings price index: the API has it from 11-2018 only, on one base (a request that starts earlier answers HTTP 500).
+- supply and sales, apis.cbs.gov.il (original data, not seasonally adjusted): new dwellings left for sale at the end of the month (574362) and months of supply
+  (574500), both from 2019; dwellings sold in the month: new (574361), second-hand (574064), new with a government subsidy (574354, from 2019);
+  by quarter (the period is the quarter's last month): dwellings started (974272), completed (974280), under active construction at the end of the quarter (574320).
 - ANCHOR: the CBS averages in shekels of one quarter (they are not in the API): the page moves them to the other quarters by the indices.
 Run: python scripts/housing.py  (writes housing.json; prints the last values)."""
 import json, urllib.request, datetime, sys
@@ -33,6 +37,20 @@ def index(code, start="01-2000"):
         url = (d.get("paging") or {}).get("next_url")
     return sorted(out.items())
 
+def index_raw(code, start):
+    """an index the API serves on one base only: [["YYYY-MM", value], ...]; a second base means a rebase the page cannot chain, so stop"""
+    out, url, bases = {}, f"https://api.cbs.gov.il/index/data/price?id={code}&format=json&download=false&lang=he&startPeriod={start}&PageSize=500", set()
+    while url:
+        d = get(url)
+        for m in d.get("month") or []:
+            for x in m["date"]:
+                bases.add(x["currBase"]["baseDesc"]); out[f"{x['year']}-{x['month']:02d}"] = x["currBase"]["value"]
+        url = (d.get("paging") or {}).get("next_url")
+    assert len(bases) == 1, ("more than one base", code, bases)
+    return sorted(out.items())
+
+SUPPLY = {"unsold": 574362, "msup": 574500, "new": 574361, "old": 574064, "sub": 574354, "st": 974272, "dn": 974280, "act": 574320}
+
 def series(sid, start="01-2000"):
     out, page = {}, 1
     while True:
@@ -49,6 +67,10 @@ def main():
     D = {"dw": index(40010), "rent": index(120460), "cpi": index(120010), "wage": series(613004)}
     for k, v in D.items():
         assert len(v) > 60, (k, len(v))   # a short series means the API answered something unexpected: keep the old file
+    D["dwn"] = index_raw(70000, "11-2018")
+    for k, sid in SUPPLY.items(): D[k] = series(sid, "01-2011")
+    for k in ("dwn", *SUPPLY):
+        assert len(D[k]) > 40, (k, len(D[k]))
     y, q = ANCHOR["q"].split("-Q"); m = (int(q) - 1) * 3 + 1
     assert all(f"{y}-{m + i:02d}" in dict(D["dw"]) for i in (0, 1)), "the anchor quarter is not in the dwellings index"
     D["anchor"] = ANCHOR; D["median"] = MEDIAN; D["mort"] = MORT
@@ -56,11 +78,12 @@ def main():
     D = json.loads(json.dumps(D))
     try: old = json.load(open("housing.json", encoding="utf-8"))
     except Exception: old = None
-    D["src"] = {"dw": "הלמ\"ס, מדד מחירי דירות (קוד 40010)", "rent": "הלמ\"ס, שכר דירה במדד המחירים לצרכן (קוד 120460)", "cpi": "הלמ\"ס, מדד המחירים לצרכן (קוד 120010)", "wage": "הלמ\"ס לפי המוסד לביטוח לאומי, שכר חודשי ממוצע למשרת שכיר, מנוכה עונתיות (סדרה 613004)"}
+    D["src"] = {"dw": "הלמ\"ס, מדד מחירי דירות (קוד 40010)", "rent": "הלמ\"ס, שכר דירה במדד המחירים לצרכן (קוד 120460)", "cpi": "הלמ\"ס, מדד המחירים לצרכן (קוד 120010)", "wage": "הלמ\"ס לפי המוסד לביטוח לאומי, שכר חודשי ממוצע למשרת שכיר, מנוכה עונתיות (סדרה 613004)",
+                "dwn": "הלמ\"ס, מדד מחירי דירות חדשות (קוד 70000)", "supply": "הלמ\"ס, דירות בעסקאות נדל\"ן, התחלות וגמר בנייה (סדרות " + ", ".join(str(v) for v in SUPPLY.values()) + ")"}
     if old and {k: v for k, v in old.items() if k != "asOf"} == {k: v for k, v in D.items() if k != "asOf"}:   # same data: keep the file and its date
         print("no change"); return
     json.dump(D, open("housing.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    for k in ("dw", "rent", "cpi", "wage"): print(k, len(D[k]), D[k][0], D[k][-1])
+    for k in ("dw", "rent", "cpi", "wage", "dwn", *SUPPLY): print(k, len(D[k]), D[k][0], D[k][-1])
 
 if __name__ == "__main__":
     main()
