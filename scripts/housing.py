@@ -7,6 +7,7 @@ Central Bureau of Statistics (CBS) public API.
 - supply and sales, apis.cbs.gov.il (original data, not seasonally adjusted): new dwellings left for sale at the end of the month (574362) and months of supply
   (574500), both from 2019; dwellings sold in the month: new (574361), second-hand (574064), new with a government subsidy (574354, from 2019);
   by quarter (the period is the quarter's last month): dwellings started (974272), completed (974280), under active construction at the end of the quarter (574320).
+- households (yearly survey, apis.cbs.gov.il): average net and gross money income a month and earners per household, all households (407997, 407969, 407955).
 - ANCHOR: the CBS averages in shekels of one quarter (they are not in the API): the page moves them to the other quarters by the indices.
 Run: python scripts/housing.py  (writes housing.json; prints the last values)."""
 import json, urllib.request, datetime, sys
@@ -19,6 +20,19 @@ ANCHOR = {"q": "2026-Q3", "price": 2286700, "rent": 5132}
 MEDIAN = {"v": 10586, "period": "ינואר–יוני 2025"}
 # Average interest on new mortgages, fixed-rate unlinked track (Bank of Israel monthly report), typed in by hand: the default of the page's investment calculator.
 MORT = {"rate": 4.62, "asOf": "2026-08"}
+
+# What borrowers do in practice: Bank of Israel figures, typed in by hand from publications that quote them (no API this script can reach).
+# loan: the average new mortgage (June 2026, Bizportal 25.8.2026). yrs: the average term without balloon loans (27 for 2024 by the Bank of Israel, ice 5.2025;
+# 26.9 in Bizportal 8.2026; 27 in Calcalist 7.2026). ltv: the average share the bank finances (2024, unchanged in the first half of 2025). pay / pay19: the
+# average first monthly payment in 2025 and in 2019 (State Comptroller, June 2026). pti30 / pti30_19: the share of new mortgages whose payment is above 30% of
+# the household's disposable income, 2025 and 2019 (Bizportal 25.8.2026).
+REAL = {"loan": 1100000, "loanAsOf": "יוני 2026", "yrs": 27, "ltv": 53, "ltvAsOf": "2024", "pay": 5776, "pay19": 4200, "payAsOf": "2025", "pti30": 47, "pti30_19": 32,
+        "own": 62.5, "rent": 32.7, "ownAsOf": "2024",   # own / rent: share of households that own the dwelling they live in, or rent it (household survey 2024)
+        "rentPaid": 3924, "rentPaidAsOf": "2024"}        # the average monthly rent that renting households paid (the same survey)
+# All households, household expenditure survey (yearly): average net money income a month, gross money income, earners in the household
+HH = {"net": 407997, "gross": 407969, "earn": 407955}
+# The newest survey, typed in by hand while the API does not have its year yet (2024 survey, CBS release 315/2026 of 13.10.2026)
+HH_TYPED = {"y": 2024, "net": 22555, "gross": 27173, "earn": 1.5}
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "wallstreeter.co.il housing page", "Accept": "application/json"})
@@ -73,7 +87,11 @@ def main():
         assert len(D[k]) > 40, (k, len(D[k]))
     y, q = ANCHOR["q"].split("-Q"); m = (int(q) - 1) * 3 + 1
     assert all(f"{y}-{m + i:02d}" in dict(D["dw"]) for i in (0, 1)), "the anchor quarter is not in the dwellings index"
-    D["anchor"] = ANCHOR; D["median"] = MEDIAN; D["mort"] = MORT
+    hh = {k: series(sid)[-1] for k, sid in HH.items()}
+    assert len({v[0] for v in hh.values()}) == 1 and hh["net"][1] > 5000, hh   # the three figures are of the same survey year
+    D["hh"] = {"y": int(hh["net"][0][:4]), **{k: v[1] for k, v in hh.items()}}
+    if HH_TYPED["y"] > D["hh"]["y"]: D["hh"] = HH_TYPED
+    D["anchor"] = ANCHOR; D["median"] = MEDIAN; D["mort"] = MORT; D["real"] = REAL
     D["asOf"] = datetime.date.today().isoformat()
     D = json.loads(json.dumps(D))
     try: old = json.load(open("housing.json", encoding="utf-8"))
