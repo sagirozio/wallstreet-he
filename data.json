@@ -4344,24 +4344,28 @@
    "id": "BIRK-2026-12",
    "t": "BIRK",
    "co": "Birkenstock Holding plc",
-   "sector": "",
+   "sector": "צריכה מחזורית",
    "date": "2026-12-10",
    "q": "Q4 FY26",
-   "epsAct": 0.55,
-   "epsEst": 0.48,
-   "epsYoy": null,
+   "epsAct": 0.52,
+   "epsEst": null,
+   "epsYoy": 2.0,
    "epsBasis": "מתואם",
-   "revAct": 0.6458,
-   "revEst": 0.6203,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/BIRK",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revAct": 0.61,
+   "revEst": 0.6087,
+   "revYoy": 16.0,
+   "guide": "below",
+   "guideText": "לשנת הכספים 2027: הכנסות של €2.53–2.56B (צמיחה של 5%–6% במטבע קבוע), מתחת לצפי של €2.68B (LSEG); רווח מתואם של €2.15–2.30 למניה מול צפי של €2.46; שולי EBITDA מתואם של 31.2%–31.7%.",
+   "note": "המספרים באירו. ההכנסות עלו ב-16% ל-€610 מיליון (15% במטבע קבוע) והרווח המתואם היה €0.52 למניה (€0.51 לפני שנה). שולי ה-EBITDA המתואם עלו ל-29.6% מ-27.8%, בעזרת החזרי מכס אמריקאיים של €11 מיליון. בשנה כולה ההכנסות עלו ב-12% ל-€2.35 מיליארד; החברה מתכננת רכישה עצמית של עד $200 מיליון בשנה הבאה.",
+   "react": "המניה ירדה בכ-18% במסחר המקדים.",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001977102/000119312526492602/birk-ex99_1.htm",
+   "hook": "תחזית לצמיחה של 5%–6% בלבד ב-2027, מתחת לצפי.",
+   "call": [
+    "המנכ״ל אוליבר רייכרט: עונת החגים בארה״ב נפתחה חלשה מהצפוי, והמלאי גבוה, בעיקר של כפכפי ה-Boston.",
+    "לדבריו, שוק ההנעלה האמריקאי מבצעי יותר ופוגע במותגים שנמכרים במחיר מלא; הוא הגדיר זאת ״בעיית שוק וביצוע זמנית״ וצופה צמיחה איטית יותר בארה״ב ב-2027.",
+    "הצעדים: הקצאת מוצרים קפדנית יותר, הרחבת מגוון המוצרים בארה״ב כדי להפחית את התלות ב-Boston, ויותר חנויות בבעלות החברה."
+   ],
+   "delta": "בשנת הכספים 2026 ההכנסות צמחו ב-15% במטבע קבוע; התחזית החדשה מצביעה על האטה ל-5%–6%."
   },
   {
    "id": "CIEN-2026-12",
@@ -4371,20 +4375,18 @@
    "date": "2026-12-10",
    "q": "Q4 FY26",
    "epsAct": 1.89,
-   "epsEst": 2.13,
-   "epsYoy": null,
+   "epsEst": 2.09,
+   "epsYoy": 107.7,
    "epsBasis": "מתואם",
    "revAct": 1.7976,
-   "revEst": 1.7945,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/CIEN",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "revEst": 1.76,
+   "revYoy": 33.1,
+   "guide": "raised",
+   "guideText": "לשנת הכספים 2027: הכנסות של $8.6B (±$0.2B), תחזית מועלית; שולי רווח גולמי מתואם של כ-46% ורווח תפעולי מתואם של כ-27%. לרבעון הראשון: הכנסות של $1.85B (±$50M).",
+   "note": "ההכנסות עלו ב-33% ל-$1.80 מיליארד, והרווח המתואם הוכפל ל-$1.89 למניה מ-$0.91, אבל היה מתחת לצפי ($2.09 לפי Benzinga, $2.05 לפי Zacks). השולי הגולמי המתואם ירד ל-41.5% מ-43.4%, בין היתר בגלל הפרשה למלאי שגרעה כ-3.4 נקודות. בשנה כולה ההכנסות עלו בכ-36% ל-$6.47 מיליארד; החברה אישרה רכישה עצמית חדשה של עד $5 מיליארד.",
+   "react": "המניה ירדה בכ-5% במסחר המקדים.",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm",
+   "hook": "החמצה ברווח בגלל הפרשה למלאי, ותחזית 2027 הועלתה."
   },
   {
    "id": "UEC-2026-12",
@@ -4402,12 +4404,10 @@
    "revYoy": null,
    "guide": "none",
    "guideText": "",
-   "note": "",
+   "note": "הייצור ברבעון עלה ב-17% ל-80,399 ליברות, והחברה צופה 110–125 אלף ליברות ברבעון הבא. העלות הכוללת לליברה עלתה ל-$37.45 מ-$34.35. בסוף הרבעון היו לה $435 מיליון במזומן, $686 מיליון בנכסים נזילים, ללא חוב, ומלאי של כ-1.7 מיליון ליברות.",
    "react": "",
-   "ir": "https://www.earningswhispers.com/epsdetails/UEC",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001334933/000143774926039288/ex_1056496.htm",
+   "hook": "ייצור גבוה ב-17%, הפסד גדול מהצפי."
   },
   {
    "id": "AVGO-2026-12",
@@ -9993,14 +9993,13 @@
    "epsBasis": "מתואם",
    "revAct": 0.0902,
    "revEst": 0.0862,
-   "revYoy": 25.9,
+   "revYoy": 26.0,
    "guide": "none",
    "guideText": "",
-   "note": "",
+   "note": "ההכנסות עלו ל-$90.2 מיליון מ-$71.6 מיליון, והחברה קיבלה 20,237 אונקיות שוות-ערך לזהב (GEO). מרווח המזומנים היה 96.8% מההכנסות; ברבעון רכשה מניות ב-$29.1 מיליון.",
    "react": "המניה ירדה ב-2.2% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/OR",
-   "hook": "",
-   "auto": true
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001627272/000117184326006482/exh_991.htm",
+   "hook": "הכנסות גבוהות ב-26% ומרווח מזומנים של 97%."
   },
   {
    "id": "CTVA-2026-11",
@@ -10033,18 +10032,17 @@
    "q": "Q2 FY27",
    "epsAct": 3.22,
    "epsEst": 3.18,
-   "epsYoy": 26,
+   "epsYoy": 21.5,
    "epsBasis": "מתואם",
    "revAct": 0.9499,
    "revEst": 0.9763,
    "revYoy": -0.1,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "given",
+   "guideText": "לרבעון השלישי: הכנסות של $935–975M ורווח מתואם של $3.05–3.15 למניה.",
+   "note": "ההכנסות היו כמעט ללא שינוי, $949.9 מיליון, מתחת לטווח התחזית של $955–995 מיליון בגלל שערי מטבע; הרווח המתואם עלה ב-22% ל-$3.22 למניה, בתוך טווח התחזית. החברה רכשה מניות ב-$130 מיליון ברבעון והעלתה את הדיבידנד הרבעוני ל-$0.2875.",
    "react": "המניה עלתה ב-0.1% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/ENS",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/421252/enersys-reports-second-quarter-fiscal-year-2027-results",
+   "hook": "רווח גבוה ב-22%, הכנסות מתחת לתחזית."
   },
   {
    "id": "ECO-2026-11",
@@ -10234,14 +10232,13 @@
    "epsBasis": "מתואם",
    "revAct": 0.2253,
    "revEst": 0.2185,
-   "revYoy": 314.6,
+   "revYoy": 315.0,
    "guide": "none",
    "guideText": "",
-   "note": "",
+   "note": "מכירות YUTREPIA זינקו ל-$222.7 מיליון מ-$51.7 מיליון לפני שנה, עלייה של 31% לעומת הרבעון הקודם. לפי GAAP נרשם הפסד של $2.64 למניה, בגלל הוצאה של $389.7 מיליון על הסדר עם United Therapeutics; ה-EBITDA המתואם היה $140.5 מיליון והמזומנים $396.1 מיליון.",
    "react": "המניה עלתה ב-7.4% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/LQDA",
-   "hook": "",
-   "auto": true
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001819576/000110465926124770/tm2629427d1_ex99-1.htm",
+   "hook": "מכירות YUTREPIA עלו פי ארבעה בשנה."
   },
   {
    "sector": "צריכה מחזורית",
@@ -10448,18 +10445,17 @@
    "q": "Q1 FY27",
    "epsAct": 0.52,
    "epsEst": 0.3,
-   "epsYoy": 100,
+   "epsYoy": 100.0,
    "epsBasis": "מתואם",
    "revAct": 0.2532,
    "revEst": 0.2498,
    "revYoy": 12.4,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "raised",
+   "guideText": "החברה העלתה את התחזית לשנת הכספים 2027; ההודעה לא פירטה את המספרים.",
+   "note": "ההכנסות עלו ב-12.4% לשיא של $253.2 מיליון וה-EBITDA המתואם עלה ב-59% ל-$56.4 מיליון (שולי 22.3%). ההזמנות עלו ב-48% ל-$370 מיליון (יחס הזמנות להכנסות 1.46), וצבר ההזמנות התקרב ל-$2.1 מיליארד, עלייה של 45%. תזרים המזומנים החופשי היה שלילי, מינוס $24.4 מיליון.",
    "react": "המניה עלתה ב-5.7% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/MRCY",
-   "hook": "",
-   "auto": true
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001049521/000104952126000096/a2027q1earningsreleaseex.htm",
+   "hook": "רווח מתואם כפול מהצפי, צבר הזמנות של כמעט $2.1 מיליארד."
   },
   {
    "id": "ALH-2026-11",
@@ -134028,6 +134024,258 @@
  },
  "news": [
   {
+   "id": "2026-12-10-sinopec-china-oil-demand",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neg",
+   "title": "Sinopec צופה ירידה שיא של 8% בביקוש לנפט בסין ב-2026",
+   "body": "לפי Newsquawk, תחזית Sinopec מצטרפת ליצוא יציב מהמפרץ, לתחזיות לעודף היצע ב-2027 ולעלייה במלאים בארה״ב. ה-WTI ירד ל-$81.21 לחבית וה-Brent ל-$88.95, מתחת לשפל של אתמול.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-10-china-car-sales-nov",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "סין: מכירות הרכב ירדו ב-9.9% בנובמבר",
+   "body": "הירידה השנתית העמיקה מ-9.2% באוקטובר, לפי הנתונים שפורסמו הבוקר.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-10-hkma-hike",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neg",
+   "title": "הונג קונג העלתה את הריבית בעקבות הפד",
+   "body": "רשות המוניטרית של הונג קונג, שהמטבע שלה צמוד לדולר, העלתה את הריבית אחרי החלטת הפד; לפי Newsquawk, צפויות שם עד שלוש העלאות נוספות בשנה הבאה.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-10-metals-slide",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "סחורות",
+   "tone": "neg",
+   "title": "המתכות יורדות: הכסף צונח כ-4%, הנחושת יותר מ-2%",
+   "body": "הכסף ירד ל-$45.10 לאונקיה, הזהב ירד ביותר מ-1.5% לשפל של $3,754 והנחושת בלונדון ירדה ביותר מ-2% במהלך הלילה. מועצת הזהב העולמית מעריכה בתרחיש הבסיס טווח של $3,470–3,836 לאונקיה ב-2027.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-10-ubisoft-tencent",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "Ubisoft זינקה כ-19% אחרי השקעה של €448 מיליון מ-Tencent",
+   "body": "מניית חברת המשחקים הצרפתית עלתה בפריז אחרי שהסכימה לקבל השקעה של €448 מיליון מ-Tencent. Carl Zeiss Meditec ירדה 4.5% ו-Serco ירדה 2.9% אחרי תחזית מאכזבת.",
+   "src": "Newsquawk",
+   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-10-wilson-cyclical-bull",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אסטרטגיה",
+   "tone": "pos",
+   "title": "מייק וילסון מ-Morgan Stanley: שוק שורי מחזורי חדש התחיל בנובמבר",
+   "body": "לפי Benzinga, וילסון אמר שהשוק השורי המחזורי החדש החל בנובמבר והעריך שה-S&P 500 עשוי להגיע ל-8,700 נקודות כבר ביוני 2027. CME FedWatch מתמחר הסתברות של 75.8% להעלאת ריבית נוספת בינואר.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64023892/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus",
+   "time": "12:29"
+  },
+  {
+   "id": "2026-12-10-bidu-first-dividend",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "BIDU"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Baidu מחלקת דיבידנד במזומן לראשונה: $0.44 לכל ADS",
+   "body": "הדירקטוריון אישר דיבידנד ראשון בהיקף כולל של כ-$150 מיליון, $0.055 למניה רגילה ו-$0.44 לכל ADS. מועד הקובע הוא 31 בדצמבר, והתשלום למחזיקי ה-ADS ייעשה בסביבות 3 בפברואר 2027.",
+   "src": "SEC (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312526492626/d187459dex991.htm",
+   "time": "13:30"
+  },
+  {
+   "id": "2026-12-10-ori-special-dividend",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "ORI"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Old Republic מכריזה על דיבידנד מיוחד של $1.50 למניה",
+   "body": "הדיבידנד המיוחד יחזיר לבעלי המניות כ-$360 מיליון וישולם ב-18 בינואר 2027 (מועד קובע: 4 בינואר). החברה מסרה גם שרכשה מניות ב-$103 מיליון ברבעון הרביעי עד 9 בדצמבר, ונותרו לה כ-$418 מיליון בתוכנית הרכישה.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000074260/000007426026000110/a12_10x26newsrelease.htm",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-12-10-wal-buyback",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "WAL"
+   ],
+   "tag": "רכישה עצמית",
+   "tone": "pos",
+   "title": "Western Alliance מאשרת רכישה עצמית של מניות ב-$400 מיליון",
+   "body": "לתוכנית אין מועד תפוגה, והבנק מסר שהרכישות יבוצעו ״בקצב מדוד״, בהתאם לצמיחת המאזן וליעדי ההון. לבנק נכסים של יותר מ-$90 מיליארד.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001212545/000162828026078267/ex991sharebuybackprdecembe.htm",
+   "time": "13:09"
+  },
+  {
+   "id": "2026-12-10-vrns-verition-letter",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "VRNS"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "בעלת מניות ב-Varonis דורשת לבחון מחדש את המכירה ל-Proofpoint ב-$49.75 למניה",
+   "body": "קרן Verition, המחזיקה ביותר מ-2% מהמניות, קוראת לדירקטוריון לכנס מחדש את ועדת העסקה ולשקול לדחות את ההצבעה שנקבעה ל-22 בדצמבר. לפי חישוב הקרן, עליית מניות הסייבר המקבילות מאז אוקטובר מרמזת על שווי של $62–70 למניה; הקרן אינה מבקשת ייפוי כוח להצבעה.",
+   "src": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/verition-urges-varonis-board-to-reassess-49-75-proofpoint-acquisition-302963084.html",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-12-10-ups-jpm-downgrade",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "UPS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "JPMorgan מורידה את UPS ל-Underweight",
+   "body": "האנליסט בריאן אוסנבק הוריד את ההמלצה מ-Neutral ל-Underweight וחתך את מחיר היעד מ-$112 ל-$102. המניה נסגרה אתמול ב-$113.80.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64027553/this-ups-analyst-turns-bearish-here-are-top-5-downgrades-for-thursday",
+   "time": "14:30"
+  },
+  {
+   "id": "2026-12-10-kbh-barclays-downgrade",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "KBH"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Barclays מורידה את KB Home ל-Equal-Weight",
+   "body": "ההמלצה ירדה מ-Overweight ל-Equal-Weight ומחיר היעד קוצץ מ-$49 ל-$43. המניה נסגרה אתמול ב-$46.30.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64027553/this-ups-analyst-turns-bearish-here-are-top-5-downgrades-for-thursday",
+   "time": "14:30"
+  },
+  {
+   "id": "2026-12-10-pins-wells-downgrade",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "PINS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את Pinterest ל-Equal-Weight",
+   "body": "האנליסט אלק ברונדולו הוריד את ההמלצה מ-Overweight ל-Equal-Weight ואת מחיר היעד מ-$23 ל-$22. המניה נסגרה אתמול ב-$20.16.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64027553/this-ups-analyst-turns-bearish-here-are-top-5-downgrades-for-thursday",
+   "time": "14:30"
+  },
+  {
+   "id": "2026-12-10-tgt-goldman-sell",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "TGT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Goldman Sachs מורידה את Target ל-Sell; המניה יורדת כ-2.5% במסחר המקדים",
+   "body": "Goldman הורידה את ההמלצה מ-Neutral ל-Sell, בנימוק של בסיס השוואה קשה בשנת הכספים 2027 אחרי החזרי המס, עלויות עבודה וטכנולוגיה גבוהות וחולשה בהלבשה ובבית (כ-30% מהמכירות). לדבריה, המניה נסחרת במכפיל רווח צפוי של 17.3, מעל הממוצע של 3 ו-5 השנים האחרונות.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-cuts-target-to-sell-on-tough-comparisons-competition-5078980",
+   "time": "13:00"
+  },
+  {
+   "id": "2026-12-10-coty-goldman-sell",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "COTY"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Goldman Sachs מורידה את Coty ל-Sell; המניה יורדת 3.3% במסחר המקדים",
+   "body": "Goldman הורידה את ההמלצה ל-Sell וחתכה את מחיר היעד ל-$2.80, בנימוק של אובדן הרישיון של Gucci ואובדן נתח שוק.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
+   "time": "14:20"
+  },
+  {
+   "id": "2026-12-10-sofi-bofa-upgrade",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "SOFI"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "BofA מעלה את SoFi ל-Neutral; המניה עולה 1.2% במסחר המקדים",
+   "body": "BofA העלתה את ההמלצה מ-Underperform ל-Neutral, ולדבריה הירידה במחיר המניה הפכה את התמחור לסביר יותר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
+   "time": "14:20"
+  },
+  {
+   "id": "2026-12-10-crwv-nscale-premarket",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "CRWV"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "CoreWeave יורדת במסחר המקדים אחרי עיכוב פרויקט Nscale",
+   "body": "CoreWeave ירדה ב-1.7% במסחר המקדים, Nebius ו-IREN ב-1.5%, ותעודת הסל Roundhill Neocloud ביותר מ-4%, אחרי ש-Nscale דחתה את פרויקט מרכז הנתונים Monarch עבור Anthropic בגלל קשיי מימון.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
+   "time": "14:20"
+  },
+  {
+   "id": "2026-12-10-uec-q1-production",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "UEC"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Uranium Energy: הייצור עלה ב-17% ברבעון; תחזית לזינוק ברבעון הבא",
+   "body": "ברבעון שהסתיים ב-31 באוקטובר הפיקה החברה 80,399 ליברות אורניום (68,612 לפני שנה), והיא צופה 110–125 אלף ליברות ברבעון הבא. בסוף הרבעון היו לה $435 מיליון במזומן, $686 מיליון בנכסים נזילים, ללא חוב, ומלאי של כ-1.7 מיליון ליברות.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001334933/000143774926039288/ex_1056496.htm",
+   "time": "12:30"
+  },
+  {
    "id": "2026-12-10-futures-nvidia-warning-hawkish-fed",
    "date": "2026-12-10",
    "t": [
@@ -180005,6 +180253,22 @@
   "VAC": {
    "desc": "Marriott Vacations Worldwide היא חברת נופש בבעלות משותפת (Timeshare) שמפעילה את מועדוני הנופש של Marriott, Sheraton, Westin ו-Hyatt.",
    "about": "Marriott Vacations Worldwide מוכרת ומנהלת יחידות נופש בבעלות משותפת ומועדוני נקודות תחת המותגים Marriott Vacation Club, Sheraton Vacation Club, Westin Vacation Club ו-Hyatt Vacation Club, ברישיון מ-Marriott ומ-Hyatt.\nההכנסות מגיעות ממכירת זכויות נופש, מימון לרוכשים, ניהול האתרים ודמי חברות. בנוסף היא מפעילה את Interval International, רשת להחלפת שבועות נופש.\nהחברה הופרדה מ-Marriott International ב-2011 ומטהּ באורלנדו, פלורידה."
+  },
+  "PLGO": {
+   "desc": "חברת ביטוח וביטוח משנה מברמודה, לשעבר Fidelis Insurance.",
+   "about": "Pelagos Insurance Capital מספקת ביטוח וביטוח משנה בברמודה, באירלנד ובבריטניה. היא פועלת בשני מגזרים: ביטוח וביטוח משנה.\nבמגזר הביטוח היא מכסה סיכונים מיוחדים, ביניהם רכוש, ימי, תעופה וחלל, סיכון פוליטי, טרור, אנרגיה וסייבר, וכן אשראי ומימון מגובה נכסים. במגזר ביטוח המשנה היא מבטחת חברות ביטוח אחרות, בעיקר בתחום הרכוש.\nהחברה נוסדה ב-2014 ונקראה Fidelis Insurance Holdings עד מאי 2026. המטה בפמברוק, ברמודה."
+  },
+  "SNDA": {
+   "desc": "מפעילה ובעלת קהילות דיור מוגן לגיל השלישי בארה״ב.",
+   "about": "Sonida Senior Living מחזיקה ומפעילה קהילות דיור לגיל השלישי בארה״ב.\nהיא מציעה דיור עצמאי עם ארוחות, הסעות, פעילויות ושירותי ניקיון, דיור מוגן עם עזרה בפעולות היומיום ובמעקב אחר תרופות, וטיפול ייעודי בחולי זיכרון.\nהחברה נוסדה ב-1990 בשם Capital Senior Living, שינתה את שמה ב-2021, והמטה שלה בדאלאס, טקסס."
+  },
+  "FLNG": {
+   "desc": "חברת ספנות שמובילה גז טבעי נוזלי (LNG) ברחבי העולם.",
+   "about": "FLEX LNG עוסקת בהובלה ימית של גז טבעי נוזלי (LNG) ברחבי העולם, יחד עם חברות הבת שלה.\nבסוף 2025 היו בצי שלה 13 מכליות LNG פעילות.\nהחברה נוסדה ב-2006, והמטה שלה בהמילטון, ברמודה."
+  },
+  "BBNX": {
+   "desc": "חברת מכשור רפואי שמפתחת משאבות אינסולין אוטומטיות לחולי סוכרת.",
+   "about": "Beta Bionics מפתחת ומשווקת מכשירים לחולי סוכרת שזקוקים לאינסולין.\nהמוצר העיקרי שלה הוא iLet Bionic Pancreas, מערכת שמזריקה אינסולין באופן אוטומטי לטיפול בסוכרת סוג 1 במבוגרים ובילדים מגיל שש.\nהחברה מפתחת גם משאבה שנדבקת לעור בלי צינורית, גרסה שמזריקה גם אינסולין וגם גלוקגון, ושימוש במערכת לסוכרת סוג 2. יש לה הסכמי פיתוח עם Xeris Pharmaceuticals ו-Abbott."
   }
  },
  "movers": {
