@@ -11,6 +11,10 @@ import json, urllib.request, datetime, sys
 # price: average transaction price, free market (no government subsidy), 1-6 rooms. rent: average monthly rent, free-market rentals.
 # Q3 2026: 2,286,700 and 5,132 (CBS release of 15.11.2026, as reported by Maariv, ice, Bizportal and moneyplan).
 ANCHOR = {"q": "2026-Q3", "price": 2286700, "rent": 5132}
+# The median monthly wage per employee: National Insurance wage report (twice a year), typed in by hand. Half of the employees earn less.
+MEDIAN = {"v": 10586, "period": "ינואר–יוני 2025"}
+# Average interest on new mortgages, fixed-rate unlinked track (Bank of Israel monthly report), typed in by hand: the default of the page's investment calculator.
+MORT = {"rate": 4.62, "asOf": "2026-08"}
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "wallstreeter.co.il housing page", "Accept": "application/json"})
@@ -47,9 +51,14 @@ def main():
         assert len(v) > 60, (k, len(v))   # a short series means the API answered something unexpected: keep the old file
     y, q = ANCHOR["q"].split("-Q"); m = (int(q) - 1) * 3 + 1
     assert all(f"{y}-{m + i:02d}" in dict(D["dw"]) for i in (0, 1)), "the anchor quarter is not in the dwellings index"
-    D["anchor"] = ANCHOR
+    D["anchor"] = ANCHOR; D["median"] = MEDIAN; D["mort"] = MORT
     D["asOf"] = datetime.date.today().isoformat()
+    D = json.loads(json.dumps(D))
+    try: old = json.load(open("housing.json", encoding="utf-8"))
+    except Exception: old = None
     D["src"] = {"dw": "הלמ\"ס, מדד מחירי דירות (קוד 40010)", "rent": "הלמ\"ס, שכר דירה במדד המחירים לצרכן (קוד 120460)", "cpi": "הלמ\"ס, מדד המחירים לצרכן (קוד 120010)", "wage": "הלמ\"ס לפי המוסד לביטוח לאומי, שכר חודשי ממוצע למשרת שכיר, מנוכה עונתיות (סדרה 613004)"}
+    if old and {k: v for k, v in old.items() if k != "asOf"} == {k: v for k, v in D.items() if k != "asOf"}:   # same data: keep the file and its date
+        print("no change"); return
     json.dump(D, open("housing.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for k in ("dw", "rent", "cpi", "wage"): print(k, len(D[k]), D[k][0], D[k][-1])
 

@@ -1,0 +1,19 @@
+name: Israel housing data (CBS)
+on:
+  schedule:
+    - cron: "23 5 6,16,18,21 * *"   # CBS publishes the wage on about the 5th and the price indices on the 15th (evening): several days, because GitHub drops scheduled runs
+  workflow_dispatch: {}
+concurrency: { group: housing, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  housing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/housing.py   # public CBS API, no secrets; writes housing.json only when the data changed
+      - name: Commit
+        run: bash scripts/commit.sh "Housing data (CBS)" housing.json
