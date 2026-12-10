@@ -134242,6 +134242,30 @@
  },
  "news": [
   {
+   "id": "2026-12-09-asia-open-nikkei-taiwan-yen",
+   "date": "2026-12-09",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה בעליות אחרי הפד: ניקיי עולה 1.8% וטייוואן 2.4%; הין בשפל של ארבעה חודשים",
+   "body": "לפי Reuters, בפתיחת המסחר ביום חמישי עלה מדד ניקיי ב-1.8%, הבורסה בטייוואן עלתה ב-2.4% ומדד MSCI לאסיה-פסיפיק ללא יפן עלה ב-1%; החוזים על ה-S&P 500 ירדו ב-0.1%. הין נחלש ל-161.15 לדולר, החלש ביותר מאז ההתערבות החשודה לפני ארבעה חודשים, וסקר של Reuters צופה שבנק יפן יעלה את הריבית ברבע נקודה החודש. התשואה על אג״ח ל-10 שנים בארה״ב עלתה ל-4.961% והברנט נסחר ב-$89.83.",
+   "src": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html",
+   "time": "03:26"
+  },
+  {
+   "id": "2026-12-09-trump-iran-war-troops",
+   "date": "2026-12-09",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ״אנחנו בתהליך של ניצחון במלחמה עם איראן״; דוחה את הדרישה להחזיר את החיילים",
+   "body": "בפוסט ב-Truth Social כתב הנשיא טראמפ שהדמוקרטים דורשים להחזיר את החיילים הביתה, אך ארה״ב לא יכולה לעשות זאת כי לאיראן ״לעולם לא יהיה נשק גרעיני״. הפוסט מגיע על רקע תקיפות על כלי שיט במצר הורמוז, שלפי Reuters הגבילו את הירידה במחירי הנפט ביום רביעי.",
+   "src": "Truth Social / Stocknow",
+   "url": "https://stocknow.ai/en/breaking-news/i0gp1cysjywrs9d57suw501y/us-president-trump-posts-we-re-in-the-process-of-winning-the-war-with-iran-and-t",
+   "time": "01:59"
+  },
+  {
    "id": "2026-12-09-kospi-opens-higher-after-fed",
    "date": "2026-12-09",
    "t": [],
