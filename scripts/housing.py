@@ -1,10 +1,16 @@
 """Israel housing page data (housing.json): the dwellings price index, rent, the consumer price index and the average monthly wage, all from the
 Central Bureau of Statistics (CBS) public API.
-- price indices, api.cbs.gov.il: 40010 dwellings prices (two-month periods, the month is the period's second month), 120460 rent (private, public and
+- price indices, api.cbs.gov.il: 40010 dwellings prices (two-month periods; the month is the period's FIRST month: 8 = August-September), 120460 rent (private, public and
   long-term regulated rent, a CPI item), 120010 CPI. With coef=true every value comes also on the 1993-average base, so one series runs across base changes.
 - time series, apis.cbs.gov.il: 613004 average monthly wage per employee post, all employees, seasonally adjusted, current prices (National Insurance data).
+- ANCHOR: the CBS averages in shekels of one quarter (they are not in the API): the page moves them to the other quarters by the indices.
 Run: python scripts/housing.py  (writes housing.json; prints the last values)."""
 import json, urllib.request, datetime, sys
+
+# CBS quarterly averages, typed in by hand when a new quarter is published (mid-month press release "שינוי במחירי שוק הדירות" and the rent survey).
+# price: average transaction price, free market (no government subsidy), 1-6 rooms. rent: average monthly rent, free-market rentals.
+# Q3 2026: 2,286,700 and 5,132 (CBS release of 15.11.2026, as reported by Maariv, ice, Bizportal and moneyplan).
+ANCHOR = {"q": "2026-Q3", "price": 2286700, "rent": 5132}
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "wallstreeter.co.il housing page", "Accept": "application/json"})
@@ -39,6 +45,9 @@ def main():
     D = {"dw": index(40010), "rent": index(120460), "cpi": index(120010), "wage": series(613004)}
     for k, v in D.items():
         assert len(v) > 60, (k, len(v))   # a short series means the API answered something unexpected: keep the old file
+    y, q = ANCHOR["q"].split("-Q"); m = (int(q) - 1) * 3 + 1
+    assert all(f"{y}-{m + i:02d}" in dict(D["dw"]) for i in (0, 1)), "the anchor quarter is not in the dwellings index"
+    D["anchor"] = ANCHOR
     D["asOf"] = datetime.date.today().isoformat()
     D["src"] = {"dw": "הלמ\"ס, מדד מחירי דירות (קוד 40010)", "rent": "הלמ\"ס, שכר דירה במדד המחירים לצרכן (קוד 120460)", "cpi": "הלמ\"ס, מדד המחירים לצרכן (קוד 120010)", "wage": "הלמ\"ס לפי המוסד לביטוח לאומי, שכר חודשי ממוצע למשרת שכיר, מנוכה עונתיות (סדרה 613004)"}
     json.dump(D, open("housing.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
