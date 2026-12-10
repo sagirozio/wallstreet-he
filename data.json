@@ -133959,6 +133959,20 @@
  },
  "news": [
   {
+   "id": "2026-12-10-huang-house-intel-hearing",
+   "date": "2026-12-10",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "מנכ״ל Nvidia ג׳נסן הואנג מופיע היום בדיון חסוי בוועדת המודיעין של בית הנבחרים",
+   "body": "לפי Spectrum News, הדיון ביום חמישי יהיה סגור ומסווג, על רקע הבדיקה של שבבי Nvidia שהגיעו לסין ושל בקרות הייצוא של משרד המסחר; לפי CNBC, יו״ר הוועדה ריק קרופורד מתכוון לשאול אותו על סיכוני ריגול סיני. בשבוע שעבר הואנג העיד בפומבי בוועדת הבנקאות של הסנאט.",
+   "src": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/07/nvidia-ceo-jensen-huang-house-intelligence-committee-closed-door-hearing",
+   "time": "12:25"
+  },
+  {
    "id": "2026-12-10-nscale-pauses-anthropic-campus",
    "date": "2026-12-10",
    "t": [
