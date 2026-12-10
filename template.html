@@ -707,7 +707,7 @@ a.ixc{text-decoration:none;color:inherit}a.ixc:hover{border-color:var(--accent)}
 :is(#hvc,.hvk,.gpmw) .hvp{display:flex;align-items:baseline;gap:8px;margin:2px 0 6px;direction:ltr;justify-content:flex-end}:is(#hvc,.hvk,.gpmw) .hvp b{font-size:16px}:is(#hvc,.hvk,.gpmw) .hvp span{font-size:13px;font-weight:600}
 :is(#hvc,.hvk,.gpmw) svg{display:block;width:100%;height:auto}.mlcp[aria-pressed="true"]{color:var(--text);border-color:var(--accent)}.mlh .mlhb{display:flex;gap:8px;flex-wrap:wrap}:is(#hvc,.hvk,.gpmw) .hvm{flex-wrap:wrap;gap:4px 10px;font-size:11.5px;color:var(--muted)}:is(#hvc,.hvk,.gpmw) .hvm i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:4px}:is(#hvc,.hvk,.gpmw) .hvm b{font-weight:500}:is(#hvc,.hvk,.gpmw) .hvg{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text);margin-top:7px}:is(#hvc,.hvk,.gpmw) .hvf{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:12px;color:var(--muted)}
 :root{--sxg:#f5b942}html.light{--sxg:#a8690a}
-.ernc .sxeLs{stroke:var(--muted);stroke-width:1.25;opacity:.55}.ernc .sxeLi{stroke:#5b8cff;stroke-width:2}.ernc .sxeLa{stroke:var(--sxg);stroke-width:2.25}
+.ernc .sxeLi{stroke:#5b8cff;stroke-width:2}.ernc .sxeBr{fill:var(--sxg)}.ernc .sxeDt{fill:#5b8cff;stroke:var(--bg);stroke-width:1.5}.ernc .sxeHb{fill:var(--text);opacity:.06}.ernc .sxeCt{fill:var(--sxg);font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
 html.light .ernc .el{fill:#fff}.cmptt .sxtp{color:var(--muted);font-size:11.5px;margin-top:2px}
 .sxrk{display:flex;flex-direction:column;gap:2px;margin-top:12px;max-width:760px}
 .sxeRw{display:grid;grid-template-columns:minmax(96px,150px) 1fr 62px;align-items:center;gap:10px;width:100%;min-height:34px;padding:3px 8px;border:1px solid transparent;border-radius:8px;background:none;color:var(--text);font:inherit;font-size:13.5px;text-align:start}
@@ -1658,7 +1658,7 @@ html.light header{background:linear-gradient(180deg,#f5f5f6,#f7f7f8)}html.light 
 </section>
 <section id="spxEarn" data-pg="market">
   <h2>רווחי הסקטורים מול המדד</h2>
-  <p class="sub">בכמה עלו או ירדו הרווחים של כל סקטור ב-S&amp;P 500 מול אותו רבעון בשנה הקודמת, ליד השינוי ברווחים של כל חברות המדד. לחיצה על שורה בדירוג מדגישה אותה בגרף.</p>
+  <p class="sub">בכמה עלו או ירדו הרווחים של כל סקטור ב-S&amp;P 500 מול אותו רבעון בשנה הקודמת, ליד השינוי ברווחים של כל חברות המדד. העמודות הן הסקטור שנבחר בדירוג, והקו הכחול הוא המדד.</p>
   <div class="ernb" id="sxeBox"></div>
   <p class="legend" id="sxeNote"></p>
 </section>
@@ -3360,9 +3360,10 @@ document.addEventListener('click',e=>{ const x=e.target.closest&&e.target.closes
   renderFunds(F13S.cur); });
 /* ---------- S&P 500 earnings by sector vs the index, year over year (market area): spxe.json <- build.py. Every point is one quarter's net income
    (the members' SEC filings) against the same quarter a year before, in %, summed over the companies that have both quarters: "ye" = all the
-   members (the index's earnings growth), "ys" = one series per sector fund. Eleven sectors are more lines than colours can tell apart, so the
-   sectors are grey, one of them (the pick in the ranked list below) is gold, and the index is blue. A one-off item can make a sector's quarter
-   jump by hundreds of %: the chart is cut at SXC so one such quarter does not flatten the rest; the tooltip and the list show the full number ---------- */
+   members (the index's earnings growth), "ys" = one series per sector fund. The chart shows two things only: the sector picked in the ranked list
+   below as gold columns, and the index as a blue line (eleven sector lines of year-over-year changes are a tangle). A one-off item can make a
+   sector's quarter jump by hundreds of %: the chart is cut at SXC so one such quarter does not flatten the rest; the full number is written
+   above a cut column, and in the tooltip and the list ---------- */
 let SXE=null; const SXC=[-100,150];
 const sxeNm=k=>(((FALLBACK.sectors||{}).rows||[]).find(r=>r.t===k)||{}).name||k, sxeQ=(q,y4)=>`Q${Math.ceil(+q.slice(5,7)/3)} ${y4?q.slice(0,4):q.slice(2,4)}`, sxePy=q=>(+q.slice(0,4)-1)+q.slice(4);
 async function renderSpxEarn(){ const box=$('sxeBox'); if(!box) return;
@@ -3375,7 +3376,7 @@ async function renderSpxEarn(){ const box=$('sxeBox'); if(!box) return;
   box.innerHTML=`<div class="ernqs" id="sxeTop"></div><div class="ernc" id="sxeChart"></div><div class="sxrk" id="sxeRank" role="group" aria-label="דירוג הסקטורים לפי השינוי ברווחים מול הרבעון המקביל. לחיצה על שורה מדגישה אותה בגרף"></div>`;
   sxeTop(); sxePaint(); sxeRank();
   const part=rank.filter(k=>D.ysn&&D.ysn[k]&&D.ysn[k][0]<D.ysn[k][1]*.6).map(sxeNm), q=D.yq[n-1];
-  $('sxeNote').innerHTML=`רווחים: הרווח הנקי המדווח (GAAP) של חברות המדד בכל רבעון, מהדוחות ל-SEC, מול אותו רבעון בשנה הקודמת. בכל רבעון נספרות רק חברות שיש להן נתון בשני הרבעונים (${D.n} מתוך ${D.of} ב-<bdi>${sxeQ(q,1)}</bdi>).${D.b?` הרווח שלהן ברבעון הזה: $${D.b[1]} מיליארד, מול $${D.b[0]} מיליארד שנה קודם.`:''} זה הרווח הכולל של החברות ולא הרווח למניה (EPS) של המדד, שמושפע גם מרכישות עצמיות של מניות. סעיף חד-פעמי יכול להקפיץ רבעון בודד: הגרף מציג רק את הטווח שבין <bdi dir="ltr">${SXC[0]}%</bdi> לבין <bdi dir="ltr">+${SXC[1]}%</bdi>, והמספר המלא מופיע בריחוף ובדירוג.${part.length?` * נתון חלקי (פחות מ-60% מחברות הסקטור): ${part.join(', ')}.`:''}${out.length?` בלי נתון ברבעון האחרון (הפסד ברבעון המקביל): ${out.join(', ')}.`:''} מידע בלבד, לא ייעוץ השקעות.`; }
+  $('sxeNote').innerHTML=`רווחים: הרווח הנקי המדווח (GAAP) של חברות המדד בכל רבעון, מהדוחות ל-SEC, מול אותו רבעון בשנה הקודמת. בכל רבעון נספרות רק חברות שיש להן נתון בשני הרבעונים (${D.n} מתוך ${D.of} ב-<bdi>${sxeQ(q,1)}</bdi>).${D.b?` הרווח שלהן ברבעון הזה: $${D.b[1]} מיליארד, מול $${D.b[0]} מיליארד שנה קודם.`:''} זה הרווח הכולל של החברות ולא הרווח למניה (EPS) של המדד, שמושפע גם מרכישות עצמיות של מניות. סעיף חד-פעמי יכול להקפיץ רבעון בודד: עמודה שחורגת מהטווח שבין <bdi dir="ltr">${SXC[0]}%</bdi> לבין <bdi dir="ltr">+${SXC[1]}%</bdi> נחתכת, והמספר המלא כתוב מעליה.${part.length?` * נתון חלקי (פחות מ-60% מחברות הסקטור): ${part.join(', ')}.`:''}${out.length?` בלי נתון ברבעון האחרון (הפסד ברבעון המקביל): ${out.join(', ')}.`:''} מידע בלבד, לא ייעוץ השקעות.`; }
 function sxeTop(){ const b=$('sxeTop'); if(!b||!SXE||!SXE.v) return; const D=SXE, {E,S}=SXE.v, n=D.yq.length, A=S[SXE.sel], q=D.yq[n-1];
   const big=(l,v,c)=>`<div class="ernq"><span><i style="background:${c}"></i>${l}</span><b class="num ${v>=0?'up':'down'}">${v==null?'—':pct(v,1)}</b></div>`;
   b.innerHTML=(A?big('רווחי '+esc(sxeNm(SXE.sel)),A[n-1],'var(--sxg)'):'')+big('רווחי S&amp;P 500',E[n-1],'#5b8cff')+`<div class="ernp"><bdi>${sxeQ(q)}</bdi> מול <bdi>${sxeQ(sxePy(q))}</bdi></div>`; }
@@ -3386,29 +3387,35 @@ function sxeRank(){ const b=$('sxeRank'); if(!b||!SXE||!SXE.v) return; const D=S
     if(r.k==='IDX') return `<div class="sxeRw idx"><span class="sxn2">S&amp;P 500</span>${bar}${val}</div>`;
     const pt=D.ysn&&D.ysn[r.k]&&D.ysn[r.k][0]<D.ysn[r.k][1]*.6;
     return `<button type="button" class="sxeRw${SXE.sel===r.k?' on':''}" data-sxs="${r.k}" aria-pressed="${SXE.sel===r.k}"><span class="sxn2">${esc(sxeNm(r.k))}${pt?' *':''}</span>${bar}${val}</button>`; }).join(''); }
-function sxePaint(){ const box=$('sxeChart'); if(!box||!SXE||!SXE.v) return; const D=SXE, {E,S,rank}=SXE.v, n=D.yq.length, sel=SXE.sel, A=S[sel]||null;
-  const W=Math.max(300,Math.round(box.clientWidth||640)), sm=W<560, H=sm?230:290, L=sm?18:24, R=sm?48:58, T=14, B=26, cl=v=>Math.max(SXC[0],Math.min(SXC[1],v));
-  const xs=[].concat(E,...rank.map(k=>S[k])).filter(v=>v!=null).map(cl), lo=Math.min(0,...xs), hi=Math.max(0,...xs), pad=(hi-lo)*.06||1, mn=lo-pad, mx=hi+pad;
-  const nx=n-1, X=i=>L+(W-L-R)*i/nx, Y=v=>T+(H-T-B)*(1-(v-mn)/(mx-mn)), f=x=>x.toFixed(1), cv=v=>Math.max(mn,Math.min(mx,v));   /* cv: a dot stays inside the plot */
-  const step=[5,10,20,25,50,100,200].find(s=>(mx-mn)/s<=6)||500; let g='';
-  for(let v=Math.ceil(mn/step)*step; v<=mx; v+=step){ const y=Math.round(Y(v))+.5; g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" class="${Math.abs(v)<1e-9?'z':'gl'}"/><text x="${W-R+6}" y="${y+4}" class="ax">${v>0?'+':''}${v}%</text>`; }
-  let lx=-99; D.yq.forEach((q,i)=>{ const x=X(i); if(x-lx<(sm?44:54)||(lx>=0&&lx===X(0)&&x-lx<(sm?56:64))) return; lx=x; g+=`<text x="${f(x)}" y="${H-8}" class="ax" text-anchor="${i?'middle':'start'}">${sxeQ(q)}</text>`; });
-  const line=(a,cls)=>{ let o='', seg=[]; const end=()=>{ if(seg.length>1) o+=`<polyline fill="none" class="${cls}" stroke-linejoin="round" stroke-linecap="round" points="${seg.join(' ')}"/>`; seg=[]; }; a.forEach((v,i)=>{ if(v==null) end(); else seg.push(f(X(i))+','+f(Y(v))); }); end(); return o; };   /* a quarter with no value breaks the line */
-  g+=`<clipPath id="sxeCp"><rect x="${L-3}" y="${T-8}" width="${W-L-R+6}" height="${H-T-B+12}"/></clipPath><g clip-path="url(#sxeCp)">${rank.filter(k=>k!==sel).map(k=>line(S[k],'sxeLs')).join('')}${line(E,'sxeLi')}${A?line(A,'sxeLa'):''}</g>`;   /* the other sectors: context */
-  if(A) A.forEach((v,i)=>{ if(v==null||(v<=mx&&v>=mn)) return; g+=`<text x="${f(Math.max(L+24,Math.min(W-R-24,X(i))))}" y="${v>mx?T+9:H-B-5}" class="ax" text-anchor="middle" style="fill:var(--sxg);font-weight:600">${v>mx?'▲':'▼'} ${pct(v,0)}</text>`; });   /* the picked sector's quarters beyond the cut: the full number at the edge */
+function sxePaint(){ const box=$('sxeChart'); if(!box||!SXE||!SXE.v) return; const D=SXE, {E,S,rank}=SXE.v, n=D.yq.length, sel=SXE.sel, A=S[sel]||[];
+  const W=Math.max(300,Math.round(box.clientWidth||640)), sm=W<560, H=sm?240:300, L=sm?4:8, R=sm?48:58, T=24, B=26, cl=v=>Math.max(SXC[0],Math.min(SXC[1],v));
+  const xs=[].concat(E,A).filter(v=>v!=null).map(cl), lo=Math.min(0,...xs), hi=Math.max(0,...xs), pad=(hi-lo)*.08||1, mn=lo<0?lo-pad:0, mx=hi+pad;   /* the scale follows the picked sector and the index only */
+  const band=(W-L-R)/n, bw=Math.max(4,Math.min(30,band*.58)), X=i=>L+band*(i+.5), Y=v=>T+(H-T-B)*(1-(v-mn)/(mx-mn)), f=x=>x.toFixed(1), cv=v=>Math.max(mn,Math.min(mx,v)), y0=Y(0);
+  const aN=A[n-1], eN=E[n-1]; let ye=aN!=null?Y(cv(aN)):null, yi=eN!=null?Y(cv(eN)):null; if(ye!=null&&yi!=null&&Math.abs(ye-yi)<19){ if(ye<yi){ ye-=(19-(yi-ye))/2; yi=ye+19; } else { yi-=(19-(ye-yi))/2; ye=yi+19; } }
+  const step=[5,10,20,25,50,100].find(s=>(mx-mn)/s<=6)||100; let g='';
+  for(let v=Math.ceil(mn/step)*step; v<=mx; v+=step){ const y=Math.round(Y(v))+.5, hid=[ye,yi].some(t=>t!=null&&Math.abs(t-y)<15);   /* an axis number under an end tag is not drawn */
+    g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" class="${Math.abs(v)<1e-9?'z':'gl'}"/>${hid?'':`<text x="${W-R+6}" y="${y+4}" class="ax">${v>0?'+':''}${v}%</text>`}`; }
+  let lx=-99; D.yq.forEach((q,i)=>{ const x=X(i); if(x-lx<(sm?44:50)) return; lx=x; g+=`<text x="${f(Math.max(19,x))}" y="${H-8}" class="ax" text-anchor="middle">${sxeQ(q)}</text>`; });
+  /* the picked sector: one column a quarter, rounded at its data end. A quarter beyond the cut: a flat end at the edge and the full number above it */
+  A.forEach((v,i)=>{ if(v==null) return; const up=v>=0, yv=Y(cv(v)), x=X(i)-bw/2, cut=v>mx||v<mn, r=cut?0:Math.min(3,bw/2,Math.abs(yv-y0)), e=up?yv+r:yv-r;
+    g+=`<path class="sxeBr" d="M${f(x)},${f(y0)}V${f(e)}Q${f(x)},${f(yv)} ${f(x+r)},${f(yv)}H${f(x+bw-r)}Q${f(x+bw)},${f(yv)} ${f(x+bw)},${f(e)}V${f(y0)}Z"/>`;
+    if(cut) g+=`<text x="${f(Math.max(L+20,Math.min(W-R-20,X(i))))}" y="${up?T-8:f(yv-5)}" class="ax sxeCt" text-anchor="middle">${pct(v,0)}</text>`; });
+  let seg=[], ln=''; const end=()=>{ if(seg.length>1) ln+=`<polyline fill="none" class="sxeLi" stroke-linejoin="round" stroke-linecap="round" points="${seg.join(' ')}"/>`; seg=[]; };   /* a quarter with no value breaks the line */
+  E.forEach((v,i)=>{ if(v==null) end(); else seg.push(f(X(i))+','+f(Y(cv(v)))); }); end();
+  g+=ln+E.map((v,i)=>v==null?'':`<circle cx="${f(X(i))}" cy="${f(Y(cv(v)))}" r="${sm?2.2:2.8}" class="sxeDt"/>`).join('');
   const tag=(v,c,yy)=>`<rect x="${W-R+3}" y="${f(yy-9)}" width="${R-4}" height="18" rx="4" style="fill:${c}"/><text x="${W-R+3+(R-4)/2}" y="${f(yy+4)}" class="el" text-anchor="middle">${v>=0?'+':''}${Math.round(v)}%</text>`;
-  const aN=A?A[n-1]:null, eN=E[n-1]; let ye=aN!=null?Y(cv(aN)):null, yi=eN!=null?Y(cv(eN)):null; if(ye!=null&&yi!=null&&Math.abs(ye-yi)<19){ if(ye<yi){ ye-=(19-(yi-ye))/2; yi=ye+19; } else { yi-=(19-(ye-yi))/2; ye=yi+19; } }
-  g+=(aN!=null?`<circle cx="${f(X(n-1))}" cy="${f(Y(cv(aN)))}" r="3.5" style="fill:var(--sxg)"/>`+tag(aN,'var(--sxg)',ye):'')+(eN!=null?`<circle cx="${f(X(n-1))}" cy="${f(Y(cv(eN)))}" r="3.5" style="fill:#5b8cff"/>`+tag(eN,'#5b8cff',yi):'');
-  g+=`<g id="sxeH" visibility="hidden"><line id="sxeX" y1="${T}" y2="${H-B}" class="hv"/><circle id="sxeE" r="4" style="fill:var(--sxg)" class="hd"/><circle id="sxeI" r="4" style="fill:#5b8cff" class="hd"/></g>`;
-  box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="שינוי באחוזים מול הרבעון המקביל בשנה הקודמת: רווחי 11 הסקטורים של S&amp;P 500 ורווחי כל חברות המדד.${sel?' מודגש: '+esc(sxeNm(sel)):''}">${g}</svg><div class="cmptt" id="sxeTT" hidden></div>`;
-  const svg=box.querySelector('svg'), tt=$('sxeTT'), hv=$('sxeH'), dot=(id,v,px)=>{ const c=$(id); c.setAttribute('visibility',v==null?'hidden':'inherit'); if(v!=null){ c.setAttribute('cx',px); c.setAttribute('cy',Y(cv(v))); } };
-  const show=cx=>{ const r=svg.getBoundingClientRect(), x=(cx-r.left)/r.width*W, i=Math.max(0,Math.min(n-1,Math.round((x-L)/(W-L-R)*nx))), px=X(i), q=D.yq[i];
-    hv.setAttribute('visibility','visible'); $('sxeX').setAttribute('x1',px); $('sxeX').setAttribute('x2',px); dot('sxeE',A?A[i]:null,px); dot('sxeI',E[i],px);
+  g+=(aN!=null?tag(aN,'var(--sxg)',ye):'')+(eN!=null?tag(eN,'#5b8cff',yi):'');
+  g=`<rect id="sxeX" y="${T}" width="${f(band)}" height="${H-T-B}" class="sxeHb" visibility="hidden"/>`+g;
+  box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="שינוי ברווחים באחוזים מול הרבעון המקביל בשנה הקודמת. עמודות: ${esc(sel?sxeNm(sel):'')}. קו: כל חברות S&amp;P 500.">${g}</svg><div class="cmptt" id="sxeTT" hidden></div>`;
+  const svg=box.querySelector('svg'), tt=$('sxeTT'), hb=$('sxeX');
+  const show=cx=>{ const r=svg.getBoundingClientRect(), x=(cx-r.left)/r.width*W, i=Math.max(0,Math.min(n-1,Math.floor((x-L)/band))), px=X(i), q=D.yq[i];
+    hb.setAttribute('x',f(px-band/2)); hb.setAttribute('visibility','visible');
     const top=rank.filter(k=>S[k][i]!=null).map(k=>[k,S[k][i]]).sort((a,b)=>b[1]-a[1]), pos=top.findIndex(t=>t[0]===sel)+1, row=(c,nm,v)=>`<div><i style="background:${c}"></i><bdi>${nm}</bdi><span class="num ${v>=0?'up':'down'}">${v==null?'—':pct(v,1)}</span></div>`;
-    tt.innerHTML=`<b dir="rtl"><bdi>${sxeQ(q,1)}</bdi> מול <bdi>${sxeQ(sxePy(q),1)}</bdi></b>${A?row('var(--sxg)',esc(sxeNm(sel)),A[i]):''}${row('#5b8cff','S&amp;P 500',E[i])}${pos?`<div class="sxtp">מקום ${pos} מתוך ${top.length} בצמיחת הרווחים</div>`:''}`;
-    tt.hidden=false; const tw=tt.offsetWidth; tt.style.left=Math.max(2,px+14+tw>W-R?px-14-tw:px+14)+'px'; tt.style.top=(T+4)+'px'; };
-  svg.addEventListener('mousemove',e=>show(e.clientX)); svg.addEventListener('mouseleave',()=>{ hv.setAttribute('visibility','hidden'); tt.hidden=true; });
-  svg.addEventListener('touchstart',e=>show(e.touches[0].clientX),{passive:true}); svg.addEventListener('touchmove',e=>show(e.touches[0].clientX),{passive:true}); svg.addEventListener('touchend',()=>{ hv.setAttribute('visibility','hidden'); tt.hidden=true; },{passive:true}); }
+    tt.innerHTML=`<b dir="rtl"><bdi>${sxeQ(q,1)}</bdi> מול <bdi>${sxeQ(sxePy(q),1)}</bdi></b>${sel?row('var(--sxg)',esc(sxeNm(sel)),A[i]):''}${row('#5b8cff','S&amp;P 500',E[i])}${pos?`<div class="sxtp">מקום ${pos} מתוך ${top.length} בצמיחת הרווחים</div>`:''}`;
+    tt.hidden=false; const tw=tt.offsetWidth; tt.style.left=Math.max(2,px+band/2+8+tw>W-R?px-band/2-8-tw:px+band/2+8)+'px'; tt.style.top=(T+4)+'px'; };
+  const hide=()=>{ hb.setAttribute('visibility','hidden'); tt.hidden=true; };
+  svg.addEventListener('mousemove',e=>show(e.clientX)); svg.addEventListener('mouseleave',hide);
+  svg.addEventListener('touchstart',e=>show(e.touches[0].clientX),{passive:true}); svg.addEventListener('touchmove',e=>show(e.touches[0].clientX),{passive:true}); svg.addEventListener('touchend',hide,{passive:true}); }
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-sxs]'); if(!b||!SXE||!SXE.v) return; SXE.sel=b.dataset.sxs; sxeTop(); sxePaint(); sxeRank(); const nb=document.querySelector(`#sxeRank [data-sxs="${SXE.sel}"]`); if(nb) nb.focus({preventScroll:true}); });
 window.addEventListener('resize',()=>{ clearTimeout(sxePaint.t); sxePaint.t=setTimeout(()=>{ if(CURPG==='market') sxePaint(); },150); });
 function renderEtfs(){ const E=FALLBACK.etfs||{}, R=(E.rows||[]).map(etfLive), b=$('etfTable'); if(!b) return;
