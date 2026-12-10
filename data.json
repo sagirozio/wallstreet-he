@@ -134023,148 +134023,19 @@
  },
  "news": [
   {
-   "id": "2026-12-10-state-unemployment-cyberattacks",
+   "id": "2026-12-10-basel-final-rules",
    "date": "2026-12-10",
-   "t": [],
-   "tag": "סייבר",
-   "tone": "neg",
-   "title": "AP: מתקפות סייבר על מערכות דמי האבטלה ב-17 מדינות; משרד העבודה פתח בחקירה פלילית",
-   "body": "לפי גורם רשמי שדיבר עם AP ו-CBS, המתקפות החלו ב-4 בדצמבר ולפחות שבע מדינות הורידו את אתרי התביעות; מרילנד הפסיקה לקבל תביעות חדשות. הדוח השבועי של היום חופף רק ליומיים הראשונים, אבל נתוני השבוע הבא עלולים להיות מעוותים, בגלל תביעות מזויפות או עיכוב בתביעות אמיתיות. משרד העבודה מסר שנפתחה חקירה פלילית.",
-   "src": "AP",
-   "url": "https://thecompanychronicle.com/story/state-unemployment-sites-offline-ai-attacks-december-10-2026",
-   "time": "13:37"
-  },
-  {
-   "id": "2026-12-10-sinopec-china-oil-demand",
-   "date": "2026-12-10",
-   "t": [],
-   "tag": "נפט",
-   "tone": "neg",
-   "title": "Sinopec צופה ירידה שיא של 8% בביקוש לנפט בסין ב-2026",
-   "body": "לפי Newsquawk, תחזית Sinopec מצטרפת ליצוא יציב מהמפרץ, לתחזיות לעודף היצע ב-2027 ולעלייה במלאים בארה״ב. ה-WTI ירד ל-$81.21 לחבית וה-Brent ל-$88.95, מתחת לשפל של אתמול.",
-   "src": "Newsquawk",
-   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
-   "time": "13:30"
-  },
-  {
-   "id": "2026-12-10-china-car-sales-nov",
-   "date": "2026-12-10",
-   "t": [],
-   "tag": "סין",
-   "tone": "neg",
-   "title": "סין: מכירות הרכב ירדו ב-9.9% בנובמבר",
-   "body": "הירידה השנתית העמיקה מ-9.2% באוקטובר, לפי הנתונים שפורסמו הבוקר.",
-   "src": "Newsquawk",
-   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
-   "time": "13:30"
-  },
-  {
-   "id": "2026-12-10-hkma-hike",
-   "date": "2026-12-10",
-   "t": [],
-   "tag": "ריבית",
-   "tone": "neg",
-   "title": "הונג קונג העלתה את הריבית בעקבות הפד",
-   "body": "רשות המוניטרית של הונג קונג, שהמטבע שלה צמוד לדולר, העלתה את הריבית אחרי החלטת הפד; לפי Newsquawk, צפויות שם עד שלוש העלאות נוספות בשנה הבאה.",
-   "src": "Newsquawk",
-   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
-   "time": "13:30"
-  },
-  {
-   "id": "2026-12-10-metals-slide",
-   "date": "2026-12-10",
-   "t": [],
-   "tag": "סחורות",
-   "tone": "neg",
-   "title": "המתכות יורדות: הכסף צונח כ-4%, הנחושת יותר מ-2%",
-   "body": "הכסף ירד ל-$45.10 לאונקיה, הזהב ירד ביותר מ-1.5% לשפל של $3,754 והנחושת בלונדון ירדה ביותר מ-2% במהלך הלילה. מועצת הזהב העולמית מעריכה בתרחיש הבסיס טווח של $3,470–3,836 לאונקיה ב-2027.",
-   "src": "Newsquawk",
-   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
-   "time": "13:30"
-  },
-  {
-   "id": "2026-12-10-ubisoft-tencent",
-   "date": "2026-12-10",
-   "t": [],
-   "tag": "אירופה",
-   "tone": "pos",
-   "title": "Ubisoft זינקה כ-19% אחרי השקעה של €448 מיליון מ-Tencent",
-   "body": "מניית חברת המשחקים הצרפתית עלתה בפריז אחרי שהסכימה לקבל השקעה של €448 מיליון מ-Tencent. Carl Zeiss Meditec ירדה 4.5% ו-Serco ירדה 2.9% אחרי תחזית מאכזבת.",
-   "src": "Newsquawk",
-   "url": "https://stocknow.ai/en/breaking-news/lvxwm7v7xjm8c67zd2i85jlv/newsquawk-daily-us-opening-news-10th-december-2026",
-   "time": "13:30"
-  },
-  {
-   "id": "2026-12-10-wilson-cyclical-bull",
-   "date": "2026-12-10",
-   "t": [],
-   "tag": "אסטרטגיה",
-   "tone": "pos",
-   "title": "מייק וילסון מ-Morgan Stanley: שוק שורי מחזורי חדש התחיל בנובמבר",
-   "body": "לפי Benzinga, וילסון אמר שהשוק השורי המחזורי החדש החל בנובמבר והעריך שה-S&P 500 עשוי להגיע ל-8,700 נקודות כבר ביוני 2027. CME FedWatch מתמחר הסתברות של 75.8% להעלאת ריבית נוספת בינואר.",
-   "src": "Benzinga",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64023892/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus",
-   "time": "12:29"
-  },
-  {
-   "id": "2026-12-10-bidu-first-dividend",
-   "date": "2026-12-10",
-   "k": "stock",
    "t": [
-    "BIDU"
+    "JPM",
+    "GS"
    ],
-   "tag": "דיבידנד",
-   "tone": "pos",
-   "title": "Baidu מחלקת דיבידנד במזומן לראשונה: $0.44 לכל ADS",
-   "body": "הדירקטוריון אישר דיבידנד ראשון בהיקף כולל של כ-$150 מיליון, $0.055 למניה רגילה ו-$0.44 לכל ADS. מועד הקובע הוא 31 בדצמבר, והתשלום למחזיקי ה-ADS ייעשה בסביבות 3 בפברואר 2027.",
-   "src": "SEC (6-K)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312526492626/d187459dex991.htm",
-   "time": "13:30"
-  },
-  {
-   "id": "2026-12-10-ori-special-dividend",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "ORI"
-   ],
-   "tag": "דיבידנד",
-   "tone": "pos",
-   "title": "Old Republic מכריזה על דיבידנד מיוחד של $1.50 למניה",
-   "body": "הדיבידנד המיוחד יחזיר לבעלי המניות כ-$360 מיליון וישולם ב-18 בינואר 2027 (מועד קובע: 4 בינואר). החברה מסרה גם שרכשה מניות ב-$103 מיליון ברבעון הרביעי עד 9 בדצמבר, ונותרו לה כ-$418 מיליון בתוכנית הרכישה.",
-   "src": "SEC (8-K)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000074260/000007426026000110/a12_10x26newsrelease.htm",
-   "time": "14:00"
-  },
-  {
-   "id": "2026-12-10-wal-buyback",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "WAL"
-   ],
-   "tag": "רכישה עצמית",
-   "tone": "pos",
-   "title": "Western Alliance מאשרת רכישה עצמית של מניות ב-$400 מיליון",
-   "body": "לתוכנית אין מועד תפוגה, והבנק מסר שהרכישות יבוצעו ״בקצב מדוד״, בהתאם לצמיחת המאזן וליעדי ההון. לבנק נכסים של יותר מ-$90 מיליארד.",
-   "src": "SEC (8-K)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001212545/000162828026078267/ex991sharebuybackprdecembe.htm",
-   "time": "13:09"
-  },
-  {
-   "id": "2026-12-10-vrns-verition-letter",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "VRNS"
-   ],
-   "tag": "מיזוגים",
+   "tag": "ממשל",
    "tone": "neu",
-   "title": "בעלת מניות ב-Varonis דורשת לבחון מחדש את המכירה ל-Proofpoint ב-$49.75 למניה",
-   "body": "קרן Verition, המחזיקה ביותר מ-2% מהמניות, קוראת לדירקטוריון לכנס מחדש את ועדת העסקה ולשקול לדחות את ההצבעה שנקבעה ל-22 בדצמבר. לפי חישוב הקרן, עליית מניות הסייבר המקבילות מאז אוקטובר מרמזת על שווי של $62–70 למניה; הקרן אינה מבקשת ייפוי כוח להצבעה.",
-   "src": "PR Newswire",
-   "url": "https://www.prnewswire.com/news-releases/verition-urges-varonis-board-to-reassess-49-75-proofpoint-acquisition-302963084.html",
-   "time": "14:00"
+   "title": "Reuters: הרגולטורים בארה״ב צפויים לאשר היום את הנוסח הסופי של כללי ההון באזל 3",
+   "body": "לפי Reuters, הכללים הסופיים מבוססים על ההצעה המקלה שפורסמה ב-19 במרץ 2026, במקום הטיוטה של יולי 2023 שהייתה מגדילה את דרישות ההון של הבנקים הגדולים ב-16%–20%. הפרטים הסופיים טרם פורסמו.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/the-long-road-to-the-us-basel-iii-capital-reforms-5078884",
+   "time": "13:26"
   },
   {
    "id": "2026-12-10-ups-jpm-downgrade",
@@ -134175,29 +134046,14 @@
    ],
    "tag": "אנליסטים",
    "tone": "neg",
-   "title": "JPMorgan מורידה את UPS ל-Underweight",
-   "body": "האנליסט בריאן אוסנבק הוריד את ההמלצה מ-Neutral ל-Underweight וחתך את מחיר היעד מ-$112 ל-$102. המניה נסגרה אתמול ב-$113.80.",
-   "src": "Benzinga",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64027553/this-ups-analyst-turns-bearish-here-are-top-5-downgrades-for-thursday",
-   "time": "14:30"
+   "title": "JPMorgan מורידה את UPS ל-Underweight; המניה יורדת כ-1.4% במסחר המקדים",
+   "body": "JPMorgan הורידה את ההמלצה מ-Neutral ל-Underweight והפחיתה את מחיר היעד מ-$112 ל-$102, בין היתר בשל הסיכון למשא ומתן קשה מול ה-Teamsters ב-2028 ולחץ על השוליים בארה״ב. המניה ירדה ל-$112.25 במסחר המקדים.",
+   "src": "GuruFocus / Benzinga",
+   "url": "https://www.gurufocus.com/news/9249928/jpmorgan-downgrades-ups-to-underweight-on-teamsters-and-margin-risks",
+   "time": "14:57"
   },
   {
-   "id": "2026-12-10-kbh-barclays-downgrade",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "KBH"
-   ],
-   "tag": "אנליסטים",
-   "tone": "neg",
-   "title": "Barclays מורידה את KB Home ל-Equal-Weight",
-   "body": "ההמלצה ירדה מ-Overweight ל-Equal-Weight ומחיר היעד קוצץ מ-$49 ל-$43. המניה נסגרה אתמול ב-$46.30.",
-   "src": "Benzinga",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64027553/this-ups-analyst-turns-bearish-here-are-top-5-downgrades-for-thursday",
-   "time": "14:30"
-  },
-  {
-   "id": "2026-12-10-pins-wells-downgrade",
+   "id": "2026-12-10-pins-wf-downgrade",
    "date": "2026-12-10",
    "k": "stock",
    "t": [
@@ -134206,85 +134062,10 @@
    "tag": "אנליסטים",
    "tone": "neg",
    "title": "Wells Fargo מורידה את Pinterest ל-Equal-Weight",
-   "body": "האנליסט אלק ברונדולו הוריד את ההמלצה מ-Overweight ל-Equal-Weight ואת מחיר היעד מ-$23 ל-$22. המניה נסגרה אתמול ב-$20.16.",
+   "body": "Wells Fargo הורידה את ההמלצה על Pinterest מ-Overweight ל-Equal-Weight והפחיתה את מחיר היעד מ-$23 ל-$22; המניה נסגרה אתמול ב-$20.16.",
    "src": "Benzinga",
    "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64027553/this-ups-analyst-turns-bearish-here-are-top-5-downgrades-for-thursday",
-   "time": "14:30"
-  },
-  {
-   "id": "2026-12-10-tgt-goldman-sell",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "TGT"
-   ],
-   "tag": "אנליסטים",
-   "tone": "neg",
-   "title": "Goldman Sachs מורידה את Target ל-Sell; המניה יורדת כ-2.5% במסחר המקדים",
-   "body": "Goldman הורידה את ההמלצה מ-Neutral ל-Sell, בנימוק של בסיס השוואה קשה בשנת הכספים 2027 אחרי החזרי המס, עלויות עבודה וטכנולוגיה גבוהות וחולשה בהלבשה ובבית (כ-30% מהמכירות). לדבריה, המניה נסחרת במכפיל רווח צפוי של 17.3, מעל הממוצע של 3 ו-5 השנים האחרונות.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-cuts-target-to-sell-on-tough-comparisons-competition-5078980",
-   "time": "13:00"
-  },
-  {
-   "id": "2026-12-10-coty-goldman-sell",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "COTY"
-   ],
-   "tag": "אנליסטים",
-   "tone": "neg",
-   "title": "Goldman Sachs מורידה את Coty ל-Sell; המניה יורדת 3.3% במסחר המקדים",
-   "body": "Goldman הורידה את ההמלצה ל-Sell וחתכה את מחיר היעד ל-$2.80, בנימוק של אובדן הרישיון של Gucci ואובדן נתח שוק.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
-   "time": "14:20"
-  },
-  {
-   "id": "2026-12-10-sofi-bofa-upgrade",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "SOFI"
-   ],
-   "tag": "אנליסטים",
-   "tone": "pos",
-   "title": "BofA מעלה את SoFi ל-Neutral; המניה עולה 1.2% במסחר המקדים",
-   "body": "BofA העלתה את ההמלצה מ-Underperform ל-Neutral, ולדבריה הירידה במחיר המניה הפכה את התמחור לסביר יותר.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
-   "time": "14:20"
-  },
-  {
-   "id": "2026-12-10-crwv-nscale-premarket",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "CRWV"
-   ],
-   "tag": "AI",
-   "tone": "neg",
-   "title": "CoreWeave יורדת במסחר המקדים אחרי עיכוב פרויקט Nscale",
-   "body": "CoreWeave ירדה ב-1.7% במסחר המקדים, Nebius ו-IREN ב-1.5%, ותעודת הסל Roundhill Neocloud ביותר מ-4%, אחרי ש-Nscale דחתה את פרויקט מרכז הנתונים Monarch עבור Anthropic בגלל קשיי מימון.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
-   "time": "14:20"
-  },
-  {
-   "id": "2026-12-10-uec-q1-production",
-   "date": "2026-12-10",
-   "k": "stock",
-   "t": [
-    "UEC"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Uranium Energy: הייצור עלה ב-17% ברבעון; תחזית לזינוק ברבעון הבא",
-   "body": "ברבעון שהסתיים ב-31 באוקטובר הפיקה החברה 80,399 ליברות אורניום (68,612 לפני שנה), והיא צופה 110–125 אלף ליברות ברבעון הבא. בסוף הרבעון היו לה $435 מיליון במזומן, $686 מיליון בנכסים נזילים, ללא חוב, ומלאי של כ-1.7 מיליון ליברות.",
-   "src": "SEC (8-K)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001334933/000143774926039288/ex_1056496.htm",
-   "time": "12:30"
+   "time": "15:11"
   },
   {
    "id": "2026-12-10-futures-nvidia-warning-hawkish-fed",
