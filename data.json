@@ -133210,6 +133210,21 @@
  },
  "news": [
   {
+   "id": "2026-12-10-wu-intermex-tro",
+   "date": "2026-12-10",
+   "t": [
+    "WU"
+   ],
+   "k": "stock",
+   "tag": "משפט",
+   "tone": "neg",
+   "title": "בית משפט בדלאוור אסר על Western Union לבטל את עסקת הרכישה של Intermex",
+   "body": "לפי הודעת Intermex, בית המשפט לענייני חברות בדלאוור הוציא צו מניעה זמני שאוסר על Western Union לבטל את הסכם המיזוג או להתייחס אליו כמבוטל, ולמשוך את הבקשות לאישורים רגולטוריים. Western Union הודיעה ב-10 בנובמבר על ביטול העסקה לרכישת Intermex תמורת $16 למניה במזומן; המשפט נקבע לשבוע של 29 במרץ 2027. מניית Intermex עלתה כ-12% במסחר המאוחר (Investing.com).",
+   "src": "Intermex (GlobeNewswire)",
+   "url": "https://www.stocktitan.net/news/IMXI/intermex-granted-temporary-restraining-order-by-delaware-court-of-vap0jhvi7lrc.html",
+   "time": "23:30"
+  },
+  {
    "id": "2026-12-10-morgan-stanley-three-hikes",
    "date": "2026-12-10",
    "t": [],
