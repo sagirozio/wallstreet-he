@@ -212,6 +212,7 @@
 <url><loc>https://wallstreeter.co.il/stock/BBAR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/BBD.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/BBIO.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/BBNX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/BBT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/BBVA.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/BBWI.html</loc></url>
@@ -711,7 +712,6 @@
 <url><loc>https://wallstreeter.co.il/stock/FRSH.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FRT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FRVO.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/FSCO.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FSK.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FSLR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/FSLY.html</loc></url>
@@ -1433,6 +1433,7 @@
 <url><loc>https://wallstreeter.co.il/stock/PSN.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PSNL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PSO.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/PSQL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PSX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PTC.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/PTCT.html</loc></url>
@@ -1616,6 +1617,7 @@
 <url><loc>https://wallstreeter.co.il/stock/SM.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/SMA.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/SMCI.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/SMDS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/SMFG.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/SMG.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/SMMT.html</loc></url>
@@ -1899,12 +1901,12 @@
 <url><loc>https://wallstreeter.co.il/stock/VSH.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VSNT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VST.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/VSTM.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VSTS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VSXY.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VTR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VTRS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VVV.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/VVVV.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VVX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VYX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/VZ.html</loc></url>
