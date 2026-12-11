@@ -133684,6 +133684,33 @@
  },
  "news": [
   {
+   "id": "2026-12-11-trump-netanyahu-eisenkot",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ על הדחת נתניהו: \"הגיע הזמן\"; הזמין את איזנקוט לוושינגטון",
+   "body": "בראיון ל-Axios אמר טראמפ על הדחת נתניהו \"הגיע הזמן, לא?\", ואחרי שיחת טלפון עם גדי איזנקוט ביום חמישי בלילה אמר שהוא \"יהיה הרבה יותר טוב עם העולם החיצון\" והזמין אותו לביקור בוושינגטון. לפי Reuters, הנפט ירד היום אחרי ההצבעה בבית הנבחרים על הגבלת המלחמה באיראן והדחת נתניהו.",
+   "src": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6274013-donald-trump-benjamin-netanyahu-gadi-eisenkot-israel-election-reactio/",
+   "time": "15:34"
+  },
+  {
+   "id": "2026-12-11-ogn-sun-pharma-closed",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "OGN"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Sun Pharma השלימה את רכישת Organon ב-$14 למניה; המניה תימחק מהמסחר ב-NYSE",
+   "body": "Sun Pharma השלימה את רכישת Organon בעסקה במזומן של $14 למניה, ו-Organon הפכה לחברה בת בבעלות מלאה. מניית OGN תפסיק להיסחר ותימחק מהבורסה בניו יורק.",
+   "src": "Organon (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001821825/000119312526493929/d269449dex991.htm",
+   "time": "17:39"
+  },
+  {
    "id": "2026-12-11-ual-oil-jump",
    "date": "2026-12-11",
    "k": "stock",
