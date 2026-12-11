@@ -46646,7 +46646,7 @@
   }
  ],
  "overview": {
-  "asOf": "11.12.2026 · 22:55",
+  "asOf": "12.12.2026 · 00:45",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46705,29 +46705,29 @@
   ],
   "brief": [
    {
-    "h": "השבבים מובילים לקראת הנעילה",
+    "h": "הנאסד״ק התאושש; שבוע של ירידות",
     "tone": "neu",
-    "t": "אחרי הירידה של כמעט 3% אתמול, הנאסד״ק מוביל לקראת הנעילה והדאו נסחר סביב האפס; Broadcom עולה בכ-8%, Micron בכ-6% ו-Meta בכ-5%, ומדד הפחד VIX יורד לכ-24."
+    "t": "אחרי הירידה החדה ביום חמישי הנאסד״ק הוביל עלייה והדאו נסגר בירידה של 155 נקודות; בשבוע כולו ירדו הדאו וה-S&P 500 בכ-3%, השבוע הגרוע מאז 20 בנובמבר."
    },
    {
-    "h": "הנפט צונח; התעופה מזנקת, האנרגיה נופלת",
+    "h": "הנפט בשבוע שני של ירידות",
     "tone": "neu",
-    "t": "הנפט הגולמי יורד לכ-$77; Frontier עולה בכ-15%, Alaska Air ו-United בכ-10%–11%, ו-Exxon ו-Chevron יורדות בכ-5%, Patterson-UTI ו-Northern Oil and Gas בכ-10%."
+    "t": "הברנט ירד ב-6% ל-$84.77 וירד השבוע בכ-7%; United עלתה ב-10.8%, JetBlue ב-14.7% ו-Delta ב-6.8%, ו-Exxon ו-Chevron ירדו ב-5.3%–5.5%."
    },
    {
-    "h": "חשש מימון ה-AI מכה בניאו-קלאוד",
-    "tone": "neg",
-    "t": "Dell יורדת בכ-9% אחרי דיווח ב-WSJ על שינוי מודל האספקה של Nvidia; IREN,‏ TeraWulf ו-Cipher יורדות ב-11%–12% אחרי ש-Nscale עצרה בניית קמפוס עד להשגת מימון, ו-GameStop יורדת בכ-17% אחרי בקשת הנפקת המניות."
-   },
-   {
-    "h": "וולר מגבה העלאות; התשואות יורדות",
+    "h": "השבבים עולים, הניאו-קלאוד יורדות",
     "tone": "neu",
-    "t": "וולר אמר ששתי העלאות של 0.25% בדצמבר ובינואר שקולות לצעד גדול אחד ושאת המייל של טראמפ קרא ומחק; התשואות יורדות עם הנפט, והשוק מתמחר שתי העלאות ב-2027."
+    "t": "Broadcom עלתה ב-8.7%, Micron ב-6.6% ו-Meta ב-5.9%; מנגד Dell ירדה ב-8.9%, IREN ב-12.2% ו-Cipher ב-10.3%, ו-GameStop ירדה ב-17.6% ו-RH ב-22.6%."
    },
    {
-    "h": "הסנאט קרוב למנוע השבתה",
+    "h": "התשואות יורדות, הפחד נרגע",
     "tone": "pos",
-    "t": "תקציב הביניים עד 19 במרץ עבר בסנאט הצבעה מקדמית ברוב של 85 מול 14; ההצבעה הסופית צפויה הערב, לפני שהמימון פוקע בחצות."
+    "t": "תשואת ה-10 שנים ירדה ל-4.89% מ-5.08% לפני שבוע, ומדד הפחד VIX ירד ב-11% ל-23.25; וולר אמר שאת המייל של טראמפ \"קרא ומחק\"."
+   },
+   {
+    "h": "הסנאט מול מועד החצות",
+    "tone": "neu",
+    "t": "תקציב הביניים עד 19 במרץ עבר בסנאט הצבעה מקדמית ברוב של 85 מול 14; ההצבעה הסופית צריכה להתקיים לפני שהמימון פוקע בחצות שעון וושינגטון (07:00 בישראל)."
    }
   ],
   "macro": {
@@ -46793,35 +46793,35 @@
    ]
   },
   "vix": {
-   "v": 26.23,
-   "c": 26.51,
-   "week": 44.0,
+   "v": 23.25,
+   "c": -11.36,
+   "week": 27.7,
    "from": 18.21,
-   "note": "המדד זינק ל-26.23 מ-20.73 ביום רביעי (+5.50 נקודות), אחת הקפיצות היומיות הגדולות השנה; ב-2.12 הוא נסגר לפי FRED ב-18.21."
+   "note": "המדד ירד ל-23.25 מ-26.23 ביום חמישי (‎-2.98 נקודות), עם ההתאוששות בנאסד״ק ובשבבים; ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612112255,
+  "rev": 202612120045,
   "market": {
-   "note": "סגירה ביום חמישי, 10.12.2026: מדד המחירים לנובמבר הראה אינפלציה שנתית של 3.7%, יום אחרי העלאת הריבית של הפד, והמניות ירדו לאורך כל היום. ה-S&P 500 רשם את יומו הגרוע מזה כמעט שלושה שבועות ונסגר 9.9% מתחת לשיא, וכ-95% ממניותיו ירדו. מניות ה-AI ירדו אחרי השהיית מרכז הנתונים של Nscale, ו-Nvidia ירדה ב-5.5%; מניות הדיור ירדו עם החשש מריבית משכנתאות גבוהה. תשואת ה-10 שנים נגעה ב-4.99% ונסוגה ל-4.92%. לפי AP ו-Vista Partners.",
+   "note": "סגירה ביום שישי, 11.12.2026: הנאסד״ק התאושש בהובלת השבבים, אחרי הירידה של כ-3% ביום חמישי, והדאו נסגר בירידה קלה. Broadcom עלתה ב-8.7% וחברות התעופה זינקו עם ירידה של 6% בברנט ל-$84.77, ומניות האנרגיה ירדו. בשבוע כולו ירדו הדאו וה-S&P 500 בכ-3% והנאסד״ק בכ-2.5%, השבוע הגרוע מאז 20 בנובמבר. תשואת ה-10 שנים ירדה ל-4.89% מ-5.08% לפני שבוע. לפי AP ו-Yahoo Finance.",
    "idx": [
     {
      "k": "S&P 500",
-     "v": "7,046.57",
-     "d": -2.91
+     "v": "7,066.17",
+     "d": 0.28
     },
     {
      "k": "נאסד״ק",
-     "v": "23,334.34",
-     "d": -3.03
+     "v": "23,587.96",
+     "d": 1.09
     },
     {
      "k": "דאו ג׳ונס",
-     "v": "49,148.59",
-     "d": -3.13
+     "v": "48,993.88",
+     "d": -0.31
     },
     {
      "k": "ראסל 2000",
-     "v": "2,653.03",
-     "d": -2.99
+     "v": "2,646.16",
+     "d": -0.26
     }
    ]
   }
@@ -133444,6 +133444,489 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-11-close-nasdaq-rebounds",
+   "date": "2026-12-11",
+   "t": [
+    "AVGO",
+    "UAL",
+    "AAL",
+    "NVDA"
+   ],
+   "tag": "שוק",
+   "tone": "neu",
+   "title": "וול סטריט נסגרה מעורבת: הנאסד״ק עלה ב-1.1%, הדאו ירד ב-155 נקודות",
+   "body": "ה-S&P 500 עלה ב-0.3% (19.60 נקודות) ל-7,066.17, הנאסד״ק עלה ב-253.62 נקודות ל-23,587.96 והדאו ירד ב-154.71 נקודות ל-48,993.88, יום אחרי ירידה של 2.9% במדד הרחב. Broadcom עלתה ב-8.7%, United ב-10.8%, American ב-9.3% ו-Nvidia ב-1.4%; הברנט ירד ב-6% ל-$84.77 ותשואת ה-10 שנים ירדה ל-4.89% מ-5.08% לפני שבוע.",
+   "src": "AP",
+   "url": "https://tvnewscheck.com/business/article/dow-drops-155-nasdaq-climbs-254-sp-500-adds-20/",
+   "time": "23:10"
+  },
+  {
+   "id": "2026-12-11-weekly-worst-since-nov20",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "שוק",
+   "tone": "neg",
+   "title": "סיכום השבוע: הדאו וה-S&P 500 ירדו בכ-3%, השבוע הגרוע מאז 20 בנובמבר",
+   "body": "לפי Yahoo Finance, בשבוע של העלאת הריבית ומדד המחירים ירד הדאו בכ-3%, ה-S&P 500 בכ-3.2% והנאסד״ק בכ-2.5%. זה השבוע הגרוע ביותר למדדים מאז גל המכירות של 20 בנובמבר.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "time": "23:04"
+  },
+  {
+   "id": "2026-12-11-oil-second-weekly-loss",
+   "date": "2026-12-11",
+   "t": [
+    "XOM",
+    "CVX",
+    "DAL"
+   ],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט רושם שבוע שני של ירידות: כ-7% בברנט וב-WTI",
+   "body": "לפי FinanceFeeds, הברנט וה-WTI ירדו השבוע בכ-7% כל אחד, הירידה השבועית השנייה ברציפות, ו-WTI ירד לכ-$77 לחבית. האנליסטים קושרים את הירידה לחילופי השלטון בישראל, שבהם גדי איזנקוט החליף את בנימין נתניהו, ולהצבעת בית הנבחרים ביום חמישי על החלטה לסיום המלחמה באיראן, שהפחיתו את פרמיית הסיכון.",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/oil-prices-today-netanyahu-ousted-iran-war-vote/",
+   "time": "14:25"
+  },
+  {
+   "id": "2026-12-11-principal-outage-401k",
+   "date": "2026-12-11",
+   "t": [
+    "PFG",
+    "AXP",
+    "MKC",
+    "CASY"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "תקלת Principal נמשכת יום תשיעי: חסימות בחשבונות 401(k) ב-American Express, McCormick ו-Casey's",
+   "body": "לפי Investing.com, תקלת האתר של Principal Financial נכנסה ביום שישי ליומה התשיעי ופוגעת כעת בתוכניות הפנסיה של לפחות ארבע חברות: American Express, McCormick, Casey's General Stores ו-First Community Bankshares. מניית Principal נסגרה בירידה של 8.6%.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=bccc5f486d3a7434591f75e4f97ed993c9e49cbcd41774aa246da4bba8308976",
+   "time": "13:55"
+  },
+  {
+   "id": "2026-12-11-fed-cook-ai-risk",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "פד",
+   "tone": "neu",
+   "title": "ליסה קוק: ה-AI הוא הסיכון שאנשי השוק הזכירו הכי הרבה בדוח היציבות הפיננסית של הפד",
+   "body": "חברת מועצת הנגידים ליסה קוק אמרה ביום שישי שהבינה המלאכותית הייתה הסיכון שהוזכר בתדירות הגבוהה ביותר בשיחות עם אנשי השוק לקראת דוח היציבות הפיננסית של הפד, לפי StockTitan. באותו יום אמר נשיא הפד של שיקגו גולסבי ש\"במקרה הטוב ההתקדמות באינפלציה נתקעה\".",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026",
+   "time": "00:45"
+  },
+  {
+   "id": "2026-12-11-next-week-earnings-mu-orcl-nke",
+   "date": "2026-12-11",
+   "t": [
+    "MU",
+    "ORCL",
+    "ACN",
+    "NKE",
+    "CTAS",
+    "CCL"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "בשבוע הבא: Oracle,‏ Micron,‏ Accenture ו-Nike מדווחות",
+   "body": "לפי לוח הדוחות של Finnhub, Oracle מדווחת ביום שני (14.12), ו-Micron,‏ Accenture,‏ Cintas ו-Nike ביום חמישי (17.12); Carnival ו-Darden ביום שישי. לפי IBD, מניית Micron עלתה ביום שישי לקראת הדוח, ונסגרה בעלייה של 6.6%.",
+   "src": "IBD",
+   "url": "https://finnhub.io/api/news?id=00a63fc42d6d1421d1f2b9c67b4bb44edbebf958e75b3baab716483588f848ea",
+   "time": "00:40"
+  },
+  {
+   "id": "2026-12-11-shop-jumps-nasdaq-rebound",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "SHOP"
+   ],
+   "tag": "מסחר מקוון",
+   "tone": "pos",
+   "title": "Shopify מזנקת ב-10.3%, בין המובילות בנאסד״ק 100",
+   "body": "המניה עלתה ב-10.3% ל-$161.28, בין המובילות בנאסד״ק 100 עם התאוששות מניות הטכנולוגיה, במחזור של פי 2.2 מהממוצע. לפי Unusual Whales, יום קודם העלתה Morningstar את דירוג ה'חפיר' שלה ל-wide, והחברה הודיעה שתפסיק את שירות הגשת מס המכירות האוטומטי אחרי 2026.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/shopify-stock-jumps-nasdaq-rebound-sales-tax-2026-12-11",
+   "time": "22:53"
+  },
+  {
+   "id": "2026-12-11-app-jpm-upgrade",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "APP"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "J.P. Morgan מעלה את AppLovin ל-Overweight ואת מחיר היעד ל-$525",
+   "body": "האנליסט בריאן סמילק מ-J.P. Morgan העלה את AppLovin מ-Neutral ל-Overweight והעלה את מחיר היעד מ-$400 ל-$525. המניה נסגרה בעלייה של 2.3% ל-$448.53.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9252468/app-upgraded-by-jp-morgan-to-overweight-price-target-raised-to-525",
+   "time": "16:40"
+  },
+  {
+   "id": "2026-12-11-uber-wells-fargo-downgrade-robotaxi",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "UBER"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את Uber ל-Equal Weight בגלל תחרות הרובוטקסי",
+   "body": "האנליסט קן גברלסקי הוריד את Uber מ-Overweight ל-Equal Weight והוריד את מחיר היעד מ-$87 ל-$64. לפי Investing.com, הבנק צופה ש-Waymo ו-Tesla יחזיקו 13% משוק ההסעות בארה״ב ב-2028 לעומת 2% ב-2026, וש-Tesla מתמחרת בבדיקות באוסטין ביותר מ-20% מתחת ל-UberX. המניה ירדה ב-0.3%.",
+   "src": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-2749180",
+   "time": "11:47"
+  },
+  {
+   "id": "2026-12-11-lyft-wells-fargo-underweight",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "LYFT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את Lyft ל-Underweight; מחיר היעד $14",
+   "body": "Wells Fargo הורידה את Lyft מ-Equal Weight ל-Underweight ואת מחיר היעד מ-$17 ל-$14, וכתבה שמצבה \"רעוע הרבה יותר\" משל Uber מול התרחבות הרובוטקסי. הבנק הוריד את תחזית ה-EBITDA של Lyft ל-2028 ב-31%. המניה ירדה ב-2%.",
+   "src": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-2749180",
+   "time": "11:47"
+  },
+  {
+   "id": "2026-12-11-meta-jpm-top-pick-2027",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "META"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Meta עולה ב-5.9% אחרי ש-J.P. Morgan בחרה בה כמניית אינטרנט מובילה ל-2027",
+   "body": "J.P. Morgan כללה את Meta, לצד Amazon ו-Alphabet, בין בחירותיה המובילות בתחום האינטרנט ל-2027, והעריכה שתזרים המזומנים החופשי של ענקיות הענן יגיע לשפל ב-2027. המניה נסגרה בעלייה של 5.9% ל-$687.34.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=dd9e141d1aa6393ef1606da754ca609902d0de9458589d32796f92c2c4785e10",
+   "time": "19:46"
+  },
+  {
+   "id": "2026-12-11-afrm-rbc-upgrade-wells-fab5",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "AFRM"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Affirm עולה ב-7.4% אחרי שדרוג של RBC",
+   "body": "RBC Capital העלתה את Affirm מ-Sector Perform ל-Outperform ואת מחיר היעד מ-$83 ל-$96, ו-Wells Fargo השאירה אותה ברשימת חמש מניות הפינטק המועדפות שלה עם יעד של $96. המניה נסגרה בעלייה של 7.4% ל-$66.17.",
+   "src": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=774af5bd233c0db934ae8e7cf5d4134acb1d372962177dd23a95f8aabddfbdbc",
+   "time": "19:52"
+  },
+  {
+   "id": "2026-12-11-rivn-needham-autonomy",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "RIVN"
+   ],
+   "tag": "רכב",
+   "tone": "pos",
+   "title": "Rivian עולה ב-8.8%; Needham חוזרת על המלצת Buy",
+   "body": "Needham השאירה את המלצת ה-Buy ומחיר יעד של $18 אחרי הירידה במניה בעקבות יום ה-AI של החברה, ותיארה את תוכנית הנהיגה האוטונומית כ\"יתרון תחרותי עמיד\". רובוטקסי ה-D2 של Rivian יושק ב-2028 רק בפלטפורמה של Uber. המניה נסגרה ב-$11.98.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=0bfcb0802e7133ff5891741fbeaf37a47d190e328d5e354cb51064726d7f74d3",
+   "time": "19:39"
+  },
+  {
+   "id": "2026-12-11-cohr-ai-hardware-rebound",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "COHR"
+   ],
+   "tag": "AI",
+   "tone": "pos",
+   "title": "Coherent עולה ב-7% עם התאוששות מניות חומרת ה-AI",
+   "body": "לפי Yahoo Finance, מניות חומרת ה-AI התאוששו אחרי שמנכ״ל Broadcom אמר שהכנסות שבבי ה-AI עלו ב-245% בשנה, ו-Coherent אומרת שיש לה הזמנות עד 2028. המניה נסגרה בעלייה של 7% ל-$255.83.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=3fb1fad46ea807bcb452cb940d87e7fcd44d9a81ac169e5b5804c96bad6de734",
+   "time": "19:51"
+  },
+  {
+   "id": "2026-12-11-flex-axiom-spin-off-dates",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "FLEX"
+   ],
+   "tag": "פיצול",
+   "tone": "pos",
+   "title": "Flex עולה ב-6.4%: הפיצול של Axiom ייכנס לתוקף ב-4 בינואר",
+   "body": "לפי דיווח ל-SEC, בית המשפט העליון בסינגפור אישר את חלוקת כ-88% ממניות Axiom Solutions לבעלי המניות של Flex: מניה אחת של Axiom לכל מניית Flex, עם תאריך קובע ב-21 בדצמבר וחלוקה צפויה ב-4 בינואר 2027. Axiom תיסחר תחת הסימול AXM.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000866374/000086637426000048/flex-20261211.htm",
+   "time": "15:14"
+  },
+  {
+   "id": "2026-12-11-dal-oil-four-month-low",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "DAL"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "Delta עולה ב-6.8% עם ירידת הנפט לשפל של ארבעה חודשים",
+   "body": "לפי Yahoo Finance, הדלק היה כרבע מהוצאות התפעול המתואמות של Delta ברבעון האחרון, ולכן ירידת הנפט משפיעה ישירות על השוליים שלה. המניה נסגרה ב-$85.58.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=3a4ac9b77410496c623539bd0e2cb7df20d23acb85f467ad5d8a3bb47e67fa9a",
+   "time": "19:53"
+  },
+  {
+   "id": "2026-12-11-luv-oil-drop",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "LUV"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "Southwest עולה ב-6.8% עם צניחת מחירי האנרגיה",
+   "body": "מניות התעופה עלו עם ירידת מחירי האנרגיה; Benzinga קשרה זאת לדיון בקונגרס על מימון המלחמה באיראן ולחילופי ראש הממשלה בישראל, שהפחיתו את סיכון ההסלמה. Southwest נסגרה ב-$43.74.",
+   "src": "Tech and Money Press",
+   "url": "https://techandmoneypress.com/midday-movers-cable-one-stitch-fix-airlines-gamestop-rh-planet-labs-dec-11-2026/",
+   "time": "19:00"
+  },
+  {
+   "id": "2026-12-11-jblu-oil-drop",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "JBLU"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "JetBlue מזנקת ב-14.7% עם ירידת הנפט",
+   "body": "JetBlue הובילה את מניות התעופה, שעלו עם ירידת מחירי האנרגיה; הדלק הוא אחת ההוצאות הגדולות של החברות. המניה נסגרה ב-$3.67.",
+   "src": "Tech and Money Press",
+   "url": "https://techandmoneypress.com/midday-movers-cable-one-stitch-fix-airlines-gamestop-rh-planet-labs-dec-11-2026/",
+   "time": "19:00"
+  },
+  {
+   "id": "2026-12-11-algt-oil-drop",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "ALGT"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "Allegiant עולה ב-10.6% עם ירידת מחירי האנרגיה",
+   "body": "Allegiant עלתה עם שאר מניות התעופה, אחרי שמחירי האנרגיה ירדו על רקע ירידת סיכון ההסלמה במזרח התיכון. באמצע היום היא עלתה ב-13.5%.",
+   "src": "Tech and Money Press",
+   "url": "https://techandmoneypress.com/midday-movers-cable-one-stitch-fix-airlines-gamestop-rh-planet-labs-dec-11-2026/",
+   "time": "19:00"
+  },
+  {
+   "id": "2026-12-11-tdw-new-ceo",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "TDW"
+   ],
+   "tag": "מינויים",
+   "tone": "neg",
+   "title": "Tidewater יורדת ב-9.1% אחרי הודעה על מנכ״ל חדש",
+   "body": "החברה הודיעה שכריסטופר ט. וובר ימונה לנשיא ולמנכ״ל החל מ-1 בינואר 2027, לפי Investing.com. המניה ירדה גם עם ירידת הנפט ונסגרה ב-$70.25.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=0f3956fdecb7d6f504d8eb2505115ed177b3750ac6d01b730815872a546d348a",
+   "time": "18:24"
+  },
+  {
+   "id": "2026-12-11-hban-hack-claim-investigation",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "HBAN"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "Huntington יורדת ב-6.7%; הבנק בודק טענה של האקרים לפריצה",
+   "body": "Huntington Bancshares בודקת טענה של פושעי סייבר שפרצו למערכות הבנק והוציאו כמות גדולה של מידע רגיש. המניה ירדה ב-6.7% ל-$12.64, אחרי ירידה של 3.4% ביום חמישי.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=5a2bef1d166816d8a3962b308fc1398344deff0a7d0b9fc3ddea2ed5e1b276a3",
+   "time": "19:22"
+  },
+  {
+   "id": "2026-12-11-ci-affirms-2026-outlook",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "CI"
+   ],
+   "tag": "תחזית",
+   "tone": "neu",
+   "title": "Cigna חוזרת על תחזית רווח של לפחות $30.60 למניה ל-2026",
+   "body": "Cigna הודיעה בפגישות עם משקיעים שהיא חוזרת על תחזית הרווח המתואם לשנת 2026: לפחות $30.60 למניה. המניה ירדה ב-2.4% ל-$258.95.",
+   "src": "Fintel",
+   "url": "https://finnhub.io/api/news?id=43ff2a4a1468cc82b7198ca57b0c971494806dbd6d5961160c44453963b4046a",
+   "time": "12:59"
+  },
+  {
+   "id": "2026-12-11-key-rotce-target-2027",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "KEY"
+   ],
+   "tag": "בנקים",
+   "tone": "neu",
+   "title": "KeyCorp מעלה את יעד התשואה על ההון המוחשי ל-2027 ל-17%–19%",
+   "body": "KeyCorp העלתה את יעד ה-ROTCE שלה ל-2027 לטווח של 17%–19%, בהסתמך על הרחבת מרווח הריבית, צמיחה בהכנסות מעמלות ויעילות הון, לפי Zacks. המניה ירדה ב-2%, עם ירידת מניות הבנקים.",
+   "src": "Zacks",
+   "url": "https://finnhub.io/api/news?id=61a0060284fa9aeaa5a2277e8bcbaba3d04474ffdabf8999ed896936148dd6ac",
+   "time": "15:05"
+  },
+  {
+   "id": "2026-12-11-stla-keeps-brampton",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "STLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "Stellantis מבטלת את מכירת המפעל בברמפטון שבקנדה",
+   "body": "לפי AP, Stellantis ביטלה את המכירה המתוכננת של המפעל המושבת ליד טורונטו אחרי הסכם עם ממשלת קנדה, ממשלת אונטריו ואיגוד העובדים. החברה העבירה קודם לכן את ייצור הג׳יפ המתוכנן לאילינוי במהלך מלחמת הסחר של טראמפ.",
+   "src": "AP",
+   "url": "https://finnhub.io/api/news?id=21a07658a49d79da2344941fbdadf8e33f02e91091dd613c2ab260e4a6baeac2",
+   "time": "13:21"
+  },
+  {
+   "id": "2026-12-11-cvs-omnicare-sale-closed",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "CVS"
+   ],
+   "tag": "מכירה",
+   "tone": "neu",
+   "title": "GenieRx השלימה את רכישת הנכסים של Omnicare מ-CVS",
+   "body": "GenieRx, שותפות של Milrose Capital ו-Integro Asset Management, הודיעה על השלמת רכישת הנכסים של Omnicare, חברת בת של CVS Health. המניה ירדה ב-2.3%.",
+   "src": "GenieRx",
+   "url": "https://finnhub.io/api/news?id=5e8ea6f50ce1ccff3d3e64a569dd8aecc0dc74c026a8e1c64f915d77733f5dba",
+   "time": "13:00"
+  },
+  {
+   "id": "2026-12-11-ge-dividend-047",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "GE"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "GE Aerospace מכריזה על דיבידנד של 47 סנט; המניה עולה ב-3.3%",
+   "body": "הדירקטוריון הכריז על דיבידנד רבעוני של $0.47 למניה, שישולם ב-25 בינואר 2027. המניה עלתה ב-3.3% ל-$346.19, ו-IBD בחרה בה כמניית היום.",
+   "src": "GE Aerospace",
+   "url": "https://finnhub.io/api/news?id=22412b9d5d98e6715584d783bd5d8b3843a6cc660b51a640f17f0981bc347f3a",
+   "time": "18:41"
+  },
+  {
+   "id": "2026-12-11-amat-dividend-053",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "AMAT"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Applied Materials מכריזה על דיבידנד של 53 סנט",
+   "body": "הדירקטוריון אישר דיבידנד רבעוני של $0.53 למניה, שישולם ב-18 במרץ 2027. המניה עלתה ב-4.4% ל-$309.87 עם העליות במניות השבבים.",
+   "src": "Applied Materials",
+   "url": "https://finnhub.io/api/news?id=484ac832339f1b3949352fd4b7ee5024891424d274d820a867eb16aeb64562eb",
+   "time": "12:30"
+  },
+  {
+   "id": "2026-12-11-ftnt-pqc-y2k",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "FTNT"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Fortinet עלתה עד כ-3% אחרי שמנכ״ל Palo Alto השווה את מעבר ההצפנה ל-Y2K",
+   "body": "Fortinet עלתה במהלך המסחר בכ-3%, לצד Palo Alto ו-Check Point, אחרי שמנכ״ל Palo Alto אמר שעדכון ההצפנה יהיה \"כמו אירוע Y2K\". לפי Yahoo Finance, לחומרה יש משקל גדול יותר בהכנסות Fortinet. המניה נסגרה בעלייה של 1%.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=d9edf5787b3ef38697ea6a02c13d985d65f1b956fbc123573e667d55ee0c756d",
+   "time": "19:45"
+  },
+  {
+   "id": "2026-12-11-lii-dividend",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "LII"
+   ],
+   "tag": "דיבידנד",
+   "tone": "neu",
+   "title": "Lennox מכריזה על דיבידנד רבעוני של $1.36",
+   "body": "הדירקטוריון אישר דיבידנד רבעוני של $1.36 למניה, שישולם ב-15 בינואר 2027 לבעלי המניות ב-31 בדצמבר.",
+   "src": "Lennox",
+   "url": "https://finnhub.io/api/news?id=b5d936059c5adb413d28f7508aec81310a87f745b55809361934dd5bf615fb58",
+   "time": "15:45"
+  },
+  {
+   "id": "2026-12-11-clf-insider-buys",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "CLF"
+   ],
+   "tag": "בעלי עניין",
+   "tone": "neu",
+   "title": "מנכ״ל Cleveland-Cliffs ובנו קנו מניות בכ-$2.2 מיליון",
+   "body": "המנכ״ל לורנסו גונסלבס ובנו סלסו גונסלבס, הנשיא וסמנכ״ל הכספים, קנו יחד מניות בכ-$2.2 מיליון, לפי Yahoo Finance. סלסו צפוי להחליף את אביו בתפקיד המנכ״ל. המניה ירדה ביום שישי ב-3.9%.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=5a4447b50048086d22db68dc83c9ebde773483749c2d3e0d2ae3df00daa41821",
+   "time": "08:30"
+  },
+  {
+   "id": "2026-12-11-sn-ceo-stock-sales",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "SN"
+   ],
+   "tag": "בעלי עניין",
+   "tone": "neu",
+   "title": "מנכ״ל SharkNinja מכר מניות ב-$190 מיליון בשלושה ימים",
+   "body": "לפי Yahoo Finance, מנכ״ל SharkNinja מכר מניות בשווי כ-$190 מיליון בשלושה ימים, מיד אחרי סגירת שיא של המניה. המניה ירדה ב-2.3% ל-$241.23.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=d6beadac3967af82cc3c66ff3aeb2968294132b6f5acf362f26ae3dcde47b941",
+   "time": "18:02"
+  },
+  {
+   "id": "2026-12-11-rh-close-guidance-cut",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "RH"
+   ],
+   "tag": "תחזית",
+   "tone": "neg",
+   "title": "RH צונחת ב-22.6% אחרי קיצוץ תחזית ההכנסות",
+   "body": "RH הורידה את תחזית צמיחת ההכנסות לרבעון הרביעי ל-7%–9% מ-16.1%–21.2%, ולשנה כולה ל-2.7%–3.2% מ-5.5%–7%; MarketWatch קשר זאת להאטה בביקוש בגלל ריבית המשכנתאות. המניה נסגרה ב-$64.46.",
+   "src": "Tech and Money Press",
+   "url": "https://techandmoneypress.com/midday-movers-cable-one-stitch-fix-airlines-gamestop-rh-planet-labs-dec-11-2026/",
+   "time": "19:00"
+  },
   {
    "id": "2026-12-11-avgo-citi-google-demand",
    "date": "2026-12-11",
