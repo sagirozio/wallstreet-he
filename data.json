@@ -133678,6 +133678,36 @@
  },
  "news": [
   {
+   "id": "2026-12-11-duol-jpm-upgrade",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "DUOL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "J.P. Morgan מעלה את Duolingo ל-Overweight; המניה עולה בכ-3% במסחר המקדים",
+   "body": "J.P. Morgan העלתה את ההמלצה ל-Overweight ואת מחיר היעד מ-$155 ל-$200. הבנק צופה צמיחה של 25% במשתמשים היומיים הפעילים ב-2027 וכ-100 מיליון משתמשים יומיים עד 2028.",
+   "src": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5081755",
+   "time": "13:57"
+  },
+  {
+   "id": "2026-12-11-coin-washington-staking",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "COIN"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "שופט בוושינגטון ביטל את התביעה נגד שירות הסטייקינג של Coinbase",
+   "body": "שופט מינהלי במדינת וושינגטון קיבל את בקשת Coinbase והסיר את האישומים מ-2023, כולל דרישה לקנס של $4 מיליון, בהסתמך על כללי ה-SEC לסטייקינג. זו החלטה ראשונית: לצדדים יש 20 יום לבקש ביקורת.",
+   "src": "Unchained",
+   "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
+   "time": "11:30"
+  },
+  {
    "id": "2026-12-11-lutnick-bessent-chips",
    "date": "2026-12-11",
    "t": [
