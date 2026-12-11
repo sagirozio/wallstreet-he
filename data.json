@@ -133210,6 +133210,48 @@
  },
  "news": [
   {
+   "id": "2026-12-10-asia-open-kospi-nikkei-slide",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אסיה נפתחה בירידות חדות: הקוספי יורד ב-3.8% והניקיי ב-2.7%",
+   "body": "בפתיחת המסחר ביום שישי ירד מדד הקוספי בסיאול ב-3.81% ל-5,147.31, ומחק את העלייה של 1.71% ביום חמישי; הניקיי 225 בטוקיו ירד ב-2.72% ל-58,188.42 והטופיקס ב-2.24%. מדד ה-S&P/ASX 200 באוסטרליה ירד ב-1.69%. הירידות באו אחרי יום הירידות החד בוול סטריט, שיוחס לחששות סביב השקעות ה-AI ולאינפלציה עקשנית.",
+   "src": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/asia-s-chip-heavy-indexes-slide-as-ai-selloff-spreads-from-wall-street",
+   "time": "02:32"
+  },
+  {
+   "id": "2026-12-10-jnj-talvey-fda-2l-myeloma",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "JNJ"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Johnson & Johnson קיבלה אישור FDA לשילוב TALVEY ו-DARZALEX FASPRO במיאלומה נפוצה כבר מקו טיפול שני",
+   "body": "ה-FDA אישר את TALVEY בשילוב DARZALEX FASPRO, עם או בלי pomalidomide, למבוגרים עם מיאלומה נפוצה חוזרת או עמידה שקיבלו לפחות קו טיפול אחד. בניסוי שלב 3 MonumenTAL-3 הפחית השילוב המשולש את הסיכון להתקדמות המחלה או למוות בכ-72% לעומת טיפול ההשוואה, ושיעור התגובה המלאה ומעלה הגיע ל-71.1% מול 34.5%.",
+   "src": "Johnson & Johnson (הודעה לעיתונות)",
+   "url": "https://www.stocktitan.net/news/JNJ/johnson-johnson-receives-fda-approval-for-talvey-talquetamab-tgvs-qw5tncweoyuv.html",
+   "time": "23:55"
+  },
+  {
+   "id": "2026-12-10-tdw-ceo-transition",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "TDW"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "מנכ״ל Tidewater קווינטין נין פורש; כריסטופר וובר, לשעבר סמנכ״ל הכספים של Valaris, יחליף אותו",
+   "body": "נין יפרוש בסוף 2026 וימשיך לייעץ למנכ״ל החדש במהלך 2027; וובר ייכנס לתפקיד ב-1 בינואר 2027. לפי החברה, המינוי הוא תוצאה של תהליך חיפוש מתוכנן בסיוע יועצים חיצוניים.",
+   "src": "Business Wire via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tidewater-announces-leadership-transition-211600168.html",
+   "time": "23:16"
+  },
+  {
    "id": "2026-12-10-futures-dip-after-selloff",
    "date": "2026-12-10",
    "t": [],
