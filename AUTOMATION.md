@@ -56,6 +56,12 @@ Never invent a reason for a move — no source, no explanation.
 **`overview`**
 - `brief`: 3–5 × `{"h": "<≤8 words>", "t": "<one sentence with numbers>", "tone": "pos|neg|neu"}`. First item = the market now
   (close / futures / session). No index % (the line above is live). Earnings only for significant companies (~$50B+, or a 10%+ move).
+  The direction in that first item must agree with the live numbers at the moment you write, not with an article from earlier in the day (the site once
+  said "the futures fall" under a live line that showed +0.4%). Read them first:
+  `git fetch -q origin +refs/heads/intra:refs/remotes/origin/intra +refs/heads/live:refs/remotes/origin/live`, then before the open
+  `git show origin/intra:intra.json` → `premarket.asOf` and `premarket.rows` (SPY, QQQ, DIA: % against the last close), and during the session
+  `git show origin/live:live.json` → `idx`. If the articles and the numbers disagree, the numbers win: write the direction they show and what changed
+  ("the futures erased the morning's losses"). If you cannot read the file, do not state a direction for the futures or the pre-market.
 - `asOf` `"DD.MM.YYYY · HH:MM"` (Israel), `rev` `YYYYMMDDHHMM` (number, higher than before).
 - Evening: `market` `{"note", "idx":[{"k":"S&P 500","v":"7,416.59","d":-1.92}, נאסד״ק, דאו ג׳ונס, ראסל 2000]}` and
   `vix` `{"v","c","week","from","note"}`. Macro labels keep the indicator name (CPI, PPI, PCE, ריבית…).
