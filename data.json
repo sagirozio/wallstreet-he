@@ -46627,7 +46627,7 @@
   }
  ],
  "overview": {
-  "asOf": "11.12.2026 · 09:05",
+  "asOf": "11.12.2026 · 11:30",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46780,7 +46780,7 @@
    "from": 18.21,
    "note": "המדד זינק ל-26.23 מ-20.73 ביום רביעי (+5.50 נקודות), אחת הקפיצות היומיות הגדולות השנה; ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612110905,
+  "rev": 202612111130,
   "market": {
    "note": "סגירה ביום חמישי, 10.12.2026: מדד המחירים לנובמבר הראה אינפלציה שנתית של 3.7%, יום אחרי העלאת הריבית של הפד, והמניות ירדו לאורך כל היום. ה-S&P 500 רשם את יומו הגרוע מזה כמעט שלושה שבועות ונסגר 9.9% מתחת לשיא, וכ-95% ממניותיו ירדו. מניות ה-AI ירדו אחרי השהיית מרכז הנתונים של Nscale, ו-Nvidia ירדה ב-5.5%; מניות הדיור ירדו עם החשש מריבית משכנתאות גבוהה. תשואת ה-10 שנים נגעה ב-4.99% ונסוגה ל-4.92%. לפי AP ו-Vista Partners.",
    "idx": [
@@ -133209,6 +133209,604 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-11-europe-midday-slide",
+   "date": "2026-12-11",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה מעמיקה את הירידות: ה-STOXX 600 יורד ב-1.6% והדאקס ב-2.1%",
+   "body": "ה-STOXX 600 ירד ב-1.6% במסחר הבוקר, אחרי ירידה של 1.3% ביום חמישי, ונמצא בדרך לירידה שבועית של כ-1.35%; הדאקס ירד ב-2.1%, וה-CAC 40, ה-IBEX וה-FTSE 100 ביותר מ-1.3% כל אחד. מניות הטכנולוגיה והשבבים ירדו הכי הרבה, בעוד מניות הצריכה הבסיסית והבריאות כמו Unilever, AstraZeneca ו-Nestle נשארו יציבות, לפי Investing.com.",
+   "src": "Investing.com",
+   "url": "https://za.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-4623818",
+   "time": "10:14"
+  },
+  {
+   "id": "2026-12-11-uk-gdp-flat-oil-87",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "כלכלת בריטניה לא צמחה באוקטובר; הברנט יורד ל-$87, השפל מאז סוף אוגוסט",
+   "body": "התוצר הבריטי לא השתנה באוקטובר לעומת ספטמבר, מול צפי לצמיחה של 0.1%: השירותים ירדו ב-0.1%, הייצור עלה ב-0.3% והבנייה ב-0.7%; בשלושת החודשים עד אוקטובר הצמיחה הייתה 0.6%. ה-FTSE 100 ירד ב-1.4% ל-10,725 נקודות, ונפט מסוג ברנט ירד ב-3.5% לכ-$87 לחבית, הרמה הנמוכה מאז סוף אוגוסט.",
+   "src": "Newsbeep · Saxo",
+   "url": "https://www.newsbeep.com/843205/",
+   "time": "10:38"
+  },
+  {
+   "id": "2026-12-11-dol-kroger-perm-freeze",
+   "date": "2026-12-11",
+   "t": [
+    "KR"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "משרד העבודה השעה את הטיפול בבקשות הגרין קארד של Kroger ופתח בחקירה",
+   "body": "שר העבודה קית׳ סונדרלינג הורה להשעות את הטיפול בבקשות אישור העבודה הקבוע (PERM) של Kroger, השלב הראשון ברוב הגרין קארדים בחסות מעסיק, והמשרד חוקר את השימוש של החברה בתוכניות עובדים זרים. לפי Reuters, הבדיקה מצאה אי-התאמות אפשריות, בהן השאלה אם Kroger דיווחה כראוי על פיטורים; באוקטובר הודיעה החברה על קיצוץ של כ-3,000 משרות מטה בשלוש שנים. באוקטובר הושעו באותו אופן שמונה חברות נוספות, בהן Microsoft ו-Adobe. Kroger לא הגיבה מיד.",
+   "src": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/us-labor-department-suspends-kroger-035811681.html",
+   "time": "05:58"
+  },
+  {
+   "id": "2026-12-10-lutnick-end-use-checks",
+   "date": "2026-12-10",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "לוטניק: בדיקות השימוש הסופי בשבבים מיוצאים עלו ב-40% השנה",
+   "body": "שר המסחר הווארד לוטניק אמר שמספר בדיקות השימוש הסופי (end-use checks) בשבבים מתקדמים שיוצאו מארה״ב עלה ב-40% השנה, על רקע פרשת הברחת שבבי Nvidia לסין, לפי Newsquawk ו-Wisevoter (בציטוט Axios). לוטניק צפוי להעיד ב-17 בדצמבר בפני ועדת הבנקאות של הסנאט על ייצוא שבבי Nvidia לסין, לפי Reuters.",
+   "src": "Newsquawk · Wisevoter (Axios) · Reuters",
+   "url": "https://wisevoter.com/world/us/2026/12/10/us-export-checks-advanced-chips-diversion",
+   "time": "23:16"
+  },
+  {
+   "id": "2026-12-11-trump-g20-doral-xi",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ יארח בשבוע הבא את פסגת ה-G20 ב-Doral; פגישה רביעית השנה עם שי צפויה",
+   "body": "טראמפ יארח את מנהיגי ה-G20 במועדון הגולף שלו ב-Doral שבאזור מיאמי ובמאר-א-לאגו, ובשולי הפסגה הוא ושי ג׳ינפינג אמורים להיפגש בפעם הרביעית השנה, לפי AFP. הפסקת האש במלחמת הסחר עם סין פוגה ב-10 בינואר וטראמפ אמר שיאריך אותה; לפי Reuters הפסגה תתקיים ביום שני ושלישי, וסחר ו-AI על סדר היום.",
+   "src": "AFP via Yahoo News · Reuters",
+   "url": "https://www.yahoo.com/news/politics/articles/five-flashpoints-looming-over-trumps-012932502.html",
+   "time": "03:29"
+  },
+  {
+   "id": "2026-12-11-ercot-18-ai-projects",
+   "date": "2026-12-11",
+   "t": [
+    "VST"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "רשת החשמל של טקסס הוציאה 18 פרויקטים, רובם מרכזי נתונים ל-AI, מתור החיבור",
+   "body": "ERCOT הוציאה מתור החיבור הראשון 18 פרויקטים של צרכנים גדולים, רובם מרכזי נתונים ל-AI, שביקשו יחד כ-11.2 ג׳יגה-ואט, אחרי שלא עברו את בדיקת האימות שהורה עליה המושל גרג אבוט; 344 מתוך 362 פרויקטים עברו, עם ביקוש של 180.1 ג׳יגה-ואט. הפרויקטים לא נקראו בשמם ויוכלו להגיש בקשה מחדש, ונציבות החשמל של טקסס תדון בהחלטה ב-17 בדצמבר.",
+   "src": "Startup Fortune (Bloomberg, Reuters)",
+   "url": "https://startupfortune.com/ercot-pushes-back-18-texas-ai-data-center-projects-after-abbotts-grid-audit/",
+   "time": "08:51"
+  },
+  {
+   "id": "2026-12-11-central-banks-next-week",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neu",
+   "title": "שבוע ההחלטות: בנק יפן צפוי להעלות ל-1.5%, וה-ECB ובנק אנגליה צפויים להעלות ריבית",
+   "body": "לפי Kyodo ו-Reuters, בנק יפן מתכנן להעלות את הריבית מ-1.25% ל-1.5% בישיבה ב-17–18 בדצמבר, כשהין נסחר סביב 161 לדולר. לפי Reuters, ה-ECB צפוי להעלות ריבית בפעם השלישית השנה ובנק אנגליה צפוי להעלות שוב, בשבוע שבו יתפרסמו גם דוחות Micron ו-Oracle ונתוני המכירות הקמעונאיות והמחירים ליצרן בארה״ב.",
+   "src": "Reuters · Kyodo via investingLive",
+   "url": "https://www.1049thewolf.com/2026/12/11/take-five-2026s-last-act/",
+   "time": "11:30"
+  },
+  {
+   "id": "2026-12-11-plaid-ipo-2027",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "הנפקות",
+   "tone": "neu",
+   "title": "WSJ: חברת הפינטק Plaid מכוונת להנפקה ברבעון הראשון של 2027 לפי שווי של כ-$15 מיליארד",
+   "body": "Plaid, שמחברת חשבונות בנק לאפליקציות פיננסיות, שכרה בנקים ופועלת להנפקה כבר ברבעון הראשון של 2027, אולי לפי שווי של כ-$15 מיליארד ומעלה, לפי Reuters בציטוט WSJ. ב-2020 בוטלה עסקה של Visa לרכישת Plaid ב-$5.3 מיליארד אחרי התנגדות משרד המשפטים.",
+   "src": "Reuters (WSJ) via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fintech-plaid-eyes-ipo-early-033545266.html",
+   "time": "05:35"
+  },
+  {
+   "id": "2026-12-11-bitcoin-below-47k",
+   "date": "2026-12-11",
+   "t": [
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין ממשיך לרדת ונסחר מתחת ל-$47,000",
+   "body": "הביטקוין נסחר סביב $46,554 בבוקר, מתחת ל-$47,000, אחרי שירד מתחת ל-$48,000 ביום חמישי; האת׳ריום נסחר סביב $1,447. מניית Strategy ירדה ב-8% ביום חמישי וקרן ה-ETF של BlackRock על הביטקוין (IBIT) ב-5.69%, לפי Saxo.",
+   "src": "Saxo · Newsquawk",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026",
+   "time": "08:24"
+  },
+  {
+   "id": "2026-12-11-btu-new-coo",
+   "date": "2026-12-11",
+   "t": [
+    "BTU"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "Peabody מינתה את בריאן קווין לסמנכ״ל התפעול",
+   "body": "קווין, שהצטרף באוגוסט 2026 כנשיא התפעול הגלובלי, ייכנס לתפקיד סמנכ״ל בכיר ו-COO ב-1 בפברואר 2027. יש לו יותר מ-30 שנות ניסיון בכרייה, מהן 25 שנה ב-BHP, והוא כיהן כמנכ״ל Aurelia Metals.",
+   "src": "Peabody (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001064728/000106472826000077/exh991pressrelease.htm",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-sndk-consumer-caution",
+   "date": "2026-12-11",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "מנכ״ל SanDisk: הביקוש למכשירי צריכה נחלש בחודשיים-שלושה האחרונים",
+   "body": "בכנס של Barclays אמר דייוויד גקלר שהחברה צופה כעת צמיחה אפסית עד ירידה קלה באקסה-בייטים למוצרי צריכה בשנת הכספים 2027, במקום צמיחה קלה; הסכמים רב-שנתיים עם לקוחות גדולים מגבילים את ההשפעה. המניה ירדה ב-8.6% ביום חמישי ועוד 1.6% במסחר הלילי.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-extends-slide-overnight-san-disk-s-consumer-demand-outlook-turns-cautious-ceo-says-growth-has-turned-around/cN5FtkZR9U0",
+   "time": "03:50",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-hood-november-metrics",
+   "date": "2026-12-11",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "נתונים",
+   "tone": "neu",
+   "title": "Robinhood: נכסי הפלטפורמה ירדו ב-5% בנובמבר ל-$362.9 מיליארד",
+   "body": "הנכסים עלו ב-12% לעומת השנה שעברה; ההפקדות נטו הסתכמו ב-$9 מיליארד ומספר הלקוחות הממומנים ירד בכ-70 אלף ל-28.8 מיליון. מחזור המניות עלה ב-73% ל-$348 מיליארד, חוזי האופציות ירדו ב-6% מאוקטובר ל-271 מיליון, ומחזור הקריפטו ירד ב-48% ל-$14.9 מיליארד.",
+   "src": "Stocktwits via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hood-stock-declines-overnight-robinhood-011444789.html",
+   "time": "03:14",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-meta-louisiana-sierra-club",
+   "date": "2026-12-11",
+   "t": [
+    "META"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Sierra Club מבקשת לפתוח מחדש את אישור תחנות הגז למרכז הנתונים של Meta בלואיזיאנה",
+   "body": "הארגון ביקש מנציבות השירותים הציבוריים בלואיזיאנה לבחון מחדש את תוכנית Entergy Louisiana לשבע תחנות גז נוספות למרכז הנתונים Hyperion של Meta, בהסתמך על סעיף בחוק פדרלי חדש מ-2026 שאוסר לגלגל על לקוחות אחרים את העלויות של שירות למרכז נתונים.",
+   "src": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html",
+   "time": "04:19",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-pltr-aipcon-sovereign",
+   "date": "2026-12-11",
+   "t": [
+    "PLTR"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Palantir בכנס AIPCon: שותפות עם Thinking Machines Lab; קארפ מקדם \"AI ריבוני\"",
+   "body": "אלכס קארפ אמר שהארגונים \"יחזיקו את הסטאק\" והציג את Palantir כחלופה לגישת ספקי המודלים הסגורים. החברה הודיעה על שותפות עם Thinking Machines Lab, שהמודלים הפתוחים שלה זמינים בפלטפורמת AIP לכל הלקוחות בארה״ב.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/transcripts/palantir-at-aipcon-12-pushes-enterprise-ai-sovereignty-93CH-5080735",
+   "time": "01:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-mu-lpddr6-auto",
+   "date": "2026-12-11",
+   "t": [
+    "MU"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Micron הראשונה לשלוח דגימות של זיכרון LPDDR6 לרכב",
+   "body": "Micron שולחת לשותפים נבחרים דגימות מוסמכות של LPDDR6 לרכב, המבוסס על תהליך 1-gamma, עם רוחב פס גבוה בכ-80% מ-LPDDR5X דומה. Qualcomm, Mobileye ו-MediaTek בין השותפים שצוטטו בהודעה.",
+   "src": "Micron (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419715/14450/en/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge.html",
+   "time": "04:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-tko-denies-f1",
+   "date": "2026-12-10",
+   "t": [
+    "TKO"
+   ],
+   "tag": "עסקאות",
+   "tone": "neg",
+   "title": "TKO מכחישה מגעים לרכישת הפורמולה 1; המניה ירדה",
+   "body": "Semafor דיווח שבעלת UFC ו-WWE מנהלת מגעים מוקדמים לרכישת הפורמולה 1, שמוערכת בכ-$28 מיליארד, ו-TKO הכחישה. מניית TKO ירדה בתחילה ביותר מ-3.4%, ו-Liberty Media עלתה ב-1.5%.",
+   "src": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html",
+   "time": "20:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-crl-convertible-notes",
+   "date": "2026-12-11",
+   "t": [
+    "CRL"
+   ],
+   "tag": "אג״ח",
+   "tone": "neu",
+   "title": "Charles River השלימה הנפקת אג״ח להמרה של $1.15 מיליארד",
+   "body": "האג״ח נושאות ריבית של 0.50% ופדיונן במרץ 2032; מחיר ההמרה ההתחלתי כ-$455.81 למניה, פרמיה של 32.5%. התמורה נטו כ-$1.1 מיליארד תשמש לפדיון אג״ח 2028 ולהחזר חלקי של מסגרת האשראי.",
+   "src": "Charles River (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001100682/000095010326019111/dp258372_8k.htm",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-smci-backs-outlook",
+   "date": "2026-12-11",
+   "t": [
+    "SMCI"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Supermicro חוזרת על תחזית הכנסות של $72–82 מיליארד",
+   "body": "בכנס של Barclays אמר מייקל סטייגר, סמנכ״ל פיתוח עסקי, שבניית תשתיות ה-AI היא \"מחזור ממושך\" ולא רק של 2027, על סמך תוכניות תלת-שנתיות של לקוחות; החברה חזרה גם על שולי רווח גולמי של 11.8%–12.2%.",
+   "src": "MarketBeat via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-sees-ai-231216980.html",
+   "time": "01:12",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-afrm-fdic-bank",
+   "date": "2026-12-10",
+   "t": [
+    "AFRM"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "Affirm קיבלה אישור FDIC לבנק בנבדה",
+   "body": "דירקטוריון ה-FDIC אישר ביטוח פיקדונות ל-Affirm Bank, תאגיד מסוג industrial loan בנבדה; החברה מתכננת להשיק אותו בשנת הכספים 2028, שמתחילה ביולי 2027. הבנק יידרש ליחס מינוף של 15% לפחות.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/affirm-wins-fdic-greenlight-for-its-nevada-chartered-bank-targeting-fiscal-2028-launch/cN5NiKUR9U7",
+   "time": "23:52",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-mdb-barclays-atlas",
+   "date": "2026-12-10",
+   "t": [
+    "MDB"
+   ],
+   "tag": "כנסים",
+   "tone": "neu",
+   "title": "MongoDB: Atlas צומחת ב-29% זה הרבעון השישי ברציפות",
+   "body": "בכנס של Barclays אמרה ההנהלה שחלק מהירידה בהצטרפות לקוחות קטנים נובע מכלי קוד מבוססי AI שבוחרים טכנולוגיה כברירת מחדל; לקוחות AI-native מהווים 3%–5% מהכנסות Atlas. בדצמבר העלתה החברה את תחזית ההכנסות לשנת הכספים 2027 ל-$3.055–3.060 מיליארד.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/transcripts/mongodb-at-barclays-tech-conference-atlas-growth-stays-strong-93CH-5080203",
+   "time": "21:43",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-dlr-kul12-malaysia",
+   "date": "2026-12-11",
+   "t": [
+    "DLR"
+   ],
+   "tag": "מרכזי נתונים",
+   "tone": "neu",
+   "title": "Digital Realty מתחילה לבנות מרכז נתונים של 14 מגה-ואט במלזיה",
+   "body": "KUL12 ייבנה בסייברג׳איה ויושלם במחצית השנייה של 2028; יחד עם KUL10 ו-KUL11 הקמפוס יגיע ל-32 מגה-ואט מתוכננים. סכום ההשקעה לא פורסם.",
+   "src": "Digital Realty",
+   "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-advances-development-kul12-extending",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-lmt-kill-vehicle-test",
+   "date": "2026-12-10",
+   "t": [
+    "LMT"
+   ],
+   "tag": "ביטחון",
+   "tone": "neu",
+   "title": "Lockheed Martin תנסה בפברואר כלי יירוט חדש להגנה מטילים",
+   "body": "כלי היירוט לשלב האמצעי פותח במימון עצמי ועבר מקונספט לטיסה ב-17 חודשים. הוא ישוגר על רקטת HASTE של Rocket Lab מאי וולופס בווירג׳יניה.",
+   "src": "Lockheed Martin via StockTitan",
+   "url": "https://www.stocktitan.net/news/LMT/lockheed-martin-announces-upcoming-flight-test-of-new-kill-t10adj5ed9yv.html",
+   "time": "22:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-rklb-haste-lockheed",
+   "date": "2026-12-10",
+   "t": [
+    "RKLB"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "Rocket Lab תשגר משימת HASTE להדגמת הגנה מטילים של Lockheed",
+   "body": "השיגור התת-מסלולי ייצא ממתחם השיגור 2 באי וולופס ויספק ל-Lockheed Martin תנאי טיסה אמיתיים להדגמת יירוט מחוץ לאטמוספרה.",
+   "src": "Rocket Lab via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/rocket-lab-launch-haste-mission-210500293.html",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-hpq-board-davis",
+   "date": "2026-12-11",
+   "t": [
+    "HPQ"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "HP מצרפת לדירקטוריון את סמנכ״ל הכספים לשעבר של Intel",
+   "body": "ג׳ורג׳ דייוויס, לשעבר סמנכ״ל בכיר וסמנכ״ל הכספים של Intel, יצטרף לדירקטוריון HP ב-4 בינואר 2027.",
+   "src": "HP (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000047217/000114036126047696/ef20087471_ex99-1.htm",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-t-citi-target-stankey",
+   "date": "2026-12-11",
+   "t": [
+    "T"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Citi מורידה את מחיר היעד של AT&T ל-$27; סטנקי על התחרות של SpaceX",
+   "body": "Citi הורידה את היעד מ-$28 והשאירה המלצת Buy, בגלל תמחור שהגדירה \"אגרסיבי מדי\". המנכ״ל ג׳ון סטנקי אמר ל-CNBC שהחברה רוצה כמה קבוצות לוויינים לבחור ביניהן. המניה עלתה ב-0.6% ביום חמישי.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/citi-trims-at-and-t-price-target-after-too-aggressive-pricing-ceo-stankey-calls-space-x-just-another-competitor/cN5FA20R9UO",
+   "time": "02:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-sofi-bofa-upgrade",
+   "date": "2026-12-10",
+   "t": [
+    "SOFI"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "BofA מעלה את SoFi ל-Neutral אחרי הירידות",
+   "body": "Bank of America העלתה את ההמלצה מ-Underperform והורידה את מחיר היעד ל-$15.50 מ-$16.50, בנימוק של תמחור: 14.5 פעמים הרווח הצפוי ל-2027.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9249929/bofa-upgrades-sofi-sofi-to-neutral-after-selloff-trims-valuation",
+   "time": "14:57",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-ndaq-tokenized-ats",
+   "date": "2026-12-10",
+   "t": [
+    "NDAQ"
+   ],
+   "tag": "בורסות",
+   "tone": "neu",
+   "title": "Nasdaq מכוונת להשקת זירת מסחר במניות מטוקנות ברבעון השני של 2027",
+   "body": "הזירה Latitude ATS תופעל על ידי חברת הבת LeveL Markets, בכפוף לאישור רגולטורי; BNY ו-Payward, חברת האם של Kraken, צפויות להיות צדדי הסליקה הראשונים.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+   "time": "15:55",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-slgn-trivium",
+   "date": "2026-12-11",
+   "t": [
+    "SLGN"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Silgan תרכוש את Trivium Packaging; החוב של כ-$3.1 מיליארד ייפרע בהשלמה",
+   "body": "חברת בת של Silgan חתמה על רכישת 100% מ-Trivium מ-Ardagh ומשותפה תמורת כ-$327.5 מיליון במזומן, ובהשלמה ייפרע חוב של Trivium בכ-$3.1 מיליארד. ההשלמה כפופה לאישור הגבלים עסקיים, והמועד האחרון הוא אוקטובר 2027.",
+   "src": "Silgan (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000849869/000119312526493284/d151380d8k.htm",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-hims-bofa-ro",
+   "date": "2026-12-11",
+   "t": [
+    "HIMS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BofA מורידה את מחיר היעד של Hims & Hers ל-$17; מזהירה מתחרות של Ro",
+   "body": "Bank of America הורידה את היעד מ-$21 והשאירה המלצת Neutral, ואמרה שהגיוס האחרון של Ro עשוי לאפשר לה לקחת נתח שוק על חשבון Hims ואחרות בטווח הקרוב. המניה ירדה ביום חמישי.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/hims-stock-sinks-after-analyst-warns-of-near-term-share-losses-to-telehealth-rival-ro/cN5N065R9UJ",
+   "time": "00:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-jbl-ubs-preview",
+   "date": "2026-12-10",
+   "t": [
+    "JBL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "UBS צופה ש-Jabil תעקוף את הצפי ותעלה את תחזית 2027",
+   "body": "UBS מעריכה הכנסות של $10.76 מיליארד ברבעון הראשון, צמיחה של כ-30%, ורווח של $4.04 למניה, וצופה העלאה של תחזית ההכנסות השנתית לכ-$45.3 מיליארד; היעד הורד ל-$375 מ-$430. Jabil מדווחת ב-16 בדצמבר לפני הפתיחה.",
+   "src": "Proactive via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-poised-beat-first-quarter-214500827.html",
+   "time": "23:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-orcl-guggenheim-best-idea",
+   "date": "2026-12-10",
+   "t": [
+    "ORCL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Guggenheim חוזרת על Buy ויעד $400 ל-Oracle לפני הדוח של יום שני",
+   "body": "האנליסט ג׳ון דיפוצ׳י הגדיר את Oracle \"הרעיון הטוב ביותר\" של הבית, אך ציין לחץ אפשרי על השוליים הגולמיים וספק אם OpenAI תעמוד בהתחייבויותיה. המניה נסחרה בירידה של 0.95% ל-$98.41; הדוח ב-14 בדצמבר אחרי הסגירה.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64046108/oracle-stock-is-volatile-thursday-whats-going-on",
+   "time": "19:13",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-panw-arora-barclays",
+   "date": "2026-12-11",
+   "t": [
+    "PANW"
+   ],
+   "tag": "סייבר",
+   "tone": "neu",
+   "title": "מנכ״ל Palo Alto: שוק חומות האש צומח כעת ביותר מ-10%",
+   "body": "ניקש ארורה אמר בכנס של Barclays שתוקפים משתמשים ב-AI כדי לבחון מערכות ברציפות, שהמעבר להצפנה עמידה לקוונטים עשוי להימשך 2–3 שנים, ו-Chronosphere צפויה לעבור $1 מיליארד הכנסות חוזרות שנתיות עד סוף הרבעון.",
+   "src": "MarketBeat via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-sees-ai-001248524.html",
+   "time": "02:12",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-dgx-chatgpt",
+   "date": "2026-12-11",
+   "t": [
+    "DGX"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Quest Diagnostics מאפשרת לחבר תוצאות מעבדה ל-ChatGPT",
+   "body": "משתמשים בארה״ב יוכלו לקשר את נתוני MyQuest ל-Health ב-ChatGPT, למצוא סניף ולקבוע בדיקת דם. השירות נפתח למשתמשי Free, Go, Plus ו-Pro בארה״ב.",
+   "src": "Quest Diagnostics via Yahoo Finance",
+   "url": "https://finance.yahoo.com/healthcare/articles/quest-diagnostics-expands-access-lab-223800144.html",
+   "time": "00:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-asnd-ec-yuviwel",
+   "date": "2026-12-10",
+   "t": [
+    "ASND"
+   ],
+   "tag": "אישורים",
+   "tone": "pos",
+   "title": "Ascendis Pharma קיבלה אישור אירופי ל-YUVIWEL לאכונדרופלזיה בילדים",
+   "body": "הנציבות האירופית אישרה את הטיפול השבועי לילדים מגיל שנתיים עם לוחות גדילה פתוחים. ההשקה הראשונה מתוכננת בגרמניה ברבעון הראשון של 2027.",
+   "src": "Ascendis Pharma (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419662/0/en/european-commission-approves-yuviwel-navepegritide-for-the-treatment-of-achondroplasia-in-children.html",
+   "time": "23:50",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-zts-dividend-raise",
+   "date": "2026-12-10",
+   "t": [
+    "ZTS"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Zoetis מעלה את הדיבידנד הרבעוני ב-3.8% ל-$0.55",
+   "body": "הדיבידנד לרבעון הראשון של 2027 ישולם ב-2 במרץ לבעלי המניות הרשומים ב-20 בינואר.",
+   "src": "Zoetis via StockTitan",
+   "url": "https://www.stocktitan.net/news/ZTS/zoetis-declares-first-quarter-2027-bjsiw71d18gb.html",
+   "time": "23:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-ppg-board-beerman",
+   "date": "2026-12-11",
+   "t": [
+    "PPG"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "סמנכ״לית הכספים של Alcoa מצטרפת לדירקטוריון PPG",
+   "body": "מולי בירמן תצטרף לדירקטוריון ב-1 בינואר 2027, וקתרין סמית׳, סמנכ״לית הכספים של Starbucks, תפרוש מהדירקטוריון ב-31 בדצמבר.",
+   "src": "PPG (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000079879/000007987926000345/exhibit99-pressreleasexbee.htm",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-tak-cmd-targets",
+   "date": "2026-12-11",
+   "t": [
+    "TAK"
+   ],
+   "tag": "תחזית",
+   "tone": "neu",
+   "title": "Takeda מציבה יעד לשולי רווח תפעולי של יותר מ-30% בשלב הצמיחה הבא",
+   "body": "לקראת יום המשקיעים צפתה החברה צמיחה אפסית עד נמוכה בשלב הראשון, ובשלב השני צמיחה חד-ספרתית בינונית-גבוהה בהכנסות ושולי רווח תפעולי ליבה מעל 30%. השקת zasocitinib לפסוריאזיס צפויה במחצית הראשונה של 2027, אם יאושר.",
+   "src": "Takeda (Business Wire) via Stockhouse",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/10/takeda-aims-to-lead-in-core-therapeutic-areas-and-deliver-top-tier-growth-by",
+   "time": "11:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-mchp-pqc",
+   "date": "2026-12-11",
+   "t": [
+    "MCHP"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Microchip מציגה סל מוצרי הצפנה עמידה לקוונטים אחרי אזהרת ה-NSA",
+   "body": "החברה פרטה בקרים, מתגי PCIe ומעבדים התומכים בהצפנה פוסט-קוונטית, בעקבות המלצה של ה-NSA מ-2 בדצמבר להאיץ את המעבר. יחידת מרכזי הנתונים שלה, שמובילה את המהלך, מיועדת להיפרד לחברה ציבורית נפרדת.",
+   "src": "Microchip via StockTitan",
+   "url": "https://www.stocktitan.net/news/MCHP/microchip-and-pmc-solutions-accelerate-transition-to-post-quantum-xjz32op8koqc.html",
+   "time": "00:42",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-10-rtx-andover-radar",
+   "date": "2026-12-10",
+   "t": [
+    "RTX"
+   ],
+   "tag": "ביטחון",
+   "tone": "pos",
+   "title": "Raytheon השלימה הרחבה של $53 מיליון למפעל המכ״מים במסצ׳וסטס",
+   "body": "ההרחבה באנדובר, בשטח של 23 אלף רגל רבוע, מיועדת לייצור מכ״ם LTAMDS להגנה אווירית וטילים.",
+   "src": "RTX via StockTitan",
+   "url": "https://www.stocktitan.net/news/RTX/rtx-s-raytheon-completes-53-million-expansion-of-massachusetts-radar-sk4snbjegjxn.html",
+   "time": "17:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-iag-cote-reserves",
+   "date": "2026-12-11",
+   "t": [
+    "IAG"
+   ],
+   "tag": "כרייה",
+   "tone": "pos",
+   "title": "IAMGOLD: עתודות הזהב ב-Côté גדלו ב-93% ל-13.6 מיליון אונקיות",
+   "body": "לפי הדוח הטכני החדש, אורך חיי המכרה הוארך ל-35 שנה (2027–2061), עם תפוקה ממוצעת של כ-416 אלף אונקיות בשנה ב-2027–2041. העתודות מחושבות לפי מחיר זהב של $2,100 לאונקיה.",
+   "src": "IAMGOLD via StockTitan",
+   "url": "https://www.stocktitan.net/news/IAG/iamgold-announces-results-of-cote-gold-technical-report-mineral-tttfqc6ffuue.html",
+   "time": "00:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-11-axp-401k-blackout",
+   "date": "2026-12-11",
+   "t": [
+    "AXP"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "American Express הקפיאה את תוכנית החיסכון של העובדים אחרי אירוע אבטחה אצל ספק",
+   "body": "תקופת ההקפאה החלה ב-4 בדצמבר, בעקבות אירוע אבטחה אצל הגוף החיצוני שמנהל את רישומי התוכנית, וללא מועד סיום. הדירקטורים ונושאי המשרה קיבלו הודעה ב-10 בדצמבר.",
+   "src": "StreetInsider",
+   "url": "https://www.streetinsider.com/Corporate+News/American+Express+retirement+plan+frozen+after+security+incident/27463502.html",
+   "time": "00:05",
+   "k": "stock"
+  },
   {
    "id": "2026-12-11-seoul-tokyo-close",
    "date": "2026-12-11",
