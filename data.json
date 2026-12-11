@@ -133684,6 +133684,22 @@
  },
  "news": [
   {
+   "id": "2026-12-11-neocloud-slide",
+   "date": "2026-12-11",
+   "t": [
+    "CRWV",
+    "IREN",
+    "NBIS"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "מניות הניאו-קלאוד ממשיכות לרדת: CoreWeave,‏ IREN ו-Nebius יורדות ב-6%–9%",
+   "body": "לפי Reuters, מניות ספקיות ענן ה-AI ירדו בין 5.9% ל-9.3% בצהריים על רקע החשש ממימון מרכזי הנתונים, גם כשמניות השבבים התאוששו. Nscale הודיעה ביום רביעי שהיא משהה בניית מרכז נתונים במערב וירג׳יניה שנועד לספק כוח מחשוב ל-Anthropic, והחזירה לשוק את החשש מהחוב בתחום.",
+   "src": "Reuters / The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+   "time": "18:53"
+  },
+  {
    "id": "2026-12-11-senate-cr-cloture-85-14",
    "date": "2026-12-11",
    "t": [],
