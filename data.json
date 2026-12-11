@@ -46633,7 +46633,7 @@
   }
  ],
  "overview": {
-  "asOf": "11.12.2026 · 22:31",
+  "asOf": "11.12.2026 · 22:55",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46692,19 +46692,19 @@
   ],
   "brief": [
    {
-    "h": "השבבים מובילים, המדד הרחב מצמצם עליות",
+    "h": "השבבים מובילים לקראת הנעילה",
     "tone": "neu",
-    "t": "אחרי הירידה של כמעט 3% אתמול, המדד הרחב מצמצם את העליות מהצהריים והדאו נסחר סביב האפס, בעוד השבבים ממשיכים להוביל: Broadcom עולה בכ-7%, Micron בכ-6% ו-Meta בכ-5%; מדד הפחד VIX סביב 24."
+    "t": "אחרי הירידה של כמעט 3% אתמול, הנאסד״ק מוביל לקראת הנעילה והדאו נסחר סביב האפס; Broadcom עולה בכ-8%, Micron בכ-6% ו-Meta בכ-5%, ומדד הפחד VIX יורד לכ-24."
    },
    {
-    "h": "הנפט צונח; התעופה מזנקת",
+    "h": "הנפט צונח; התעופה מזנקת, האנרגיה נופלת",
     "tone": "neu",
-    "t": "הנפט הגולמי יורד לכ-$77, השפל מאז אוגוסט; Frontier עולה בכ-16%, Alaska Air בכ-11% ו-United בכ-9%, ו-Exxon ו-Chevron יורדות בכ-5%."
+    "t": "הנפט הגולמי יורד לכ-$77; Frontier עולה בכ-15%, Alaska Air ו-United בכ-10%–11%, ו-Exxon ו-Chevron יורדות בכ-5%, Patterson-UTI ו-Northern Oil and Gas בכ-10%."
    },
    {
-    "h": "Dell והניאו-קלאוד בירידה",
+    "h": "חשש מימון ה-AI מכה בניאו-קלאוד",
     "tone": "neg",
-    "t": "Dell יורדת ביותר מ-8% אחרי דיווח ב-WSJ ש-Nvidia תשמור בעלות על תשתיות ה-AI שהיא מספקת; IREN יורדת בכ-10% אחרי ש-Broadcom אמרה שאינה מעוניינת בעסקאות ניאו-קלאוד, ו-GameStop בכ-16% אחרי בקשת הנפקת המניות."
+    "t": "Dell יורדת בכ-9% אחרי דיווח ב-WSJ על שינוי מודל האספקה של Nvidia; IREN,‏ TeraWulf ו-Cipher יורדות ב-11%–12% אחרי ש-Nscale עצרה בניית קמפוס עד להשגת מימון, ו-GameStop יורדת בכ-17% אחרי בקשת הנפקת המניות."
    },
    {
     "h": "וולר מגבה העלאות; התשואות יורדות",
@@ -46786,7 +46786,7 @@
    "from": 18.21,
    "note": "המדד זינק ל-26.23 מ-20.73 ביום רביעי (+5.50 נקודות), אחת הקפיצות היומיות הגדולות השנה; ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612112231,
+  "rev": 202612112255,
   "market": {
    "note": "סגירה ביום חמישי, 10.12.2026: מדד המחירים לנובמבר הראה אינפלציה שנתית של 3.7%, יום אחרי העלאת הריבית של הפד, והמניות ירדו לאורך כל היום. ה-S&P 500 רשם את יומו הגרוע מזה כמעט שלושה שבועות ונסגר 9.9% מתחת לשיא, וכ-95% ממניותיו ירדו. מניות ה-AI ירדו אחרי השהיית מרכז הנתונים של Nscale, ו-Nvidia ירדה ב-5.5%; מניות הדיור ירדו עם החשש מריבית משכנתאות גבוהה. תשואת ה-10 שנים נגעה ב-4.99% ונסוגה ל-4.92%. לפי AP ו-Vista Partners.",
    "idx": [
@@ -133683,6 +133683,116 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-11-avgo-citi-google-demand",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Broadcom עולה בכ-8%; Citi: \"הביקוש של Google עולה\"",
+   "body": "לפי 24/7 Wall St., Citi חזרה על המלצת Buy ומחיר יעד של $515 ל-Broadcom וכתבה בסקירה מ-10 בדצמבר שהביקוש של Google לשבבים שלה עולה. המניה עלתה באמצע היום בכ-8% ל-$348.66.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/11/broadcom-climbs-8-as-citi-says-google-demand-is-increasing-weeks-after-reports-that-google-cut-its-chip-orders-sank-the-stock/",
+   "time": "20:08"
+  },
+  {
+   "id": "2026-12-11-nog-oil-drop",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "NOG"
+   ],
+   "tag": "נפט",
+   "tone": "neg",
+   "title": "Northern Oil and Gas יורדת בכ-10% עם צניחת מחירי הנפט",
+   "body": "לפי GuruFocus, אין חדשות ספציפיות לחברה: המניה ירדה עם צניחת הנפט בכ-6% על רקע תקוות לסיום המלחמה באיראן, ומגזר האנרגיה ירד ביותר מ-4%. Devon, ‏EOG ו-ConocoPhillips ירדו בכ-5%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9252726/why-northern-oil-gas-nog-stock-is-down-today-oil-prices-sink",
+   "time": "17:15"
+  },
+  {
+   "id": "2026-12-11-pten-oil-drop",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "PTEN"
+   ],
+   "tag": "נפט",
+   "tone": "neg",
+   "title": "Patterson-UTI יורדת בכ-10% עם ירידת מחירי הנפט",
+   "body": "לפי GuruFocus, הירידה של חברת הקידוחים נובעת מצניחת הנפט בכ-5.5% ולא מחדשות של החברה. גם Helmerich & Payne,‏ Nabors ו-Transocean ירדו ב-5%–6%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9252678/pattersonuti-pten-stock-is-down-82-today-as-oil-prices-tumble",
+   "time": "17:01"
+  },
+  {
+   "id": "2026-12-11-cifr-nscale",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "CIFR"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "Cipher Digital יורדת בכ-11% עם חששות המימון בתשתיות ה-AI",
+   "body": "לפי Kalkine, מניות מארחי מרכזי הנתונים ירדו אחרי ש-Nscale עצרה את בניית הקמפוס שלה במערב וירג׳יניה עד שתשיג מימון, דיווח שהחזיר את החשש ממימון חברות הניאו-קלאוד.",
+   "src": "Kalkine",
+   "url": "https://kalkine.com/news/artificial-intelligence/why-terawulf-nasdaqwulf-sank-on-the-russell-2000-nscales-paused-data-center-campus-revived-neocloud-financing-fears",
+   "time": "14:14"
+  },
+  {
+   "id": "2026-12-11-wulf-nscale",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "WULF"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "TeraWulf יורדת בכ-11% אחרי ש-Nscale עצרה בניית קמפוס",
+   "body": "לפי Kalkine, ההשהיה של קמפוס Monarch של Nscale, שקשור לחוזה של $45 מיליארד עם Anthropic, החזירה את החשש ממימון חברות הניאו-קלאוד. TeraWulf, שעברה מכריית ביטקוין להשכרת מרכזי נתונים ל-AI, תלויה באותה שרשרת מימון.",
+   "src": "Kalkine",
+   "url": "https://kalkine.com/news/artificial-intelligence/why-terawulf-nasdaqwulf-sank-on-the-russell-2000-nscales-paused-data-center-campus-revived-neocloud-financing-fears",
+   "time": "14:14"
+  },
+  {
+   "id": "2026-12-11-energy-sector-drop",
+   "date": "2026-12-11",
+   "tag": "אנרגיה",
+   "t": [
+    "XOM",
+    "CVX",
+    "EOG",
+    "COP",
+    "DVN"
+   ],
+   "tone": "neg",
+   "title": "מגזר האנרגיה יורד ביותר מ-4%; Exxon ו-Chevron יורדות בכ-5%",
+   "body": "לפי GuruFocus, הנפט ירד ב-5%–6% על רקע תקוות לסיום המלחמה באיראן, ומגזר האנרגיה ב-S&P 500 ירד ב-4.2%–4.6% בבוקר. חברות הקידוח והפקת הנפט, כמו Patterson-UTI ו-Northern Oil and Gas, ירדו בכ-8%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9252726/why-northern-oil-gas-nog-stock-is-down-today-oil-prices-sink",
+   "time": "17:15"
+  },
+  {
+   "id": "2026-12-11-nscale-pause-monarch",
+   "date": "2026-12-11",
+   "tag": "AI",
+   "t": [
+    "WULF",
+    "CIFR",
+    "CRWV",
+    "NBIS"
+   ],
+   "tone": "neg",
+   "title": "FT: ‏Nscale עוצרת את בניית קמפוס מרכז הנתונים שלה במערב וירג׳יניה עד להשגת מימון",
+   "body": "לפי Financial Times, כפי שדווח ב-Kalkine, חברת ענן ה-AI הפרטית Nscale, שבה Nvidia מחזיקה, השהתה את בניית קמפוס Monarch, שקשור לחוזה של $45 מיליארד עם Anthropic, ואמרה שהמימון המלא עדיין לא הושג. לפי הדיווח Nscale ו-DayOne דחו את ההנפקות שלהן לתחילת 2027.",
+   "src": "Kalkine / FT",
+   "url": "https://kalkine.com/news/artificial-intelligence/why-terawulf-nasdaqwulf-sank-on-the-russell-2000-nscales-paused-data-center-campus-revived-neocloud-financing-fears",
+   "time": "14:14"
+  },
   {
    "id": "2026-12-11-dell-nvidia-ai-supply-model",
    "date": "2026-12-11",
