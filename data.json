@@ -133684,6 +133684,63 @@
  },
  "news": [
   {
+   "id": "2026-12-11-ltm-oil-airlines",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "LTM"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "LATAM Airlines עולה בכ-10% עם צניחת מחירי הנפט",
+   "body": "מניית LATAM נסחרה ב-$53.66, עלייה של 9.98%, במסגרת גל עליות במניות התעופה. לפי Benzinga, הנפט יורד עם התמתנות החשש מהסלמה במזרח התיכון, לאחר התנגדות בקונגרס למימון נוסף למבצע נגד איראן.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64083296/united-airlines-stock-rallies-as-oil-price-slump-lifts-airline-sector-whats-happening",
+   "time": "18:52"
+  },
+  {
+   "id": "2026-12-11-mmyt-travel-rally",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "MMYT"
+   ],
+   "tag": "תיירות",
+   "tone": "pos",
+   "title": "MakeMyTrip עולה ביותר מ-7% עם גל עליות במניות התיירות",
+   "body": "לפי GuruFocus, אין חדשות ספציפיות לחברה: המניה עלתה ב-7.4% ל-$57.84 יחד עם מניות תיירות אחרות (Booking +4.1%, Expedia +3.5%), ביום שבו הנפט ירד ב-5.4%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9252859/makemytrip-mmyt-stock-is-up-74-today-travel-stocks-rally",
+   "time": "18:15"
+  },
+  {
+   "id": "2026-12-11-nflx-piper-downgrade",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "NFLX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Piper Sandler מורידה את Netflix ל-Neutral ומחיר היעד ל-$70",
+   "body": "Piper Sandler הורידה את ההמלצה מ-Overweight ל-Neutral וקיצצה את מחיר היעד מ-$78 ל-$70. האנליסטים ציינו ירידה של 23% בשעות הצפייה (לפי Tudum) ברבעון הרביעי עד כה, ההאטה החמישית ברציפות, ותחרות גוברת בטלוויזיה.",
+   "src": "Investing.com",
+   "url": "https://uk.investing.com/news/stock-market-news/piper-sandler-shuffles-internet-stocks-after-tough-year-names-2027-picks-5032435",
+   "time": "15:34"
+  },
+  {
+   "id": "2026-12-11-trump-china-truce-extend",
+   "date": "2026-12-11",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ארה״ב תאריך את הפסקת האש המסחרית עם סין",
+   "body": "טראמפ אמר לכתבים בבית הלבן ביום חמישי \"נאריך אותה, נעשה יותר טוב\", והוסיף שסין תקנה הרבה יותר פולי סויה; הוא לא פירט לכמה זמן. ההסכם הנוכחי פוקע ב-10 בינואר, ופגישה בין טראמפ לשי צפויה בשבוע הבא בפסגת ה-G20 ליד מיאמי. לפי Bloomberg, חוזי פולי הסויה עלו בעד 1.1% אחרי ההודעה.",
+   "src": "Bloomberg (via The Star)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/11/trump-says-us-will-extend-its-trade-truce-with-china",
+   "time": "02:08"
+  },
+  {
    "id": "2026-12-11-aal-oil",
    "date": "2026-12-11",
    "k": "stock",
