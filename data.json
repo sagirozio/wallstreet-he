@@ -133210,6 +133210,30 @@
  },
  "news": [
   {
+   "id": "2026-12-10-kospi-sidecar-chips",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "הקוספי צונח ביותר מ-4% ומפעיל \"סיידקאר\"; מניות השבבים באסיה נופלות",
+   "body": "לפי investingLive, הקוספי ירד בכ-4.4% לסביבת 5,114 נקודות והבורסה הקוריאנית השעתה זמנית מכירות של מסחר ממוחשב, והניקיי 225 ירד בכ-3.1%. לפי TradingKey, בתחילת המסחר ירדה SK Hynix ב-6.7%, Samsung Electronics ב-5%, Kioxia ב-7.3% ו-SoftBank Group ב-7.6%, על רקע מכירות במניות השבבים וה-AI והחשש מהעלאות ריבית נוספות בארה״ב.",
+   "src": "investingLive / TradingKey",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "time": "06:45"
+  },
+  {
+   "id": "2026-12-10-house-iran-war-powers",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בית הנבחרים אישר ברוב 213 מול 208 החלטה המורה לטראמפ לסיים את הפעולה הצבאית באיראן",
+   "body": "לפי Stars and Stripes, ארבעה רפובליקנים הצטרפו לדמוקרטים בהצבעה על ההחלטה, שמורה לנשיא להוציא את הכוחות האמריקאיים מפעולות צבאיות נגד איראן שלא אושרו בהכרזת מלחמה או בהסמכה של הקונגרס. לא ברור אם הסנאט, שדחה החלטה דומה בנובמבר, ידון בה לפני סוף השנה; במקביל שני הבתים פועלים למימון הממשל לפני המועד שפוקע ביום שישי.",
+   "src": "Stars and Stripes",
+   "url": "https://stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html",
+   "time": "01:46"
+  },
+  {
    "id": "2026-12-10-asia-slide-deepens-futures",
    "date": "2026-12-10",
    "t": [],
