@@ -133210,6 +133210,33 @@
  },
  "news": [
   {
+   "id": "2026-12-10-morgan-stanley-three-hikes",
+   "date": "2026-12-10",
+   "t": [],
+   "tag": "ריבית",
+   "tone": "neg",
+   "title": "Morgan Stanley צופה כעת שלוש העלאות ריבית רצופות בתחילת 2027",
+   "body": "לפי investingLive, Morgan Stanley צופה העלאות של 25 נקודות בסיס בינואר, במרץ ובסוף אפריל 2027, כך שטווח הריבית יגיע ל-4.75%–5.00% עד האביב; לפני החלטת הפד השבוע היא צפתה העלאה אחת בלבד, במרץ. Bank of America צופה העלאות בינואר ובמרץ (שיא של 4.50%–4.75%), ו-Barclays שתי העלאות, בינואר ובמרץ, ואז הפסקה ארוכה.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/central-banks/morgan-stanley-now-sees-3-back-to-back-fed-hikes-outpacing-bofa-and-barclays/",
+   "time": "00:13"
+  },
+  {
+   "id": "2026-12-10-gme-atm-offering",
+   "date": "2026-12-10",
+   "t": [
+    "GME"
+   ],
+   "k": "stock",
+   "tag": "הנפקה",
+   "tone": "neg",
+   "title": "GameStop תמכור עד 600 מיליון מניות נוספות; התמורה עשויה לממן את הצעת הרכש ל-eBay",
+   "body": "לפי תשקיף משלים שהוגש ל-SEC ב-10 בדצמבר, GameStop תמכור עד 600 מיליון מניות Class A בהנפקת 'at the market' דרך Jefferies, בעמלה של עד 1.5%. החברה כתבה שהתמורה מיועדת למטרות כלליות, שעשויות לכלול מימון חלק מהתמורה במזומן לרכישת eBay; אין הסכם מחייב לעסקה, ו-GameStop מחזיקה בכ-9.9% ממניות eBay.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326380/000119312526493254/d76227d424b5.htm",
+   "time": "03:59"
+  },
+  {
    "id": "2026-12-10-asia-open-kospi-nikkei-slide",
    "date": "2026-12-10",
    "t": [],
