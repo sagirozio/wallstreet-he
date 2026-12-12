@@ -133361,6 +133361,24 @@
  },
  "news": [
   {
+   "id": "2026-12-11-nasdaq100-reconstitution",
+   "date": "2026-12-11",
+   "t": [
+    "ANT",
+    "GM",
+    "HLT",
+    "KMB",
+    "CRWV"
+   ],
+   "tag": "מדדים",
+   "tone": "neu",
+   "title": "שינויים בנאסד״ק 100: Anthropic,‏ GM ו-Hilton נכנסות, CoreWeave יוצאת",
+   "body": "Nasdaq הודיעה על העדכון השנתי של מדד הנאסד״ק 100, שייכנס לתוקף לפני פתיחת המסחר ביום שני, 21 בדצמבר. נכנסות למדד חמש חברות: Anthropic, ‏General Motors,‏ Hilton,‏ Kimberly-Clark ו-Medline; יוצאות ממנו Alnylam,‏ CoreWeave,‏ DexCom,‏ Microchip ו-Old Dominion Freight Line.",
+   "src": "Nasdaq (GlobeNewswire) דרך StockTitan",
+   "url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html",
+   "time": "03:00"
+  },
+  {
    "id": "2026-12-12-irgc-rejects-us-medicine-offer",
    "date": "2026-12-12",
    "t": [],
