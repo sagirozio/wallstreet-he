@@ -4026,7 +4026,7 @@ let OCMA=(()=>{ try{ const a=JSON.parse(localStorage.getItem('ocMA')||'null'); i
 const ocMaSave=()=>{ try{ localStorage.setItem('ocMA',JSON.stringify(OCMA)); }catch(e){} try{ ocSyPrefCh(); }catch(e){} };
 /* chart type, volume bars, volume average, bar size and zoom: one choice for every chart */
 /* look: bg = background ('' = the site's); wm = watermark on, wmw = its weight 1-3, wmo = its strength in %; gh / gv = horizontal / vertical grid lines on, ghn / gvn = how dense 1-3 */
-const OC_LOOK={nm:1,eg:1,pm:1,bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:''};
+const OC_LOOK={dh:1,nm:1,eg:1,pm:1,bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:''};
 /* lg = logarithmic price scale; mg = strong magnet (a drawing point always takes the bar's nearest open / high / low / close); vx = highlight unusual volume (2x the 50-bar average or more); cmp = the symbol compared on the chart ('' = none) */
 const OC_CMC='#c084fc', OCBAD={}, OCEQ={};
 let OCPREF=(()=>{ const d={v:1,ty:'c',tf:'D',n:0,lg:0,mg:0,vx:1,cmp:'',vma:{on:0,n:50,c:'#f5b942'},...OC_LOOK};   /* the look of the chart, see OC_LOOK */ try{ const p=Object.assign(d,JSON.parse(localStorage.getItem('ocPref')||'{}')); p.vma=Object.assign({on:0,n:50,c:'#f5b942'},p.vma||{}); if(!OC_TF[p.tf]) p.tf='D'; return p; }catch(e){ return d; } })();
@@ -4125,7 +4125,7 @@ function ocMaOf(A,n,kind){ const M=A._ma||(A._ma={}), key=(kind||'s')+n; if(M[ke
   if(kind==='e'){ const a=2/(n+1); let e=0; for(let i=0;i<A.length;i++){ if(i<n){ s+=A[i].c; if(i===n-1){ e=s/n; r[i]=e; } } else { e=A[i].c*a+e*(1-a); r[i]=e; } } }
   else for(let i=0;i<A.length;i++){ s+=A[i].c; if(i>=n) s-=A[i-n].c; if(i>=n-1) r[i]=s/n; }
   return M[key]=r; }
-function ocMaVals(t,m,B){ const C=B._mv||(B._mv={}), k=(m.u||'D')+(m.k||'s')+m.n; if(C[k]) return C[k]; const U=ocAgg(ocData(t),m.u||'D'), v=ocMaOf(U,m.n,m.k); if(U===B) return C[k]=v;
+function ocMaVals(t,m,B){ const C=B._mv||(B._mv={}), k=(m.u||'D')+(m.k||'s')+m.n; if(C[k]) return C[k]; const U=B.length&&B[0].tm&&!(m.u&&m.u!=='D')?B:ocAgg(ocData(t),m.u||'D'), v=ocMaOf(U,m.n,m.k); if(U===B) return C[k]=v;   /* on the hourly chart an average counts hours (MA50 = 50 hours), like the bars on screen: a daily MA200 sits far from the price and squeezes the scale */
   const r=new Array(B.length).fill(null); let j=-1; for(let i=0;i<B.length;i++){ while(j+1<U.length&&U[j+1].d<=B[i].d) j++; if(j>=0) r[i]=v[j]; } return C[k]=r; }
 function ocVma(A,n){ const M=A._vm||(A._vm={}); if(M[n]) return M[n]; const r=new Array(A.length).fill(null), q=[]; let s=0;   /* a bar without volume (today's live candle) keeps the last value */
   for(let i=0;i<A.length;i++){ const v=A[i].v; if(!v){ r[i]=i?r[i-1]:null; continue; } q.push(v); s+=v; if(q.length>n) s-=q.shift(); if(q.length>=n) r[i]=s/n; } return M[n]=r; }
@@ -4310,7 +4310,7 @@ function ocArm(t,d){ const lv=ocLevelNow(t,d), D=ocData(t); let ref=ocPriceNow(t
 function ocAskNote(){ try{ if('Notification' in window&&Notification.permission==='default') Notification.requestPermission().then(()=>ocAlRefresh()).catch(()=>{}); }catch(e){} }
 const ocId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function ocAddLine(box,a,b){ box._pend=null; if(a.i===b.i&&a.p===b.p) return; const A=box._A, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
-  const d=ocSty({id:ocId(),k:'t',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),c:OC_DRC[0],ext:0},'t'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); }
+  const d=ocSty({id:ocId(),f:box._tf==='H'?'H':'',k:'t',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),c:OC_DRC[0],ext:0},'t'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); }
 /* the second point of a two-point tool: a trend line is stored, a measurement only stays on the screen until the next click */
 /* brush (k:'p'): a freehand stroke. a = its first point; pts = [daily bars from a, price as a ratio of a's price], so moving a moves the stroke and it keeps
    its place on weekly and monthly bars. With "fading brush" on, a stroke is not stored: it stays for OC_BRT ms and fades out */
@@ -4322,7 +4322,7 @@ document.addEventListener('pointermove',e=>{ if(!OCBR) return; const box=OCBR, s
 function ocBrEnd(box){ const b=box._br; box._br=null; if(!b||b.P.length<2||!box._A){ ocDraw(box); return; }
   if(OCPREF.bf){ (box._tmp||(box._tmp=[])).push({P:b.P}); ocLzTick(box); ocDraw(box); return; }   /* laser: the trail is not stored, each part of it lives OC_BRT ms */
   const A=box._A, tfd=OC_TF[box._tf||'D'][1]; let P=b.P; if(P.length>40){ const st=(P.length-1)/39; P=Array.from({length:40},(_,k)=>P[Math.round(k*st)]); }   /* at most 40 points: the account keeps only a few KB of drawings */
-  const a=ocIdxPt(A,tfd,b.i0,b.p0), d=ocSty({id:ocId(),k:'p',a,pts:P.map(([i,p])=>[+((i-b.i0)*tfd).toFixed(1),+(p/a.p).toFixed(4)]),c:OC_DRC[0],w:2},'p');
+  const a=ocIdxPt(A,tfd,b.i0,b.p0), d=ocSty({id:ocId(),f:box._tf==='H'?'H':'',k:'p',a,pts:P.map(([i,p])=>[+((i-b.i0)*tfd).toFixed(1),+(p/a.p).toFixed(4)]),c:OC_DRC[0],w:2},'p');
   { const L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length<60){ ocSnap(box._t); L.push(d); box._hide=0; ocDrSave(); } }
   ocDraw(box); }
 /* the laser trail is alive: redraw about 30 times a second while any part of it is still on the screen (every point carries the time it was drawn) */
@@ -4331,7 +4331,7 @@ function ocLzTick(box){ clearTimeout(box._tmT); if(!document.body.contains(box))
 /* a text note (k:'x'): a = the point it refers to, b = where the text sits; a thin line joins them. The same point twice = text without a line.
    The text is typed in a small field on the chart; an empty text removes the note */
 function ocAddText(box,a,b){ box._pend=null; const A=box._A, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
-  const d=ocSty({id:ocId(),k:'x',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),c:OC_DRC[0],w:1,tx:''},'x'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDraw(box); ocTxtEdit(box,d,1); }
+  const d=ocSty({id:ocId(),f:box._tf==='H'?'H':'',k:'x',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),c:OC_DRC[0],w:1,tx:''},'x'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDraw(box); ocTxtEdit(box,d,1); }
 function ocTxtEdit(box,d,isNew){ const svg=box.querySelector('.ocS'), g=box._g; if(!svg||!g||!d) return; const old=box.querySelector('.octx'); if(old) old.remove();
   const A=box._A, tfd=OC_TF[box._tf||'D'][1], r=svg.getBoundingClientRect(), Q=d.k==='q', ix=Q?Math.min(ocPtIdx(A,tfd,d.a),ocPtIdx(A,tfd,d.b)):ocPtIdx(A,tfd,d.b), ip=Q?Math.max(d.a.p,d.b.p):d.b.p,   /* a rectangle's text sits in its top-left corner */
     x=(g.pl+g.cw*(ix-g.s0+.5))/g.W*r.width+r.left, y=ocYv(g,ip)/g.H*r.height+r.top+(Q?14:0);
@@ -4345,19 +4345,19 @@ function ocTxtEdit(box,d,isNew){ const svg=box.querySelector('.ocS'), g=box._g; 
   setTimeout(()=>{ try{ i.focus(); i.select(); }catch(e){} },0); }
 /* price range (k:'r'): a vertical arrow from one price to another on the day of the first point, with the change in % at its head */
 function ocAddRange(box,a,b){ box._pend=null; if(a.p===b.p) return; const A=box._A, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
-  const d=ocSty({id:ocId(),k:'r',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,a.i,b.p),c:OC_DRC[0],w:1},'r'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
+  const d=ocSty({id:ocId(),f:box._tf==='H'?'H':'',k:'r',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,a.i,b.p),c:OC_DRC[0],w:1},'r'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
 /* curve (k:'v'): a smooth arc from a to b through m (m = the point in the middle of the arc; the Bezier control point is worked out from it on the screen) */
 function ocAddCurve(box,a,b){ box._pend=null; if(a.i===b.i&&a.p===b.p) return; const A=box._A, g=box._g, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
   const ya=ocYv(g,a.p), yb=ocYv(g,b.p), my=ocCrvY(a.i*g.cw,ya,b.i*g.cw,yb);
-  const d=ocSty({id:ocId(),k:'v',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),m:ocIdxPt(A,tfd,Math.round((a.i+b.i)/2),ocVy(g,Math.min(g.pt+g.ph,my))),c:OC_DRC[0],w:2},'v'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
+  const d=ocSty({id:ocId(),f:box._tf==='H'?'H':'',k:'v',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),m:ocIdxPt(A,tfd,Math.round((a.i+b.i)/2),ocVy(g,Math.min(g.pt+g.ph,my))),c:OC_DRC[0],w:2},'v'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
 const ocCrvY=(xa,ya,xb,yb)=>Math.max(ya,yb)+Math.max(10,Math.hypot(xb-xa,yb-ya)*.16);   /* the default bend: the middle of the arc a little under the lower end (a rounded bottom), as the preview shows it */
 const ocCrv=(xa,ya,xm,ym,xb,yb)=>({cx:2*xm-(xa+xb)/2,cy:2*ym-(ya+yb)/2});
 /* rectangle (k:'q'): a box between two corners, a thin border and a faint fill in the same colour */
 function ocAddRect(box,a,b){ box._pend=null; if(a.i===b.i||a.p===b.p) return; const A=box._A, tfd=OC_TF[box._tf||'D'][1], L=OCDR[box._t]||(OCDR[box._t]=[]); if(L.length>=60) return;
-  const d=ocSty({id:ocId(),k:'q',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),c:OC_DRC[0],w:1},'q'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
+  const d=ocSty({id:ocId(),f:box._tf==='H'?'H':'',k:'q',a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p),c:OC_DRC[0],w:1},'q'); ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocDraw(box); }
 function ocPendDone(box,a,b){ if(box._tool==='q'){ ocAddRect(box,a,b); return; } if(box._tool==='v'){ ocAddCurve(box,a,b); return; } if(box._tool==='r'){ ocAddRange(box,a,b); return; } if(box._tool==='x'){ ocAddText(box,a,b); return; } if(box._tool!=='m'){ ocAddLine(box,a,b); return; } const A=box._A, tfd=OC_TF[box._tf||'D'][1]; box._pend=null; box._tool=''; box._ms=(a.i===b.i&&a.p===b.p)?null:{a:ocIdxPt(A,tfd,a.i,a.p),b:ocIdxPt(A,tfd,b.i,b.p)}; }
 function ocAddH(box,p,alert){ const D=ocData(box._t), L=OCDR[box._t]||(OCDR[box._t]=[]); if(!D.length||!(p>0)||L.length>=60) return null;
-  const d={id:ocId(),k:'h',a:{d:D[D.length-1].d,x:0,p:+(+p).toFixed(p>=1?2:4)},c:alert?OC_DRC[1]:OC_DRC[0]}; if(alert) d.s='d'; ocSty(d,alert?'a':'h'); if(alert){ ocArm(box._t,d); ocAskNote(); }
+  const d={id:ocId(),f:box._tf==='H'?'H':'',k:'h',a:{d:D[D.length-1].d,x:0,p:+(+p).toFixed(p>=1?2:4)},c:alert?OC_DRC[1]:OC_DRC[0]}; if(alert) d.s='d'; ocSty(d,alert?'a':'h'); if(alert){ ocArm(box._t,d); ocAskNote(); }
   ocSnap(box._t); L.push(d); box._sel=d.id; OCSELB=box; box._tool=''; box._hide=0; ocDrSave(); ocAlRefresh(); return d; }
 function ocDelDr(box,id){ const L=OCDR[box._t]||[], i=L.findIndex(x=>x.id===id); if(i>=0){ ocSnap(box._t); L.splice(i,1); } if(box._sel===id) box._sel=null; ocDrSave(); ocAlRefresh(); ocEach(ocDraw); }
 /* alerts: checked on every live.json refresh, for every symbol, while the site is open in this browser.
@@ -4409,6 +4409,8 @@ function ocTxAt(d,x0,y0,x1,y1,lf,one){ const fs=d.ts||12.5, tw=String(d.tx||'').
     an=q[1]==='l'?'start':q[1]==='r'?'end':'middle'; x=q[1]==='l'?L+6:q[1]==='r'?Rr-6:(L+Rr)/2; y=q[0]==='t'?T+fs+3:q[0]==='b'?B-6:(T+B)/2+fs*.36; }
   else { const k=tp||(one?'r':lf?'l':'r'); an=k==='l'?'end':k==='r'?'start':'middle'; x=k==='l'?x1-6:k==='r'?x1+(one&&!tp?0:6):x1; y=k==='u'?y1-8:k==='d'?y1+fs+5:y1+fs*.36; }
   const bx=an==='start'?x:an==='end'?x-tw:x-tw/2; return {x,y,an,fs,fw:d.tb?700:(d.k==='q'?600:500),bx,bw:tw,by:y-fs,bh:fs+4}; }
+/* the lines shown on a chart: all of the symbol's, or on the hourly chart only those drawn there when the visitor switched the daily ones off (f: 'H' = drawn on the hourly chart) */
+const ocDrL=box=>{ const L=OCDR[box._t]||[]; return box._tf==='H'&&OCPREF.dh===0?L.filter(d=>d.f==='H'):L; };
 function ocSty(d,k){ const y=(OCPREF.ds||{})[k]; if(y){ if(y.c) d.c=y.c; if(y.w) d.w=y.w; if(y.s) d.s=y.s; if(y.o&&y.o>=40) d.o=y.o; } return d; }   /* a very faint opacity is not carried over: a new line or alert must be visible */
 function ocStyKeep(d){ if(!d) return; (OCPREF.ds||(OCPREF.ds={}))[d.k==='x'?'x':d.k==='p'?'p':d.k==='r'?'r':d.k==='v'?'v':d.k==='q'?'q':d.k==='t'?'t':d.al?'a':'h']={c:d.c,w:d.w,s:d.s,o:d.o}; ocPrefSave(); }
 /* round price steps for the price axis (1 / 2 / 5 x a power of ten), about n of them */
@@ -4438,7 +4440,7 @@ function ocZone(svg,e,g){ const r=svg.getBoundingClientRect(), xx=(e.clientX-r.l
 function ocPt(box,xx,yy,mag){ const g=box._g, A=box._A, i=Math.max(0,Math.round((xx-g.pl)/g.cw-.5+g.s0)); let p=ocVy(g,Math.max(g.pt,Math.min(g.pt+g.ph,yy)));
   if(mag!==false&&A[i]){ let best=OCPREF.mg?1e9:8; for(const v of [A[i].o,A[i].h,A[i].l,A[i].c]){ const dy=Math.abs(ocYv(g,v)-yy); if(dy<best){ best=dy; p=v; } } }   /* strong magnet: always the nearest of the four; otherwise only when the pointer is within 8px of one */
   return {i,p:+p.toFixed(p>=1?2:4)}; }
-function ocHit(box,xx,yy,tol){ if(box._hide) return null; const g=box._g, A=box._A, tfd=OC_TF[box._tf||'D'][1], DR=OCDR[box._t]||[], Xi=i=>g.pl+g.cw*(i-g.s0+.5), Y=v=>ocYv(g,v);
+function ocHit(box,xx,yy,tol){ if(box._hide) return null; const g=box._g, A=box._A, tfd=OC_TF[box._tf||'D'][1], DR=ocDrL(box), Xi=i=>g.pl+g.cw*(i-g.s0+.5), Y=v=>ocYv(g,v);
   for(let n=DR.length-1;n>=0;n--){ const d=DR[n];
     if(d.k==='h'){ if(Math.abs(Y(d.a.p)-yy)<=tol) return {d,part:'m'}; continue; }
     if(d.k==='p'){ const ia=ocPtIdx(A,tfd,d.a); let px=null, py=null, hit=0; for(const [di,r] of d.pts||[]){ const x=Xi(ia+di/tfd), y=Y(d.a.p*r);
@@ -4562,7 +4564,7 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
   if(box._mv) box._uz=0; else if(box._uz||OCPREF.tf!==tf){ if(box._uz) OCPREF.n=Math.round(Math.min(nn,L)); OCPREF.tf=tf; box._uz=0; ocPrefSave(); }   /* the zoom and the bar size carry over to the next chart */
   box.querySelectorAll('[data-octf]').forEach(b=>b.classList.toggle('on',b.dataset.octf===tf)); box.querySelectorAll('[data-octy]').forEach(b=>b.classList.toggle('on',b.dataset.octy===(OCPREF.ty==='l'||OCPREF.ty==='b'?OCPREF.ty:'c')));
   box.querySelectorAll('[data-octool]').forEach(b=>b.classList.toggle('on',b.dataset.octool===(box._tool||'')));
-  const DRA=OCDR[t]||[], Q=s=>box.querySelector(s), au=Q('[data-ocau]'), nw=Q('[data-ocnow]'), bg=Q('[data-ocbig]'), hd=Q('[data-ochide]'), da=Q('[data-ocdelall]'), ac=Q('.alc');
+  const DRA=ocDrL(box), Q=s=>box.querySelector(s), au=Q('[data-ocau]'), nw=Q('[data-ocnow]'), bg=Q('[data-ocbig]'), hd=Q('[data-ochide]'), da=Q('[data-ocdelall]'), ac=Q('.alc');
   if(au) au.classList.toggle('on',!box._y); if(nw) nw.style.display=Math.abs(box._off||0)>.5?'':'none'; if(bg) bg.classList.toggle('on',!!box._big);
   { const bfl=Q('.ocbfx'), bfb=Q('[data-ocbf]'); if(bfl) bfl.hidden=box._tool!=='b'; if(bfb) bfb.checked=!!OCPREF.bf; }   /* the brush's option, shown on the chart while the brush is the tool */
   { const lgb=Q('[data-oclg]'), mgb=Q('[data-ocmg]'), cmb=Q('[data-occmp]'); if(lgb){ lgb.classList.toggle('on',!!OCPREF.lg); lgb.setAttribute('aria-pressed',OCPREF.lg?'true':'false'); } if(mgb){ mgb.classList.toggle('on',!!OCPREF.mg); mgb.setAttribute('aria-pressed',OCPREF.mg?'true':'false'); } if(cmb) cmb.classList.toggle('cmon',!!OCPREF.cmp&&OCPREF.cmp!==t);
@@ -4818,6 +4820,7 @@ function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; c
     (P.ty==='l'?'':row('צבע לפי',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="pcc"${P.pcc?' checked':''}> סגירה של היום הקודם</label>`))+
     row('ווליום חריג',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="vx"${P.vx!==0?' checked':''}> הדגשה (פי 2 מהממוצע)</label>`)+
     row('פוזיציה פתוחה',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="pm"${P.pm!==0?' checked':''}> סימון כניסה וסטופ</label>`)+
+    row('ציורים',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="dh"${P.dh!==0?' checked':''}> קווים מהגרף היומי גם בשעתי</label>`)+
     row('חדשות',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="nm"${P.nm!==0?' checked':''}> נקודה מתחת לנר ביום עם ידיעה</label>`)+
     row('דוחות',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="eg"${P.eg!==0?' checked':''}> תגובת המניה ליד סימון הדוח</label>`)+
     `<div class="s2g">סימן מים</div>`+
@@ -5324,8 +5327,8 @@ function ocCross(box){ const svg=box.querySelector('.ocS'), g=box._g, V=box._V, 
   C.style.display=''; const cx=x?g.pl+g.cw*(x.k+.5):Math.min(hv.xx,g.W-g.pr), sn=(v,o)=>g.dpr?+((Math.round((v+o)*g.dpr-g.gn/2)+g.gn/2)/g.dpr-o).toFixed(3):v, sx=sn(cx,g.ox), sy=sn(yc,g.oy);   /* the two hairlines on the pixel grid, like the candles */
   S('ocX').setAttribute('x1',sx); S('ocX').setAttribute('x2',sx);
   S('ocY').setAttribute('y1',sy); S('ocY').setAttribute('y2',sy); S('ocB').setAttribute('y',yc-9); S('ocT').setAttribute('y',yc+4); S('ocT').textContent=inV?vf(vv):ocP(pv);
-  if(!x){ S('ocDT').textContent=''; S('ocDB').setAttribute('width',0); ocInfo(box); return; } S('ocDB').setAttribute('width',68);
-  const tx=Math.max(g.pl+34,Math.min(g.W-g.pr-34,cx)); S('ocDB').setAttribute('x',tx-34); S('ocDT').setAttribute('x',tx); S('ocDT').textContent=ocDate(box,x.d)+(x.tm?' '+x.tm:'');
+  if(!x){ S('ocDT').textContent=''; S('ocDB').setAttribute('width',0); ocInfo(box); return; } const dw=x.tm?104:68; S('ocDB').setAttribute('width',dw);   /* an hourly bar: the tag also holds the hour */
+  const tx=Math.max(g.pl+dw/2,Math.min(g.W-g.pr-dw/2,cx)); S('ocDB').setAttribute('x',tx-dw/2); S('ocDT').setAttribute('x',tx); S('ocDT').textContent=ocDate(box,x.d)+(x.tm?' '+x.tm:'');
   ocInfo(box,x); }
 function ocHover(e){ if(e.pointerType==='touch') return;   /* touch: the crosshair comes only with a long press (the hold in the pan handler) */
   const svg=e.target.closest&&e.target.closest('.ocS'); if(!svg) return; const box=ocBox(svg), g=box&&box._g; if(!g) return;
