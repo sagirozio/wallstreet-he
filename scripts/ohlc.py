@@ -4,6 +4,8 @@ Yahoo (yfinance), 10 years, split-adjusted and not dividend-adjusted. One file p
 <T>.json = {"d":[dates],"o":[],"h":[],"l":[],"c":[],"v":[]}, pushed as a single commit to the `ohlc` branch
 (orphan, force-pushed like `px`, so it never grows the main history). The page reads it from raw.githubusercontent.com.
 A session that is still open is left out (the page draws today's candle from the live quote).
+Hourly bars of the last 3 months go to h/<T>.json in the same branch: {"d":[date of each bar],"t":["HH:MM" New York],"o","h","l","c","v"}
+(regular session only, 7 bars a day; no live bar, the hourly chart ends at the last finished session).
 Fail-soft: the files of the previous run are kept for every stock that failed this time; nothing is pushed when nothing came back."""
 import json, os, pathlib, subprocess, tempfile, time, datetime as dt
 from zoneinfo import ZoneInfo
@@ -66,6 +68,41 @@ for sym in CRYPTO:
 print("ohlc:", len(out), "of", len(uni), "stocks +", len(EXTRA), "ETFs", flush=True)
 if not out: raise SystemExit("nothing downloaded, the ohlc branch stays as it is")
 
+# hourly bars for the chart's 1H view. Fail-soft like the daily ones: a stock that failed keeps its file of the previous run
+hout = {}
+def take_h(t, df):
+    try:
+        df = df.dropna(subset=["Open", "High", "Low", "Close"])
+        if not len(df): return
+        ix = df.index.tz_convert("America/New_York") if df.index.tz is not None else df.index
+        dd = [x.strftime("%Y-%m-%d") for x in ix]
+        keep_ = [i for i, d in enumerate(dd) if d != open_today]     # a session that is still running is left out
+        if len(keep_) < 14: return
+        r = lambda c: [round(float(df[c].iloc[i]), 2) for i in keep_]
+        hout[t] = {"d": [dd[i] for i in keep_], "t": [ix[i].strftime("%H:%M") for i in keep_], "o": r("Open"), "h": r("High"), "l": r("Low"), "c": r("Close"),
+                   "v": [int(df["Volume"].fillna(0).iloc[i]) for i in keep_]}
+    except Exception as e:
+        print(t, "hourly skipped", type(e).__name__, flush=True)
+try:
+    for i, chunk in enumerate(chunks):
+        if not chunk: continue
+        for k in range(2):
+            try:
+                px = yf.download(chunk, period="3mo", interval="1h", auto_adjust=False, group_by="ticker", threads=True, progress=False)
+                got = set(px.columns.get_level_values(0))
+                for t in chunk:
+                    if t in got: take_h(t, px[t])
+                break
+            except Exception as e:
+                print("hourly batch", i, "failed", type(e).__name__, str(e)[:120], flush=True); time.sleep(10)
+    for sym, name in INDEX.items():
+        if not sym.startswith("^"): continue          # the dollar, oil and gold trade around the clock: no hourly view for them
+        try: take_h(name, yf.Ticker(sym).history(period="3mo", interval="1h", auto_adjust=False))
+        except Exception as e: print(sym, "hourly failed", type(e).__name__, str(e)[:120], flush=True)
+    _x = hout.get("NVDA") or next(iter(hout.values()), None)
+    print("hourly:", len(hout), "symbols", (len(_x["d"]), _x["d"][0], _x["t"][:8], _x["d"][-1], _x["t"][-1]) if _x else "", flush=True)
+except Exception as e: print("hourly step failed", type(e).__name__, str(e)[:160], flush=True)
+
 # report dates with the time of day from SEC (the results 8-K), for the jumps-on-volume list: REPD.json next to the candles
 try:
     import repdates
@@ -106,6 +143,10 @@ with tempfile.TemporaryDirectory() as d:
     for f in tp.glob("*.json"):
         if f.stem not in keep: f.unlink()          # left the site
     for t, j in out.items(): (tp / f"{t}.json").write_text(json.dumps(j, separators=(",", ":")), encoding="utf-8")
+    (tp / "h").mkdir(exist_ok=True)
+    for f in (tp / "h").glob("*.json"):
+        if f.stem not in keep: f.unlink()
+    for t, j in hout.items(): (tp / "h" / f"{t}.json").write_text(json.dumps(j, separators=(",", ":")), encoding="utf-8")
     last = max((j["d"][-1] for t, j in out.items() if t in keep and isinstance(j.get("d"), list) and not t.endswith("-USD")), default="")   # crypto also has weekend rows
     (tp / "_meta.json").write_text(json.dumps({"asOf": last, "n": len(list(tp.glob('*.json')))}), encoding="utf-8")
     g("init", "-q"); g("checkout", "-q", "--orphan", "ohlc"); g("add", "-A"); g("commit", "-qm", "daily OHLC for the candlestick chart")
