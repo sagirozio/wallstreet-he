@@ -133361,6 +133361,33 @@
  },
  "news": [
   {
+   "id": "2026-12-12-irgc-rejects-us-medicine-offer",
+   "date": "2026-12-12",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "Axios: משמרות המהפכה דחו הצעה אמריקנית לתרופות ודלק תמורת הפסקת התקיפות בהורמוז ל-72 שעות",
+   "body": "לפי Axios, ארה״ב העבירה לאיראן דרך איחוד האמירויות הצעה לתרופות אמריקניות בשווי $200–$300 מיליון ולדלק, במימון מדינות המפרץ, תמורת הפסקת התקיפות על ספינות במצר הורמוז ל-72 שעות. לפי הדיווח, אנשי משמרות המהפכה כינו את ההצעה \"עלבון\"; דובר משרד החוץ האיראני, אסמאעיל בקאאי, הכחיש שהתקיימו שיחות כאלה.",
+   "src": "Clash Report (לפי Axios)",
+   "url": "https://clashreport.com/world/articles/irgc-rejects-us-medicine-offer-hormuz-l58usunj0e",
+   "time": "08:38"
+  },
+  {
+   "id": "2026-12-10-gd-abrams-contract",
+   "date": "2026-12-10",
+   "k": "stock",
+   "t": [
+    "GD"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "General Dynamics זכתה בחוזה של עד $5.35 מיליארד לייצור טנקי Abrams",
+   "body": "חטיבת General Dynamics Land Systems קיבלה מצבא ארה״ב חוזה מסגרת של עד $5.354 מיליארד לייצור טנקי Abrams מדגם M1A2 SEPv3. העבודה צפויה להסתיים עד 8 בדצמבר 2036.",
+   "src": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/10/general-dynamics-abrams-tanks/",
+   "time": "11:08"
+  },
+  {
    "id": "2026-12-12-irgc-supertanker-mine-hormuz",
    "date": "2026-12-12",
    "t": [],
