@@ -133445,6 +133445,21 @@
  },
  "news": [
   {
+   "id": "2026-12-11-lly-foundayo-t2d",
+   "date": "2026-12-11",
+   "k": "stock",
+   "t": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר את גלולת ה-GLP-1 של Lilly,‏ Foundayo, גם לסוכרת מסוג 2",
+   "body": "הגלולה (orforglipron) אושרה לטיפול בהשמנה כבר באפריל. במחקר של 52 שבועות מול Rybelsus של Novo Nordisk, המינון של 17.2 מ״ג הוריד את ה-A1C ב-1.9 נקודות לעומת 1.5 ב-Rybelsus במינון 14 מ״ג. לפי StockAnalysis, המניה נסגרה בעלייה של 0.4% ל-$1,374.86.",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/fda-approves-lilly-foundayo-pill-type-2-diabetes/",
+   "time": "22:44"
+  },
+  {
    "id": "2026-12-11-close-nasdaq-rebounds",
    "date": "2026-12-11",
    "t": [
