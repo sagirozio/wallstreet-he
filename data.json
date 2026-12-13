@@ -133361,6 +133361,18 @@
  },
  "news": [
   {
+   "id": "2026-12-12-us-mexico-trade-g20",
+   "date": "2026-12-12",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "פקיד אמריקני: לא צפוי הסכם סחר עם מקסיקו בפסגת ה-G20",
+   "body": "לפי Reuters, פקיד בכיר בממשל אמר בשבת שלא צפוי הסכם סחר עם מקסיקו בפסגה במיאמי (שני ושלישי), אף שהשיחות עם מקסיקו וקנדה \"בונות\". ביום שישי קבע משרד נציג הסחר (USTR) שנוהלי הייצור של מקסיקו מגבילים את המסחר האמריקני, אך לא הכריז על מכסים חדשים לפי סעיף 301; משרד הכלכלה המקסיקני דחה את הממצאים.",
+   "src": "Reuters",
+   "url": "https://www.business-standard.com/amp/world-news/us-mexico-trade-deal-at-g20-unlikely-as-washington-steps-up-tariff-pressure-126121300107_1.html",
+   "time": "04:44"
+  },
+  {
    "id": "2026-12-13-astrazeneca-nears-rhythm-deal",
    "date": "2026-12-13",
    "k": "stock",
