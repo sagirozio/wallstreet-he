@@ -133361,6 +133361,21 @@
  },
  "news": [
   {
+   "id": "2026-12-13-astrazeneca-nears-rhythm-deal",
+   "date": "2026-12-13",
+   "k": "stock",
+   "t": [
+    "RYTM"
+   ],
+   "tag": "מיזוגים",
+   "tone": "pos",
+   "title": "FT: AstraZeneca קרובה לעסקה לרכישת Rhythm בכ-$10 מיליארד",
+   "body": "לפי Financial Times, שמצטט מקורבים לעניין, AstraZeneca קרובה להסכם לרכישת חברת הביוטק Rhythm Pharmaceuticals, שמתמחה במחלות נדירות, בכ-$10 מיליארד. Reuters לא הצליחה לאמת את הדיווח באופן מיידי. בנובמבר דווח על הצעה לא מחייבת של עד $134 למניה, כולל תשלומים מותנים.",
+   "src": "Reuters / FT",
+   "url": "https://www.brecorder.com/news/40453393/astrazeneca-nears-deal-to-buy-rare-disease-biotech-rhythm-for-10-billion-ft-reports",
+   "time": "07:26"
+  },
+  {
    "id": "2026-12-12-houthis-jeddah-east-west-pipeline",
    "date": "2026-12-12",
    "t": [],
