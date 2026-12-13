@@ -133361,6 +133361,21 @@
  },
  "news": [
   {
+   "id": "2026-12-13-bp-socar-haynesville",
+   "date": "2026-12-13",
+   "k": "stock",
+   "t": [
+    "BP"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "BP מכניסה את SOCAR האזרית לפרויקט גז בצפון לואיזיאנה",
+   "body": "bpx energy, היחידה של BP ביבשת ארה״ב, חתמה על הסכם מחייב שלפיו SOCAR תרכוש זכות לא מפעילה בפרויקט גז טבעי בצפון לואיזיאנה, ועל הסכם מסגרת למכירה אפשרית של זכויות נוספות ולפיתוח של כ-12,000 אייקר במזרח טקסס. התנאים הכספיים לא נמסרו; ההסכמים נחתמו בשולי פסגת ה-G20 במיאמי.",
+   "src": "BP (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html",
+   "time": "21:17"
+  },
+  {
    "id": "2026-12-13-centcom-denies-hormuz-mines",
    "date": "2026-12-13",
    "t": [],
