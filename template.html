@@ -4731,7 +4731,7 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
       if(sel){ o+=hdl(x,y1,col)+hdl(x,y2,col); } }
     else if(d.k==='q'&&d.fb){ const xa=Xi(ocPtIdx(A,tfd,d.a)), ya=Y(d.a.p), xb=Xi(ocPtIdx(A,tfd,d.b)), yb=Y(d.b.p), ex=d.ex||'', x0=ex==='l'||ex==='b'?pl:Math.min(xa,xb), x1=ex==='r'||ex==='b'?W-pr:Math.max(xa,xb), dp=d.b.p-d.a.p, pv=l=>d.b.p-dp*l, LV=d.lv||OC_FIBD.lv;   /* level 0 at the end of the move, 100% at its start, as in TradingView */
       if(d.tl!==0) o+=`<line x1="${R(xa)}" y1="${R(ya)}" x2="${R(xb)}" y2="${R(yb)}" stroke="${col}" stroke-width="1" stroke-opacity="${(op*.8).toFixed(2)}" stroke-dasharray="4 4"/>`;
-      Object.keys(LV).map(Number).sort((a,b)=>a-b).forEach(l=>{ const p=pv(l), y=R(Y(p)), c=LV[String(l)], tx=`${(l*100).toFixed(2)}% (${ocP(p)})`, tw=tx.length*5.6, rt=x1+6+tw<=W-pr;   /* the label after the line's right end, or before its left end when there is no room */
+      Object.keys(LV).map(Number).sort((a,b)=>a-b).forEach(l=>{ const p=pv(l), y=+R(Y(p)), c=LV[String(l)], tx=`${(l*100).toFixed(2)}% (${ocP(p)})`, tw=tx.length*5.6, rt=x1+6+tw<=W-pr;   /* the label after the line's right end, or before its left end when there is no room */
         o+=`<line class="dr" x1="${R(x0)}" x2="${R(x1)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="${sw}" stroke-opacity="${op}"${dash}/><text x="${R(rt?x1+6:x0-6)}" y="${y+3.5}" font-size="10.5" text-anchor="${rt?'start':'end'}" fill="${c}" fill-opacity="${op}" direction="ltr" stroke="${BG||'#0c0d10'}" stroke-width="2.5" paint-order="stroke">${tx}</text>`; });
       if(sel){ o+=hdl(xa,ya,col)+hdl(xb,yb,col); } }
     else if(d.k==='q'){ const xa=Xi(ocPtIdx(A,tfd,d.a)), ya=Y(d.a.p), xb=Xi(ocPtIdx(A,tfd,d.b)), yb=Y(d.b.p);
