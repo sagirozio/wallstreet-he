@@ -133361,6 +133361,431 @@
  },
  "news": [
   {
+   "id": "2026-12-14-trump-arrives-g20-cuba",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ נחת במיאמי לפסגת ה-G20: \"נתמקד בשלום\"; הזהיר את קובה",
+   "body": "טראמפ נחת בנמל התעופה של מיאמי ביום ראשון בערב ואמר לכתבים \"נתמקד בשלום ולא במלחמה\". על קובה אמר: \"אם הם היו בונים נשק, בונים רחפנים, לא היינו מתייחסים לזה בקלות\". לפי הבית הלבן ארה״ב קרובה להסכם סחר; טראמפ צפוי להיפגש עם מנהיגי איטליה וצרפת ולסעוד עם שי ביום שלישי.",
+   "src": "CBS Miami",
+   "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
+   "time": "06:41"
+  },
+  {
+   "id": "2026-12-13-tillis-lutnick-nvidia",
+   "date": "2026-12-13",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "הסנטור טיליס: \"כל הדרכים מובילות ללוטניק\" בפרשת השבבים של Nvidia",
+   "body": "הסנטור הרפובליקני תום טיליס אמר ב-NBC שאם יוכח ששר המסחר הווארד לוטניק היה הגורם היחיד בממשל שהתנגד להכנסת Megaspeed לרשימה השחורה, הוא לא צריך להמשיך בתפקידו. לוטניק צפוי להעיד בפומבי בוועדת הבנקאות של הסנאט ביום חמישי.",
+   "src": "International Business Times (דרך Yahoo)",
+   "url": "https://www.yahoo.com/news/politics/articles/republican-senator-says-roads-lead-174317138.html",
+   "time": "19:43"
+  },
+  {
+   "id": "2026-12-14-futures-up-before-oracle",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "החוזים בוול סטריט עולים בכ-0.5% בפתיחת השבוע",
+   "body": "החוזה על ה-S&P 500 עלה ב-0.52% ל-7,105.50 נקודות, החוזה על הדאו ב-0.50% והחוזה על הנאסד״ק 100 ב-0.34%. בשבוע שעבר ירד ה-S&P 500 ב-2.7% והדאו ב-3.57%; Oracle מדווחת הערב אחרי הנעילה.",
+   "src": "GoodReturns",
+   "url": "https://www.goodreturns.in/news/us-stock-market-dow-jones-nasdaq-s-p-500-futures-on-monday-wall-street-weekly-outlook-december-14-18-1553525.html",
+   "time": "08:07"
+  },
+  {
+   "id": "2026-12-14-europe-open-banks-autos-puma",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neu",
+   "title": "אירופה נפתחה בעלייה קלה: הבנקים והרכב עולים, Puma צונחת ב-11%",
+   "body": "לפי Reuters, ה-STOXX 600 עלה ב-0.12% ל-644.47 נקודות, אחרי נעילה בשפל של שבועיים ביום שישי. מניות הבנקים עלו ב-0.5% ומניות הרכב ב-0.4%, עם BMW ב-2% ו-Continental ב-2.3%. Puma ירדה ב-11% אחרי שהזהירה מהפסד תפעולי גדול מהצפוי; ה-ECB צפוי להעלות ריבית ברבע נקודה ביום חמישי.",
+   "src": "Reuters (דרך Global Banking & Finance Review)",
+   "url": "https://www.globalbankingandfinance.com/european-shares-open-higher-strength-banks-autos-puma-falls/",
+   "time": "10:26"
+  },
+  {
+   "id": "2026-12-14-hong-kong-close-tech",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "הונג קונג ננעלה בעלייה של 0.47%; מדד הטכנולוגיה עלה ב-2%",
+   "body": "ההאנג סנג ננעל ב-22,332.37 נקודות ומדד Hang Seng Tech עלה ב-2.04%. Great Wall Motor זינקה ב-14.56% אחרי שקיבלה סובסידיות מס בחו״ל של כ-4.17 מיליארד יואן, ו-Geely עלתה ב-7.11% אחרי הסכמי הפצה חדשים בברזיל, בדרום קוריאה ובארגנטינה.",
+   "src": "Longbridge",
+   "url": "https://longbridge.com/en/news/308644329",
+   "time": "10:30"
+  },
+  {
+   "id": "2026-12-14-oil-rebounds-brent-85",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט מתאושש: הברנט ב-$85.80 אחרי השפל מאז אוגוסט",
+   "body": "הברנט עלה ל-$85.80 אחרי הירידה של יותר מ-6% ביום שישי. סעודיה ו-ADNOC הורידו את מחירי ינואר, והפוזיציות נטו לונג של הכסף המנוהל בברנט וב-WTI ירדו ל-185 מיליון חביות, הנמוך מאז יולי.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+   "time": "06:00"
+  },
+  {
+   "id": "2026-12-14-treasury-curve-flattest",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neg",
+   "title": "עקום התשואות האמריקני הכי שטוח מאז דצמבר 2025",
+   "body": "תשואת האג״ח לשנתיים עומדת על 4.76% ותשואת ה-10 שנים סביב 4.90%, פער של 12 נקודות בסיס בלבד. פער התשואה של אג״ח הזבל האמריקניות עלה ל-372 נקודות בסיס, שיא המחזור; ה-VIX ננעל ביום שישי ב-23.25.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+   "time": "06:00"
+  },
+  {
+   "id": "2026-12-14-ft-big-tech-chip-leasing",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "FT: ענקיות טכנולוגיה בוחנות חכירה של שבבים כשההשקעות עולות על התזרים",
+   "body": "לפי Financial Times, כמה מחברות הטכנולוגיה הגדולות בוחנות חכירה (ליסינג) של שבבים, משום שההשקעות ההוניות שלהן עולות על המזומנים שהן מייצרות.",
+   "src": "Newsquawk (לפי FT)",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-huawei-ascend-1mn",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "סין",
+   "tone": "neu",
+   "title": "Huawei: משלוחי שבבי ה-AI מדגם Ascend עברו מיליון יחידות ב-2026",
+   "body": "לפי Newsquawk, משלוחי שבבי Ascend של Huawei עברו השנה מיליון יחידות, מעל הציפיות. היו״ר התורן שו אמר שהוא צופה גידול פי עשרה במכירות בחמש השנים הקרובות, ושמגבלות ההיצע הן האתגר העיקרי.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-ge9x-seal-fix-new-approach",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "GE"
+   ],
+   "tag": "מוצרים",
+   "tone": "neg",
+   "title": "GE Aerospace משנה את הפתרון לבעיית האטם במנוע של ה-777X",
+   "body": "לפי Reuters, GE Aerospace הודיעה ביום ראשון שבדיקות הראו שהתיקון המקורי לאטם במנוע GE9X לא עומד בסטנדרטים, והיא עוברת לפתרון אחר; דובר Boeing אישר שהבדיקות לא תיקפו את התיקון. תוכנית ה-777X מאחרת בשש שנים, ו-Boeing רשמה בה חיובים של יותר מ-$15 מיליארד.",
+   "src": "Reuters (דרך Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/ge-aerospace-to-revise-engine-seal-design-for-boeing-777x-the-air-current-reports-5084214",
+   "time": "04:30"
+  },
+  {
+   "id": "2026-12-14-nvda-h3c-guarantee-cut",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "FT: ‏H3C הסינית תקצץ בחצי את הערבויות לרכישת שבבי Nvidia",
+   "body": "לפי Financial Times, יצרנית השרתים הסינית H3C תקטין את ערבות האשראי לחברות הבת שלה שקונות שבבי Nvidia ל-$1 מיליארד מאפריל 2027, מחצית מהיקפה הנוכחי, על רקע הידוק פיקוח היצוא האמריקני.",
+   "src": "Newsquawk (לפי FT)",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-rio-investor-day-asset-sales",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "RIO"
+   ],
+   "tag": "אסטרטגיה",
+   "tone": "pos",
+   "title": "Rio Tinto ביום המשקיעים: מכירת נכסים ב-$6 מיליארד ו-$1 מיליארד חיסכון נוסף",
+   "body": "Rio Tinto צופה לעבור את יעד החיסכון של $1.8 מיליארד ל-2026 ולהוסיף $1 מיליארד ב-2027. היא תמכור תשתיות חשמל ל-IFM ב-$3.5 מיליארד ול-GIP של BlackRock ב-$2.5 מיליארד, ו-60% מעסקי הבורט לפי שווי של $1.7 מיליארד. תחזית 2027: עפרות ברזל 358–383 מיליון טון ונחושת 890–980 אלף טון.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-azn-rhythm-wsj-130",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "AZN"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "WSJ: ‏AstraZeneca קרובה לרכישת Rhythm ב-$130 למניה",
+   "body": "לפי WSJ, AstraZeneca קרובה לעסקה לרכישת Rhythm Pharmaceuticals בשווי של יותר מ-$10.5 מיליארד, כ-$130 למניה במזומן ועוד תשלומים לפי אבני דרך, ואולי כבר השבוע. מניית AstraZeneca עלתה ב-1.3% במסחר המוקדם בלונדון.",
+   "src": "Newsquawk (לפי WSJ)",
+   "url": "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
+   "time": "09:40"
+  },
+  {
+   "id": "2026-12-14-stla-rbc-downgrade-toronto",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "STLA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "RBC מורידה את Stellantis ל-Underperform; קנדה: מפעל טורונטו יייצר רכבים חשמליים לאירופה",
+   "body": "RBC הורידה את ההמלצה על Stellantis ל-Underperform מ-Sector Perform. לפי Bloomberg, שר התעשייה של קנדה אמר שההסכם כולל הסבה של המפעל המושבת בטורונטו לייצור רכבים חשמליים שיימכרו באירופה, ו-Stellantis תחזיק בו לפחות עד סוף 2029.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-hln-ceo-succession-ft",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "HLN"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "FT: ‏Haleon בוחנת מחליפים למנכ״ל בריאן מקנמרה",
+   "body": "לפי Financial Times, Haleon בוחנת מועמדים פנימיים וחיצוניים להחלפת המנכ״ל בריאן מקנמרה ב-2027, אם הצמיחה לא תשתפר.",
+   "src": "Newsquawk (לפי FT)",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-ryanair-apexx-breach",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "RYAAY"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "Ryanair: פרטים של 500 אלף לקוחות נגנבו בפריצה ל-APEXX",
+   "body": "Ryanair מסרה שפרטים אישיים של 500 אלף לקוחות נגנבו בפריצה לספקית התשלומים APEXX; לדבריה לא נחשפו פרטי תשלום או דרכונים. לפי FT, הפריצות פגעו גם ב-Jet2 וב-Wizz Air, ובסך הכול ביותר מ-575 אלף לקוחות.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-fms-rejects-viceroy",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "FMS"
+   ],
+   "tag": "משפטי",
+   "tone": "neu",
+   "title": "Fresenius Medical Care דוחה את דוח השורט של Viceroy",
+   "body": "Fresenius Medical Care דחתה את הדוח של Viceroy Research וכינתה אותו תמונה \"מעוותת\". המניה עלתה ב-1.2% במסחר המוקדם בגרמניה.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/european-equity-pre-market-summary---14th-december-2026-european-bourses-essentially-flat-while-us-equity-futures-gain",
+   "time": "09:40"
+  },
+  {
+   "id": "2026-12-14-meta-sunday-outage",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "META"
+   ],
+   "tag": "תקלות",
+   "tone": "neg",
+   "title": "תקלה ב-Instagram,‏ Facebook ו-WhatsApp פגעה באלפי משתמשים בארה״ב",
+   "body": "לפי Downdetector, אלפי משתמשים בארה״ב דיווחו ביום ראשון על תקלות ב-Instagram,‏ Facebook,‏ Muse ו-WhatsApp. ‏Meta מסרה שהיא בודקת את התקלה.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-msft-azure-outage-sunday",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "תקלות",
+   "tone": "neg",
+   "title": "תקלה עולמית ב-Azure של Microsoft; החברה: \"לא מתקפת סייבר\"",
+   "body": "התקלה החלה ביום ראשון בסביבות 12:30 שעון ניו יורק ופגעה ב-Azure Storage ובשירותים שתלויים בו בארה״ב, בקנדה, באירופה ובאוסטרליה. Microsoft מסרה שלא מדובר במתקפת סייבר; לפי WSJ, הגורם היה כשל של רכיב Host Agent בשרתים. לפי Microsoft, כ-80% מהמכונות הווירטואליות שנפגעו שוחזרו; IndiGo דיווחה על מאות טיסות שבוטלו.",
+   "src": "Parade",
+   "url": "https://parade.com/news/microsoft-azure-global-outage-cyberattack-december-2026",
+   "time": "07:07"
+  },
+  {
+   "id": "2026-12-14-ant-coverage-initiations",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "בנקי ההשקעות מתחילים לסקר את Anthropic: Goldman ב-$164,‏ Morgan Stanley ב-$175",
+   "body": "Goldman Sachs פתחה סיקור בהמלצת Buy ויעד של $164, ו-Morgan Stanley בהמלצת Overweight ויעד של $175. גם TD Cowen ($175),‏ Jefferies ($165),‏ Cantor Fitzgerald ($160),‏ RBC ($154) ו-Bernstein ($140) פתחו בהמלצה חיובית; המניה נסחרה סביב $121.64.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-initiates-anthropic-stock-with-buy-rating-164-target-93CH-5084504",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-14-wat-jpm-upgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "WAT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "J.P. Morgan מעלה את Waters ל-Overweight ואת היעד ל-$570",
+   "body": "J.P. Morgan העלתה את Waters מ-Neutral ל-Overweight והעלתה את היעד מ-$470 ל-$570, בנימוק של התקדמות במיזוג עסקי מדעי החיים של BD: יעד סינרגיית העלויות של $200 מיליון הושג שנים לפני הזמן. המניה נסחרה סביב $461.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/waters-corp-stock-rating-upgraded-by-jpmorgan-on-bd-ls-integration-progress-93CH-5084602",
+   "time": "10:28"
+  },
+  {
+   "id": "2026-12-14-mtb-baird-upgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "MTB"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Baird מעלה את M&T Bank ל-Outperform עם יעד של $250",
+   "body": "Baird העלתה את M&T Bank מ-Neutral ל-Outperform ויעד של $250, בנימוק של תמחור אטרקטיבי (כ-9 פעמים הרווח הצפוי ל-2027) ויצירת הון חזקה שתתמוך ברכישות חוזרות ובדיבידנדים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/mt-bank-stock-rating-upgraded-by-baird-to-outperform-on-valuation-capital-strength-93CH-5084491",
+   "time": "09:24"
+  },
+  {
+   "id": "2026-12-14-avtr-jpm-downgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "AVTR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "J.P. Morgan מורידה את Avantor ל-Underweight ואת היעד ל-$13",
+   "body": "J.P. Morgan הורידה את Avantor מ-Neutral ל-Underweight וקיצצה את היעד מ-$17 ל-$13, בנימוק של יעד צמיחה אורגנית של 3%–5% מ-2028 שנמוך מהמתחרות ושנת 2027 של צמיחה מתונה. המניה נסחרה סביב $13.40.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/avantor-stock-rating-cut-to-underweight-by-jpmorgan-on-growth-concerns-93CH-5084598",
+   "time": "10:22"
+  },
+  {
+   "id": "2026-12-14-iex-jpm-initiate-neutral",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "IEX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "J.P. Morgan פותחת סיקור על IDEX בהמלצת Neutral ויעד של $242",
+   "body": "לפי J.P. Morgan, שלושת תחומי הצמיחה של IDEX (מרכזי נתונים, שבבים וחלל וביטחון) הם כ-20% מההכנסות וצמחו בכ-50% מתחילת השנה, ושאר העסקים צומחים בשיעור חד-ספרתי נמוך. הבנק צופה רווח למניה של $10.16 ב-2027, מול קונצנזוס של $9.83.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/idex-stock-gets-neutral-rating-242-price-target-from-jpmorgan-93CH-5084409",
+   "time": "08:47"
+  },
+  {
+   "id": "2026-12-14-mgee-jpm-downgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "MGEE"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "J.P. Morgan מורידה את MGE Energy ל-Underweight",
+   "body": "J.P. Morgan הורידה את MGE Energy מ-Neutral ל-Underweight וקיצצה את היעד מ-$78 ל-$76, בנימוק של תמחור גבוה ביחס לפוטנציאל התשואה. המניה נסחרה סביב $76.73.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/mge-energy-stock-rating-cut-by-jpmorgan-on-valuation-concerns-93CH-5011562",
+   "time": "09:06"
+  },
+  {
+   "id": "2026-12-14-slde-ms-upgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "SLDE"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Morgan Stanley מעלה את Slide Insurance ל-Overweight",
+   "body": "Morgan Stanley העלתה את Slide Insurance מ-Equalweight ל-Overweight והעלתה את היעד מ-$27 ל-$28, בנימוק של צמיחה מהירה מהמתחרות ומכפיל של כ-6.5 על הרווח הצפוי. המניה נסחרה סביב $24.22.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/slide-insurance-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5084590",
+   "time": "10:08"
+  },
+  {
+   "id": "2026-12-14-apo-melrose-airframes",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "APO"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "FT: ‏Apollo בוחנת הצעה לחטיבת מבני המטוסים של Melrose",
+   "body": "לפי Financial Times, Apollo ו-CVC בוחנות כל אחת בנפרד הצעה לרכישת חטיבת מבני המטוסים של Melrose Industries הבריטית, ו-MTU Aero Engines מחוזרת לגבי עסקי המנועים.",
+   "src": "Newsquawk (לפי FT)",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-asml-supplier-china-list",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "ASML"
+   ],
+   "tag": "סין",
+   "tone": "pos",
+   "title": "סין מוציאה ספקית של ASML מרשימת פיקוח היצוא",
+   "body": "משרד המסחר הסיני מוציא את Sindlhauser Materials, ספקית של ASML, מרשימת פיקוח היצוא שלו.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-aeg-ubs-upgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "AEG"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS מעלה את Aegon להמלצת Buy",
+   "body": "UBS העלתה את ההמלצה על Aegon מ-Neutral ל-Buy.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-14-eqnr-gerdes-upgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "EQNR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Gerdes מעלה את Equinor להמלצת Buy",
+   "body": "בית ההשקעות Gerdes העלה את ההמלצה על Equinor מ-Neutral ל-Buy.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+   "time": "10:50"
+  },
+  {
    "id": "2026-12-14-asia-close-nikkei-kospi",
    "date": "2026-12-14",
    "t": [],
