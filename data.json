@@ -133656,6 +133656,21 @@
  },
  "news": [
   {
+   "id": "2026-12-14-hims-barclays",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "HIMS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Hims & Hers יורדת בכ-6% אחרי ש-Barclays הורידה את ההמלצה ל-Equal Weight",
+   "body": "Barclays הורידה את ההמלצה על Hims & Hers מ-Overweight ל-Equal Weight וקיצצה את מחיר היעד מ-$35 ל-$14, בטענה שהתחרות הגוברת עלולה לפגוע ביציבות הצמיחה. המניה ירדה לשפל מאז מאי 2024.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=d7fb7f4aa46c6a0c185eb260abb8d883fdfd22edceb87db239aa9b984e9db08c",
+   "time": "18:07"
+  },
+  {
    "id": "2026-12-14-g20-family-photo-modi",
    "date": "2026-12-14",
    "t": [],
