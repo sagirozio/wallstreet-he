@@ -133382,6 +133382,21 @@
  },
  "news": [
   {
+   "id": "2026-12-14-net-ai-cpu-deal",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "NET"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Cloudflare חתמה על עסקה של $8.6 מיליארד עם חברת AI אמריקנית; המניה עולה במסחר המאוחר",
+   "body": "לפי Yahoo Finance, ההסכם לשבע שנים כולל התחייבות של $7.9 מיליארד לתשתית מחשוב מבוססת מעבדי CPU ויותר מ-$750 מיליון לשירותי הענן של Cloudflare; שם הלקוח לא נמסר. החברה צופה לספק כ-45% מהקיבולת עד סוף הרבעון השני של 2027. המניה עלתה בכ-4% במסחר המאוחר.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-stock-rises-4-8-220135890.html",
+   "time": "00:01"
+  },
+  {
    "id": "2026-12-14-close-banks-reverse",
    "date": "2026-12-14",
    "t": [
