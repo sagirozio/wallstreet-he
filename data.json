@@ -46646,7 +46646,7 @@
   }
  ],
  "overview": {
-  "asOf": "14.12.2026 · 16:15",
+  "asOf": "14.12.2026 · 16:35",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -46712,7 +46712,7 @@
    {
     "h": "מסחר מקדים: Bristol Myers צונחת, ביוטק עולות",
     "tone": "neu",
-    "t": "Bristol Myers יורדת בכ-8% אחרי שמילווקסיאן נכשלה בניסוי שלב 3 במניעת שבץ חוזר; Legend Biotech ו-Oruka עולות בכ-12%–13% על נתונים קליניים, Expro עולה אחרי עסקת $3.5 מיליארד עם Baker Hughes, ו-HP יורדת כ-3% אחרי הורדת המלצה של JPMorgan."
+    "t": "Bristol Myers יורדת בכ-8% אחרי שמילווקסיאן נכשלה בניסוי שלב 3 במניעת שבץ חוזר; Boeing יורדת בכ-4% על רקע בעיית האטם במנוע ה-777X; Legend Biotech ו-Oruka עולות בכ-12%–13% על נתונים קליניים, Expro עולה אחרי עסקת $3.5 מיליארד עם Baker Hughes, ו-HP יורדת כ-3% אחרי הורדת המלצה של JPMorgan."
    },
    {
     "h": "התשואות עולות לפני ה-PPI",
@@ -46799,7 +46799,7 @@
    "from": 18.21,
    "note": "המדד ירד ל-23.25 מ-26.23 ביום חמישי (‎-2.98 נקודות), עם ההתאוששות בנאסד״ק ובשבבים; ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612141615,
+  "rev": 202612141635,
   "market": {
    "note": "סגירה ביום שישי, 11.12.2026: הנאסד״ק התאושש בהובלת השבבים, אחרי הירידה של כ-3% ביום חמישי, והדאו נסגר בירידה קלה. Broadcom עלתה ב-8.7% וחברות התעופה זינקו עם ירידה של 6% בברנט ל-$84.77, ומניות האנרגיה ירדו. בשבוע כולו ירדו הדאו וה-S&P 500 בכ-3% והנאסד״ק בכ-2.5%, השבוע הגרוע מאז 20 בנובמבר. תשואת ה-10 שנים ירדה ל-4.89% מ-5.08% לפני שבוע. לפי AP ו-Yahoo Finance.",
    "idx": [
@@ -133655,6 +133655,51 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-14-ba-777x-seal",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "BA"
+   ],
+   "tag": "תעשייה",
+   "tone": "neg",
+   "title": "Boeing יורדת בכ-4% במסחר המקדים על רקע שינוי בפתרון לבעיית האטם במנוע ה-777X",
+   "body": "לפי The Fly, המניה יורדת בכ-4% אחרי דיווח של Reuters ש-GE Aerospace מתכננת לשנות את הגישה לתיקון בעיית האטם במנוע ה-GE9X של ה-777X.",
+   "src": "The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/morning-movers-bristol-myers-dips-after-trial-misses-primary-endpoint-thefly-news",
+   "time": "15:55"
+  },
+  {
+   "id": "2026-12-14-gev-citi-upgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "GEV"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Citi מעלה את GE Vernova ל-Buy; המניה עולה בכ-2% במסחר המקדים",
+   "body": "Citi העלתה את ההמלצה על GE Vernova ל-Buy וקבעה יעד מחיר של $988 (לעומת $1,000 קודם), לפי The Fly.",
+   "src": "The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/morning-movers-bristol-myers-dips-after-trial-misses-primary-endpoint-thefly-news",
+   "time": "15:55"
+  },
+  {
+   "id": "2026-12-14-fcx-wells-downgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "FCX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את Freeport-McMoRan ל-Equal Weight; המניה יורדת בכ-2% במסחר המקדים",
+   "body": "Wells Fargo הורידה את ההמלצה ל-Equal Weight והורידה את יעד המחיר ל-$50 מ-$79, לפי The Fly.",
+   "src": "The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/morning-movers-bristol-myers-dips-after-trial-misses-primary-endpoint-thefly-news",
+   "time": "15:55"
+  },
   {
    "id": "2026-12-14-xpro-bkr-ssps",
    "date": "2026-12-14",
