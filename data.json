@@ -133361,6 +133361,48 @@
  },
  "news": [
   {
+   "id": "2026-12-13-boj-tankan-27",
+   "date": "2026-12-13",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "pos",
+   "title": "סקר הטנקן ביפן: מדד היצרנים הגדולים עלה ל-27+, הגבוה מאז 1991",
+   "body": "לפי סקר הטנקן של הבנק המרכזי של יפן, מדד הסנטימנט של היצרנים הגדולים עלה ל-27+ ברבעון הרביעי מ-24+ בספטמבר, מעל התחזית של 26+, ומדד הענפים שאינם תעשייה עלה ל-36+. החברות הגדולות מתכננות להגדיל את ההשקעות ב-11.4% בשנת הכספים, והפרסום מגיע לפני החלטת הריבית ביום שישי, שבה צפויה העלאה ל-1.5%.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/",
+   "time": "02:02"
+  },
+  {
+   "id": "2026-12-13-bkr-ssps-expro",
+   "date": "2026-12-13",
+   "k": "stock",
+   "t": [
+    "BKR"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Baker Hughes מוכרת את פעילות ציוד הלחץ התת-ימי ל-Expro בכ-$3.5 מיליארד",
+   "body": "Baker Hughes הודיעה שתמכור ל-Expro את חטיבת Subsea & Surface Pressure Systems בכ-$3.5 מיליארד, כ-7 פעמים ה-EBITDA הצפוי של החטיבה ל-2026. התמורה כוללת כ-$1.925 מיליארד במזומן, מניות בכורה בשווי $350 מיליון וכ-98.9 מיליון מניות Expro (כ-47% מהחברה המאוחדת); ההשלמה צפויה במחצית השנייה של 2027.",
+   "src": "Baker Hughes (הודעה לעיתונות)",
+   "url": "https://finance.yahoo.com/energy/articles/baker-hughes-advances-portfolio-transformation-003000333.html",
+   "time": "02:30"
+  },
+  {
+   "id": "2026-12-13-ba-777x-sun-phuquoc",
+   "date": "2026-12-13",
+   "k": "stock",
+   "t": [
+    "BA"
+   ],
+   "tag": "הזמנות",
+   "tone": "pos",
+   "title": "Bloomberg: חברת התעופה הווייטנאמית Sun PhuQuoc חתמה על עד 20 מטוסי 777X של Boeing",
+   "body": "לפי Bloomberg, Sun PhuQuoc Airways מקבוצת Sun Group חתמה על עסקה לרכישת עד 20 מטוסי Boeing 777X, בשווי מדווח של כ-$19.5 מיליארד. Boeing והחברה לא אישרו את העסקה בפומבי; היא מצטרפת להתחייבות מפברואר לעד 40 מטוסי 787-9.",
+   "src": "Bloomberg דרך KhanList",
+   "url": "https://khanlist.com/story/boeing-lands-up-to-20-777x-orders-from-vietnamese-startup-bb561823",
+   "time": "22:10"
+  },
+  {
    "id": "2026-12-13-futures-open-up",
    "date": "2026-12-13",
    "t": [],
