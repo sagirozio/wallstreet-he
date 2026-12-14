@@ -133361,6 +133361,18 @@
  },
  "news": [
   {
+   "id": "2026-12-14-asia-close-nikkei-kospi",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "טוקיו וסיאול נסגרו בעלייה: הניקיי עלה ב-1.94%, SoftBank קפצה ב-5.85%",
+   "body": "מדד הניקיי 225 ננעל ב-58,683.56 נקודות והקוספי עלה ב-1.32% ל-5,131.25, אחרי שהעליות צומצמו לעומת תחילת המסחר. SK Hynix עלתה ב-2.23% ו-Samsung Electronics ירדה ב-0.23%.",
+   "src": "HK MoneyClub",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-close-higher-kospi-gains-1-32-nikkei-225-rises-nearly-2-softbank-jumps-nearly-6/",
+   "time": "08:58"
+  },
+  {
    "id": "2026-12-13-trump-saudi-khalid-g20",
    "date": "2026-12-13",
    "t": [],
