@@ -133361,6 +133361,18 @@
  },
  "news": [
   {
+   "id": "2026-12-13-asia-open-nikkei-kospi-chips",
+   "date": "2026-12-13",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה נפתחה בעלייה: הניקיי והקוספי עולים ביותר מ-2%, SoftBank מזנקת בכ-10%",
+   "body": "לפי TradingKey, מדד הניקיי 225 עלה ב-2.15% ל-58,802.56 נקודות והקוספי ב-2.22% ל-5,176.65 נקודות, על רקע התאוששות במניות השבבים אחרי שמדד השבבים של פילדלפיה עלה ביום שישי ביותר מ-4%. SK Hynix עלתה ב-3% ו-Samsung Electronics ב-1.53%; SoftBank Group עלתה ב-9.95%, ולפי הדיווח העלייה באה אחרי דיווחים שמכרה את SkyVault זמן קצר אחרי שרכשה אותה.",
+   "src": "TradingKey",
+   "url": "https://www.newsbreak.com/tradingkey-331884976/5068109039193-japan-south-korea-stocks-open-higher-kospi-nikkei-225-jump-over-2-as-softbank-surges-nearly-10",
+   "time": "02:31"
+  },
+  {
    "id": "2026-12-13-boj-tankan-27",
    "date": "2026-12-13",
    "t": [],
