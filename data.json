@@ -133656,6 +133656,21 @@
  },
  "news": [
   {
+   "id": "2026-12-14-ant-cash-burn",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "חתמי ההנפקה של Anthropic ממליצים על קנייה, אך צופים שריפת מזומנים של כ-$60 מיליארד ב-2027",
+   "body": "לפי Yahoo Finance, ‏Citi (‏Buy, יעד $185) צופה שיא של כ-$64 מיליארד בתזרים מזומנים חופשי שלילי ב-2027 ו-TD Cowen (‏Buy, יעד $175) כ-$61 מיליארד; Bank of America (‏Buy, יעד $148) צופה שהפער יצטמצם מ-$60 מיליארד ב-2027 ל-$12 מיליארד ב-2029, ו-Morgan Stanley (‏Overweight, יעד $175) צופה תזרים חיובי ב-2029.",
+   "src": "Yahoo Finance",
+   "url": "https://www.aol.com/articles/anthropics-ipo-banks-bullish-despite-155328000.html",
+   "time": "17:53"
+  },
+  {
    "id": "2026-12-14-banks-drag-midday",
    "date": "2026-12-14",
    "t": [
