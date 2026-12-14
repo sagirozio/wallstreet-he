@@ -4103,7 +4103,7 @@ function ocBig(box,on){ box._big=!!on; const full=box._big;   /* the enlarge but
   if(full!==!!box._full){ box._full=full; if(full) box._y=null;   /* full screen opens with the automatic price scale */
     box.classList.toggle('full',full); const any=!!document.querySelector('.ocbox.full'), de=document.documentElement; de.classList.toggle('ocfull',any);
     for(let e=box.parentElement;e&&e!==document.body;e=e.parentElement) e.classList.toggle('ocup',full);   /* an ancestor that stacks on its own (the sticky pane of the lists page) would keep the chart under the side menu and the top bar */
-    try{ if(full&&de.requestFullscreen&&!document.fullscreenElement){ OCFS=1; de.requestFullscreen({navigationUI:'hide'}).catch(()=>{ OCFS=0; }); } else if(!any&&OCFS&&document.fullscreenElement){ OCFS=0; document.exitFullscreen().catch(()=>{}); } }catch(e){} }
+    try{ if(full&&de.requestFullscreen&&!document.fullscreenElement&&!/Mac/.test(navigator.platform||'')){   /* a Mac in browser full screen drops its menu bar over the chart's toolbar when the pointer goes up: there the chart fills the window only */ OCFS=1; de.requestFullscreen({navigationUI:'hide'}).catch(()=>{ OCFS=0; }); } else if(!any&&OCFS&&document.fullscreenElement){ OCFS=0; document.exitFullscreen().catch(()=>{}); } }catch(e){} }
   try{ ocLsRender(box); }catch(e){}
   if(box._g) ocDraw(box); if(!full&&!on) try{ box.scrollIntoView({block:'nearest'}); }catch(_){}
   if(!full&&box.id==='ocFly'){ box.remove(); OCFL=null; return; }   /* the flip-through chart lives only while it is open */
