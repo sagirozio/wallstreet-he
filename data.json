@@ -133656,6 +133656,57 @@
  },
  "news": [
   {
+   "id": "2026-12-14-trump-iran-offensive",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neg",
+   "title": "טראמפ: ארה״ב עשויה לחזור למתקפה נגד איראן; מכלית נפגעה ליד מצר הורמוז",
+   "body": "לפי Gulf News אמר טראמפ שארה״ב \"עשויה לעבור להתקפה ולסיים את הכול\", ושיטיל וטו על חוק ביטחון שמגביל פעולות צבאיות נגד איראן; על איראן אמר: \"אין להם נפט, אין להם כסף\". לפי UKMTO מכלית שיצאה דרך מצר הורמוז נפגעה מפגיע לא מזוהה כ-11 מייל ימי מצפון-מזרח ללימה שבעומאן ועלתה באש, ללא נפגעים.",
+   "src": "Gulf News, UKMTO",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+   "time": "04:05"
+  },
+  {
+   "id": "2026-12-14-trump-india-very-close",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ארה״ב \"קרובה מאוד\" להסכם סחר עם הודו",
+   "body": "טראמפ אמר לכתבים עם נחיתתו במיאמי ביום ראשון בערב שארה״ב \"מתקרבת מאוד\" להסכם סחר עם הודו. הוא לא פירט אילו סוגיות נותרו פתוחות ולא אמר מתי ייחתם ההסכם.",
+   "src": "Morung Express",
+   "url": "https://www.morungexpress.com/trump-says-us-very-close-to-india-trade-deal",
+   "time": "07:32"
+  },
+  {
+   "id": "2026-12-14-greer-vietnam-zero-tariffs",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "pos",
+   "title": "גריר: וייטנאם תבטל את המכסים על מוצרי תעשייה אמריקניים",
+   "body": "נציג הסחר ג׳יימיסון גריר אמר ב-Fox News Sunday שבמסגרת ההסכם וייטנאם תוריד לאפס את המכסים על מוצרי תעשייה אמריקניים ועל כמעט כל המוצרים החקלאיים. טראמפ צפוי לחתום על ההסכם עם נשיא וייטנאם טו לאם היום בפסגת ה-G20.",
+   "src": "The Tribune (לפי Reuters)",
+   "url": "https://www.tribuneindia.com/news/usa-news/vietnam-to-scrap-tariffs-on-us-industrial-goods-to-zero-says-ustr-as-trump-set-to-sign-trade-deal-with-hanoi-at-g20",
+   "time": "21:32"
+  },
+  {
+   "id": "2026-12-14-rytm-astrazeneca-talks",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "RYTM"
+   ],
+   "tag": "מיזוגים",
+   "tone": "pos",
+   "title": "Rhythm עלתה עד 7.3% במסחר הלילה על רקע דיווח על רכישה בידי AstraZeneca",
+   "body": "לפי WSJ, בציטוט Bloomberg, ‏AstraZeneca קרובה לרכוש את Rhythm בכ-$130 למניה במזומן ועוד זכות מותנית, בעסקה שעשויה לעלות על $10.5 מיליארד; באוקטובר הוצעו כ-$124 למניה. התרופה המובילה של Rhythm היא Imcivree להשמנה נדירה; AstraZeneca סירבה להגיב.",
+   "src": "Bloomberg (לפי WSJ)",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/14/astrazeneca-eyes-obesity-market-push-with-us-10-5bil-rhythm-deal",
+   "time": "05:38"
+  },
+  {
    "id": "2026-12-14-cook-hearing-today",
    "date": "2026-12-14",
    "t": [],
