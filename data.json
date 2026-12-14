@@ -133656,6 +133656,35 @@
  },
  "news": [
   {
+   "id": "2026-12-14-senators-nvidia-licenses",
+   "date": "2026-12-14",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Washington Post: סנאטורים משני המפלגות ידרשו מלוטניק לבטל את רישיונות היצוא של Nvidia לסין",
+   "body": "לפי הדיווח, קבוצה דו-מפלגתית בהובלת הסנאטורית אליזבת וורן מכינה מכתב שדורש לבטל את רישיונות Nvidia למכירת שבבי AI לסין ולדרום-מזרח אסיה ולחקור חברות שחשודות בהעברת שבבים לגורמים אסורים. המכתב עדיין בטיוטה; ביטול רישיון מחייב החלטה של הלשכה לתעשייה ולביטחון במשרד המסחר. לוטניק יעיד ביום חמישי בוועדת הבנקאות של הסנאט.",
+   "src": "MLQ.ai (לפי Washington Post)",
+   "url": "https://mlq.ai/news/senators-to-press-lutnick-to-revoke-nvidias-china-chip-export-licenses/",
+   "time": "17:35"
+  },
+  {
+   "id": "2026-12-14-rklb-viasat-equatys",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "RKLB"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Rocket Lab תבנה 160 פלטפורמות לוויין ל-Viasat בחוזה של $591 מיליון",
+   "body": "Viasat בחרה ב-Rocket Lab לבנות 160 פלטפורמות לוויין לקונסטלציה של Equatys, מיזם משותף של Viasat ו-Space42 לשירותי סלולר ישירים מהלוויין. לפי החברה, אופציות ליחידות נוספות עשויות להוסיף כ-$1 מיליארד; לפי Investing.com, המניה עלתה כ-2.5% במסחר המקדים.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html",
+   "time": "15:30"
+  },
+  {
    "id": "2026-12-14-usar-offering",
    "date": "2026-12-14",
    "k": "stock",
