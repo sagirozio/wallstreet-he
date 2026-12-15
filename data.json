@@ -133359,6 +133359,32 @@
  },
  "news": [
   {
+   "id": "2026-12-15-bitcoin-44k-liquidations",
+   "date": "2026-12-15",
+   "t": [
+    "COIN"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין ירד לשפל של תשעה ימים סביב $44,000; חיסולי פוזיציות של כ-$646 מיליון",
+   "body": "הביטקוין ירד ב-7.3% ב-24 שעות לכ-$44,044, הרמה הנמוכה מאז 5 בדצמבר. לפי Coinglass חוסלו פוזיציות ממונפות בכ-$646 מיליון, ולפי Farside קרנות הביטקוין הנסחרות בארה״ב רשמו ב-14 בדצמבר פדיונות נטו של $289 מיליון, יום שלישי ברציפות.",
+   "src": "Crypto Reporter",
+   "url": "https://www.crypto-reporter.com/news/bitcoin-slides-to-44000-nine-day-low-amid-equities-sell-off-and-etf-outflows-134439/",
+   "time": "21:10"
+  },
+  {
+   "id": "2026-12-15-europe-close-banks",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה ננעלה בירידה של 1.2%; הבנקים צנחו ב-2.6% לשפל של חצי שנה",
+   "body": "מדד ה-Stoxx 600 ירד ב-1.2% ל-634.71 נקודות, הנעילה הנמוכה מזה כמעט שלושה שבועות, והדאקס ירד ב-0.9%. מניות הבנקים הובילו את הירידות: National Bank of Greece ו-Alpha Bank ירדו בכ-8%, ו-Lloyds ו-Barclays בכמעט 2%.",
+   "src": "The Irish Times",
+   "url": "https://irishtimes.com/business/2026/12/15/european-shares-drop-more-than-1-on-bank-sector-losses",
+   "time": "19:57"
+  },
+  {
    "id": "2026-12-15-williams-further-tightening",
    "date": "2026-12-15",
    "t": [],
