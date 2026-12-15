@@ -133403,6 +133403,18 @@
  },
  "news": [
   {
+   "id": "2026-12-14-asia-kospi-taiwan-deepen",
+   "date": "2026-12-14",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "הקוספי צונח ב-3.75% והטאיוואני ב-2.5%; הדולר בשיא מול המטבעות העיקריים",
+   "body": "לפי FXStreet, הקוספי ירד ב-3.75% לשפל מאז 27 בנובמבר, עם ירידה של 3.65% ב-SK Hynix ו-2.7% ב-Samsung Electronics; מדד טאיוואן ירד ב-2.5% והניקיי ב-0.85%. לפי Reuters, הדולר בשיא מול המטבעות העיקריים והין קרוב ל-161.9 לדולר, בעוד החוזים על ה-S&P 500 עולים ב-0.3% ועל הנאסד״ק ב-0.5%.",
+   "src": "FXStreet; Reuters (Business Recorder)",
+   "url": "https://www.fxstreet.com/news/asian-stocks-slide-on-ai-concerns-and-fed-rate-hike-bets-kospi-leads-losses-202612150421",
+   "time": "06:21"
+  },
+  {
    "id": "2026-12-14-asia-deepens-kospi",
    "date": "2026-12-14",
    "t": [
