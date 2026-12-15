@@ -133403,6 +133403,21 @@
  },
  "news": [
   {
+   "id": "2026-12-15-futures-up-08-bitcoin-44k",
+   "date": "2026-12-15",
+   "t": [
+    "ORCL",
+    "COIN"
+   ],
+   "tag": "שוק",
+   "tone": "pos",
+   "title": "החוזים על ה-S&P 500 עולים ב-0.8%; הביטקוין יורד ל-$44,300",
+   "body": "לפי Bloomberg, החוזים על ה-S&P 500 עלו ב-0.8% ועל הנאסד״ק 100 ב-0.7%, ו-Oracle עלתה בכמעט 2% במסחר הלילי. מנגד, החוזים על ה-Euro Stoxx 50 ירדו ב-0.5%, תשואת ה-10 שנים עלתה ל-4.86%, והביטקוין ירד ב-4.5% ל-$44,292.",
+   "src": "Bloomberg (swissinfo)",
+   "url": "https://www.swissinfo.ch/eng/us-futures-rebound-on-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
+   "time": "08:09"
+  },
+  {
    "id": "2026-12-14-kospi-close-below-5000",
    "date": "2026-12-14",
    "t": [],
