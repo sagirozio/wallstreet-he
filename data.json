@@ -133403,6 +133403,434 @@
  },
  "news": [
   {
+   "id": "2026-12-15-azn-rhythm-11bn",
+   "date": "2026-12-15",
+   "t": [
+    "AZN",
+    "RYTM"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "AstraZeneca תרכוש את Rhythm Pharmaceuticals ב-$11.2 מיליארד",
+   "body": "לפי Investing.com, AstraZeneca הודיעה ביום שלישי על רכישת Rhythm תמורת $128 למניה, פרמיה של 48% על מחיר הסגירה ב-3 בנובמבר, יום לפני הדיווחים הראשונים על העסקה. הסכום כולל זכות ערך מותנית (CVR) של $1.1 מיליארד שקשורה לאבני דרך בפיתוח. ל-Rhythm, שמתמחה בהשמנה חמורה ובמחלות מטבוליות נדירות, יש תרופה מאושרת להשמנה היפותלמית נרכשת.",
+   "src": "Investing.com (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-acquire-rare-disease-drugmaker-081400419.html",
+   "time": "10:14"
+  },
+  {
+   "id": "2026-12-15-europe-opens-lower",
+   "date": "2026-12-15",
+   "t": [
+    "NVDA",
+    "ORCL"
+   ],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה נפתחת בירידות: ה-Stoxx 600 יורד ב-0.3%, הדאקס ב-0.4%",
+   "body": "לפי Investing.com, ה-CAC 40 ירד ב-0.3%, ה-IBEX ב-0.2% וה-FTSE 100 לא השתנה, על רקע החששות סביב הוצאות ה-AI אחרי הדוח של Oracle. ה-Stoxx 600 נמצא כ-3.7% מתחת לשיא של אמצע נובמבר. ביום חמישי צפויים ה-ECB והבנק המרכזי של אנגליה להעלות את הריבית ב-0.25%.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587",
+   "time": "10:13"
+  },
+  {
+   "id": "2026-12-15-uk-unemployment-47",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "בריטניה: האבטלה עלתה ל-4.7%; השכר הריאלי ירד לראשונה מאז 2023",
+   "body": "לפי נתוני ה-ONS לשלושת החודשים עד אוקטובר, האבטלה עלתה ל-4.7% מ-4.6%, והשכר הרגיל עלה ב-3.4% בשנה, לעומת 3.6% בקריאה הקודמת. בניכוי אינפלציה (CPIH) השכר הרגיל ירד ב-0.2%, החולשה הגדולה מאז מאי 2023. החלטת הריבית של הבנק המרכזי של אנגליה ביום חמישי.",
+   "src": "stockanalysis.com",
+   "url": "https://stockanalysis.com/news/uk-unemployment-and-wages-october-2026/",
+   "time": "09:51"
+  },
+  {
+   "id": "2026-12-15-ppi-preview",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "מדד המחירים ליצרן (PPI) לנובמבר מתפרסם היום ב-15:30; הצפי לירידה של 0.2%",
+   "body": "לפי Unusual Whales, הצפי למדד הכללי הוא ירידה של 0.2% בחודש (קודם: עלייה של 0.3%), ולמדד הליבה עלייה של 0.2% (קודם: 0.3%). המכירות הקמעונאיות לנובמבר יתפרסמו מחר, עם צפי ל-0.0%. ב-Polymarket הסיכוי להעלאת ריבית של 0.25% בפד בינואר עמד ביום ראשון על 77%.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-15-gold-silver-copper-fall",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "סחורות",
+   "tone": "neg",
+   "title": "הזהב ירד ב-1.8% והכסף ב-4.3%; הנחושת ירדה ב-2.3%",
+   "body": "לפי Saxo, הזהב ירד ביום שני ל-$3,665 לאונקיה, הכסף ל-$41.93 והנחושת בלונדון ל-$11,649.5 לטון, בזמן שמדד הדולר עלה ב-0.29%. מחיר הגז הטבעי באירופה ירד ביותר מ-6%, אל מתחת ל-€70 למגה-וואט-שעה.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-15-december-2026-15122026",
+   "time": "07:34"
+  },
+  {
+   "id": "2026-12-15-curve-2s10s-two-year-low",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neu",
+   "title": "הפער בין תשואות השנתיים וה-10 שנים ירד לשפל של שנתיים",
+   "body": "לפי Saxo, התשואות ירדו ביום שני ב-0.04%–0.05%: ה-10 שנים ל-4.845%, השנתיים ל-4.715% וה-30 שנה ל-5.23%. הפער בין השנתיים ל-10 שנים ירד אל מתחת ל-0.15%, הנמוך בשנתיים.",
+   "src": "Saxo",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-15-december-2026-15122026",
+   "time": "07:34"
+  },
+  {
+   "id": "2026-12-15-saudi-output-drop",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "תפוקת הנפט של סעודיה ירדה ב-12% בנובמבר ל-9.3 מיליון חביות ביום",
+   "body": "לפי Saxo, ההיצע הכולל של סעודיה, כולל משיכה ממאגרים, עלה ב-331 אלף חביות ביום ל-9.534 מיליון. הברנט נסחר בבוקר ב-$84.85 והנפט האמריקני ב-$77.72, לפי AP.",
+   "src": "Saxo / AP",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-15-december-2026-15122026",
+   "time": "07:34"
+  },
+  {
+   "id": "2026-12-15-trump-g20-day2-energy-ai",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ביום הסיום של ה-G20: התחייבות להגדלת ייצור האנרגיה ודיון על AI",
+   "body": "לפי AP, מושב הבוקר נועד לגבש התחייבות של הכלכלות הגדולות להגדיל את ייצור האנרגיה, וטראמפ יקיים גם דיון על חדשנות ב-AI. לפני כן ייחתם עם מנהיגי אזרבייג׳ן, ארמניה, אוזבקיסטן וקזחסטן הסכם על מסדרון התחבורה \"Trump Route\". היום ייסגר במסיבת עיתונאים ובארוחה עם שי ג׳ינפינג; לפי AP, פקידים אמריקנים הנמיכו את הציפיות לתוצאות ממשיות.",
+   "src": "AP",
+   "url": "https://www.clickondetroit.com/business/2026/12/15/trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for-ai/",
+   "time": "07:01"
+  },
+  {
+   "id": "2026-12-15-trump-xi-dinner-truce",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "לקראת ארוחת טראמפ-שי: ההפוגה בסחר פוקעת ב-10 בינואר ואין עדיין הסכם כתוב",
+   "body": "לפי Latin Times, טראמפ אמר בשבוע שעבר שההפוגה תוארך, אך עד יום שני לא פורסמו תנאים או מועד חדש; המכסים על סחורות סיניות עומדים על 20%, עם סיכון לעלייה ל-40% אם ההסכם יקרוס. ביום שני אמר טראמפ שבייג׳ינג הבטיחה לקנות \"הרבה יותר סויה\", ופקידים בכירים תיארו את הארוחה כסיכום מצב ולא כהסכם חדש רחב.",
+   "src": "Latin Times",
+   "url": "https://latintimes.com/trump-us-china-tariff-truce-extension-g20-602533",
+   "time": "02:00"
+  },
+  {
+   "id": "2026-12-14-senators-bessent-rubio-nvidia",
+   "date": "2026-12-14",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "סנאטור: ייתכן שבסנט ורוביו יידרשו להעיד על Nvidia; לוטניק מעיד ביום חמישי",
+   "body": "לפי Spectrum News, הסנאטור ג׳ון קנדי אמר שוועדת הבנקאות תבקש כנראה משר האוצר בסנט וממזכיר המדינה רוביו להופיע, לצד העדות של שר המסחר לוטניק ב-17 בדצמבר על הגעת שבבי AI של Nvidia לסין. לוטניק האשים ב-X את ממשל ביידן ואת השרה לשעבר ג׳ינה ריימונדו, וריימונדו טענה במאמר ב-New York Times שמשרד המסחר התיר את ייצוא שבבי ה-H200 לסין תמורת נתח של 25%.",
+   "src": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/14/lutnick-bessent-rubio-nvidia-testimony",
+   "time": "22:47"
+  },
+  {
+   "id": "2026-12-14-stla-idle-nine-plants",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "STLA"
+   ],
+   "tag": "רכב",
+   "tone": "neg",
+   "title": "Stellantis תשבית תשעה מפעלים בצפון אמריקה כדי לצמצם מלאים",
+   "body": "לפי Bloomberg, ההשבתה תתחיל בשבוע של 4 בינואר ובחלק מהמפעלים תימשך עד מרץ; שישה מהמפעלים מייצרים Jeep. לפי Cox Automotive, למלאי של Jeep יש 180 ימי אספקה ול-Ram 162, לעומת ממוצע של 92 בענף. המניה בניו יורק ירדה ב-3.7% בשעה 9:42 (שעון ניו יורק).",
+   "src": "Bloomberg (TT News)",
+   "url": "https://www.ttnews.com/articles/stellantis-idle-plants",
+   "time": "17:22"
+  },
+  {
+   "id": "2026-12-14-aapl-citi-target-400",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Citi מעלה את מחיר היעד של Apple ל-$400",
+   "body": "לפי ריכוז הפעולות של price-target.com, Citi העלתה את מחיר היעד ל-$400 מ-$365 והשאירה המלצת Buy.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-amat-bofa-target-370",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "AMAT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BofA מורידה את מחיר היעד של Applied Materials ל-$370",
+   "body": "לפי price-target.com, Bank of America הורידה את מחיר היעד ל-$370 מ-$520 והשאירה המלצת Buy, במסגרת סבב הורדות יעדים למניות השבבים שכלל גם את Nvidia ו-Micron.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-lrcx-bofa-target-220",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "LRCX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BofA מורידה את מחיר היעד של Lam Research ל-$220",
+   "body": "לפי price-target.com, Bank of America הורידה את מחיר היעד ל-$220 מ-$345 והשאירה המלצת Buy.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-klac-bofa-target-165",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "KLAC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BofA מורידה את מחיר היעד של KLA ל-$165",
+   "body": "לפי price-target.com, Bank of America הורידה את מחיר היעד ל-$165 מ-$220 והשאירה המלצת Buy.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-intc-bofa-target-60",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "INTC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BofA מורידה את מחיר היעד של Intel ל-$60",
+   "body": "לפי price-target.com, Bank of America הורידה את מחיר היעד ל-$60 מ-$80 והשאירה המלצת Neutral.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-arm-bofa-target-175",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "ARM"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "BofA מורידה את מחיר היעד של Arm ל-$175",
+   "body": "לפי price-target.com, Bank of America הורידה את מחיר היעד ל-$175 מ-$230 והשאירה המלצת Neutral.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-crwv-new-street-buy",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "CRWV"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "New Street פותחת סיקור על CoreWeave בהמלצת Buy; MoffettNathanson מורידה את היעד",
+   "body": "לפי price-target.com, New Street Research פתחה סיקור בהמלצת Buy ומחיר יעד של $75, ו-MoffettNathanson קבעה מחיר יעד של $71. CoreWeave תצא ממדד הנאסד״ק 100 ב-21 בדצמבר.",
+   "src": "price-target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "time": "20:00"
+  },
+  {
+   "id": "2026-12-14-eg-kbw-downgrade",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "EG"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "KBW מורידה את Everest Group ל-Market Perform",
+   "body": "לפי GuruFocus, האנליסט מאייר שילדס מ-KBW הוריד את ההמלצה מ-Outperform והשאיר את מחיר היעד על $450; המניה נסחרה ב-$390.01.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9255237/eg-downgraded-by-kbw-to-market-perform-price-target-held-at-450",
+   "time": "19:02"
+  },
+  {
+   "id": "2026-12-14-mrk-embibatinib-deaths",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "MRK"
+   ],
+   "tag": "ניסוי קליני",
+   "tone": "neg",
+   "title": "שלושה מטופלים מתו בניסוי של embibatinib, תרופת סרטן הדם של Merck",
+   "body": "לפי Barron's, בניסוי של embibatinib, התרופה הניסיונית לסרטן הדם שעמדה במרכז רכישת Terns Pharmaceuticals תמורת $6.7 מיליארד, נרשמו שלושה מקרי מוות של מטופלים. Merck הציגה ביום שני נתוני המשך, והחוקרים אומרים שהתרופה עדיין מראה הבטחה.",
+   "src": "Barron's",
+   "url": "https://squawknews.com/news/1058438-3-patients-die-in-trial-of-merck-blood-cancer-drug-from-6-7-billion-deal-barrons-com",
+   "time": "21:49"
+  },
+  {
+   "id": "2026-12-15-alny-pexamsiran-phase1",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "ALNY"
+   ],
+   "tag": "ניסוי קליני",
+   "tone": "neg",
+   "title": "Alnylam מדווחת על תוצאות חיוביות בשלב 1 ל-pexamsiran; המניה צונחת במסחר הלילי",
+   "body": "בניסוי שלב 1 ב-32 מבוגרים בריאים, המינון הגבוה הביא לירידה ממוצעת של 82% בפעילות ה-PLG ביום 85, ללא אירועים טרומבוטיים או חמורים. לפי RTTNews, המניה נסגרה ביום שני ב-$168.07 (ירידה של 1.69%) ובמסחר הלילי נסחרה ב-$144.21, ירידה של 14.20%.",
+   "src": "RTTNews",
+   "url": "https://www.rttnews.com/3723229/alnylam-alny-reports-positive-phase-1-pexamsiran-data-stock-falls.aspx",
+   "time": "08:14"
+  },
+  {
+   "id": "2026-12-15-jnj-exec-changes",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "JNJ"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Johnson & Johnson: יו\"ר חטיבת MedTech טים שמיד פורש; סמנכ\"ל הכספים ג'ו וולק ימונה לסגן יו\"ר",
+   "body": "Johnson & Johnson הודיעה שטים שמיד, יו\"ר MedTech העולמי, פורש, וגם קתרין וונגל, מנהלת התפעול הטכני והסיכונים, תפרוש ברבעון השלישי של 2027. ג'ו וולק ימונה לסגן יו\"ר הוועד המנהל החל מ-4 בינואר 2027 וימשיך לכהן כסמנכ\"ל הכספים, לפי דיווח החברה ל-SEC.",
+   "src": "SEC (J&J 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000221/jnjprecchangesdecember14.htm",
+   "time": "02:20"
+  },
+  {
+   "id": "2026-12-14-tte-congo-sale",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "TTE"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "TotalEnergies מוכרת ל-Perenco את חלקה של 65% בשדות הנפט Yanga-Sendji בקונגו",
+   "body": "TotalEnergies הסכימה למכור את חלקה של 65% בשדות הימיים הוותיקים Yanga-Sendji ברפובליקה של קונגו ל-Perenco; המחיר לא פורסם. לפי IntelliNews ב-Yahoo Finance, התפוקה המשותפת של השדות ב-2026 מוערכת בכ-6,000 חביות ביום, והעסקה כפופה לאישורים רגולטוריים.",
+   "src": "Yahoo Finance (IntelliNews)",
+   "url": "https://finance.yahoo.com/energy/articles/totalenergies-sell-65-stake-congo-183624804.html",
+   "time": "20:36"
+  },
+  {
+   "id": "2026-12-14-dash-ai-breach-lawsuit",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "DASH"
+   ],
+   "tag": "משפטי",
+   "tone": "neg",
+   "title": "DoorDash נתבעת בתביעה ייצוגית בעקבות מתקפת סייבר בסיוע AI",
+   "body": "תביעה ייצוגית שהוגשה בבית המשפט הפדרלי בצפון קליפורניה טוענת ש-DoorDash התרשלה בהגנה על נתוני לקוחות. לפי Nation's Restaurant News, לפי התביעה פורסמה דגימה של 6.9 מיליון שורות עם פרטים אישיים, ו-273.9 מיליון שורות נוספות עם כתובות מייל ומזהי לקוח בלבד. DoorDash אמרה ב-4 בדצמבר שהאקרים השתמשו בכלי AI ושלא נחשף מידע בנקאי, מידע תשלום או סיסמאות.",
+   "src": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/restaurant-technology/doordash-is-sued-over-ai-assisted-cyberattack",
+   "time": "20:10"
+  },
+  {
+   "id": "2026-12-14-achr-boeing-resale-registration",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "ACHR"
+   ],
+   "tag": "עסקאות",
+   "tone": "neg",
+   "title": "מניית Archer Aviation יורדת 7% אחרי רישום מניות למכירה חוזרת אפשרית של Boeing",
+   "body": "לפי 24/7 Wall St., מניית Archer ירדה 7% ל-$2.97 לאחר שהחברה רשמה יותר מ-235 מיליון מניות למכירה חוזרת, רובן קשורות לעסקה עם Boeing. Boeing, שמחזיקה 19.8% (155,306,835 מניות) אחרי שמכרה ל-Archer שלוש יחידות בעסקת מניות, אינה יכולה למכור את מניותיה במשך שנה.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/14/cathie-wood-kept-buying-archer-aviation-as-it-fell-today-the-stock-is-sliding-7-after-archer-registered-shares-for-potential-boeing-resale/",
+   "time": "21:03"
+  },
+  {
+   "id": "2026-12-14-bmnr-eth-buyback",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "BMNR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "BitMine קנתה עוד 7,578 ETH ורכשה מניות עצמיות ב-$121 מיליון",
+   "body": "לפי The Block, BitMine רכשה בשבוע שעבר 7,578 ETH ומחזיקה כעת כ-6.11 מיליון ETH, בשווי של כ-$8.86 מיליארד. החברה רכשה 10.266 מיליון ממניותיה בכ-$121 מיליון, במחיר ממוצע של $11.81 למניה. היו\"ר Tom Lee אמר שגל המכירות בנכסי סיכון \"ברובו מאחורינו\".",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+   "time": "16:39"
+  },
+  {
+   "id": "2026-12-15-coin-wells-fargo-pt-cut",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "COIN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Wells Fargo מורידה את מחיר היעד של Coinbase ב-39% ל-$106",
+   "body": "האנליסט Daniel Welden מ-Wells Fargo הוריד את מחיר היעד ל-Coinbase מ-$174 ל-$106, ל-Robinhood מ-$100 ל-$78 ול-Bullish מ-$28 ל-$24, והשאיר את שלושתן בדירוג Equal Weight. לפי Yahoo Finance, ההורדה מבוססת על ציפייה לפעילות חלשה יותר בקריפטו ובמסחר שתכביד על הרווחים בשנה הבאה.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/wells-fargo-slashes-coinbase-price-002500185.html",
+   "time": "00:25"
+  },
+  {
+   "id": "2026-12-14-bmy-milvexian-stroke-miss",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "BMY"
+   ],
+   "tag": "ניסוי קליני",
+   "tone": "neg",
+   "title": "Bristol-Myers: התרופה milvexian נכשלה בניסוי שלב 3 במניעת שבץ; המניה ירדה 8%",
+   "body": "לפי Yahoo Finance, milvexian לא הייתה טובה מפלסבו בהפחתת הסיכון לשבץ חוזר בניסוי LIBREXIA Stroke, והחברה ציינה שיעורי דימום דומים לפלסבו. מניית Bristol-Myers ירדה 8% בפתיחת המסחר ביום שני; ניסוי שלב 3 נוסף בפרפור פרוזדורים צפוי ברבעון הראשון של 2027.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html",
+   "time": "17:31"
+  },
+  {
+   "id": "2026-12-15-tsm-record-foundry-share",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "TSM"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "TSMC הגיעה לנתח שיא של 74% משוק ייצור השבבים העולמי",
+   "body": "לפי נתוני TrendForce שפורסמו ב-Taipei Times, נתח השוק של TSMC עלה ברבעון השלישי ל-74%, לעומת 72.5% ברבעון הקודם, וההכנסות עלו 16.2% לעומת הרבעון הקודם ל-$46.70 מיליארד. Samsung Foundry במקום השני עם 5.4%.",
+   "src": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
+   "time": "01:06"
+  },
+  {
+   "id": "2026-12-15-ora-jpmorgan-upgrade",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "ORA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "J.P. Morgan מעלה את Ormat ל-Overweight; המניה עלתה 4.4%",
+   "body": "האנליסט Mark Strouse מ-J.P. Morgan העלה את Ormat Technologies מ-Neutral ל-Overweight והוריד את מחיר היעד ב-$1 ל-$98. לפי The Motley Fool, המניה עלתה ביום שני 4.41% ונסגרה ב-$85.05, בזמן שה-S&P 500 ירד ביותר מ-1%.",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/14/why-ormat-technologies-stock-crushed-the-market-on-monday/",
+   "time": "02:34"
+  },
+  {
    "id": "2026-12-15-nvidia-halts-china-compliant-chips",
    "date": "2026-12-15",
    "t": [
