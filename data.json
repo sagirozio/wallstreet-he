@@ -133358,6 +133358,51 @@
  },
  "news": [
   {
+   "id": "2026-12-15-mrk-tulisokibart-atlas-uc-1",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "MRK"
+   ],
+   "tag": "ניסוי קליני",
+   "tone": "pos",
+   "title": "Merck: הנוגדן tulisokibart עמד ביעד העיקרי בניסוי שלב 3 נוסף בקוליטיס כיבית",
+   "body": "Merck פרסמה תוצאות ראשוניות של ניסוי ATLAS-UC Study 1 (השראה ותחזוקה) בחולים עם קוליטיס כיבית בינונית עד קשה: התרופה עמדה ביעד העיקרי וביעדים המשניים המדורגים. ביוני דיווחה החברה שהתרופה עמדה ביעדים גם בניסוי ההשראה בלבד (Study 2).",
+   "src": "Merck (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=8f1b50cba25620414728f359a0e2f3e12e150d75458f0b5b481a5a44fce05e85",
+   "time": "13:45"
+  },
+  {
+   "id": "2026-12-15-aapl-mac-mini-houston",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "ייצור",
+   "tone": "neu",
+   "title": "Apple החלה לשלוח מחשבי Mac mini ממפעל ביוסטון",
+   "body": "Apple הודיעה שהחלה לראשונה לשלוח מחשבי Mac mini שהורכבו במתקן שלה ביוסטון, והיחידות יגיעו ללקוחות בארה״ב בשבוע הבא. בפברואר הודיעה החברה על התוכנית להרכיב את המחשב בארה״ב.",
+   "src": "Apple (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=e5d41f27bfd222f88ca685a4a7950c6aa246353c31d07abbc487cf62dfad3784",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-12-15-brkr-wave-fda",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "BRKR"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Bruker קיבלה אישור FDA למערכת Wave לבדיקת רגישות מהירה לאנטיביוטיקה",
+   "body": "ה-FDA אישר את מערכת Bruker Wave לבדיקת רגישות לאנטיביוטיקה (AST), יחד עם בדיקה לחיידקים גרם-שליליים מתרביות דם חיוביות. לפי החברה, המערכת מאפשרת אבחון של זיהומים בדם במהלך אותה משמרת.",
+   "src": "Bruker (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=15619f05f831900a597755ccfe736609218d0af3139e5134c620c340b83c9cd8",
+   "time": "14:00"
+  },
+  {
    "id": "2026-12-15-lutnick-private-talks",
    "date": "2026-12-15",
    "t": [
