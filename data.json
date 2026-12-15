@@ -133359,6 +133359,36 @@
  },
  "news": [
   {
+   "id": "2026-12-15-met-data-breach",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "MET"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "MetLife חושפת פריצה שחשפה מידע בפורטלי הביטוח הקבוצתי שלה בארה״ב",
+   "body": "לפי Reuters, MetLife מסרה כי אירוע סייבר בנובמבר חשף מידע מסוים בפורטלי ההטבות הקבוצתיות בארה״ב, והיא הורידה מערכות מהאוויר לפחות מיום. החברה אמרה שאינה יודעת על שימוש לרעה במידע, שהחקירה נמשכת ושאינה צופה השפעה מהותית על התוצאות הכספיות.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/metlife-reveals-data-breach-as-cyber-hacks-surge-5087139",
+   "time": "13:58"
+  },
+  {
+   "id": "2026-12-14-pfg-access-restored",
+   "date": "2026-12-14",
+   "k": "stock",
+   "t": [
+    "PFG"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Principal Financial: הגישה לחשבונות 401(k) חזרה אחרי 12 ימי שיבוש",
+   "body": "לפי CBS News, לקוחות Principal שלא יכלו להיכנס לחשבונות ה-401(k) שלהם במשך 12 ימים קיבלו בחזרה גישה. המנכ״לית דיאנה סטרייבל אמרה שהחברה מחזירה את המערכות לפעולה ושהחסכונות בטוחים; החברה ניתקה את הפורטלים ומוקדי השירות אחרי שזיהתה ״פעילות חשודה״.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/",
+   "time": "22:40"
+  },
+  {
    "id": "2026-12-15-china-nov-data",
    "date": "2026-12-15",
    "t": [],
