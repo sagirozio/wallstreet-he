@@ -133358,6 +133358,36 @@
  },
  "news": [
   {
+   "id": "2026-12-15-nvda-payment-terms",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "FT: Nvidia נותנת ל-Amazon עד שנה לשלם על שבבי AI",
+   "body": "לפי Financial Times, Nvidia נתנה ל-Amazon חלון תשלום של 364 יום על משלוחי GPU במסגרת חוזה מתחילת 2026, ול-Meta חלון של 90 יום, לעומת תשלום זמן קצר אחרי המסירה בדרך כלל. לפי הדיווח, ימי הגבייה הממוצעים (DSO) של החברה עלו ל-64 מ-51 בין ינואר לאוקטובר.",
+   "src": "Financial Times (Investing.com / Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html",
+   "time": "08:27"
+  },
+  {
+   "id": "2026-12-15-rtx-patriot-gemt",
+   "date": "2026-12-15",
+   "k": "stock",
+   "t": [
+    "RTX"
+   ],
+   "tag": "ביטחון",
+   "tone": "pos",
+   "title": "RTX: חוזה של 2.42 מיליארד אירו לטילי Patriot GEM-T",
+   "body": "סוכנות הרכש של נאט״ו (NSPA) העניקה ל-COMLOG, מיזם משותף של Raytheon ו-MBDA Deutschland, חוזה של 2.42 מיליארד אירו (2.67 מיליארד דולר) לייצור מיירטי Patriot GEM-T עבור גרמניה, הולנד, ספרד ושוודיה. זה החוזה הראשון במסגרת הסכם חדש לחמש שנים.",
+   "src": "RTX",
+   "url": "https://www.rtx.com/news/news-center/2026/12/15/nspa-awards-comlog-a-2-42-billion-contract-for-patriot-gem-t-interceptors",
+   "time": "09:00"
+  },
+  {
    "id": "2026-12-15-trump-vietnam-hanoi-tower",
    "date": "2026-12-15",
    "t": [
