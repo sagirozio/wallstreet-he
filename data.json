@@ -133358,6 +133358,48 @@
  },
  "news": [
   {
+   "id": "2026-12-15-trump-us-crude-china-refining",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ב-G20: מקווה להגיע להסכם עם שי על משלוח נפט אמריקני לזיקוק בסין",
+   "body": "במושב הפתיחה של פסגת ה-G20 בדורל, פלורידה, אמר טראמפ ש\"סין בנתה בתי זיקוק מדהימים\" ושהוא מקווה להגיע להסכם עם הנשיא שי שבמסגרתו נפט אמריקני יישלח לזיקוק בסין; לפי Benzinga, זה יהיה מהלך ראשון מסוגו מזה כמעט שנתיים. לפי RFA, טראמפ לא נקב בכמויות או בלוח זמנים, ושי, שנאם אחריו, הזהיר מפני פרוטקציוניזם ולא התייחס להצעה בדבריו הפומביים.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus",
+   "time": "12:01"
+  },
+  {
+   "id": "2026-12-15-djt-tae-merger-approved",
+   "date": "2026-12-15",
+   "t": [
+    "DJT"
+   ],
+   "k": "stock",
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "בעלי המניות של Trump Media אישרו את המיזוג עם חברת ההיתוך הגרעיני TAE",
+   "body": "לפי הודעת החברה, כ-98.8% מהקולות שנספרו תמכו בהנפקת המניות לבעלי המניות של TAE ובתיקון התקנון, וגם בעלי המניות של TAE אישרו את העסקה. השלמת המיזוג צפויה עד 18 בדצמבר, ו-TAE תהפוך לחברה בת בבעלות מלאה של Trump Media.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001849635/000143774926039730/ex_1057909.htm",
+   "time": "13:35"
+  },
+  {
+   "id": "2026-12-15-rlay-zovegalisib-premarket",
+   "date": "2026-12-15",
+   "t": [
+    "RLAY"
+   ],
+   "k": "stock",
+   "tag": "ניסוי קליני",
+   "tone": "pos",
+   "title": "Relay Therapeutics עולה בכ-8% במסחר המקדים אחרי נתוני ביניים ל-zovegalisib",
+   "body": "החברה הציגה נתוני ביניים מעודכנים משלב 2 של zovegalisib במומים בכלי דם, ולדבריה ה-FDA אישר מסלול אפשרי לאישור מואץ ב-PROS ובמומים לימפתיים. לפי Benzinga, המניה עלתה ב-8.15% במסחר המקדים.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus",
+   "time": "12:01"
+  },
+  {
    "id": "2026-12-15-fed-speakers-bowman-williams",
    "date": "2026-12-15",
    "t": [],
