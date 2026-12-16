@@ -133103,6 +133103,80 @@
  },
  "news": [
   {
+   "id": "2026-12-16-lutnick-senate-nvidia",
+   "date": "2026-12-16",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "שר המסחר לוטניק יעיד מחר בוועדת הבנקאות של הסנאט על פרשת יצוא השבבים של Nvidia",
+   "body": "לפי CNN, לוטניק יופיע ביום חמישי (17.12) בפני ועדת הבנקאות של הסנאט, על רקע החשד שחברת Megaspeed מסינגפור העבירה שבבי Nvidia לסין. לפי גילוי לקונגרס מנובמבר, משרד המסחר אישר עד 11 במאי יצוא של 879,868 שבבי H200 של Nvidia ושבב דומה של AMD ללקוחות בסין. לוטניק כתב ב-X שאין לו מה להסתיר.",
+   "src": "CNN via Yahoo",
+   "url": "https://www.yahoo.com/news/politics/articles/lutnick-faces-senate-over-nvidia-172755254.html",
+   "time": "19:27"
+  },
+  {
+   "id": "2026-12-16-wdc-storage-rally",
+   "k": "stock",
+   "date": "2026-12-16",
+   "t": [
+    "WDC"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Western Digital עולה בכ-11% עם הראלי במניות האחסון והזיכרון",
+   "body": "לפי TIKR ב-Yahoo Finance, המניה עלתה עם כל קבוצת השבבים אחרי שהתקשורת הממלכתית בסין דיווחה שטראמפ ושי הסכימו \"לשתף פעולה בתחום השבבים\"; לפי הכתבה, רוב העלייה משקפת ראלי סקטוריאלי ולא חדשות ספציפיות לחברה.",
+   "src": "Yahoo Finance (TIKR)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-soars-7-trump-170002891.html",
+   "time": "19:00"
+  },
+  {
+   "id": "2026-12-16-stx-storage-rally",
+   "k": "stock",
+   "date": "2026-12-16",
+   "t": [
+    "STX"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Seagate עולה בכ-11% יחד עם Western Digital ו-Sandisk",
+   "body": "לפי TIKR ב-Yahoo Finance, מניות האחסון עלו עם מגזר השבבים כולו אחרי הדיווח הסיני על הסכמת טראמפ ושי לשתף פעולה בתחום השבבים; לא פורסמה ידיעה ספציפית ל-Seagate.",
+   "src": "Yahoo Finance (TIKR)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-soars-7-trump-170002891.html",
+   "time": "19:00"
+  },
+  {
+   "id": "2026-12-16-alab-rbc",
+   "k": "stock",
+   "date": "2026-12-16",
+   "t": [
+    "ALAB"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Astera Labs עולה בכ-11% אחרי ש-RBC חזרה על המלצת תשואת יתר",
+   "body": "לפי Benzinga, RBC Capital חזרה על המלצת Outperform ויעד של $400 אחרי פגישה עם המנכ״ל והסמנכ״ל הכספים, ואמרה שהיא \"חיובית יותר\" לגבי הצמיחה וצבר זכיות התכנון; המניה עלתה גם עם מגזר השבבים כולו.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64209616/astera-labs-stock-pops-whats-going-on",
+   "time": "17:46"
+  },
+  {
+   "id": "2026-12-16-arm-chips",
+   "k": "stock",
+   "date": "2026-12-16",
+   "t": [
+    "ARM"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Arm עולה בכ-10% עם הראלי במניות השבבים",
+   "body": "לפי MyAllies, העלייה היא חלק מעלייה רחבה במגזר השבבים, יחד עם AMD ו-Astera Labs; לא פורסמה ידיעה ספציפית לחברה.",
+   "src": "MyAllies",
+   "url": "https://news.apps.myallies.com/article/658372/arm-holdings-shares-rise-7-alongside-semiconductor-sector-gains",
+   "time": "18:11"
+  },
+  {
    "id": "2026-12-16-tsem-chip-rally",
    "date": "2026-12-16",
    "k": "stock",
