@@ -4409,7 +4409,8 @@
    "note": "הרבעון הסתיים ב-30.11.2026. רכישות תרמו $20.3 מיליון להכנסות והצמיחה האורגנית הייתה 10.2%. ה-EBITDA המתואם עלה ב-33% ל-$80.3 מיליון והרווח הנקי ב-57% ל-$42.6 מיליון. מוצרי הבנייה (Building Performance Solutions) צמחו ב-17.7% ל-$244.3 מיליון. התזרים החופשי ירד ל-$27.5 מיליון מ-$39.1 מיליון.",
    "react": "לפי Investing.com המניה עלתה בכמעט 12% במסחר המאוחר; לפי MyAllies היא ירדה ב-1.54% זמן קצר אחרי הפרסום.",
    "hook": "עקפה את הצפי בהכנסות וברווח.",
-   "ir": "https://www.investing.com/news/earnings/worthington-enterprises-surges-on-strong-q2-beat-5088312"
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000108516/000119312526497549/wor-ex99_1.htm",
+   "epsYoy": 38.5
   },
   {
    "id": "NDSN-2026-12",
@@ -8185,7 +8186,7 @@
   {
    "id": "NJR-2026-11",
    "t": "NJR",
-   "co": "NewJersey Resources Corporation",
+   "co": "New Jersey Resources Corporation",
    "sector": "תשתיות",
    "date": "2026-11-18",
    "q": "Q4 FY26",
@@ -19944,15 +19945,15 @@
    "date": "2026-11-04",
    "q": "Q3 2026",
    "epsAct": 8.83,
-   "epsEst": null,
-   "epsYoy": 6,
+   "epsEst": 9.27,
+   "epsYoy": 6.1,
    "epsBasis": "GAAP",
    "revAct": 10.75,
    "revEst": null,
    "revYoy": 45.1,
    "guide": "none",
    "guideText": "",
-   "note": "מרווח התפעול ירד ל-6.3% מ-9.8% לפני שנה, בגלל השקעות בלוגיסטיקה ושיווק. תיק האשראי הגיע לכ-$17.9 מיליארד, עלייה של 62%. הצפי שונה בין המקורות: EPS של $9.27 לפי StockStory ו-$9.41 לפי Earnings Whispers; הכנסות של $10.64 ו-$10.66 מיליארד בהתאמה.",
+   "note": "מרווח התפעול ירד ל-6.3% מ-9.8% לפני שנה, בגלל השקעות בלוגיסטיקה ושיווק. תיק האשראי הגיע לכ-$17.9 מיליארד, עלייה של 62%. צפי הרווח ($9.27 למניה) לפי StockStory ו-247 Wall St.‎ (לפי Earnings Whispers: ‏$9.41). צפי ההכנסות שונה בין המקורות ($10.64–10.71 מיליארד), ולכן לא הוצג.",
    "react": "לפי StockStory המניה ירדה ב-7% מיד אחרי הדוח.",
    "ir": "https://stockstory.org/us/stocks/nasdaq/meli/news/earnings/mercadolibres-nasdaqmeli-q3-2026-sales-top-estimates-but-stock-drops",
    "hook": "צמיחה של 45%, רווח מתחת לצפי.",
