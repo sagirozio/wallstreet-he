@@ -133011,6 +133011,307 @@
  },
  "news": [
   {
+   "id": "2026-12-16-agenda-retail-sales-jabil-lennar",
+   "date": "2026-12-16",
+   "t": [
+    "JBL",
+    "LEN"
+   ],
+   "tag": "היום",
+   "tone": "neu",
+   "title": "היום: מכירות קמעונאיות ב-15:30; Jabil לפני הפתיחה ו-Lennar אחרי הסגירה",
+   "body": "הצפי למכירות הקמעונאיות של נובמבר הוא ללא שינוי, אחרי עלייה של 0.2% באוקטובר, ולקבוצת הביקורת עלייה של 0.4%. בהמשך היום יתפרסמו הייצור התעשייתי, מדדי ה-PMI המוקדמים ומלאי הנפט של EIA, וסגנית יו״ר הפד לפיקוח מישל בואמן תנאם ב-16:00. Jabil תדווח לפני הפתיחה (צפי לרווח של $4.05 למניה והכנסות של $11.0 מיליארד) ו-Lennar אחרי הסגירה (צפי לרווח של כ-$1.41–1.44 למניה).",
+   "src": "ATFX;‏ Regards of Wall Street;‏ heygotrade",
+   "url": "https://www.regardsofwallstreet.com/premarket",
+   "time": "11:05"
+  },
+  {
+   "id": "2026-12-16-germany-flash-manufacturing-pmi-521",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "גרמניה: מדד מנהלי הרכש בתעשייה צנח ל-52.1, הרבה מתחת לצפי",
+   "body": "מדד מנהלי הרכש המוקדם של HCOB לתעשייה בגרמניה ירד בדצמבר ל-52.1, מול צפי ל-54.8 ו-55.1 בנובמבר. המדד עדיין מעל 50, הרף שמפריד בין התרחבות להתכווצות.",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/germanys-flash-manufacturing-pmi-arrives-sharply-lower-at-521-in-december-202612160832",
+   "time": "10:32"
+  },
+  {
+   "id": "2026-12-16-europe-midday-stoxx-defence-stm",
+   "date": "2026-12-16",
+   "t": [
+    "STM"
+   ],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "אירופה בירידה שישית: ה-Stoxx 600 יורד ב-0.4%; STMicro עולה ב-5%",
+   "body": "מדד Stoxx 600 ירד ב-0.39% ל-632.24 נקודות בבוקר, בהמשך לרצף של חמישה ימי ירידות. מניות הביטחון ירדו ב-1.2% ו-TKMS הגרמנית ב-2.8% אחרי ש-Citigroup הורידה את המלצתה ל-Neutral; STMicroelectronics עלתה ב-5% אחרי עסקת לייזרים עם AWS. הסוחרים צופים העלאת ריבית של 0.25% ב-ECB ביום חמישי.",
+   "src": "IUX",
+   "url": "https://www.iux24.com/news/european-shares-open-lower-as-defence-stocks-decline-and-investors-await-the-ecb-rate-decision-20261216/",
+   "time": "10:28"
+  },
+  {
+   "id": "2026-12-16-asia-close-mixed-kospi-5000-softbank",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neu",
+   "title": "אסיה מעורבת: הקוספי חזר מעל 5,000, הניקיי ירד ב-0.28%",
+   "body": "הניקיי נסגר בירידה של 0.28% ל-58,033.11 אחרי ירידה של יותר מ-2% בבוקר, ו-SoftBank Group עלתה ב-7.23%. הקוספי עלה ב-0.59% ל-5,039.69 אחרי שירד במהלך היום עד 2.95%, אף שהזרים מכרו נטו מניות ב-822.3 מיליארד וון, היום התשיעי ברציפות. לפי AP, במהלך המסחר עלה מדד טייוואן ב-1.5%, ההאנג סנג ירד ב-0.9% וה-ASX האוסטרלי ב-1.7%.",
+   "src": "HK MoneyClub;‏ AP",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-close-mixed-kospi-reverses-losses-to-reclaim-5000-nikkei-225-drops-0-28-as-softbank-surges-over-7/",
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-16-china-readout-trump-taiwan-policy",
+   "date": "2026-12-16",
+   "t": [
+    "TSM"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "לפי סין: טראמפ אמר לשי שמדיניות ארה״ב בנושא טייוואן לא השתנתה",
+   "body": "לפי סיכום משרד החוץ הסיני של הארוחה בפלורידה, טראמפ אמר לשי שמדיניות ארה״ב כלפי טייוואן לא השתנתה ושוושינגטון \"לא תמכה\" ברעיונות ובצעדים של הנהגת טייוואן. לפי ABC, הבית הלבן לא פרסם הודעה רשמית על הארוחה, והאמירה על יצוא שבבים נוסף מגיעה מהצד הסיני בלבד; ההפוגה במכסים פוקעת ב-10 בינואר.",
+   "src": "ABC News (אוסטרליה)",
+   "url": "https://abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+   "time": "09:13"
+  },
+  {
+   "id": "2026-12-16-trump-fed-wise-up-650b-switzerland",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: \"אם הפד יחכים\"; כל נקודת ריבית עולה $650 מיליארד",
+   "body": "בדברים לכתבים בסיום פסגת ה-G20 במיאמי אמר טראמפ שהפד צריך \"להחכים\" ולאפשר לממשל להחזיר חוב, וטען שכל נקודת אחוז בריבית עולה $650 מיליארד, בלי לפרט את החישוב. הוא אמר גם שלארה״ב יש גירעון סחר של $35 מיליארד עם שווייץ ושאפשר \"לסיים את היחסים\" עם שותפות סחר. הפד העלה ב-9 בדצמבר את הריבית לטווח של 4%–4.25%.",
+   "src": "Social News XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/15/trump-asks-fed-to-wise-up-cut-rates/",
+   "time": "11:02"
+  },
+  {
+   "id": "2026-12-16-trump-blames-election-market-losses",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ תולה בתוצאות הבחירות את מחיקת העליות של 2026 בדאו ובנאסד״ק",
+   "body": "לפי AP, טראמפ אמר בדורל שבפלורידה, אחרי שהדאו והנאסד״ק עברו לתשואה שלילית מתחילת השנה: \"הפסדנו קצת מזה בגלל הבחירות\", בהתייחס לבחירות האמצע בחודש שעבר. באותו אירוע אמר ש\"ארה״ב דוחה לחלוטין כל ניסיון לבנות משטר גלובליסטי\" שיגביל את הבינה העל-אנושית.",
+   "src": "AP (דרך The Tribune-Democrat)",
+   "url": "https://www.tribdem.com/news/trump-blames-election-results-after-stock-markets-tumble-into-negative-territory-for-2026/article_949b5396-e305-5834-a205-1b2541bda338.html",
+   "time": "00:44"
+  },
+  {
+   "id": "2026-12-16-stm-aws-lasers-second-deal",
+   "date": "2026-12-16",
+   "t": [
+    "STM"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "STMicroelectronics חתמה על עסקה שנייה בהיקף מיליארדי דולרים עם AWS",
+   "body": "STMicroelectronics תספק ל-Amazon Web Services לייזרים לחיבורים אופטיים במרכזי נתונים של AI, בעסקה רב-שנתית בהיקף של מיליארדי דולרים שמרחיבה את ההסכם מפברואר. AWS קיבלה כתבי אופציה לרכישת עד 13.6 מיליון מניות במחיר מימוש של כ-$40.80, שיבשילו בעיקר לפי היקף הרכישות. המניה עלתה בבוקר במילאנו ב-5%.",
+   "src": "STMicroelectronics (GlobeNewswire);‏ IUX",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html",
+   "time": "08:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-tsm-texas-22-6b-campus",
+   "date": "2026-12-16",
+   "t": [
+    "TSM"
+   ],
+   "tag": "השקעות",
+   "tone": "neu",
+   "title": "TSMC תקים קמפוס שבבים של $22.6 מיליארד בטקסס",
+   "body": "לפי מושל טקסס גרג אבוט, TSMC בחרה במחוז בראזוס להקמת קמפוס לייצור שבבים בהשקעה של $22.6 מיליארד, עם 2,099 משרות בשלב הראשון. המדינה תעניק מענקים של $230 מיליון מקרן חדשנות השבבים ו-$31.49 מיליון מקרן Texas Enterprise.",
+   "src": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40453895/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says",
+   "time": "08:28",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-trmb-sells-transportation-2-2b",
+   "date": "2026-12-16",
+   "t": [
+    "TRMB"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Trimble מוכרת את חטיבת התחבורה ב-$2.2 מיליארד ומגדילה את הרכישה העצמית",
+   "body": "Trimble תמכור את מגזר התחבורה והלוגיסטיקה ל-Advent International ו-Generation Investment Management ($1.575 מיליארד) ול-Welsh, Carson, Anderson & Stowe ($600 מיליון), פי 15.8 מה-EBITDA השנתי. החברה צופה תמורה נטו של כ-$2.1 מיליארד, אישרה תוכנית רכישה עצמית חדשה של $1.7 מיליארד במקום הקודמת, והעסקה צפויה להיסגר במחצית הראשונה של 2027.",
+   "src": "Trimble (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+   "time": "01:34",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-gev-doubles-dividend-strazik-chair",
+   "date": "2026-12-16",
+   "t": [
+    "GEV"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "GE Vernova מכפילה את הדיבידנד ל-$1 למניה; המנכ״ל סטרזיק יהיה גם יו״ר",
+   "body": "GE Vernova הכפילה את הדיבידנד הרבעוני ל-$1.00 למניה מ-$0.50, לתשלום ב-9 בפברואר 2027. המנכ״ל סקוט סטרזיק ימונה ליו״ר הדירקטוריון ב-1 בינואר 2027, וסטיב אנג׳ל, היו״ר הנוכחי, יהיה הדירקטור הבלתי תלוי המוביל.",
+   "src": "GE Vernova",
+   "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+   "time": "01:50",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-o-upreit-reorganization",
+   "date": "2026-12-16",
+   "t": [
+    "O"
+   ],
+   "tag": "מבנה",
+   "tone": "neu",
+   "title": "Realty Income תעבור למבנה UPREIT בתחילת 2027",
+   "body": "Realty Income תבצע ארגון מחדש של חברת אחזקות למבנה UPREIT, בתוקף בערך ב-1 בינואר 2027. כל מניה תומר אוטומטית במניה של חברת האם החדשה, שתמשיך להיסחר תחת הסימול O, והדיבידנד לא ישתנה; לפי החברה, המבנה יאפשר עסקאות בפטור ממס לבעלי נכסים.",
+   "src": "Realty Income (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000726728/000072672826000070/o-991upreitannouncement.htm",
+   "time": "01:59",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-klar-ftc-16m-settlement",
+   "date": "2026-12-16",
+   "t": [
+    "KLAR"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Klarna תשלם $16 מיליון בהסדר עם ה-FTC על הבטחות הגנת קונים",
+   "body": "לפי ה-FTC, Klarna טענה שהגנת הקונים חלה על כל רכישה, אבל החריגה שירותים, כרטיסים לאירועים, טיסות ולינה, וחלק מהצרכנים לא קיבלו החזר. ההסדר אוסר על החברה להציג טענות מטעות על החזרים, ייכנס לתוקף עם אישור בית המשפט הפדרלי בניו יורק, ואושר בנציבות ברוב של 2-0.",
+   "src": "FTC",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+   "time": "00:36",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-dar-tessenderlo-jv-called-off",
+   "date": "2026-12-16",
+   "t": [
+    "DAR"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Darling Ingredients ו-Tessenderlo ויתרו על המיזם המשותף בקולגן",
+   "body": "Darling Ingredients ו-Tessenderlo Group החליטו לא להשלים את המיזם שהיה אמור לאחד את עסקי הקולגן והג׳לטין Rousselot ו-PB Leiner, כי תנאים רגולטוריים אפשריים היו משנים את ההיגיון האסטרטגי והכספי. לא ישולמו דמי ביטול.",
+   "src": "Darling Ingredients (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000916540/000091654026000031/exh991-pressrelease12152026.htm",
+   "time": "00:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-tyl-150m-10b5-1-buyback",
+   "date": "2026-12-16",
+   "t": [
+    "TYL"
+   ],
+   "tag": "רכישה עצמית",
+   "tone": "neu",
+   "title": "Tyler Technologies תרכוש מניות בעד $150 מיליון עד פברואר",
+   "body": "Tyler Technologies חתמה על תוכנית 10b5-1 לרכישת מניות בהיקף של עד $150 מיליון, מ-16 בדצמבר עד 11 בפברואר 2027. נכון ל-15 בדצמבר נותרו לחברה כ-$1.214 מיליארד במסגרת ההרשאה של הדירקטוריון.",
+   "src": "Tyler Technologies (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000860731/000086073126000060/tyl-20261215.htm",
+   "time": "02:49",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-aph-goldman-cuts-target-109",
+   "date": "2026-12-16",
+   "t": [
+    "APH"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Amphenol ירדה ב-3.3% אחרי ש-Goldman הורידה את מחיר היעד ל-$109",
+   "body": "Goldman Sachs הורידה ביום שלישי את מחיר היעד של Amphenol ל-$109 מ-$122 והשאירה המלצת Buy. המניה ירדה במהלך המסחר ב-3.3% לכ-$70.36.",
+   "src": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/price-amphenol-nyse-aph-shares-down-33-following-analyst-downgrade-2026-12-15/",
+   "time": "11:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-sndk-susquehanna-cuts-target-275",
+   "date": "2026-12-16",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Sandisk ירדה ב-4.6% אחרי ש-Susquehanna הורידה את היעד ל-$275",
+   "body": "Susquehanna הורידה ביום שלישי את מחיר היעד של Sandisk ל-$275 מ-$340 והשאירה המלצה חיובית. המניה ירדה במהלך המסחר ב-4.6% ל-$82.25, לפני הדוח של Micron ביום חמישי.",
+   "src": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/price-sandisk-nasdaq-sndk-shares-down-46-following-analyst-downgrade-2026-12-15/",
+   "time": "11:09",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-15-nvo-etavopivat-hibiscus",
+   "date": "2026-12-15",
+   "t": [
+    "NVO"
+   ],
+   "tag": "ניסוי קליני",
+   "tone": "pos",
+   "title": "Novo Nordisk: etavopivat הפחיתה ב-27% את משברי הכאב באנמיה חרמשית",
+   "body": "בניסוי HIBISCUS הפחיתה etavopivat את שיעור משברי החסימה השנתי ב-27% מול פלצבו בשבוע 52. תגובת המוגלובין בשבוע 24 הייתה 48.7% מול 7.2%, והזמן החציוני למשבר הראשון 38.4 שבועות מול 20.9; אירועים חמורים נרשמו ב-13.6% מול 20.2%.",
+   "src": "ad-hoc-news",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-etavopivat-cuts-sickle-cell-crises-in-trial/70675320",
+   "time": "18:21",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-15-peg-morgan-stanley-downgrade",
+   "date": "2026-12-15",
+   "t": [
+    "PEG"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Morgan Stanley מורידה את Public Service Enterprise ל-Equal-Weight",
+   "body": "Morgan Stanley הורידה את ההמלצה על Public Service Enterprise Group מ-Overweight ל-Equal-Weight, עם מחיר יעד של $78.",
+   "src": "Quantisnow",
+   "url": "https://www.quantisnow.com/insight/public-service-downgraded-by-morgan-stanley-with-a-new-price-6828915",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-15-ovv-goldman-downgrade-neutral",
+   "date": "2026-12-15",
+   "t": [
+    "OVV"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Goldman Sachs מורידה את Ovintiv ל-Neutral אחרי העליות",
+   "body": "Goldman Sachs הורידה את Ovintiv מ-Buy ל-Neutral, וציינה פוטנציאל מצומצם יותר עד מחיר היעד. מאז שנכנסה לרשימת הקנייה של הבנק ב-30 ביוני 2025 עלתה המניה ב-44%, מול 24% במדד XOP ו-14% ב-S&P 500.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/goldman-starts-california-resources-at-buy-downgrades-ovintiv-5014170",
+   "time": "14:52",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-15-crc-goldman-initiates-buy-54",
+   "date": "2026-12-15",
+   "t": [
+    "CRC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Goldman Sachs פותחת סיקור על California Resources ב-Buy; היעד $54",
+   "body": "Goldman Sachs החלה לסקר את California Resources בהמלצת Buy ומחיר יעד ל-12 חודשים של $54. הבנק מעריך שלחברה 3–5 שנים של ייצור יציב אחרי עשור של ירידות, ורואה פוטנציאל בפעילות הנדל״ן, החשמל והפחמן.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/goldman-starts-california-resources-at-buy-downgrades-ovintiv-5014170",
+   "time": "14:52",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-16-uk-cpi-nov-holds-36",
    "date": "2026-12-16",
    "t": [],
