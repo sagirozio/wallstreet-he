@@ -11,11 +11,35 @@ p = root / "data.json"
 data = json.loads(p.read_text(encoding="utf-8"))
 
 rows, state = [], None
+ny = dt.datetime.now(ZoneInfo("America/New_York")); hm = ny.hour * 60 + ny.minute
+clock = None if ny.weekday() >= 5 else "PRE" if 240 <= hm < 570 else "POST" if 960 <= hm < 1200 else None
+
+def from_chart(sym):
+    """Yahoo's quote endpoint (.info) often answers "Unauthorized / Invalid Crumb" to GitHub's machines; the chart endpoint works.
+    The last 5-minute bar of the extended session against the last regular close before today (pre-market) or today's close (after hours)."""
+    h = yf.Ticker(sym).history(period="5d", interval="5m", prepost=True, auto_adjust=False)
+    if h is None or not len(h): return None
+    ix = h.index.tz_convert("America/New_York"); today = ny.date()
+    reg = [(i, c) for i, c in zip(ix, h["Close"]) if 570 <= i.hour * 60 + i.minute < 960 and c == c]
+    last_i, last_c = ix[-1], float(h["Close"].dropna().iloc[-1])
+    if last_i.date() != today: return None                          # no extended-hours trade yet today
+    base = [c for i, c in reg if (i.date() < today if clock == "PRE" else i.date() == today)]
+    if not base: return None
+    return last_c, (last_c / float(base[-1]) - 1) * 100
+
 for sym, name in (("SPY", "S&P 500"), ("QQQ", "נאסד״ק 100"), ("DIA", "דאו"), ("IWM", "ראסל 2000")):
     try:
         i = yf.Ticker(sym).info or {}
     except Exception as e:
-        print("fail", sym, e); continue
+        print("fail", sym, e); i = {}
+    if not i.get("marketState") and clock:                              # the quote endpoint failed: the chart instead
+        try:
+            r = from_chart(sym)
+            if r: rows.append({"t": sym, "n": name, "p": round(r[0], 2), "c": round(r[1], 2), "kind": clock.lower()}); state = clock
+            else: print("chart: no", clock, "bar yet", sym)
+        except Exception as e:
+            print("chart fail", sym, type(e).__name__, e)
+        continue
     state = i.get("marketState") or state
     prev = i.get("regularMarketPreviousClose") or i.get("previousClose")
     pre, post = i.get("preMarketPrice"), i.get("postMarketPrice")
