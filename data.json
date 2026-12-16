@@ -133330,6 +133330,21 @@
  },
  "news": [
   {
+   "id": "2026-12-16-trump-ai-accord-amzn-msft",
+   "date": "2026-12-16",
+   "t": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: Amazon ו-Microsoft עשויות להצטרף להסכם הבית הלבן על בינה-על",
+   "body": "בפוסט ב-Truth Social כתב טראמפ שאישר ל-Amazon ול-Microsoft לחתום גם הן על \"הסכם הבית הלבן על בינה-על\" ולקבל על עצמן את אותן התחייבויות. ההסכם נחתם בספטמבר עם Anthropic,‏ Google,‏ Meta,‏ Nvidia,‏ OpenAI ו-SpaceX, ומחייב פיקוח פנימי על המודלים, צוות בקרה, מבקר חיצוני ועדת דירקטוריון עצמאית; Amazon ו-Microsoft לא חתמו עליו אז.",
+   "src": "Truth Social",
+   "url": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
+   "time": "01:49"
+  },
+  {
    "id": "2026-12-16-wall-street-close-chips-rebound",
    "date": "2026-12-16",
    "t": [
