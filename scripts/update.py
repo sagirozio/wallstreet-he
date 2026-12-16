@@ -23,6 +23,12 @@ raw_high, raw_low = px["High"], px["Low"]
 close = close.dropna(how="all")
 good = [c for c in close.columns if close[c].notna().sum() > 200]
 close, high, low = close[good], high[good], low[good]
+# a last session Yahoo has only partly filled is not a session yet: on 16.12.2026 a run at 03:48 New York got the 15.12 close for 1 stock of 500,
+# and the breadth row of 15.12 came out as 0 up / 1 down
+while len(close) > 1 and close.iloc[-1].notna().mean() < 0.8:
+    print("dropping a partly filled session", close.index[-1].date(), f"{close.iloc[-1].notna().mean():.0%}")
+    close = close.iloc[:-1]
+high, low = high.loc[:close.index[-1]], low.loc[:close.index[-1]]
 last = close.index[-1]
 print("last date", last.date(), "tickers", len(good))
 
