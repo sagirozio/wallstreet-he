@@ -132336,6 +132336,21 @@
  },
  "news": [
   {
+   "id": "2026-12-16-prax-fda-crl-relutrigine",
+   "date": "2026-12-16",
+   "k": "stock",
+   "t": [
+    "PRAX"
+   ],
+   "tag": "FDA",
+   "tone": "neg",
+   "title": "Praxis יורדת בכ-17% במסחר המקדים אחרי שה-FDA דחה את relutrigine",
+   "body": "ה-FDA שלח ל-Praxis מכתב תגובה מלא (CRL) על התרופה relutrigine לאפילפסיות SCN2A ו-SCN8A, וקבע שמחקר EMBOLD אינו יכול לשמש מחקר מבוקר הולם; לא הועלו בעיות בטיחות או ייצור. החברה חולקת על ההחלטה, מצפה לפתוח את מחקר EMERALD ברבעון הראשון של 2027, והמניה ירדה במסחר המקדים ל-$322.06 אחרי סגירה של $388.65.",
+   "src": "Praxis Precision Medicines",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html",
+   "time": "01:00"
+  },
+  {
    "id": "2026-12-16-eurozone-flash-pmi-513",
    "date": "2026-12-16",
    "t": [],
