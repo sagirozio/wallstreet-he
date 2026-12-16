@@ -98,6 +98,9 @@ try:   # own candlestick chart: daily OHLC of every stock on the `ohlc` branch (
     if dt.date.fromisoformat(om["asOf"]) < exp: P.append(f"גרף הנרות (ohlc): עד {om['asOf']}, מצופה {exp:%d.%m}")
     if om.get("n", 0) < 1700: P.append(f"גרף הנרות (ohlc): רק {om.get('n')} מניות")
 except Exception as e: print("ohlc check failed", e)
+# breadth rows counted on too few stocks (a session Yahoo had only partly filled: 0 up / 1 down on 15.12.2026). "מצופה" makes the self-repair below re-run the update
+for r in (d.get("breadth", {}).get("rows") or [])[:5]:
+    if (r.get("up") or 0) + (r.get("dn") or 0) < 400: P.append(f"רוחב שוק {r.get('d')}: חושב על {(r.get('up') or 0) + (r.get('dn') or 0)} מניות בלבד, מצופה ~500")
 chk = T.get("check") or {}
 if chk.get("histTo") and (exp - dt.date.fromisoformat(chk["histTo"])).days > 4: P.append(f"מאגר המחירים של Massive עומד על {chk['histTo']}")
 # failed workflow runs in the last 24h
