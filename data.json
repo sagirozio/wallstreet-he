@@ -133103,6 +133103,51 @@
  },
  "news": [
   {
+   "id": "2026-12-16-sndk-memory-rebound",
+   "date": "2026-12-16",
+   "k": "stock",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Sandisk עולה בכ-10% בהתאוששות מניות הזיכרון לפני הדוח של Micron",
+   "body": "לפי Investing.com, המניה מתאוששת אחרי ירידה של 16.5% בשבוע האחרון, שיוחסה לדיווחים על הרחבת כושר הייצור של YMTC הסינית ולאזהרת Bernstein שמחירי ה-NAND עשויים לשיא בתוך חצי שנה; מניות הזיכרון עולות לקראת הדוח של Micron מחר אחרי הסגירה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-surging-today-93CH-5090380",
+   "time": "16:44"
+  },
+  {
+   "id": "2026-12-16-mu-apple-partnership",
+   "date": "2026-12-16",
+   "k": "stock",
+   "t": [
+    "MU"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Micron עולה בכ-7% אחרי שהודיעה על הרחבת השותפות עם Apple",
+   "body": "לפי AP, Micron הודיעה על הרחבת השותפות עם Apple, שמפתחת מודמים סלולריים 5G משלה; המניה מובילה את עליית השבבים יום לפני הדוח הרבעוני.",
+   "src": "AP / BNN Bloomberg",
+   "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street",
+   "time": "16:55"
+  },
+  {
+   "id": "2026-12-16-intc-cantor-target",
+   "date": "2026-12-16",
+   "k": "stock",
+   "t": [
+    "INTC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Intel עולה בכ-3% למרות ש-Cantor Fitzgerald הורידה את מחיר היעד ל-$60 מ-$90",
+   "body": "Cantor שמרה על המלצת Neutral והעריכה שמניות השבבים עשויות להיות תנודתיות בתחילת 2027; Bank of America הורידה את היעד ל-$60 ב-14 בדצמבר. המניה עולה עם מגזר השבבים.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/",
+   "time": "16:54"
+  },
+  {
    "id": "2026-12-16-states-sue-ai-labs",
    "date": "2026-12-16",
    "t": [
