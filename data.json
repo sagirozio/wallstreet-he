@@ -133010,6 +133010,44 @@
  },
  "news": [
   {
+   "id": "2026-12-15-trump-g20-presser-625b",
+   "date": "2026-12-15",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ בסיום פסגת ה-G20: הוכרזו השקעות ורכישות של $625 מיליארד",
+   "body": "במסיבת העיתונאים בסיום הפסגה בדורל אמר טראמפ שמנהיגים ושותפים הכריזו על השקעות ורכישות בהיקף של $625 מיליארד, בלי לפרט ממה הן מורכבות; לפי AP, חלק מההסכמים, כמו אלה עם וייטנאם והודו, עדיין אינם סופיים. עוד אמר שארה״ב \"כנראה תגיע להסכם\" עם קנדה, שמאוימת במכס של 50% על רכב בינואר, אף שראש ממשלת קנדה קרני אמר קודם שלא הייתה התקדמות. טראמפ גם הגן על החזרתו של ג׳נסן הואנג לתפקיד מנכ״ל Nvidia, ואחר כך נפגש עם שי ג׳ינפינג לארוחת ערב; לא דווח על תוצאות.",
+   "src": "AP",
+   "url": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
+   "time": "23:51"
+  },
+  {
+   "id": "2026-12-15-asia-open-kospi-topix-fall",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אסיה נפתחה בירידות: הקוספי יורד בכ-2.9% וה-Topix ב-2.1%",
+   "body": "לפי Bloomberg, מדד MSCI אסיה-פסיפיק ירד ב-1.3%, הקוספי הקוריאני ב-2.9%, ה-Topix היפני ב-2.1% וה-ASX 200 האוסטרלי ב-1.4%, על רקע החשש מהעלאת ריבית נוספת של הפד בינואר וספקות לגבי בום ה-AI. SK Hynix ו-Samsung Electronics ירדו ב-2.6% לפחות, והחוזים על ה-S&P 500 ירדו ב-0.2%.",
+   "src": "Bloomberg (swissinfo)",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-decline-on-fed,-ai-trade-concerns:-markets-wrap/92549032",
+   "time": "02:12"
+  },
+  {
+   "id": "2026-12-15-japan-trade-deficit-november",
+   "date": "2026-12-15",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "יפן: הגירעון המסחרי בנובמבר יותר מהוכפל ל-1.22 טריליון ין",
+   "body": "הגירעון הגיע ל-1,216.6 מיליארד ין, לעומת צפי של 602.1 מיליארד ו-480.7 מיליארד באוקטובר. היצוא עלה ב-11.5% לעומת שנה קודמת (צפי 15.1%) והיבוא ב-27.5% (צפי 25.7%).",
+   "src": "investingLive",
+   "url": "https://investinglive.com/news/japan-trade-deficit-more-than-doubles-to-1-22-trillion-yen-as-exports-miss-imports-jump/",
+   "time": "01:55"
+  },
+  {
    "id": "2026-12-16-wall-street-close-dow-786",
    "date": "2026-12-16",
    "t": [
