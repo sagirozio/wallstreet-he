@@ -133103,6 +133103,35 @@
  },
  "news": [
   {
+   "id": "2026-12-16-openai-spring-ipo",
+   "date": "2026-12-16",
+   "t": [
+    "ANT"
+   ],
+   "tag": "הנפקות",
+   "tone": "neu",
+   "title": "The Information: ‏OpenAI מכוונת להנפקה באביב 2027",
+   "body": "לפי דיווח של The Information, בכירי OpenAI דנו בפרסום מסמכי ההנפקה בסוף פברואר ובהנפקה באביב, והמועד עשוי להשתנות לפי תנאי השוק. החברה הגישה מסמכים חסויים ביוני, ימים אחרי Anthropic.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html",
+   "time": "20:05"
+  },
+  {
+   "id": "2026-12-16-mo-imperial-third-bid",
+   "date": "2026-12-16",
+   "k": "stock",
+   "t": [
+    "MO"
+   ],
+   "tag": "מיזוג",
+   "tone": "neu",
+   "title": "Altria ו-Japan Tobacco העלו את ההצעה ל-Imperial Brands ל-£38 למניה ($36.4 מיליארד)",
+   "body": "לפי Reuters, ההצעה השלישית, במזומן, היא £38 (כ-$48) למניה ועשויה לעלות ל-£38.83, אחרי ששתי הצעות קודמות נדחו. Imperial לא הגיבה מיד, והמועד להצעה מחייבת הוא 24 בדצמבר; Altria עלתה בכ-2%.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-bid-to-364-billion-after-two-rejections-5090590",
+   "time": "18:34"
+  },
+  {
    "id": "2026-12-16-crwv-new-street-buy",
    "date": "2026-12-16",
    "k": "stock",
