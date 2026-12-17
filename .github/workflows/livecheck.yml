@@ -6,6 +6,8 @@ on:
     workflows: ["pages-build-deployment"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      url: { description: "Address to check (a wrong one tests the alert)", default: "https://wallstreeter.co.il" }
 permissions: { contents: read, issues: write }
 concurrency: { group: livecheck, cancel-in-progress: true }
 jobs:
@@ -18,7 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q playwright && python3 -m playwright install --with-deps chromium > /dev/null
-      - run: python3 scripts/smoke.py --live https://wallstreeter.co.il
+      - env: { URL: "${{ inputs.url || 'https://wallstreeter.co.il' }}" }
+        run: python3 scripts/smoke.py --live "$URL"
       - if: failure()
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: bash scripts/alert.sh live "האתר החי - עמוד לא נטען כמו שצריך" /tmp/smoke.txt
