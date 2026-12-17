@@ -133330,6 +133330,18 @@
  },
  "news": [
   {
+   "id": "2026-12-16-asia-midday-nikkei-kospi-foreign-selling",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "באסיה: הניקיי עולה ב-2.6% עם מניות השבבים; בקוריאה העליות מצטמקות על רקע מכירות של זרים",
+   "body": "לפי investingLive, מדד הניקיי עלה בצהרי יום חמישי בכ-2.6% לכ-59,500 נקודות, בהובלת Kioxia (יותר מ-10%), SoftBank (כמעט 9%) ו-Advantest (7%); מניות התעופה והרכב ירדו עם עליית הנפט. הקוספי צמצם את העלייה מ-3% בפתיחה לכ-1.7% אחרי שמשקיעים זרים עברו למכירות, ה-Hang Seng ירד ב-0.5% והברנט עלה בכמעט 2% לקרוב ל-$88 לחבית.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/",
+   "time": "05:17"
+  },
+  {
    "id": "2026-12-16-oil-hormuz-irgc-asia",
    "date": "2026-12-16",
    "t": [],
