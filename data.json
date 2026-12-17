@@ -47011,7 +47011,7 @@
   }
  ],
  "overview": {
-  "asOf": "17.12.2026 · 17:15",
+  "asOf": "17.12.2026 · 17:30",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47072,12 +47072,12 @@
    {
     "h": "השבבים מובילים את העליות",
     "tone": "pos",
-    "t": "Nvidia עולה בכ-9%, Arm בכ-10.5% ו-AMD בכ-7%, אחרי הדיווח ש-Anthropic מבקשת לגייס $17 מיליארד לרכישת שבבי Nvidia; גם מניות תשתית הבינה המלאכותית עולות: Nebius בכ-11%, IREN בכ-10% ו-Cipher Digital בכ-19%."
+    "t": "Nvidia עולה בכ-8%, Arm בכ-10% ו-AMD בכ-7%, אחרי הדיווח ש-Anthropic במגעים לגייס $17 מיליארד לרכישת שבבי Nvidia; גם מניות תשתית הבינה המלאכותית עולות: Nebius ו-IREN בכ-10% ו-Cipher Digital בכ-18%."
    },
    {
     "h": "Moderna ו-Merck עולות על חיסון הסרטן",
     "tone": "pos",
-    "t": "Moderna עולה בכ-13.5% בפתיחה אחרי שניסוי החיסון המשותף עם Merck בסרטן שלפוחית השתן עמד בסף היעילות בניתוח ביניים; Merck עולה בכ-3.5%."
+    "t": "Moderna עולה בכ-24% אחרי שניסוי החיסון המשותף עם Merck בסרטן שלפוחית השתן עמד בסף היעילות בניתוח ביניים; Merck עולה בכ-2.5%."
    },
    {
     "h": "לוטניק בסנאט, ה-ECB העלה ל-2.75%",
@@ -47164,7 +47164,7 @@
    "from": 18.21,
    "note": "המדד ירד ב-6.7% ל-23.70 מ-25.40 ביום שלישי (‏-1.70 נקודות), ביום שבו מניות השבבים הובילו את השוק לעליות, לפי TheStreet. ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612171715,
+  "rev": 202612171730,
   "market": {
    "note": "סגירה ביום רביעי, 16.12.2026: וול סטריט התאוששה מהירידה של יום שלישי בהובלת מניות השבבים, אחרי שבייג׳ינג מסרה שטראמפ אמר לשי שארה״ב מוכנה לייצא יותר שבבים לסין (הבית הלבן לא אישר). Micron עלתה ב-8.5%, AMD בכ-8% ו-Nvidia ב-3.41% ל-$123.28. מדד ה-VIX ירד ב-6.7% ל-23.70, תשואת ה-10 שנים עלתה ל-4.895%, הנפט הגולמי עלה ב-3.67% ל-$78.87 והזהב ירד ב-1.62%. מדד מנהלי הרכש ירד לשפל של 9 חודשים ואמון הקבלנים לשפל של 15 שנה. אחרי הסגירה: Lennar ירדה בכ-9% ו-MillerKnoll בכ-15% אחרי הדוחות. לפי Yahoo Finance ו-TheStreet.",
    "idx": [
@@ -133437,6 +133437,80 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-17-lutnick-nvidia-lawyer-draft-rule",
+   "date": "2026-12-17",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "לוטניק: היועץ המשפטי של Nvidia העביר טיוטת כלל יצוא לגורמים סיניים לפני שאושר",
+   "body": "לפי PBS, הסנטורית אליזבת וורן אמרה בדיון שהיועץ המשפטי הראשי של Nvidia, טים טטר, העיד בשבועה שהעביר טיוטת כללים לחברות סיניות. לוטניק אמר שטטר אכן שיתף את הטיוטה עם גורמים סיניים שהעירו עליה, אך שמשרד המסחר הוא שכתב את הכללים, וכינה \"שקריים\" את הדיווחים ב-Axios שלפיהם עיכב את המאבק בהברחות.",
+   "src": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+   "time": "16:43"
+  },
+  {
+   "id": "2026-12-17-asts-firstnet-handoff",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "ASTS"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "AST SpaceMobile עולה בכ-12% אחרי ניסוי מעבר שיחות בין FirstNet של AT&T ללוויינים",
+   "body": "לפי Benzinga, החברה ו-AT&T הודיעו ביום רביעי שהשלימו מעבר רציף של שיחות קול ונתונים בין רשת FirstNet לבין לווייני BlueBird, בטלפונים רגילים. זו אבן הדרך השלישית מסוג זה מאז נובמבר; היכולת תגיע לכוחות החירום רק עם השקת השירות המסחרי. המניה עלתה בבוקר בכ-13.5% ל-$26.13.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64249695/why-is-ast-spacemobile-stock-surging-thursday",
+   "time": "17:12"
+  },
+  {
+   "id": "2026-12-17-alab-chip-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "ALAB"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Astera Labs עולה בכ-10% בגל העליות בשבבים",
+   "body": "לפי Yahoo Finance, המניה עולה יחד עם כל סקטור השבבים אחרי דיווח של Bloomberg ש-Anthropic במגעים עם מלווים ללוות כ-$17 מיליארד לרכישת שבבי Nvidia, עסקה שתהיה הראשונה במסגרת תוכנית המימון של Nvidia בהיקף $500 מיליארד.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-soars-9-chip-145606483.html",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-17-arm-chip-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "ARM"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Arm עולה בכ-10% עם מניות השבבים",
+   "body": "לפי Yahoo Finance, Arm עולה בכ-11% בגל העליות בשבבים שבא בעקבות הדיווח על מגעי Anthropic למימון של כ-$17 מיליארד לרכישת שבבי Nvidia; מעבדי Grace של Nvidia מבוססים על התכנון של Arm.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-soars-9-chip-145606483.html",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-17-nvts-chip-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "NVTS"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Navitas עולה בכ-10.5% עם מניות השבבים",
+   "body": "לפי Yahoo Finance, Navitas, שמייצרת שבבי הספק למערכות ה-800 וולט של Nvidia לבינה מלאכותית, עולה בכ-11% בגל העליות בשבבים אחרי הדיווח על מגעי Anthropic למימון של כ-$17 מיליארד לרכישת שבבי Nvidia.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-soars-9-chip-145606483.html",
+   "time": "16:56"
+  },
   {
    "id": "2026-12-17-lutnick-hearing-penalties",
    "date": "2026-12-17",
