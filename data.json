@@ -133321,6 +133321,30 @@
  },
  "news": [
   {
+   "id": "2026-12-17-futures-oil-asia",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neu",
+   "title": "החוזים העתידיים בוול סטריט עולים מעט; הנפט מוסיף כ-2% באסיה",
+   "body": "החוזים על ה-S&P 500, הנאסד״ק 100 והדאו עולים בכ-0.1% לפני מסחר שבו יפורסמו דוח Micron ונתוני תביעות האבטלה. ברנט עלה ב-2.1% ל-$88.02 לחבית והנפט האמריקאי ב-2% ל-$79.91, לפי AP; הניקיי עלה ב-2.7% וה-Taiex בטייוואן ב-3.8%.",
+   "src": "IC Markets; AP",
+   "url": "https://www.icmarkets.com.au/blog/us-stock-futures-edge-higher-after-tech-rebound-17th-december-2026-ic-markets/",
+   "time": "08:21"
+  },
+  {
+   "id": "2026-12-16-boj-meeting-hike",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "בנקים מרכזיים",
+   "tone": "neu",
+   "title": "בנק יפן פותח דיון בן יומיים; ההחלטה ביום שישי",
+   "body": "בנק יפן יפרסם את החלטת הריבית ביום שישי, 18 בדצמבר, בסוף דיון בן יומיים. לפי Investing.com, השוק מצפה להעלאה של 0.25% ל-1.5%, ההעלאה השלישית השנה, ונתוני האינפלציה ביפן יפורסמו שעות לפני ההחלטה.",
+   "src": "Investing.com (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-preview-december-25-032516505.html",
+   "time": "05:25"
+  },
+  {
    "id": "2026-12-16-yen-162-katayama-boj",
    "date": "2026-12-16",
    "t": [],
