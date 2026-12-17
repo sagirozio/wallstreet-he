@@ -133438,6 +133438,66 @@
  },
  "news": [
   {
+   "id": "2026-12-17-trump-ai-accord-amzn-msft",
+   "date": "2026-12-17",
+   "t": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: Amazon ו-Microsoft יצטרפו ל״הסכם הבית הלבן״ על בינה-על",
+   "body": "בפוסט ב-Truth Social כתב טראמפ שהסכים לאפשר ל-Amazon ול-Microsoft לחתום על ״הסכם הבית הלבן על בינה-על״, שקובע כללי בטיחות ל-AI ונחתם בספטמבר עם Google, Anthropic, Meta, OpenAI, SpaceX ו-Nvidia. לפי The Hill, Amazon ו-Microsoft הודיעו שהן מחויבות ליישם את ההסכם.",
+   "src": "The Hill",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-amazon-microsoft-sign-162725279.html",
+   "time": "18:27"
+  },
+  {
+   "id": "2026-12-17-wdc-storage-rally",
+   "date": "2026-12-17",
+   "t": [
+    "WDC"
+   ],
+   "k": "stock",
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "מניית Western Digital עולה בכ-10% עם הראלי במניות האחסון והשבבים",
+   "body": "Western Digital עולה יחד עם Seagate ו-SanDisk בגל העליות בשבבים, שנתמך בדיווח על גיוס של כ-$17 מיליארד ב-Anthropic לרכישת שבבי Nvidia, לפני הדוח של Micron הערב.",
+   "src": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/f3a965a7-832f-472c-b7a3-1e7283ade7ac",
+   "time": "18:25"
+  },
+  {
+   "id": "2026-12-17-ionq-partnerships",
+   "date": "2026-12-17",
+   "t": [
+    "IONQ"
+   ],
+   "k": "stock",
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "מניית IonQ עולה בכ-10% אחרי סדרת הודעות על שיתופי פעולה",
+   "body": "לפי Unusual Whales, העלייה במניה נקשרת לשורת הודעות על שיתופי פעולה, בהן תוכנית להקמת מרכז מצוינות קוונטי בהודו.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/astera-labs-stock-jumps-anthropic-nvidia-chip-loan-talks-2026-12-17",
+   "time": "17:22"
+  },
+  {
+   "id": "2026-12-17-mrvl-chip-rally",
+   "date": "2026-12-17",
+   "t": [
+    "MRVL"
+   ],
+   "k": "stock",
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "מניית Marvell עולה בכ-10% עם גל העליות בשבבים",
+   "body": "Marvell עולה יחד עם Arm, Astera Labs ו-SanDisk אחרי הדיווח של Bloomberg ש-Anthropic מנהלת מגעים להלוואה של כ-$17 מיליארד לרכישת מעבדי Nvidia.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/astera-labs-stock-jumps-anthropic-nvidia-chip-loan-talks-2026-12-17",
+   "time": "17:22"
+  },
+  {
    "id": "2026-12-17-lutnick-huang-not-indict",
    "date": "2026-12-17",
    "t": [
