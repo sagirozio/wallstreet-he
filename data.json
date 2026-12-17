@@ -133438,6 +133438,96 @@
  },
  "news": [
   {
+   "id": "2026-12-17-hood-trust-bank",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Robinhood עולה בכ-10% אחרי בקשה להקמת בנק נאמנות פדרלי",
+   "body": "לפי Investing.com, Robinhood הגישה בקשה, שפורסמה ביום רביעי בערב, להקים את Robinhood National Trust Bank, בנק נאמנות בעל רישיון פדרלי לשמירת נכסי קריפטו, בכפוף לאישור ה-OCC. במסחר המקדים עלתה המניה בכ-5.3% ל-$68.01, והעלייה התרחבה עם הראלי במניות הטכנולוגיה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-robinhood-markets-stock-surging-today-93CH-5092397",
+   "time": "14:28"
+  },
+  {
+   "id": "2026-12-17-stx-storage-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "STX"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Seagate עולה בכ-10% עם הראלי במניות האחסון לפני הדוח של Micron",
+   "body": "לפי IBTimes, Seagate עלתה ביותר מ-8% לכ-$616.56 בתחילת המסחר, בהמשך לעליות במניות אחסון הנתונים לקראת הדוח של Micron הערב, על רקע הביקוש לזיכרון ואחסון לתשתיות AI.",
+   "src": "IBTimes",
+   "url": "https://www.ibtimes.com.au/seagate-shares-rise-ahead-micron-earnings-1880812",
+   "time": "16:53"
+  },
+  {
+   "id": "2026-12-17-cohr-optical-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "COHR"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Coherent עולה בכ-10% עם מניות התקשורת האופטית",
+   "body": "לפי GuruFocus, Coherent עלתה ב-9.56% ל-$283.73 בצהרי היום, בראלי במניות ה-AI שבא אחרי דיווח של CNBC על הודעת Xinhua בעניין יצוא שבבים אמריקאי נוסף לסין. החברה לא פרסמה חדשות משלה.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9262242/coherent-stocks-surge-956-as-optical-networking-names-lead-ai-rally",
+   "time": "19:51"
+  },
+  {
+   "id": "2026-12-17-aaoi-optical-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "AAOI"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Applied Optoelectronics עולה בכ-11% עם מניות התקשורת האופטית",
+   "body": "לפי GuruFocus, המניה עלתה בכ-10% ל-$36.57 על רקע ההתאוששות הרחבה בטכנולוגיה ובמניות תשתיות מרכזי הנתונים ל-AI, ללא חדשות ספציפיות לחברה; Credo, Coherent, Lumentum ו-Ciena עלו בכ-6%–12%.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9262253/applied-optoelectronics-aaoi-jumps-10-in-optical-networking-rally",
+   "time": "19:55"
+  },
+  {
+   "id": "2026-12-17-inio-market-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "INIO"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "INNIO עולה בכ-12% עם העליות הרחבות בשוק",
+   "body": "לפי Investing.com, מניית יצרנית מנועי הגז עלתה ב-12.64% בין המניות הבולטות של היום; Seeking Alpha ייחס את העלייה לראלי במדדים המרכזיים, ולא דווחה הודעה חדשה מהחברה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/dell-intel-among-market-cap-stock-movers-on-thursday-93CH-5093312",
+   "time": "21:05"
+  },
+  {
+   "id": "2026-12-17-tem-rally",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "TEM"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Tempus AI עולה בכ-12%, ללא הודעה חדשה מהחברה",
+   "body": "לפי TimothySykes, Tempus AI עלתה בכ-10% במסחר המקדים ל-$64.10 מסגירה של $58.37, בלי חוזה או תוצאה קלינית חדשים; Seeking Alpha ייחס את המשך העלייה לעליות הרחבות בשוק.",
+   "src": "TimothySykes",
+   "url": "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-17/",
+   "time": "14:00"
+  },
+  {
    "id": "2026-12-17-natgas-eia-55bcf",
    "date": "2026-12-17",
    "t": [],
