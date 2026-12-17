@@ -133330,6 +133330,30 @@
  },
  "news": [
   {
+   "id": "2026-12-16-yen-162-katayama-boj",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "מטבעות",
+   "tone": "neu",
+   "title": "הדולר-ין סביב 162; שרת האוצר של יפן: מוכנים לתמוך שוב במטבע",
+   "body": "לפי FXStreet, הדולר-ין נסחר סביב 162.15 באסיה, קרוב לשיא מאז סוף יולי, ושרת האוצר סאטסוקי קטאיאמה חזרה ואמרה שהרשויות מוכנות לתמוך בין שוב במידת הצורך. השווקים מצפים שהבנק המרכזי של יפן יעלה מחר את הריבית מ-1.25% ל-1.5%, העלאה שלישית השנה.",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+   "time": "04:49"
+  },
+  {
+   "id": "2026-12-16-australia-jobs-nz-gdp",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "אוסטרליה הוסיפה פחות משרות מהצפי; הצמיחה בניו זילנד מתחת לתחזית",
+   "body": "לפי investingLive, במשק האוסטרלי נוספו בנובמבר 17,900 משרות מול צפי ל-25,000, ומספר המשרות במשרה מלאה ירד ב-41,800, אף שהאבטלה ירדה ל-4.8% מ-4.9%. התמ״ג של ניו זילנד צמח ברבעון השלישי ב-0.3% מול צפי ל-0.5%.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound",
+   "time": "06:31"
+  },
+  {
    "id": "2026-12-16-state-cable-chip-smuggling",
    "date": "2026-12-16",
    "t": [
