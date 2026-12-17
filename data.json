@@ -133321,6 +133321,30 @@
  },
  "news": [
   {
+   "id": "2026-12-17-asia-close-nikkei-3pct",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה: הניקיי נסגר בעלייה של כ-3%, SoftBank ו-Kioxia מזנקות ביותר מ-10%",
+   "body": "לפי Reuters, הניקיי נסגר בעלייה של 2.99% ל-59,765.96 נקודות, העלייה החדה ביותר מזה שלושה שבועות, וה-Topix עלה ב-1.8%. SoftBank עלתה ב-11.2% על רקע דיווחים ש-OpenAI עשויה לפרסם את תשקיף ההנפקה כבר בסוף פברואר, Kioxia ב-10.7% ו-Advantest ב-8.2%; בקוריאה הקוספי עלה ב-2.25%, עם SK Hynix ב-4.1% ו-Samsung ב-2.9%.",
+   "src": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40454071/japans-nikkei-ends-higher-as-tech-shares-track-us-rally-banks-rebound",
+   "time": "09:45"
+  },
+  {
+   "id": "2026-12-16-lutnick-denies-samsung-stake",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "לוטניק וסיאול מכחישים דיווח ב-FT שארה״ב ביקשה 15% ממניות Samsung",
+   "body": "ה-Financial Times דיווח ששר המסחר הווארד לוטניק ביקש מנשיא דרום קוריאה, לפני ביקורו בוושינגטון באוגוסט 2025, נתח של 15% ב-Samsung Electronics בנוסף להתחייבות ההשקעה של $350 מיליארד. לוטניק כתב ב-X שהדיווח חסר בסיס ודרש מהעיתון לחזור בו, ושר התעשייה הקוריאני ולשכת הנשיא דחו אותו גם הם, לפי Korea Times.",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261217/lutnick-seoul-deny-report-of-us-demand-for-15-samsung-stake",
+   "time": "04:12"
+  },
+  {
    "id": "2026-12-17-futures-oil-asia",
    "date": "2026-12-17",
    "t": [],
