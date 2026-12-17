@@ -16,6 +16,26 @@ tickers = sp["yf"].tolist()
 
 px = yf.download(tickers, period="14mo", interval="1d", auto_adjust=False,
                  group_by="column", threads=True, progress=False)
+def fill_last_session(px, tickers, get=None):
+    """Yahoo sometimes answers with a last session that holds only a few stocks (16.12.2026). Massive has the previous session by the morning:
+    when it covers at least 80% of the members, that day's prices are taken from it. Any failure leaves px as it was (the day is then dropped below)."""
+    import os
+    key = os.environ.get("MASSIVE_KEY", "").strip()
+    c = px["Close"].dropna(how="all")
+    if not len(c) or c.iloc[-1].notna().mean() >= 0.8 or not (key or get): return px
+    day = c.index[-1]
+    try:
+        j = get(day) if get else json.loads(urllib.request.urlopen(f"https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/{day:%Y-%m-%d}?adjusted=true&apiKey={key}", timeout=90).read().decode())
+        R = {x["T"].replace(".", "-"): x for x in j.get("results") or [] if x.get("c")}
+        have = [t for t in tickers if t in R]
+        if len(have) < 0.8 * len(tickers): print("Massive has", len(have), "of", len(tickers), "for", day.date(), "- not used"); return px
+        for f, k in (("Close", "c"), ("Adj Close", "c"), ("High", "h"), ("Low", "l"), ("Open", "o"), ("Volume", "v")):
+            if f in px.columns.get_level_values(0): px.loc[day, [(f, t) for t in have]] = [float(R[t].get(k) or R[t]["c"]) for t in have]
+        print("last session", day.date(), "filled from Massive:", len(have), "stocks")
+    except Exception as e:
+        print("Massive fill failed:", type(e).__name__)      # the address holds the key: never print the error text
+    return px
+px = fill_last_session(px, tickers)
 # dividend-adjusted series (same as auto_adjust=True) + raw highs/lows for the intraday 52-week reference
 _f = px["Adj Close"] / px["Close"]
 close, high, low = px["Adj Close"], px["High"] * _f, px["Low"] * _f

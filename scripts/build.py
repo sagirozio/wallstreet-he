@@ -482,7 +482,17 @@ for t in sorted(set(universe) | set(profiles) | set(facts) | set(earn)):
         n_s += write(f"s/{t}.json", js(rec))
 
 # ---------- index.html ----------
-t = (root / "template.html").read_text(encoding="utf-8")
+# New page code goes live only after the browser test passed on it (scripts/smoke.py, run by build.yml): assets/approved.txt holds the hash of the
+# tested source. A data job that builds while newer code waits for its test keeps index.html and assets/ as they are and updates only the data files.
+# SMOKE_CANDIDATE=1: build the untested code (for the test itself, and locally). SMOKE_APPROVE=<hash>: the test passed on that hash.
+import sys as _sys
+_sys.path.insert(0, str(root / "scripts"))
+import src as _src
+t = _src.template()
+CODE_H = _src.code_hash(t)
+if os.environ.get("SMOKE_APPROVE") == CODE_H: write("assets/approved.txt", CODE_H + "\n")
+PAGE_OK = os.environ.get("SMOKE_CANDIDATE") == "1" or _src.approved() in (None, CODE_H)
+if not PAGE_OK: print(f"page code {CODE_H} is not approved by the browser test yet (approved: {_src.approved()}): index.html and assets stay as they are")
 old = '  try { db = window.claude && await window.claude.use("db"); } catch(e) {}\n'
 new = '''  try {
     for (let i=0; i<40 && !(window.claude && window.claude.use); i++) await new Promise(r=>setTimeout(r,250));
@@ -510,15 +520,17 @@ def minify(text, loader):
     try:
         r = subprocess.run(ESB + [f"--loader={loader}", "--minify", "--charset=utf8", "--log-level=error"], input=text, capture_output=True, text=True, timeout=180)
         if r.returncode == 0 and len(r.stdout) > len(text) // 5: return r.stdout
+        if "[ERROR]" in r.stderr:      # an error in the page's own code (a syntax error, a name declared twice): stop, never publish it
+            print("BUILD FAILED, esbuild:", r.stderr[:1500]); raise SystemExit(1)
         print("esbuild failed, unminified:", r.stderr[:300])
-    except Exception as e: print("esbuild failed, unminified:", type(e).__name__, e)
+    except Exception as e: print("esbuild failed, unminified:", type(e).__name__, e)      # esbuild itself is missing or timed out: the files go out unminified
     return text
 def asset(text, ext):
     h = hashlib.sha1(text.encode("utf-8")).hexdigest()[:10]
     name = f"assets/app.{h}.{ext}"; write(name, text); return name
 m_css = _re.search(r"<style>\n(:root\{.*?)</style>\n", page, _re.S)
 m_js = _re.search(r"<script>\nconst FALLBACK = __DATA__;\n(.*?)</script>\n</body>", page, _re.S)
-if m_css and m_js:
+if PAGE_OK and m_css and m_js:
     css_name = asset(minify(m_css.group(1), "css"), "css")
     js_name = asset(minify(m_js.group(1), "js"), "js")
     page = (page[:m_js.start()] + '<script>const FALLBACK = __DATA__; var CORE_V0 = "__COREV__";</script>\n<script src="' + js_name + '" onerror="window.__unboot&&__unboot()"></script>\n</body>' + page[m_js.end():])
@@ -531,11 +543,11 @@ if m_css and m_js:
     write("assets/keep.json", json.dumps(keep, indent=0) + "\n")
     for f in (root / "assets").glob("app.*"):
         if f"assets/{f.name}" not in keep: f.unlink()
-else:
+elif PAGE_OK:
     print("WARNING: style/script block not found, index.html keeps them inline")
 page = page.replace("__DATA__", core_txt.replace("</", "<\\/"))
 page = page.replace("__COREV__", core_v)
-write("index.html", page)
+if PAGE_OK: write("index.html", page)
 
 # ---------- static stock pages (SEO) ----------
 SEC_HE = {"Technology": "טכנולוגיה", "Healthcare": "בריאות", "Financial Services": "פיננסים", "Consumer Cyclical": "צריכה מחזורית",

@@ -26,7 +26,7 @@ if sys.argv[1:] == ["live"]:
         if len(q) < 1700: P.append(f"המחירים החיים: רק {len(q)} מניות")
         # every page that shows a live level (index, dollar, oil, gold, crypto) draws its chart's last candle from live.json idx: a level missing there leaves that chart at last night's close
         try:
-            need = set(re.findall(r"lv:'([^']+)'", (root / "template.html").read_text(encoding="utf8"))) | {"BTC-USD", "ETH-USD"}
+            need = set(re.findall(r"lv:'([^']+)'", __import__("src").template())) | {"BTC-USD", "ETH-USD"}
             miss = sorted(need - set(L.get("idx") or {}))
             if miss: P.append("מחיר חי חסר (הגרף של העמוד יישאר בסגירה של אתמול): " + ", ".join(miss))
         except Exception as e: print("idx check failed", e)
@@ -101,6 +101,17 @@ except Exception as e: print("ohlc check failed", e)
 # breadth rows counted on too few stocks (a session Yahoo had only partly filled: 0 up / 1 down on 15.12.2026). "מצופה" makes the self-repair below re-run the update
 for r in (d.get("breadth", {}).get("rows") or [])[:5]:
     if (r.get("up") or 0) + (r.get("dn") or 0) < 400: P.append(f"רוחב שוק {r.get('d')}: חושב על {(r.get('up') or 0) + (r.get('dn') or 0)} מניות בלבד, מצופה ~500")
+# hand-typed numbers (manual.json) whose check against the source is overdue
+try:
+    for k, m in json.loads((root / "manual.json").read_text(encoding="utf8")).items():
+        if isinstance(m, dict) and m.get("updated") and (dt.date.today() - dt.date.fromisoformat(m["updated"])).days > m.get("every_days", 120):
+            P.append(f"מספר ידני לא נבדק מאז {m['updated']}: {m.get('what', k)} (manual.json: {k})")
+except Exception as e: print("manual check failed", e)
+# sections the data gate (scripts/guard.py) put back in the last 24 hours: a source answered with worse data
+for g in d.get("guard") or []:
+    try:
+        if dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(g["t"].replace("Z", "+00:00")) < dt.timedelta(hours=24): P.append(f"שער הנתונים החזיר את '{g['k']}' למצב הקודם ({g['t']}): {g['why']}")
+    except Exception: pass
 chk = T.get("check") or {}
 if chk.get("histTo") and (exp - dt.date.fromisoformat(chk["histTo"])).days > 4: P.append(f"מאגר המחירים של Massive עומד על {chk['histTo']}")
 # failed workflow runs in the last 24h

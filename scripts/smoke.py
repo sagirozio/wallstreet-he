@@ -1,0 +1,158 @@
+"""Browser test of the built site: every main page is opened on a computer, a phone, in the light theme and (with --webkit) in Safari's engine.
+It fails when a page throws a script error, logs an error of its own, or comes up empty; on a phone a page wider than the screen is reported too.
+
+  python3 scripts/smoke.py                 the built files in this folder (build first: SMOKE_CANDIDATE=1 python3 scripts/build.py)
+  python3 scripts/smoke.py --webkit        + Safari's engine (GitHub; needs `playwright install webkit`)
+  python3 scripts/smoke.py --live URL      the live site: the same pages, and that it serves one of the last builds of this checkout
+  python3 scripts/smoke.py --only stock    only the pages whose name holds the word
+
+Other test scripts reuse mk() and openc():  from smoke import serve, mk, openc
+Where the shell reaches the web through a proxy (HTTPS_PROXY set), the site's own data files on raw.githubusercontent.com are fetched by Python and
+other outside hosts are cut off, so a test does not hang on them; on GitHub everything goes out as it is."""
+import argparse, functools, http.server, json, os, pathlib, re, sys, threading, time, urllib.request
+
+root = pathlib.Path(__file__).resolve().parent.parent
+PROXY = bool(os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"))
+RAW = "https://raw.githubusercontent.com/sagirozio/wallstreet-he/"
+# console errors that are the network's, not the page's
+NOISE = re.compile(r"Failed to load resource|net::ERR|ERR_|NetworkError|Failed to fetch|Load failed|favicon|clerk|tradingview|googletagmanager|fonts\.g|Content Security Policy|third-party cookie", re.I)
+
+# name, address, a check in the page that returns '' when it is fine (after the generic checks)
+PAGES = [
+    ("home", "", ""),
+    ("breadth", "#breadth", "document.querySelectorAll('#breadth table tr, #snapshot table tr').length>5?'':'no breadth rows'"),
+    ("sectors", "#sectors", ""),
+    ("macro", "#macro", ""),
+    ("housing", "#housing", "(()=>{ const b=document.querySelector('[data-hstb=buy]'); if(!b) return 'no housing topics'; b.click(); return document.querySelector('#hsC1 svg')?'':'no housing chart'; })()"),
+    ("upcoming", "#upcoming", ""),
+    ("news", "#page/news", ""),
+    ("spxEarn", "#spxEarn", "document.querySelector('#sxeChart svg')?'':'no earnings chart'"),
+    ("stocksHub", "#stocksHub", ""),
+    ("compare", "#compare", ""),
+    ("reports", "#reports", ""),
+    ("gaps", "#gaps", ""),
+    ("mlead", "#mlead", ""),
+    ("journal", "#journal", ""),
+    ("funds", "#funds", ""),
+    ("evidence", "#evidence", ""),
+    ("watch", "#watch", ""),
+    ("stock", "#stock/NVDA", ""),
+]
+GENERIC = """(()=>{ const m=document.querySelector('main')||document.body, r=[];
+  if((m.innerText||'').trim().length<120) r.push('page is empty');
+  if(document.documentElement.scrollWidth>innerWidth+2) r.push('WIDE:'+document.documentElement.scrollWidth+'>'+innerWidth);
+  return r.join('; '); })()"""
+
+
+def serve():
+    """the repository folder on a free local port; returns the address"""
+    class H(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    h = functools.partial(H, directory=str(root))
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), h)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return f"http://127.0.0.1:{srv.server_address[1]}/"
+
+
+def _route(base):
+    def f(route):
+        u = route.request.url
+        if "clerk" in u: return route.abort()      # the sign-in service would find no session and send the test to the landing page
+        if u.startswith(base) or u.startswith("data:") or u.startswith("blob:"): return route.continue_()
+        if not PROXY: return route.continue_()
+        if u.startswith(RAW):
+            try:
+                with urllib.request.urlopen(u, timeout=30) as r: return route.fulfill(status=200, body=r.read(), headers={"access-control-allow-origin": "*", "content-type": "application/json"})
+            except Exception: return route.fulfill(status=404, body="")
+        return route.abort()
+    return f
+
+
+def mk(p, base, w=1400, mobile=False, light=False, engine="chromium", vh=900, at=None, signed=True):
+    """a browser page ready for the site: returns (browser, page, errors). `at` = an ISO time the page's clock is set to"""
+    b = getattr(p, engine).launch()
+    kw = dict(viewport={"width": w, "height": vh}, locale="he-IL", timezone_id="Asia/Jerusalem")
+    if mobile: kw.update(has_touch=True, device_scale_factor=2, **({"is_mobile": True} if engine != "firefox" else {}))
+    c = b.new_context(**kw)
+    if signed: c.add_init_script("try{localStorage.setItem('clkOn','1')}catch(e){}")      # the site is for signed-in visitors: this flag is what its gate reads
+    if light: c.add_init_script("try{localStorage.setItem('theme','light')}catch(e){}")
+    pg = c.new_page(); errs = []
+    if at: pg.clock.install(time=at)
+    pg.on("pageerror", lambda e: errs.append("pageerror: " + str(e)[:300]))
+    pg.on("console", lambda m: m.type == "error" and not NOISE.search(m.text) and errs.append("console: " + m.text[:300]))
+    pg.route("**/*", _route(base))
+    return b, pg, errs
+
+
+def openc(pg, base, t, wait=1500):
+    """the stock page of t with its chart tab open (#ownCd)"""
+    pg.goto(base + "#stock/" + t); pg.wait_for_timeout(1200)
+    pg.evaluate("spTab('ch')"); pg.wait_for_timeout(wait)
+
+
+def run(p, base, name, only=None, pages=None, **kw):
+    fails, warns = [], []
+    b, pg, errs = mk(p, base, **kw)
+    try:
+        for pn, addr, check in pages or PAGES:
+            if only and only not in pn: continue
+            del errs[:]
+            try:
+                pg.goto(base + addr, wait_until="domcontentloaded"); pg.wait_for_timeout(1000)
+                if pn == "home": pg.wait_for_timeout(1200)                         # the first load fetches the data files
+                r = pg.evaluate(GENERIC)
+                if pn == "stock":
+                    pg.evaluate("spTab('ch')"); pg.wait_for_timeout(2500)
+                    n = pg.evaluate("(s=>s?s.childElementCount:0)(document.querySelector('#ownCd .ocS'))")
+                    if n < 20: r = (r + "; " if r else "") + "the chart did not draw"
+                    else:
+                        for tf in ("W", "M", "D"): pg.evaluate(f"(b=>b&&b.click())(document.querySelector('#ownCd [data-octf={tf}]'))"); pg.wait_for_timeout(250)
+                if check and not r.replace("WIDE", ""):
+                    c = pg.evaluate(check)
+                    if c: r = (r + "; " if r else "") + c
+            except Exception as e:
+                r = "test error: " + str(e).split("\n")[0][:200]
+            for part in filter(None, (x.strip() for x in r.split(";"))):
+                (warns if part.startswith("WIDE") and not kw.get("mobile") else fails).append(f"{pn}: {part}")
+            fails += [f"{pn}: {e}" for e in errs[:3]]
+    finally:
+        b.close()
+    print(("FAIL " if fails else "ok   ") + name + (f"  ({len(fails)} problems)" if fails else ""), flush=True)
+    for f in fails: print("     " + f)
+    for w in warns: print("     note " + w)
+    return [f"[{name}] {f}" for f in fails]
+
+
+def live_version(p, base):
+    """the live page must serve one of the last builds of this checkout (assets/keep.json)"""
+    keep = json.loads((root / "assets/keep.json").read_text(encoding="utf-8"))
+    for i in range(8):
+        try:
+            html = urllib.request.urlopen(urllib.request.Request(base + "?smoke=" + str(int(time.time())), headers={"User-Agent": "wallstreeter smoke test"}), timeout=30).read().decode("utf-8", "replace")
+            m = re.search(r'src="(assets/app\.[0-9a-f]+\.js)"', html)
+            if m and m.group(1) in keep: print("live build", m.group(1), "(latest)" if m.group(1) == keep[-1] else "(one of the last builds)"); return []
+            got = m.group(1) if m else "no script tag"
+        except Exception as e: got = "fetch failed: " + str(e)[:120]
+        time.sleep(25)
+    return [f"[live] the live site does not serve a known build: {got}"]
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--live"); ap.add_argument("--webkit", action="store_true"); ap.add_argument("--only")
+    a = ap.parse_args()
+    from playwright.sync_api import sync_playwright
+    base = (a.live.rstrip("/") + "/") if a.live else serve()
+    bad = []
+    with sync_playwright() as p:
+        if a.live: bad += live_version(p, base)
+        bad += run(p, base, "computer", a.only)
+        bad += run(p, base, "phone", a.only, w=390, vh=844, mobile=True)
+        bad += run(p, base, "landing page, phone", a.only, pages=[("join", "join" if a.live else "join.html", "")], w=390, vh=844, mobile=True, signed=False)
+        if not a.live: bad += run(p, base, "computer, light theme", a.only, light=True)
+        if a.webkit:
+            bad += run(p, base, "Safari engine, computer", a.only, engine="webkit")
+            bad += run(p, base, "Safari engine, phone", a.only, engine="webkit", w=390, vh=844, mobile=True)
+    if bad:
+        print("\n" + "\n".join(bad)); pathlib.Path(os.environ.get("SMOKE_OUT", "/tmp/smoke.txt")).write_text("\n".join(bad), encoding="utf-8"); sys.exit(1)
+    print("all pages passed")

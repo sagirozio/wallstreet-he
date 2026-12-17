@@ -1,0 +1,64 @@
+{
+ "_about": "Numbers typed in by hand, because no source this site can reach by itself has them. scripts/housing.py reads them. 'updated' = the day the number was last checked against its source; 'every_days' = how often it comes out. The morning health check reports an entry whose check is overdue.",
+ "housing_anchor": {
+  "what": "מחיר דירה ממוצע ושכר דירה ממוצע לרבעון (הלמ\"ס, הודעה רבעונית)",
+  "value": {
+   "q": "2026-Q3",
+   "price": 2286700,
+   "rent": 5132
+  },
+  "updated": "2026-12-10",
+  "every_days": 100
+ },
+ "housing_median": {
+  "what": "שכר חציוני לשכיר (ביטוח לאומי, דוח שכר חצי-שנתי)",
+  "value": {
+   "v": 10586,
+   "period": "ינואר–יוני 2025"
+  },
+  "updated": "2026-12-10",
+  "every_days": 200
+ },
+ "housing_mort": {
+  "what": "ריבית ממוצעת, משכנתאות חדשות, קבועה לא צמודה (בנק ישראל, חודשי)",
+  "value": {
+   "rate": 4.62,
+   "asOf": "2026-08"
+  },
+  "updated": "2026-12-10",
+  "every_days": 45
+ },
+ "housing_real": {
+  "what": "ממוצעי המשכנתאות בפועל ונתוני בעלות ושכירות (בנק ישראל, מבקר המדינה, סקר הוצאות משק הבית)",
+  "value": {
+   "loan": 1100000,
+   "loanAsOf": "יוני 2026",
+   "yrs": 27,
+   "ltv": 53,
+   "ltvAsOf": "2024",
+   "pay": 5776,
+   "pay19": 4200,
+   "payAsOf": "2025",
+   "pti30": 47,
+   "pti30_19": 32,
+   "own": 62.5,
+   "rent": 32.7,
+   "ownAsOf": "2024",
+   "rentPaid": 3924,
+   "rentPaidAsOf": "2024"
+  },
+  "updated": "2026-12-10",
+  "every_days": 200
+ },
+ "housing_hh": {
+  "what": "הכנסת משק בית ממוצע, סקר הוצאות משק הבית האחרון (הלמ\"ס, שנתי)",
+  "value": {
+   "y": 2024,
+   "net": 22555,
+   "gross": 27173,
+   "earn": 1.5
+  },
+  "updated": "2026-12-10",
+  "every_days": 380
+ }
+}

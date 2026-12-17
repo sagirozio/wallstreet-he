@@ -99,7 +99,7 @@ English company names. No number without a source. Paraphrase, no long quotes. N
 python3 -c "import json;json.load(open('data.json'))"
 bash scripts/commit.sh "Content update DD.MM (hourly|midday|morning|evening)" data.json scripts/he_names.json
 ```
-`commit.sh` builds, commits, rebases on the bots' pushes and retries. End commit messages with the attribution your environment requires.
+`commit.sh` builds, commits, rebases on the bots' pushes and retries. Before it builds it runs the data gate (`scripts/guard.py`): a section whose date went backward or that came back empty is put back as it was, with a line `GUARD: ...` — report such a line in your summary, do not fight it. "ABORT: the build failed" means nothing was committed: report it and stop. "page code ... is not approved by the browser test yet" is normal (new code waits for its test); your data still goes out. End commit messages with the attribution your environment requires.
 
 ## Report
 

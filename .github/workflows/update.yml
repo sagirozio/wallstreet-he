@@ -26,7 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install yfinance pandas xlrd
-      - run: python scripts/update.py
+      - env: { MASSIVE_KEY: "${{ secrets.MASSIVE_KEY }}" }     # fills a last session Yahoo left half empty
+        run: python scripts/update.py
       - env: { MASSIVE_KEY: "${{ secrets.MASSIVE_KEY }}", GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: python scripts/themes.py
       - env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }

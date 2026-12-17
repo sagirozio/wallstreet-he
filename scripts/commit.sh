@@ -8,7 +8,10 @@ msg="$1"; shift
 git config user.name "wallstreet-bot"
 git config user.email "bot@users.noreply.github.com"
 DERIVED="index.html assets core.json corev.json spxe.json breadth.json news.json screen.json ins news_times.json reports.json stocks.json sitemap.xml stock.css s stock"
-"$PY" scripts/build.py >/dev/null
+# data gate: a section that came back older or emptier than the committed one is put back (scripts/guard.py)
+git diff --quiet -- data.json 2>/dev/null || "$PY" scripts/guard.py || true
+# a build that fails (an error in the page's code) publishes nothing
+"$PY" scripts/build.py >/dev/null || { echo "ABORT: the build failed, nothing committed"; exit 1; }
 # guard: never publish a page whose script does not parse (one syntax error blanks the whole site)
 if command -v node >/dev/null 2>&1; then
   node -e "const fs=require('fs');const s=fs.readFileSync('index.html','utf8');const m=[...s.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]).concat([...s.matchAll(/<script src=\"(assets\/[^\"]+)\"[^>]*><\/script>/g)].map(x=>fs.readFileSync(x[1],'utf8'))).join('\n;\n');try{new Function(m)}catch(e){console.error('index.html script error: '+e.message);process.exit(1)}" || { echo "ABORT: script error in index.html, nothing committed"; exit 1; }

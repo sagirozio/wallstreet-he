@@ -1,6 +1,7 @@
-"""Generate light-theme overrides from the site's dark CSS (run once; output pasted into template.html)."""
+"""Generate light-theme overrides from the site's dark CSS (run once; output pasted into src/app.css)."""
 import re, colorsys, sys
-src=open('/home/claude/wallstreet-he/template.html',encoding='utf-8').read()
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parent)); import src as _srcmod
+src=_srcmod.template()   # template.html with the files it includes from src/
 i=src.index('<style>',src.index('html.lponly')); j=src.index('</style>',i); css=src[i+7:j]
 css=re.sub(r'/\*.*?\*/','',css,flags=re.S)
 COL=re.compile(r'#[0-9a-fA-F]{3,8}\b|rgba?\([^)]*\)')
