@@ -133321,6 +133321,520 @@
  },
  "news": [
   {
+   "id": "2026-12-17-futures-nasdaq-1pct",
+   "date": "2026-12-17",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "החוזים על הנאסד״ק עולים ביותר מ-1% לקראת יום המסחר",
+   "body": "לפי Reuters, החוזים על הנאסד״ק עלו בבוקר ביותר מ-1%, אחרי עלייה של 1.5% במדד הנאסד״ק אתמול. לפי Bloomberg, Nvidia הובילה את העליות בין שבע הענקיות במסחר הלילי.",
+   "src": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision",
+   "time": "10:05"
+  },
+  {
+   "id": "2026-12-17-europe-open-tech-ecb",
+   "date": "2026-12-17",
+   "t": [
+    "STM",
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה מתאוששת לפני החלטת ה-ECB: ה-Stoxx 600 עולה ב-0.6%, הטכנולוגיה ב-2.4%",
+   "body": "לפי Reuters, ה-Stoxx 600 עלה ב-0.63% ל-633.02 נקודות, אחרי ירידה של כמעט 1% אתמול לשפל מאז 25 בנובמבר. מגזר הטכנולוגיה עלה ב-2.4%: STMicroelectronics ב-5.4%, Infineon ב-4.4% ו-ASML,‏ Aixtron ו-BE Semiconductor ב-3.3% עד 5%. האנרגיה עלתה ב-1.4% והבנקים ב-1.3%; ה-ECB צפוי להעלות היום את הריבית בפעם השלישית השנה, ובנק אנגליה יחליט גם הוא היום.",
+   "src": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision",
+   "time": "10:05"
+  },
+  {
+   "id": "2026-12-17-oil-basra-tankers",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neg",
+   "title": "הנפט ממשיך לעלות: הברנט ב-2.1% ל-$87.99 אחרי תקיפות מכליות ליד בצרה",
+   "body": "לפי Reuters, הברנט עלה ב-$1.81 (2.1%) ל-$87.99 לחבית וה-WTI ב-2% ל-$79.90, אחרי עלייה של כ-3% אתמול. תקיפות רחפנים פגעו בשתי מכליות שהעמיסו דלק ליד נמל בצרה בעיראק, ומכלית שלישית עם נפט עיראקי הותקפה יותר מ-100 מייל ימי משם; סעודיה יירטה טיל שיוט של החות׳ים לעבר אזור ריאד. לפי ה-EIA, מלאי הנפט בארה״ב ירד ב-2.1 מיליון חביות, לעומת צפי לעלייה.",
+   "src": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+   "time": "06:39"
+  },
+  {
+   "id": "2026-12-17-doj-debanking-report",
+   "date": "2026-12-17",
+   "t": [
+    "JPM",
+    "COF",
+    "BAC",
+    "WFC",
+    "TD"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "משרד המשפטים: חמישה בנקים גדולים ניתקו לקוחות מסיבות פוליטיות ודתיות, אך לא הפרו חוק פדרלי",
+   "body": "התובעת הפדרלית בוושינגטון ג׳ינין פירו פרסמה דוח שלפיו JPMorgan ו-Capital One ניתקו את קשרי הבנקאות עם טראמפ או עסקיו אחרי בחירות 2020, וארגונים דתיים נתקלו בהגבלות ב-Bank of America וב-Wells Fargo; גם TD Bank נזכר בדוח. לדברי פירו, ההתנהלות לא הפרה את החוק הפדרלי, והדוח הועבר לוועדת השירותים הפיננסיים של בית הנבחרים לבחינת שינויי חקיקה.",
+   "src": "International Business Times via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-wasnt-immune-debanking-doj-234302451.html",
+   "time": "01:43"
+  },
+  {
+   "id": "2026-12-17-bessent-miami-ai-growth",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בסנט: צמיחה של 3% ב-2026; ייתכן שבניית תשתיות ה-AI תאט",
+   "body": "לפי Reuters, שר האוצר סקוט בסנט אמר בכנס עסקים במיאמי שארה״ב תסיים את 2026 עם צמיחה של 3%, שייתכן שתהיה האטה בבניית תשתיות ה-AI ושהדבר יכול להיות \"בריא\", ושטוב שחברות אמריקאיות ימכרו לסין שבבי AI מהדור הנמוך. הוא אמר גם שהפד אינו פועל באופן צופה פני עתיד, ושהחשש מהעלאות ריבית מוגזמות תרם לירידות האחרונות בשוק.",
+   "src": "Reuters via FXStreet",
+   "url": "https://www.fxstreet.com/news/us-treasury-secretary-bessent-says-dollar-will-still-be-worlds-reserve-currency-in-25-years-202612170002",
+   "time": "02:02"
+  },
+  {
+   "id": "2026-12-16-commerce-bis-blacklist-prep",
+   "date": "2026-12-16",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "The Atlantic: משרד המסחר הורה להכין חברות לצירוף לרשימה השחורה של היצוא",
+   "body": "לפי The Atlantic, בכירים במשרד המסחר ביקשו מהלשכה לתעשייה וביטחון (BIS) להכין חברות לצירוף אפשרי לרשימת הישויות, יום לפני עדותו של השר לוטניק בסנאט על יצוא שבבי Nvidia. גורם במשרד אמר שצירופים נוספים לרשימה יקרו בעתיד אבל אינם מתוכננים בזמן הקרוב.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
+   "time": "21:50"
+  },
+  {
+   "id": "2026-12-16-lutnick-openai-gpt62-delay",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "The Information: לוטניק עיכב בשבוע את השקת GPT-6.2 של OpenAI",
+   "body": "לפי The Information, שר המסחר הווארד לוטניק העלה בנובמבר חששות בנושא סיכוני סייבר במודלי GPT-6.2 של OpenAI בשלב האחרון של הבדיקה לפני ההשקה, וההשקה נדחתה בכשבוע. בסנאט הוגשה הצעת חוק דו-מפלגתית שתאפשר למשרד המסחר לעצור השקה של מודלי AI מסוימים.",
+   "src": "The Information via Crypto Briefing",
+   "url": "https://cryptobriefing.com/lutnick-delayed-openai-models-release/",
+   "time": "16:30"
+  },
+  {
+   "id": "2026-12-17-wang-yi-xi-trump-trade-dialogue",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "סין: טראמפ ושי הסכימו להמשיך את המגעים בסחר ולהרחיב שיתוף פעולה, גם בשבבים",
+   "body": "שר החוץ הסיני וואנג יי אמר ששי וטראמפ הסכימו בפגישתם ב-G20 להמשיך בהתייעצויות בערוצי הכלכלה והסחר ולהרחיב את שיתוף הפעולה, כולל בתחום השבבים. דבריו לא הזכירו הארכה של הפוגת הסחר, שפוקעת ב-10 בינואר.",
+   "src": "Kuwait Times",
+   "url": "https://kuwaittimes.com/article/55710/world/china-hails-progress-in-us-ties-after-g20-talks-despite-trade-tensions/",
+   "time": "07:28"
+  },
+  {
+   "id": "2026-12-16-avgo-five-customers-half",
+   "date": "2026-12-16",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Broadcom: חמישה לקוחות היו מחצית מההכנסות בשנת הכספים 2026",
+   "body": "לפי הדוח השנתי של Broadcom, חמישה לקוחות קצה היו אחראים ל-50% מההכנסות נטו בשנת הכספים 2026, לעומת 40% שנה קודם.",
+   "src": "CNBC via Yahoo",
+   "url": "https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d",
+   "time": "22:35",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-spcx-broadcom-ai-chip",
+   "date": "2026-12-16",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Reuters: ‏SpaceX מפתחת שבב AI עם Broadcom",
+   "body": "לפי Reuters, SpaceX מפתחת שבב AI ייעודי בשיתוף Broadcom, שעשוי להגיע כבר ב-2028. התוכנית אינה כוללת את Terafab, מתחם ייצור השבבים ש-Tesla ו-SpaceX מקימות בטקסס.",
+   "src": "Reuters via Yahoo",
+   "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92",
+   "time": "23:24",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-meta-ai-token-limits",
+   "date": "2026-12-17",
+   "t": [
+    "META"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "The Information: ‏Meta תגביל את השימוש החודשי של העובדים ב-AI",
+   "body": "לפי The Information, Meta תקבע מינואר מכסות חודשיות של טוקנים לעובדים במשרה מלאה לפי תפקיד, כדי לרסן את ההוצאה הפנימית על AI אחרי זינוק בשימוש.",
+   "src": "The Information via Yahoo",
+   "url": "https://finnhub.io/api/news?id=0ebdabc86e96000b911a8867eced5bfbcb76a767845289562da80307a7fc6678",
+   "time": "00:03",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-googl-rincon-lease",
+   "date": "2026-12-17",
+   "t": [
+    "GOOGL"
+   ],
+   "tag": "נדל״ן",
+   "tone": "neu",
+   "title": "Google מאריכה ומרחיבה את שכירות המשרדים ב-Rincon Center בסן פרנסיסקו",
+   "body": "Google חידשה והרחיבה עד 2038 את חוזה השכירות ב-Rincon Center, ותחזיק כ-519 אלף רגל רבוע בשני המגדלים של המתחם.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9622feb654213201c56a0ff758349214148677e0c5c0971aaa83f7027850530b",
+   "time": "01:21",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-qcom-aimotive-closed",
+   "date": "2026-12-17",
+   "t": [
+    "QCOM"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Qualcomm השלימה את רכישת aiMotive",
+   "body": "Qualcomm השלימה את רכישת חברת התוכנה לרכב aiMotive; כלי הסימולציה, ה-AI והראייה הממוחשבת שלה ישולבו בפלטפורמת Snapdragon Ride לנהיגה אוטומטית.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f844bf34e9fdf5bb2c970e99b2da27734bd1f2318f07a15554de96f7dec3c47e",
+   "time": "00:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-nvs-khondaya-fda",
+   "date": "2026-12-17",
+   "t": [
+    "NVS"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Novartis קיבלה אישור FDA ל-Khondaya לטיפול בסיוגרן חמורה",
+   "body": "ה-FDA אישר את Khondaya ‏(ianalumab) של Novartis למבוגרים עם מחלת סיוגרן חמורה. לפי הדיווח, זה הטיפול הממוקד היחיד שאושר להתוויה זו.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f102c557ac576e07614a80cfc407552d8f5b9e255903cfa8e42ed75e68ce75b3",
+   "time": "00:18",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-flr-socar-contract",
+   "date": "2026-12-16",
+   "t": [
+    "FLR"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Fluor עולה ב-2.3% במסחר המאוחר אחרי חוזה באזרבייג׳ן",
+   "body": "Fluor נבחרה על ידי חברת הנפט SOCAR לספק שירותי ניהול פרויקט למתחם זיקוק ופטרוכימיה חדש בסומגאיית שבאזרבייג׳ן; המניה עלתה ב-2.3% במסחר המאוחר.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finnhub.io/api/news?id=f4bf0073f68520f15a01295ff4dedb968086121a3db40501f34647cf5771dcd9",
+   "time": "22:57",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-zeta-400m-buyback",
+   "date": "2026-12-16",
+   "t": [
+    "ZETA"
+   ],
+   "tag": "רכישה עצמית",
+   "tone": "pos",
+   "title": "Zeta Global עולה ב-3.2% אחרי תוכנית רכישה עצמית של $400 מיליון",
+   "body": "הדירקטוריון של Zeta Global אישר רכישה עצמית של מניות בהיקף של עד $400 מיליון עד 31 בדצמבר 2028; המניה עלתה ב-3.2% במסחר המאוחר.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finnhub.io/api/news?id=02c126ab420903fb745f48b48c46f6bfc685c5b4857c683760590d1cb023ee6a",
+   "time": "23:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-ssnc-midcap-400",
+   "date": "2026-12-16",
+   "t": [
+    "SSNC"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "SS&C תצורף למדד S&P MidCap 400",
+   "body": "S&P Dow Jones Indices הודיעה ש-SS&C Technologies תצורף ל-S&P MidCap 400 לפני הפתיחה ביום שלישי, 22 בדצמבר; המניה עלתה במסחר המאוחר.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finnhub.io/api/news?id=2eec5209c916a2b72be68c4adc30462f3eadcc3942dfa100783615183b924b50",
+   "time": "23:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-miax-smallcap-600",
+   "date": "2026-12-16",
+   "t": [
+    "MIAX"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "Miami International תצורף למדד S&P SmallCap 600",
+   "body": "Miami International Holdings תצורף ל-S&P SmallCap 600 לפני הפתיחה ב-22 בדצמבר, לצד KBR; המניה עלתה במסחר המאוחר.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finnhub.io/api/news?id=2eec5209c916a2b72be68c4adc30462f3eadcc3942dfa100783615183b924b50",
+   "time": "23:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-crdo-piper-initiation",
+   "date": "2026-12-17",
+   "t": [
+    "CRDO"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Credo זינקה אחרי ש-Piper Sandler פתחה סיקור בהמלצת Overweight",
+   "body": "Piper Sandler פתחה סיקור על Credo בהמלצת Overweight ויעד מחיר של $115, במסגרת סיקור חדש של מגזר רכיבי החיבור האופטיים; המניה עלתה בחדות ביום רביעי.",
+   "src": "Motley Fool via Yahoo",
+   "url": "https://finnhub.io/api/news?id=feb80961b7f8d4078eb046e71e9d395c1fb4d42e1d449ef9dd1087f8a622fbea",
+   "time": "00:13",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-etr-meta-louisiana-psc",
+   "date": "2026-12-17",
+   "t": [
+    "ETR"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "לואיזיאנה אישרה את תשתיות החשמל למרכז הנתונים של Meta; Entergy: חיסכון ללקוחות",
+   "body": "ועדת השירותים הציבוריים של לואיזיאנה אישרה את תשתיות האנרגיה למרכז הנתונים של Meta בריצ׳לנד פאריש. לפי Entergy Louisiana, לקוחותיה צפויים ליהנות מהטבות של יותר מ-$4 מיליארד, כולל חשבון חשמל נמוך בממוצע ב-$100 בשנה.",
+   "src": "Entergy via Yahoo",
+   "url": "https://finnhub.io/api/news?id=cf2b61b9a11af71029e3546f2dd7b4c54a056fdb8d23807b2bbfb611c4fc2451",
+   "time": "00:50",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-ava-wutc-rate-plan",
+   "date": "2026-12-16",
+   "t": [
+    "AVA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "Avista קיבלה אישור לתוכנית תעריפים דו-שנתית בוושינגטון",
+   "body": "ועדת השירותים והתחבורה של מדינת וושינגטון נתנה החלטה סופית בבקשת Avista, שקובעת תעריפי חשמל וגז טבעי חדשים ל-2027 ול-2028.",
+   "src": "GlobeNewswire via Yahoo",
+   "url": "https://finnhub.io/api/news?id=b423bff757420045e4a0881b0d9e95e67884e54e46966431b1164eb29e2107d5",
+   "time": "21:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-kmi-ubs-backlog",
+   "date": "2026-12-16",
+   "t": [
+    "KMI"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS: צבר פרויקטי הגז של Kinder Morgan מאפשר צמיחה גם אחרי 2030",
+   "body": "לפי UBS, צבר הפרויקטים של Kinder Morgan עומד על $14.4 מיליארד, מתוכם כ-$13.2 מיליארד בפרויקטי גז טבעי, ומאפשר לחברה להגדיל את הרווחים גם אחרי 2030.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finnhub.io/api/news?id=fc47a4c3bab6e7c837fdd5b069a5b792eb7b8740acb0bfc17faf61bac3ad215a",
+   "time": "19:16",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-hal-ubs-fracking",
+   "date": "2026-12-16",
+   "t": [
+    "HAL"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "UBS צופה ל-Halliburton מחירי פרקינג גבוהים יותר ב-2027",
+   "body": "לפי UBS, Halliburton צפויה ליהנות ב-2027 ממחירי שירותי פרקינג גבוהים יותר ומחוזים ארוכים יותר, בגלל היצע מצומצם של ציוד מונע גז בצפון אמריקה.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finnhub.io/api/news?id=d717a45900186e36af2271c43699ebc25f77f36346b6a0f8cefc2e7e1dc97ba6",
+   "time": "19:47",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-fdx-notes-redemption",
+   "date": "2026-12-17",
+   "t": [
+    "FDX"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "FedEx תפדה אג״ח של $1.25 מיליארד",
+   "body": "FedEx הודיעה שתפדה את כל האג״ח בהיקף $1.25 מיליארד בריבית 1.625% שמועד פירעונן ב-2027; מועד הפדיון נקבע ל-6 בינואר 2027.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=37137d5dfaffc9d15e13bca363d8efccdaeb5a12697d4757c5ac4e36c2cccebe",
+   "time": "01:16",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-ttek-155m-contracts",
+   "date": "2026-12-17",
+   "t": [
+    "TTEK"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Tetra Tech זכתה בשני חוזים בהיקף כולל של $155 מיליון",
+   "body": "Tetra Tech זכתה בשני חוזים ציבוריים בהיקף כולל של $155 מיליון, בתחום תשתיות המים עבור הסוכנות להגנת הסביבה (EPA) ובמערכות לניהול חירום עבור Los Angeles Metro.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5f1b97b3b8afbc52b8c273a10308b9ecac94777af868001904364f5010925a05",
+   "time": "00:13",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-hood-occ-trust-charter",
+   "date": "2026-12-16",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "Robinhood ביקשה רישיון לבנק נאמנות לאומי לשמירת קריפטו",
+   "body": "Robinhood הגישה ל-OCC בקשה להקים בניו יורק בנק נאמנות לאומי שיתמקד בשמירת קריפטו ובשירותים קשורים; המניה עלתה בכ-1%.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=89dd3b7a55195dd555e98f345b76783d7b8ffae18f9dad4ae71b600ac7823474",
+   "time": "22:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-be-ai-power-rebound",
+   "date": "2026-12-16",
+   "t": [
+    "BE"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Bloom Energy עלתה בכ-7% עם ההתאוששות במניות החשמל ל-AI",
+   "body": "Bloom Energy עלתה בכ-7% ביום רביעי ללא חדשות משלה, יחד עם GE Vernova,‏ Vertiv ומניות נוספות של ספקי חשמל ל-AI שהתאוששו מהירידות של יום שלישי.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=da0f1aaa6912aa0141a2f12e5883d0002b1bc006acd625892b2e310f67c213d8",
+   "time": "19:42",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-lite-chip-rally-8pct",
+   "date": "2026-12-16",
+   "t": [
+    "LITE"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Lumentum עלתה בכ-8% עם הראלי במניות השבבים",
+   "body": "Lumentum עלתה בכ-8% ביום רביעי, כשמניות השבבים עלו אחרי הדיווח הסיני שטראמפ מוכן לייצא יותר שבבים לסין; המניה נעה יחד עם Marvell, שרוכשת אותה.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=be8389d4f878486957e859be304bc87c473382a94e816cceb2be2416497c2148",
+   "time": "23:03",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-gwre-hyperexponential-closed",
+   "date": "2026-12-16",
+   "t": [
+    "GWRE"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Guidewire השלימה את רכישת Hyperexponential ב-$1.7 מיליארד",
+   "body": "לפי דיווח ל-SEC, Guidewire השלימה ב-15 בדצמבר את רכישת Hyperexponential תמורת $1.7 מיליארד במזומן, ועוד עד $400 מיליון בתשלומים מותנים ביעדי הכנסות. הרכישה מומנה בהלוואה של $1 מיליארד ובמזומנים.",
+   "src": "SEC 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000086/gwre-20261215.htm",
+   "time": "23:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-kvyo-director-resigns",
+   "date": "2026-12-16",
+   "t": [
+    "KVYO"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "חבר הדירקטוריון של Klaviyo פינג לי התפטר",
+   "body": "חבר הדירקטוריון של Klaviyo פינג לי התפטר ב-15 בדצמבר, בלי מחלוקת מוצהרת עם החברה. Klaviyo צופה צמיחה של כ-21% ברבעון הרביעי, אחרי 25% ברבעון השלישי, ועדיין לא נתנה תחזית ל-2027.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d5fd0ca0e76a6d8340dc79ddc45e7511d61ea88426d77bede5fa9f2d37fdf2f6",
+   "time": "23:22",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-unh-truist-2027-solid",
+   "date": "2026-12-16",
+   "t": [
+    "UNH"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Truist: תחזית 2027 של UnitedHealth היא נקודת פתיחה \"סולידית\"",
+   "body": "Truist כתבה שהתחזית הראשונית של UnitedHealth ל-2027 מהווה נקודת פתיחה \"סולידית\" לשנה.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=33fa7aa3ff200f835892000c78198978779adb7c0dae2742b8b5aa06f76b1562",
+   "time": "19:01",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-adbe-ai-agent-tools",
+   "date": "2026-12-17",
+   "t": [
+    "ADBE"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Adobe משיקה כלים למותגים לשיפור הייצוג שלהם בסוכני AI אישיים",
+   "body": "Adobe השיקה ב-Adobe CX Enterprise חבילת כלים שנועדה לעזור למשווקים לזהות, למדוד ולשפר את האופן שבו סוכני AI אישיים מייצגים את כוונות הצרכנים במסחר מקוון.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=55120cb8a962b3998aaf5f505a896b10ba9de3b38a645167c7ffa02a01a184d6",
+   "time": "00:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-peg-nj-deferral",
+   "date": "2026-12-16",
+   "t": [
+    "PEG"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "רשות השירותים של ניו ג׳רזי אישרה ל-PSE&G רישום חשבונאי נדחה זמני",
+   "body": "Public Service Enterprise Group הודיעה שרשות השירותים הציבוריים של ניו ג׳רזי העניקה לחברת הבת PSE&G סמכות זמנית לרישום חשבונאי נדחה.",
+   "src": "Fintel",
+   "url": "https://finnhub.io/api/news?id=62ddf5abbfcc0383aef07d294f0b27ec6af89b289d50275f98e0789bc58f2bfd",
+   "time": "23:59",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-16-tfc-larossa-board",
+   "date": "2026-12-16",
+   "t": [
+    "TFC"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Truist מינתה את מנכ״ל PSEG ראלף לרוסה לדירקטוריון",
+   "body": "Truist Financial הודיעה שראלף לרוסה, יו״ר, נשיא ומנכ״ל Public Service Enterprise Group, מונה לדירקטור בלתי תלוי בדירקטוריון שלה, בתוקף מיידי.",
+   "src": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=032cce9b2bfb97c3149dca93a38d87d19b4e5206cfebc3241ac703302429c0fa",
+   "time": "21:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-17-aa-tender-pricing",
+   "date": "2026-12-17",
+   "t": [
+    "AA"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "Alcoa פרסמה את תנאי המחיר של הצעות הרכש לאג״ח שלה",
+   "body": "Alcoa הודיעה על תנאי המחיר של הצעות רכש במזומן לחלק מניירות הערך שהנפיקה.",
+   "src": "Fintel",
+   "url": "https://finnhub.io/api/news?id=b4edf61c9227e17f465827deb85b6688f183b53eeb1e395bca40900354ac1168",
+   "time": "00:58",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-17-asia-close-nikkei-3pct",
    "date": "2026-12-17",
    "t": [],
