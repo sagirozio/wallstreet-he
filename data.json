@@ -133438,6 +133438,67 @@
  },
  "news": [
   {
+   "id": "2026-12-17-wall-street-midday-ai-rally",
+   "date": "2026-12-17",
+   "t": [
+    "NVDA",
+    "MRNA",
+    "KMX"
+   ],
+   "tag": "וול סטריט",
+   "tone": "pos",
+   "title": "וול סטריט בצהריים: S&P 500 בדרך לאחד מימי המסחר הטובים של 2026",
+   "body": "לפי AP, בצהרי יום המסחר (שעון ניו יורק) S&P 500 עלה ב-2.7%, בדרך ליום השלישי הטוב ביותר שלו ב-2026, הדאו עלה ב-901 נקודות (1.9%) והנאסד״ק ב-3.6%. Nvidia עלתה ב-10.6%, Moderna ב-24.6% ו-CarMax ב-17.4% אחרי רווח רבעוני מעל הצפי; תשואת האג״ח ל-10 שנים עלתה ל-4.97% מ-4.90% אתמול, והברנט עלה ב-3.8% ל-$88.49 לחבית.",
+   "src": "AP via The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261218/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again",
+   "time": "20:29"
+  },
+  {
+   "id": "2026-12-17-ppc-house-probe",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "PPC"
+   ],
+   "tag": "פוליטיקה",
+   "tone": "neg",
+   "title": "ועדת המשפט של בית הנבחרים תחקור את תרומת $5 מיליון של Pilgrim's Pride לטקס ההשבעה של טראמפ",
+   "body": "לפי The Wall Street Journal (דרך The Fly), היו״ר הנכנס של הוועדה, ג׳יימי רסקין, פתח בבירור אם התרומה, הגדולה ביותר לטקס ההשבעה השני של טראמפ, סייעה ל-JBS ולחברת הבת שלה לקבל יחס מועדף, כולל פטורים ממכסים. החברות לא הגיבו לפי הדיווח; לפי Business Upturn, המניה ירדה בצהריים בכ-4.7%.",
+   "src": "WSJ via The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/pilgrims-pride-to-be-probed-by-house-panel-for-5m-donation-wsj-reports-thefly-news",
+   "time": "17:15"
+  },
+  {
+   "id": "2026-12-17-mu-wells-fargo-downgrade",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "MU"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Wells Fargo הורידה את ההמלצה על Micron ל-Equal Weight לפני הדוח",
+   "body": "לפי The Fly, ‏Wells Fargo הורידה את דירוג Micron ל-Equal Weight, ביום שבו החברה מדווחת אחרי הסגירה; המניה עלתה בצהריים בכ-5% עם גל העליות בשבבים.",
+   "src": "The Fly / TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+   "time": "18:56"
+  },
+  {
+   "id": "2026-12-17-gral-offering",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "GRAL"
+   ],
+   "tag": "מניות",
+   "tone": "neg",
+   "title": "GRAIL יורדת בכ-7% אחרי הודעה על הנפקת 2.75 מיליון מניות",
+   "body": "לפי The Fly, מניית GRAIL ירדה אחרי שהחברה הודיעה על הנפקה של 2.75 מיליון מניות; לפי Business Upturn, המניה ירדה בצהריים ב-7% ל-$92.38.",
+   "src": "The Fly / Business Upturn",
+   "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+   "time": "18:56"
+  },
+  {
    "id": "2026-12-17-lutnick-trade-team-blacklist",
    "date": "2026-12-17",
    "t": [
