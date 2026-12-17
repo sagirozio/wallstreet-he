@@ -133330,6 +133330,57 @@
  },
  "news": [
   {
+   "id": "2026-12-16-asia-open-kospi-chips",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה נפתחה בעליות אחרי ראלי השבבים בוול סטריט: הקוספי עולה ב-2.1%",
+   "body": "לפי Bloomberg, מדד MSCI אסיה-פסיפיק עלה ב-0.6% בתחילת המסחר, הקוספי ב-2.1% (SK Hynix עלתה ב-3.9% ו-Samsung Electronics ב-2.8%) וה-Topix ב-0.7%. החוזים על ה-S&P 500 עלו ב-0.2%, הנפט WTI עלה ב-0.6% ל-$78.83 לחבית, ותשואת ה-10 שנים כמעט לא השתנתה ב-4.90%.",
+   "src": "Bloomberg",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-ai-optimism-builds,-oil-gains:-markets-wrap/92556389",
+   "time": "02:05"
+  },
+  {
+   "id": "2026-12-16-vw-audi-georgia-plant",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "Volkswagen אישרה מפעל של Audi בג׳ורג׳יה בהשקעה של כ-$4 מיליארד",
+   "body": "מועצת הפיקוח של Volkswagen אישרה את המפעל הראשון של Audi בארה״ב, בהשקעה של כ-$4 מיליארד, עם כושר ייצור של כ-200 אלף כלי רכב בשנה וכ-4,500 עובדים. לפי Bloomberg, המפעל נועד לצמצם את החשיפה של Audi למכסים, שכן היא מוכרת בארה״ב רק רכבים מיובאים מאירופה וממקסיקו.",
+   "src": "Bloomberg",
+   "url": "https://www.ttnews.com/articles/volkswagen-approves-audi-plant-ga",
+   "time": "21:25"
+  },
+  {
+   "id": "2026-12-16-samsung-texas-133b",
+   "date": "2026-12-16",
+   "t": [],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Samsung מגדילה את ההשקעה בייצור שבבים בטקסס לעד $133 מיליארד",
+   "body": "Samsung תבנה שלושה מפעלי שבבים נוספים ב-Taylor שבטקסס, לעומת התחייבות קודמת של $37 מיליארד; כ-$75 מיליארד מיועדים לשלושת המפעלים החדשים. המפעל הראשון ב-Taylor פועל כבר, וייצור ההמוני בו מתוכנן ל-2027.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/samsung-lifts-texas-chip-investment-to-133-billion-plans-three-new-fabs-5090583",
+   "time": "18:30"
+  },
+  {
+   "id": "2026-12-16-wulf-notes-priced",
+   "date": "2026-12-16",
+   "k": "stock",
+   "t": [
+    "WULF"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "TeraWulf תמחרה אג״ח מובטחות של $5.25 מיליארד לקמפוס Justified בקנטקי",
+   "body": "האג״ח, שיונפקו על ידי חברה בת, יפרעו ב-2031 ונמכרו ב-97.5% מהערך הנקוב; עלות הריבית השנתית הכוללת היא 10.25%, מתוכה 8.5625% על TeraWulf ו-1.6875% על Anthropic, השוכרת את הקמפוס בחוזה ל-20 שנה. ההשלמה צפויה ב-28 בדצמבר.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026079803/tectonic-exx991pressreleas.htm",
+   "time": "23:40"
+  },
+  {
    "id": "2026-12-16-trump-ai-accord-amzn-msft",
    "date": "2026-12-16",
    "t": [
