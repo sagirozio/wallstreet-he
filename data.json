@@ -133141,6 +133141,45 @@
  },
  "news": [
   {
+   "id": "2026-12-18-uk-retail-sales-nov",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "pos",
+   "title": "בריטניה: המכירות הקמעונאיות עלו ב-0.3% בנובמבר, בניגוד לצפי לירידה",
+   "body": "לפי נתוני ה-ONS שפורסמו הבוקר, היקף המכירות הקמעונאיות עלה ב-0.3% לעומת אוקטובר, בעוד שרוב הכלכלנים שסקרה Reuters צפו ירידה של 0.2%. מדד אמון הצרכנים של GfK לדצמבר ירד ל-22-.",
+   "src": "Reuters / Global Banking & Finance",
+   "url": "https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/",
+   "time": "09:06"
+  },
+  {
+   "id": "2026-12-18-oil-weekly-gain",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט בדרך לעלייה שבועית של יותר מ-5% אחרי התקיפות במכליות",
+   "body": "לפי Reuters, הברנט ירד הבוקר ב-0.19% ל-$89.49 לחבית וה-WTI ב-0.26% ל-$81.30, אבל שניהם בדרך לעלייה של יותר מ-5% השבוע, אחרי עליות של כ-3% ביום רביעי וכ-4% ביום חמישי. איראן פגעה ביום חמישי בלפחות שמונה מכליות במזרח התיכון, המספר הגבוה ביום אחד מאז תחילת המלחמה בפברואר.",
+   "src": "Reuters / Business Recorder",
+   "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium",
+   "time": "07:19"
+  },
+  {
+   "id": "2026-12-17-mo-imperial-rejects-38",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "MO"
+   ],
+   "tag": "מיזוג",
+   "tone": "neu",
+   "title": "Imperial Brands דחתה גם את ההצעה של £38 למניה מ-Altria ו-Japan Tobacco",
+   "body": "דירקטוריון Imperial Brands דחה פה אחד את ההצעה השלישית, במזומן, של £38 למניה (שווי של כ-£28.8 מיליארד), ואמר שהיא ״מתמחרת בחסר באופן משמעותי״ את החברה, אחרי שדחה הצעות של £36.40 ו-£37.40. היו״ר ג׳ון רישטון אמר שהדירקטוריון מוכן לשקול הצעה נוספת; Altria צריכה להגיש הצעה מחייבת או לסגת עד 24 בדצמבר.",
+   "src": "Investing.com",
+   "url": "https://in.investing.com/news/company-news/imperial-brands-rejects-38-pershare-cash-takeover-bid-from-altria-japan-tobacco-5762303",
+   "time": "19:48"
+  },
+  {
    "id": "2026-12-18-asia-futures-quad-witching",
    "date": "2026-12-18",
    "t": [],
