@@ -133141,6 +133141,33 @@
  },
  "news": [
   {
+   "id": "2026-12-18-cuba-military-planning",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "CNN: בארה״ב מתקיים תכנון צבאי ברמה גבוהה למבצע אפשרי בקובה",
+   "body": "לפי CNN, התכנון נשען על כוחות מיוחדים, והמטרות והעיתוי אינם ברורים; בפגישה השבוע בראשות ראש הסגל של שר ההגנה Hegseth השתתפו מפקדי פיקוד הדרום ופיקוד המבצעים המיוחדים. הפנטגון מסר שאינו מתייחס למבצעים היפותטיים.",
+   "src": "CNN",
+   "url": "https://keyt.com/politics/cnn-us-politics/2026/12/17/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/",
+   "time": "06:13"
+  },
+  {
+   "id": "2026-12-18-stla-jpm-downgrade",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "STLA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Stellantis יורדת בכ-5% במסחר המקדים אחרי הורדת המלצה ב-JPMorgan",
+   "body": "JPMorgan הורידה את ההמלצה מ-Neutral ל-Underweight וקיצצה את מחיר היעד מ-6 ל-2 יורו, בשל קיצוצי ייצור צפויים בצפון אמריקה ב-2027 והורדת תחזיות הרווח ל-2026–2027 בכ-18% בממוצע. המניה בארה״ב ירדה במסחר המקדים מ-$2.82 ל-$2.69.",
+   "src": "StocksToTrade · boerse.de",
+   "url": "https://stockstotrade.com/news/stellantis-n-v-stla-news-2026-12-18/",
+   "time": "07:45"
+  },
+  {
    "id": "2026-12-18-chips-premarket-pullback",
    "date": "2026-12-18",
    "t": [
