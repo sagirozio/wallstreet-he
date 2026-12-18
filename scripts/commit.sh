@@ -25,6 +25,11 @@ for i in 1 2 3 4 5; do
     git push -q && { echo "pushed"; exit 0; }
   else
     git rebase --abort 2>/dev/null
+    # a job with no files of its own (the rebuild after a push) holds nothing but derived files: when they collide with another rebuild
+    # (two code versions approved one after the other rename the same asset), start again from the latest main instead of retrying the same collision
+    if [ $# -eq 0 ]; then
+      git fetch -q origin main && git reset -q --hard FETCH_HEAD && "$PY" scripts/build.py >/dev/null && git add $DERIVED && { git diff --cached --quiet || git commit -q -m "$msg"; } && git push -q && { echo "pushed (rebuilt on the latest main)"; exit 0; }
+    fi
   fi
   sleep $((i * 8))
 done

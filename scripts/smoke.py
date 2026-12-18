@@ -100,7 +100,7 @@ def run(p, base, name, only=None, pages=None, **kw):
                 pg.goto(base + addr, wait_until="domcontentloaded"); pg.wait_for_timeout(1000)
                 if pn == "home": pg.wait_for_timeout(1200)                         # the first load fetches the data files
                 r = pg.evaluate(GENERIC)
-                if pn == "stock":
+                if pn == "stock" and not LOOSE:
                     pg.evaluate("spTab('ch')"); pg.wait_for_timeout(2500)
                     n = pg.evaluate("(s=>s?s.childElementCount:0)(document.querySelector('#ownCd .ocS'))")
                     if n < 20: r = (r + "; " if r else "") + "the chart did not draw"
@@ -109,7 +109,7 @@ def run(p, base, name, only=None, pages=None, **kw):
                         # the "all tools" panel lists the tools, and a row presses the real button (the settings panel opens)
                         m = pg.evaluate("(()=>{ const b=document.querySelector('#ownCd .tvb [data-ocmo]'); if(!b) return 'no all-tools button'; b.click(); const p=document.querySelector('#ownCd .ocMoP'); if(p.hidden||p.querySelectorAll('.mor').length<15) return 'the all-tools panel is empty'; p.querySelector('[data-ocmoa=stp]').click(); return document.querySelector('#ownCd .ocStP').hidden?'a row of the all-tools panel did not open its tool':''; })()")
                         if m: r = (r + "; " if r else "") + m
-                if check and not r.replace("WIDE", ""):
+                if check and not LOOSE and not r.replace("WIDE", ""):
                     c = pg.evaluate(check)
                     if c: r = (r + "; " if r else "") + c
             except Exception as e:
@@ -123,6 +123,9 @@ def run(p, base, name, only=None, pages=None, **kw):
     for f in fails: print("     " + f)
     for w in warns: print("     note " + w)
     return [f"[{name}] {f}" for f in fails]
+
+
+LOOSE = False      # the live site while new code waits for its browser test: it still serves the code before it, so only the general checks apply (the page loads, no script error), not the checks written for the new code
 
 
 def live_version(p, base):
@@ -145,6 +148,10 @@ if __name__ == "__main__":
     a = ap.parse_args()
     from playwright.sync_api import sync_playwright
     base = (a.live.rstrip("/") + "/") if a.live else serve()
+    if a.live:
+        sys.path.insert(0, str(root / "scripts")); import src as _src
+        LOOSE = _src.approved() != _src.code_hash()
+        if LOOSE: print("new code is waiting for its browser test: general checks only")
     def once(p):
         bad = live_version(p, base) if a.live else []
         bad += run(p, base, "computer", a.only)
