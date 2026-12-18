@@ -4461,13 +4461,15 @@
    "epsBasis": "מתואם",
    "revAct": 6.463,
    "revEst": 6.4605,
-   "revYoy": 2.1,
-   "guide": "given",
-   "guideText": "תחזית ראשונה ל-2027: רווח מתואם של כ-$2.50 למניה (רווח נקי מתואם של כ-$3.37 מיליארד), עלייה של כ-2.8% בתשואה נטו (net yields) בשער מטבע קבוע ו-EBITDA מתואם של כ-$7.43 מיליארד.",
-   "note": "הרבעון הסתיים ב-30.11.2026. ההכנסות עלו ב-2.1% ל-$6.46 מיליארד; הרווח המתואם ירד ל-$0.24 למניה מ-$0.34 לפני שנה. הרווח הנקי המתואם, $320 מיליון, עבר את תחזית ספטמבר ב-20%; הרווח לפי GAAP היה $257 מיליון ($0.19 למניה). בשנה כולה ההכנסות היו שיא של $27.7 מיליארד. הדיבידנד הרבעוני יעלה מ-$0.15 ל-$0.20.",
-   "react": "המניה עולה ב-6.0% במסחר היום (נכון ל-17:14).",
-   "ir": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html",
-   "hook": "תחזית רווח של כ-$2.50 למניה ל-2027 ודיבידנד גבוה ב-33%."
+   "revYoy": null,
+   "guide": "none",
+   "guideText": "",
+   "note": "",
+   "react": "המניה עולה ב-6.6% במסחר היום (נכון ל-18:14).",
+   "ir": "https://www.earningswhispers.com/epsdetails/CCL",
+   "hook": "",
+   "auto": true,
+   "src": "finnhub"
   },
   {
    "id": "BB-2026-12",
