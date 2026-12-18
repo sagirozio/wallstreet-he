@@ -22,6 +22,9 @@ Hebrew research site on US stocks, live at https://wallstreeter.co.il (GitHub Pa
 
 ## Code layout
 - The page's source is `template.html` plus the files it includes from `src/` (`app.css`, `hub.js` screener, `journal.js`, `chart.js`); the rest of the script is still in `template.html`. `python3 scripts/src.py > /tmp/full.html` gives the whole text (line numbers of the built script).
+- The menu is `SUBNAV` (five areas) + `NAV_GRP` + `NAV_MRG` (pages shown as one entry with tabs) in `template.html`; a new page joins an area there and gets an icon in `SD_IC`.
+- A new chart button must be listed in `OC_TB` (`src/chart.js`), off the bar by default: the bars stay short, the "all tools" panel holds the rest.
+- Home shows index figures in one place only (`renderIdx`), one change per asset; its sections are ordered by `body[data-mk]` (pre / open / closed).
 - Everything shares one global scope: a name declared twice stops the build. New CSS goes before `main.wrap{min-height:100vh}` in `src/app.css`.
 - `data.json` is the single source of data (written with `indent=1`); `scripts/build.py` derives `index.html`, `assets/`, `core.json`, `s/`, `stock/` and more. Never edit derived files by hand.
 - Data branches: `ohlc` (daily candles, `h/` hourly), `intra` and `live` (quotes during the day), `px`, `history`, `backup`, `lab-data`.
