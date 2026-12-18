@@ -133141,6 +133141,21 @@
  },
  "news": [
   {
+   "id": "2026-12-18-dri-q2-fy27",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "DRI"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Darden: המכירות עלו ב-6% ל-$3.29 מיליארד; הרף התחתון של תחזית הרווח הועלה",
+   "body": "ברבעון השני של שנת הכספים 2027 רשמה החברה רווח של $2.21 למניה, עלייה של 6.3%, והמכירות בסניפים זהים עלו ב-3.0% (Olive Garden ‏3.7%). תחזית הרווח לשנה עודכנה ל-$11.20–$11.35 למניה, לעומת $11.10–$11.35 קודם, ותחזית המכירות היא כ-$13.75 מיליארד; לפי Finexus המניה עלתה בכ-4.5% במסחר המקדים.",
+   "src": "Darden (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html",
+   "time": "14:00"
+  },
+  {
    "id": "2026-12-18-europe-flat-open-chips-slip",
    "date": "2026-12-18",
    "t": [
