@@ -178,16 +178,16 @@ function ocLsEdit(box,t,add){ const k=box._ls||''; try{
     else if(k.startsWith('c:')){ const c=CLIP[+k.slice(2)]; if(c){ c.L=add?[t,...c.L.filter(y=>y!==t)]:c.L.filter(y=>y!==t); clipSave(); } }
   }catch(e){} ocLsRender(box); }
 /* the docked column's lower part: the stock's name, sector and industry, its price and change (the chart's last candle, so the two always agree),
-   the pre-market / after-hours price while there is one, and the stocks of its industry that moved 2% or more the same way in the same session.
+   the pre-market / after-hours price while there is one, and the stocks of its industry that moved 2% or more the same way in the same session. This part is in English (the owner's choice), like the names above it.
    The others' change is live.json's (one session for all of them: LIVE.date); with no live file, the nightly figures */
 function ocLsData(t){ let ix={}; try{ ix=stockIndex()||{}; }catch(e){} const s0=ix[t], D=ocData(t), n=D.length; if(!s0&&n<2) return '';
   const pc=v=>(v>0?'+':'')+v.toFixed(2)+'%', cl=v=>v>0?'up':v<0?'down':'', lq=!!(LIVE&&LIVE.q), chg=x=>{ try{ const L=liveQ(x); return L?L[1]:lq?null:((ix[x]||{}).r||{}).d; }catch(e){ return null; } };
   const px=n?D[n-1].c:null, d=n>1&&D[n-2].c>0?(px/D[n-2].c-1)*100:null, x=ocExt(t), day=n?D[n-1].d:'';
   let h=s0?`<strong dir="auto">${esc(s0.co||t)}</strong>${s0.sec||s0.ind?`<em>${esc([s0.sec,s0.ind].filter(Boolean).join(' · '))}</em>`:''}`:'';
   if(px!=null) h+=`<div class="lsp"><b>${px.toFixed(px>=1?2:4)}</b>${d!=null?`<span class="${cl(d)}">${pc(d)}</span>`:''}</div>`;
-  if(x&&x.v&&x.v[0]) h+=`<div class="lse" dir="rtl">${x.k==='pre'?'מסחר מקדים':'מסחר מאוחר'} <bdi>${(+x.v[0]).toFixed(2)}</bdi>${x.v[1]!=null?` <bdi class="${cl(x.v[1])}">${pc(+x.v[1])}</bdi>`:''}</div>`;
+  if(x&&x.v&&x.v[0]) h+=`<div class="lse">${x.k==='pre'?'Pre-market':'After hours'} ${(+x.v[0]).toFixed(2)}${x.v[1]!=null?` <b class="${cl(x.v[1])}">${pc(+x.v[1])}</b>`:''}</div>`;
   if(s0&&s0.ind&&d!=null&&(!lq||LIVE.date===day)){ const up=d>=0, P=Object.values(ix).filter(y=>y.ind===s0.ind&&y.t!==t).map(y=>[y.t,chg(y.t),y.co]).filter(y=>y[1]!=null), M=P.filter(y=>up?y[1]>=2:y[1]<=-2).sort((a,b)=>up?b[1]-a[1]:a[1]-b[1]);
-    h+=`<div class="lsq" dir="rtl">${esc(s0.indHe||s0.ind)} · ${day===nyToday()?'היום':'ב-'+dm(day)}<br><bdi>${M.length}</bdi> מתוך <bdi>${P.length}</bdi> ${up?'עלו':'ירדו'} 2% ומעלה</div>`+
+    h+=`<div class="lsq">Industry movers · ${day===nyToday()?'today':dm(day)}<br>${M.length} of ${P.length} ${up?'up':'down'} 2%+</div>`+
       M.slice(0,6).map(y=>`<div class="lsr"><button type="button" data-ocls="${esc(y[0])}" title="${esc(y[2]||'')}"><b>${esc(y[0])}</b><span class="${cl(y[1])}">${pc(y[1])}</span></button></div>`).join(''); }
   return h; }
 function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; const S=ocLsSrc(box), wide=innerWidth>=900, on=!!(OCLS.on&&box._full&&S.length&&wide);
