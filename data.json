@@ -47139,7 +47139,7 @@
   }
  ],
  "overview": {
-  "asOf": "18.12.2026 · 19:20",
+  "asOf": "18.12.2026 · 20:05",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47198,19 +47198,19 @@
   ],
   "brief": [
    {
-    "h": "וול סטריט מרחיבה עליות, VIX סביב 18",
+    "h": "וול סטריט עולה, כל הסקטורים בירוק",
     "tone": "pos",
-    "t": "שלושת המדדים ומדד הראסל עולים, ומדד הפחד VIX ירד לכ-18 (ירידה של יותר מ-11%); הערב צפויים איזון מחדש רבעוני של המדדים ופקיעת אופציות בהיקף שיא של כ-$7.6 טריליון."
+    "t": "לפי Benzinga ה-S&P 500 בדרך לרצף הדו-יומי הטוב של 2026 (4.8% בשני ימים), כל 11 הסקטורים עולים ו-VIX ירד לכ-18; הערב איזון מחדש רבעוני ופקיעת אופציות בהיקף שיא של כ-$7.6 טריליון."
    },
    {
-    "h": "Micron צונחת למרות דוח שיא",
+    "h": "Micron גוררת את מניות הזיכרון",
     "tone": "neg",
-    "t": "Micron יורדת בכ-8% אף שהציגה הכנסות של $63.61 מיליארד (צפי $62.16 מיליארד); תחזית ההכנסות של $68 מיליארד לרבעון הבא מתחת לציפיות של חלק מהאנליסטים ליותר מ-$70 מיליארד."
+    "t": "Micron יורדת בכ-8% (כ-$77 מיליארד שווי שוק) אף שהציגה הכנסות של $63.61 מיליארד ותחזית של $68 מיליארד; Sandisk יורדת בכ-8% ו-Western Digital בכ-5% אחרי הערות ההנהלה על ביקוש חלש ל-NAND."
    },
    {
-    "h": "מניות הסייבר בשיא",
+    "h": "מניות הסייבר ו-Cisco בשיא",
     "tone": "pos",
-    "t": "Palo Alto Networks עולה בכ-8% לשיא כל הזמנים, ו-CrowdStrike‏, Zscaler ו-Fortinet עולות בכ-9%; Wells Fargo העלתה את מחירי היעד ל-Palo Alto ($540), ל-CrowdStrike ($280) ול-Netskope ($40), ו-Netskope עולה בכ-10% לשיא."
+    "t": "Palo Alto Networks בשיא כל הזמנים, CrowdStrike ו-Zscaler עולות בכ-6.6% ו-Netskope בכ-10% אחרי העלאות יעד ב-Wells Fargo; Cisco עולה בכ-5% ומובילה את הדאו."
    },
    {
     "h": "BlackBerry ומניות הקוונטים מזנקות",
@@ -47292,7 +47292,7 @@
    "from": 18.21,
    "note": "המדד ירד ב-14.3% ל-20.38 ביום שבו מניות השבבים הובילו את השוק לעליות חדות, לפי The Company Chronicle; לפני שבוע, ב-10.12, הוא נסגר סביב 26 לפי 24/7 Wall St. ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612181920,
+  "rev": 202612182005,
   "market": {
    "note": "סגירה ביום חמישי, 17.12.2026: יום עליות חד בוול סטריט בהובלת מניות השבבים, שהתחזקו לאורך עדותו של שר המסחר לוטניק בסנאט על יצוא השבבים לסין. מדד השבבים SOX עלה ב-8.65%, Nvidia עלתה ב-11.75% ל-$137.77, AMD ב-11.6% ו-Broadcom ב-7.87%. מדד ה-VIX ירד ב-14.3% ל-20.38, תשואת ה-10 שנים עלתה לכ-4.97%, הנפט הגולמי עלה בכ-2.9% לכ-$80.6 והזהב בכ-2.2%. אחרי הסגירה: Micron ירדה בכ-4%–5% למרות דוח שיא, ו-Nike ירדה בכ-2%. לפי The Company Chronicle, StockAnalysis ו-Yahoo Finance.",
    "idx": [
@@ -133186,6 +133186,90 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-18-best-two-days-2026",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "וול סטריט",
+   "tone": "pos",
+   "title": "ה-S&P 500 בדרך לרצף הדו-יומי הטוב ביותר של 2026; כל 11 הסקטורים עולים",
+   "body": "לפי Benzinga, בצהריים עלה ה-S&P 500 ל-7,309 נקודות, וביחד עם יום חמישי הוא עלה ב-4.8% בשני ימי מסחר, הרצף הדו-יומי הטוב ביותר שלו השנה; הדאו עלה באותה שעה ב-836 נקודות ל-49,810. התשואה ל-10 שנים ירדה בנקודת בסיס אחת ל-4.98%, ו-Cisco הובילה את מניות הדאו.",
+   "src": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "time": "19:40"
+  },
+  {
+   "id": "2026-12-18-lei-november",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "המדד המוביל של Conference Board ירד ב-0.5% בנובמבר, יותר מהצפי",
+   "body": "לפי Benzinga, המדד המוביל של Conference Board לכלכלת ארה״ב ירד בנובמבר ב-0.5%, לעומת צפי לירידה של 0.1%.",
+   "src": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "time": "19:40"
+  },
+  {
+   "id": "2026-12-18-sndk-micron-nand",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "מניות",
+   "tone": "neg",
+   "title": "Sandisk יורדת בכ-8% אחרי הערות Micron על הביקוש ל-NAND",
+   "body": "לפי Benzinga, ‏Sandisk ירדה ב-8.3% ו-Western Digital ב-5% אחרי שמנכ״ל Micron אמר שרישוי יצוא, רגולציה על מרכזי נתונים ומימון מכבידים על הביקוש לזיכרון NAND; ‏Micron עצמה יורדת בכ-7.9% למרות רבעון שיא.",
+   "src": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "time": "19:40"
+  },
+  {
+   "id": "2026-12-18-csco-leads-dow",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "CSCO"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "Cisco עולה בכ-5% ומובילה את הדאו עם ראלי מניות אבטחת הרשת",
+   "body": "לפי Benzinga, ‏Cisco עלתה ב-5.4% והובילה את מניות הדאו, יחד עם עליות של CrowdStrike‏, Zscaler‏ (6.6% כל אחת) ו-Fortinet‏ (6.4%).",
+   "src": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "time": "19:40"
+  },
+  {
+   "id": "2026-12-18-kmx-jpm-upgrade",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "KMX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "CarMax עולה בכ-8% אחרי העלאת המלצה ב-JPMorgan",
+   "body": "לפי Benzinga, מניית CarMax עלתה ב-8.4% אחרי ש-JPMorgan העלתה את ההמלצה עליה.",
+   "src": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "time": "19:40"
+  },
+  {
+   "id": "2026-12-18-clf-credit-line",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "CLF"
+   ],
+   "tag": "מימון",
+   "tone": "pos",
+   "title": "Cleveland-Cliffs עולה בכ-8% אחרי הארכת מסגרת האשראי",
+   "body": "לפי Benzinga, מניית Cleveland-Cliffs עלתה ב-7.7% אחרי שהחברה האריכה את מסגרת האשראי שלה.",
+   "src": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "time": "19:40"
+  },
   {
    "id": "2026-12-18-williams-ai-rates",
    "date": "2026-12-18",
