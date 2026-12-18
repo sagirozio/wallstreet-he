@@ -133141,6 +133141,298 @@
  },
  "news": [
   {
+   "id": "2026-12-18-us-futures-micron-witching",
+   "date": "2026-12-18",
+   "t": [
+    "MU"
+   ],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים בוול סטריט יורדים אחרי הראלי: חוזי הנאסד״ק 100 יורדים בכ-0.7%",
+   "body": "לפי FXStreet, בשעות המסחר באירופה ירדו חוזי הנאסד״ק 100 ב-0.73% לכ-27,470 נקודות, חוזי ה-S&P 500 ב-0.35% לכ-7,240 וחוזי הדאו ב-0.05% לכ-49,350, אחרי שהנאסד״ק קומפוזיט עלה אתמול ב-4.14%. Micron ירדה ביותר מ-6% במסחר המאוחר; לפי הדיווח, תחזית ההכנסות שלה, $68 מיליארד, נמוכה מצפי האנליסטים של יותר מ-$70 מיליארד. היום גם פוקעות אופציות וחוזים רבעוניים (״Quad Witching״).",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/dow-jones-futures-slip-as-micron-outlook-dampens-sentiment-202612180803",
+   "time": "10:03"
+  },
+  {
+   "id": "2026-12-18-trump-india-600b",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: הודו תשקיע $600 מיליארד בארה״ב ו״לא יהיו מכסים״; הודו: היעד הוא $500 מיליארד",
+   "body": "בנאום בפורום America Business Forum במיאמי אמר טראמפ שבעסקים עם הודו ״אין יותר מכסים״ ושהודו ״תוציא $600 מיליארד בארה״ב״, אחרי שבמסיבת העיתונאים ב-G20 השבוע דיבר על $500 מיליארד. לפי Business Today, ממשלת הודו אומרת שהיעד הוא $500 מיליארד בחמש שנים, שאינו מחייב משפטית, ושענפים רגישים כמו חלב, בשר ועופות נשארים מוגנים.",
+   "src": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/no-more-tariffs-600-billion-trump-makes-sweeping-claims-on-india-trade-deal-574206-2026-12-18",
+   "time": "08:10"
+  },
+  {
+   "id": "2026-12-18-trump-ndaa-wont-sign",
+   "date": "2026-12-18",
+   "t": [
+    "LMT",
+    "RTX"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ על חוק תקציב הביטחון: ״לא אחתום אם הוא לא טוב״",
+   "body": "לפי Newsquawk, טראמפ אמר שלא יחתום על חוק תקציב הביטחון השנתי (NDAA) אם לא יהיה ״טוב״. בית הנבחרים דחה ביום רביעי בפעם השלישית את החוק בהיקף $1.15 טריליון, ברוב של 216 מול 205, וסיכויו לעבור לפני פגרת החגים אינם ברורים.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026",
+   "time": "08:30"
+  },
+  {
+   "id": "2026-12-17-ftc-doj-reverse-acquihire",
+   "date": "2026-12-17",
+   "t": [
+    "GOOGL",
+    "META",
+    "MSFT",
+    "AMZN"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "FTC ומשרד המשפטים: עסקאות ״acquihire הפוך״ יחייבו דיווח מוקדם לרשויות ההגבלים",
+   "body": "ה-FTC ומשרד המשפטים פרסמו הצהרת מדיניות משותפת שלפיה עסקאות שבהן חברה מגייסת את אנשי המפתח של חברה אחרת ומקבלת רישיון לטכנולוגיה שלה, בלי לרכוש אותה, חייבות בדיווח לפי חוק Hart-Scott-Rodino ובהמתנה של 30 יום לפני השלמתן. לפי ה-FTC, חברת טכנולוגיה גדולה, שלא נקבה בשמה, ביצעה עסקה כזו עם חברה שעובדת על ״סופר-אינטליגנציה״ בלי לדווח, והגישה דיווח רק אחרי שצוות ה-FTC המליץ על אכיפה.",
+   "src": "FTC",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+   "time": "22:53"
+  },
+  {
+   "id": "2026-12-18-catl-sues-pentagon",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "סין",
+   "tone": "neu",
+   "title": "CATL תובעת את הפנטגון בגלל הכללתה ברשימת ״החברות הצבאיות הסיניות״",
+   "body": "יצרנית הסוללות הגדולה בעולם הגישה תביעה לבית המשפט הפדרלי בוושינגטון נגד הכללתה ברשימת 1260H של משרד ההגנה, וטענה שההחלטה ״שרירותית״ ושאינה בבעלות או בשליטה של הממשלה או הצבא הסיניים. לפי Reuters, CATL טוענת שהרשימה גרמה לחברות רכב ואנרגיה אמריקאיות לבטל הסדרים איתה; יש לה שותפויות עם Ford,‏ BMW ו-Mercedes-Benz.",
+   "src": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/catl-sues-u-over-pentagon-063947462.html",
+   "time": "08:39"
+  },
+  {
+   "id": "2026-12-18-germany-gfk-jan",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neg",
+   "title": "גרמניה: מדד אמון הצרכנים של GfK ירד ל-31.2- לינואר, מתחת לצפי",
+   "body": "מדד אמון הצרכנים של GfK ו-NIM לינואר ירד ב-1.1 נקודות ל-31.2-, לעומת 30.1- (מתוקן) בדצמבר, בעוד שהאנליסטים שסקרה Reuters צפו 29.6-.",
+   "src": "Reuters / KFGO",
+   "url": "https://kfgo.com/2026/12/18/german-consumer-mood-set-to-sour-again-in-january-survey-finds/",
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-17-xyz-doj-dpa",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "XYZ"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Block תשלם כ-$964 מיליון בהסדר עם משרד המשפטים על כשלי הלבנת הון ב-Cash App",
+   "body": "Block חתמה על הסכם דחיית תביעה לשלוש שנים והודתה בהפרות של חוק סודיות הבנקאות בין נובמבר 2019 למרץ 2023. הסכום כולל חילוט של $764 מיליון וקנס של $200 מיליון שכבר שולם בהסדר מ-2025, כך שהתשלום הנטו הצפוי הוא כ-$764 מיליון.",
+   "src": "Reuters / KFGO",
+   "url": "https://kfgo.com/2026/12/17/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app/",
+   "time": "22:26"
+  },
+  {
+   "id": "2026-12-17-nflx-world-cup-rights",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "NFLX"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Netflix אישרה: זכתה בזכויות השידור בארה״ב למונדיאל 2030 ו-2034",
+   "body": "Netflix תשדר בארה״ב, באנגלית ובספרדית, את כל 104 המשחקים בכל אחד משני הטורנירים, בכל מסלולי המנוי. לפי דיווחים בארה״ב העסקה שווה $3.5–$4 מיליארד; Fox החזיקה בזכויות ל-2022 ול-2026.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/sport/football/netflix-confirms-deal-for-world-cup-us-broadcasting-rights-1.500788004",
+   "time": "23:03"
+  },
+  {
+   "id": "2026-12-17-pep-elliott-board",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "PEP"
+   ],
+   "tag": "אקטיביזם",
+   "tone": "neu",
+   "title": "WSJ: ‏Elliott מגבירה את הלחץ על PepsiCo ובוחנת הצעת מועמדים לדירקטוריון",
+   "body": "לפי ה-Wall Street Journal, קרן Elliott, שחשפה אשתקד אחזקה של $4 מיליארד ב-PepsiCo, פונה למועמדים פוטנציאליים לדירקטוריון, ואין ודאות שתגיש מועמדויות. מניית PepsiCo ירדה ב-5% מתחילת השנה, לעומת עלייה של 33% ב-Coca-Cola.",
+   "src": "Reuters / WHTC",
+   "url": "https://whtc.com/2026/12/17/activist-investor-elliott-ramps-up-pressure-on-pepsico-wsj-reports/",
+   "time": "23:15"
+  },
+  {
+   "id": "2026-12-18-t-59m-settlement",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "T"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "AT&T תשלם $59 מיליון ל-43 מדינות בהסדר על שתי פריצות מידע",
+   "body": "קואליציה של 43 תובעים כלליים במדינות ארה״ב בהובלת ניו יורק הודיעה ביום חמישי על הסדר של $59 מיליון עם AT&T, בעקבות שתי פריצות שחשפו מספרי ביטוח לאומי ורישומי שיחות של לקוחות.",
+   "src": "Quartz",
+   "url": "https://qz.com/att-59-million-settlement-state-attorneys-general-data-breaches-121726",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-18-rddt-google-deal-120",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "RDDT"
+   ],
+   "tag": "מניות",
+   "tone": "neg",
+   "title": "Reddit יורדת במסחר המאוחר: הסכם הנתונים עם Google נכנס ל-120 הימים האחרונים",
+   "body": "Reddit כתבה בבלוג החברה שההסכם עם Google, שמעריכים אותו בכ-$60 מיליון בשנה, נכנס לתקופת 120 הימים האחרונה ושהשיחות ״נמשכות״, בלי פרטים על חידוש. המניה ירדה ב-1.7% ל-$98.81 במסחר המאוחר, אחרי עלייה של 2.8% במסחר הרגיל.",
+   "src": "Yahoo Finance",
+   "url": "https://sg.finance.yahoo.com/news/reddit-shares-slip-google-deal-022901059.html",
+   "time": "04:29"
+  },
+  {
+   "id": "2026-12-17-crcl-occ-blackrock-31b",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "CRCL"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "Circle עשויה להוציא כ-$31 מיליארד מקרן של BlackRock בגלל כלל חדש של ה-OCC",
+   "body": "כלל חדש של ה-OCC ליישום חוק ה-GENIUS מגביל צד נגדי יחיד ל-40% מעתודות המטבע היציב, החל מ-18 בינואר 2027. לפי הדיווח, 83.6% מעתודות ה-USDC‏ ($58.97 מיליארד מתוך $70.53 מיליארד) מוחזקות בקרן של BlackRock; מניית Circle נסגרה ביום חמישי ב-$44.86, עלייה של 10.19%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/circle-may-pull-31-billion-232745190.html",
+   "time": "23:27"
+  },
+  {
+   "id": "2026-12-18-stla-recall-88k",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "STLA"
+   ],
+   "tag": "ריקול",
+   "tone": "neg",
+   "title": "Stellantis מחזירה כ-88 אלף רכבי Ram בארה״ב בגלל תקלות בבלמים ובכריות אוויר",
+   "body": "לפי ה-NHTSA, 24,919 טנדרים מדגם Ram 1500 מוחזרים בגלל תקלה במגבר הבלמים שעלולה לנטרל את בקרת היציבות, ו-62,874 טנדרים מדגמי Ram 1500 עד 3500 בגלל מנפחים של כריות וילון צד שעלולים להתפוצץ. התיקון לתקלת הבלמים עדיין בפיתוח.",
+   "src": "Reuters / WHTC",
+   "url": "https://whtc.com/2026/12/17/stellantis-recalls-about-88000-us-vehicles-over-brake-booster-curtain-air-bag-issues-nhtsa-says/",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-18-spcx-bead-senators",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "קונגרס",
+   "tone": "neg",
+   "title": "13 סנאטורים דמוקרטים: תוכנית הפס הרחב של $42.5 מיליארד מעדיפה את SpaceX",
+   "body": "במכתב למשרד המסחר טענו 13 סנאטורים, ביניהם קנטוול ושומר, שה-NTIA ״הזיזה את השערים לטובת SpaceX״ בתוכנית האינטרנט המהיר. ה-NTIA השיבה שההסכם יפשט את ההתקשרות ויחסוך למשלם המסים ״מאות מיליונים״; הסנאטורים ביקשו תשובות עד 4 בינואר.",
+   "src": "Reuters / WKZO",
+   "url": "https://wkzo.com/2026/12/17/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex/",
+   "time": "01:12"
+  },
+  {
+   "id": "2026-12-17-ctas-q2-fy27",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "CTAS"
+   ],
+   "tag": "דוחות",
+   "tone": "pos",
+   "title": "Cintas: הכנסות של $3.07 מיליארד, עלייה של 9.5%, והעלאת תחזית השנה",
+   "body": "ברבעון השני של שנת הכספים 2027 הרווח המתואם היה $1.41 למניה (צפי $1.36) וההכנסות $3.07 מיליארד (צפי $3.03 מיליארד). החברה העלתה את תחזית ההכנסות השנתית ל-$12.24–$12.30 מיליארד ואת הרווח המתואם ל-$5.55–$5.61 למניה.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-beats-q2-estimates-raises-141443342.html",
+   "time": "16:14"
+  },
+  {
+   "id": "2026-12-18-nvo-glemway-fda",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר את Glemway של Novo Nordisk, זריקת הרזיה המשלבת GLP-1 ואמילין",
+   "body": "בניסוי REDEFINE 1 איבדו המטופלים בממוצע 22.7% ממשקל הגוף אחרי 68 שבועות, לעומת 2.3% בפלסבו. Novo Nordisk צופה השקה בארה״ב בתחילת 2027; המניה נסחרה במסחר הלילה ב-$41.08, עלייה של 2.16%.",
+   "src": "Nasdaq",
+   "url": "https://www.nasdaq.com/articles/fda-approves-novo-nordisks-glemway-first-glp-1-and-amylin-combination-weight-loss",
+   "time": "08:54"
+  },
+  {
+   "id": "2026-12-17-schw-thinkorswim-day2",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "SCHW"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "Schwab: פלטפורמת thinkorswim לדסקטופ מושבתת יום שני בגלל ״פעילות חשודה״",
+   "body": "Schwab הודיעה שניטור אבטחה שגרתי איתר פעילות שדרשה בדיקה ולכן השביתה את אפליקציית הדסקטופ של thinkorswim; גרסאות הווב והמובייל המשיכו לפעול. החברה אמרה שנכסי הלקוחות בטוחים ושצפויה לחזור לפעולה בהדרגה.",
+   "src": "InvestmentNews",
+   "url": "https://www.investmentnews.com/fintech/schwab-thinkorswim-outage-tied-to-security-review-stretches-into-day-2/269548",
+   "time": "21:01"
+  },
+  {
+   "id": "2026-12-18-aapl-micron-8-5b",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Apple התחייבה לרכוש זיכרון LPDDR5X מתוצרת ארה״ב מ-Micron ב-$8.5 מיליארד",
+   "body": "לפי ההודעה מ-16 בדצמבר, Micron תייצר במפעל שלה במנסס, וירג׳יניה, זיכרון LPDDR5X למודמי ה-5G שמפתחת Apple בעצמה, החל מ-2028.",
+   "src": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-17-tsla-ca-driverless-permit",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "Tesla ביקשה מקליפורניה היתר לבדיקות רכבים ללא נהג",
+   "body": "משרד הרישוי של קליפורניה אישר שהוא בוחן את הבקשה של Tesla להיתר בדיקות ללא נהג, היחידה מסוגה שנבחנת כעת. לשירות רובוטקסי מסחרי Tesla תצטרך עוד היתר הפעלה מה-DMV והיתר הסעות מוועדת השירותים הציבוריים (CPUC).",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "time": "00:30"
+  },
+  {
+   "id": "2026-12-18-clsk-ercot-585mw",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "CLSK"
+   ],
+   "tag": "מניות",
+   "tone": "pos",
+   "title": "CleanSpark עלתה בכ-13.8% אחרי ש-ERCOT אישרה סופית 585 מגה-וואט באתרים בטקסס",
+   "body": "ERCOT העניקה ל-CleanSpark סיווג סופי של עומס בסיס ל-585 מגה-וואט בקמפוסים שלה בטקסס. החברה גם מכרה ביטקוין בכ-$372 מיליון מאז 30 בספטמבר.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-17-2026",
+   "time": "10:55"
+  },
+  {
    "id": "2026-12-18-uk-retail-sales-nov",
    "date": "2026-12-18",
    "t": [],
