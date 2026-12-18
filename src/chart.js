@@ -127,7 +127,7 @@ function ocGridChk(){ try{ ocFullSync(); }catch(e){} if(OCD||document.hidden) re
   const d=Math.max(1,Math.min(4,window.devicePixelRatio||1)), fr=v=>v-Math.floor(v+1e-6), off=(a,c)=>{ const x=Math.abs(a-c); return Math.min(x,1/d-x); }, ex=Math.abs(r.width-(svg.clientWidth||0))<1;
   if(d!==g.dpr||ex!==g.ex||(ex&&(off(fr(r.left*d)/d,g.ox)>.02||off(fr(r.top*d)/d,g.oy)>.02))) ocReq(b); }); }
 { let t=0; document.addEventListener('scroll',()=>{ if(t) return; t=requestAnimationFrame(()=>{ t=0; ocGridChk(); }); },{capture:true,passive:true}); setInterval(ocGridChk,1500); }
-function ocLiveTick(){ try{ ocAlertsCheck(); }catch(e){} if(OCD) return; ocEach(ocDraw); }   /* after every live.json refresh */
+function ocLiveTick(){ try{ ocAlertsCheck(); }catch(e){} if(OCD) return; ocEach(ocDraw); ocEach(b=>{ const el=b.querySelector('.ocls .lsd'); if(el&&b.classList.contains('lsdock')) el.innerHTML=ocLsData(b._t); }); }   /* after every live.json refresh */
 /* averages. A moving average is computed on its own bar size and mapped onto the bars on screen: each bar takes the value of the last MA bar up to its date */
 function ocMaOf(A,n,kind){ const M=A._ma||(A._ma={}), key=(kind||'s')+n; if(M[key]) return M[key]; const r=new Array(A.length).fill(null); let s=0;
   if(kind==='e'){ const a=2/(n+1); let e=0; for(let i=0;i<A.length;i++){ if(i<n){ s+=A[i].c; if(i===n-1){ e=s/n; r[i]=e; } } else { e=A[i].c*a+e*(1-a); r[i]=e; } } }
@@ -177,8 +177,19 @@ function ocLsEdit(box,t,add){ const k=box._ls||''; try{
     if(k.startsWith('w:')){ const x=WL.find(y=>y.id===k.slice(2)); if(x&&x.L.includes(t)!==add) wlToggle(x.id,t); }
     else if(k.startsWith('c:')){ const c=CLIP[+k.slice(2)]; if(c){ c.L=add?[t,...c.L.filter(y=>y!==t)]:c.L.filter(y=>y!==t); clipSave(); } }
   }catch(e){} ocLsRender(box); }
-/* the docked column's lower part: the stock's name, sector and industry (its figures are on the chart) */
-function ocLsData(t){ let s0=null; try{ s0=stockIndex()[t]; }catch(e){} if(!s0) return ''; return `<strong dir="auto">${esc(s0.co||t)}</strong>${s0.sec||s0.ind?`<em>${esc([s0.sec,s0.ind].filter(Boolean).join(' · '))}</em>`:''}`; }
+/* the docked column's lower part: the stock's name, sector and industry, its price and change (the chart's last candle, so the two always agree),
+   the pre-market / after-hours price while there is one, and the stocks of its industry that moved 2% or more the same way in the same session.
+   The others' change is live.json's (one session for all of them: LIVE.date); with no live file, the nightly figures */
+function ocLsData(t){ let ix={}; try{ ix=stockIndex()||{}; }catch(e){} const s0=ix[t], D=ocData(t), n=D.length; if(!s0&&n<2) return '';
+  const pc=v=>(v>0?'+':'')+v.toFixed(2)+'%', cl=v=>v>0?'up':v<0?'down':'', lq=!!(LIVE&&LIVE.q), chg=x=>{ try{ const L=liveQ(x); return L?L[1]:lq?null:((ix[x]||{}).r||{}).d; }catch(e){ return null; } };
+  const px=n?D[n-1].c:null, d=n>1&&D[n-2].c>0?(px/D[n-2].c-1)*100:null, x=ocExt(t), day=n?D[n-1].d:'';
+  let h=s0?`<strong dir="auto">${esc(s0.co||t)}</strong>${s0.sec||s0.ind?`<em>${esc([s0.sec,s0.ind].filter(Boolean).join(' · '))}</em>`:''}`:'';
+  if(px!=null) h+=`<div class="lsp"><b>${px.toFixed(px>=1?2:4)}</b>${d!=null?`<span class="${cl(d)}">${pc(d)}</span>`:''}</div>`;
+  if(x&&x.v&&x.v[0]) h+=`<div class="lse" dir="rtl">${x.k==='pre'?'מסחר מקדים':'מסחר מאוחר'} <bdi>${(+x.v[0]).toFixed(2)}</bdi>${x.v[1]!=null?` <bdi class="${cl(x.v[1])}">${pc(+x.v[1])}</bdi>`:''}</div>`;
+  if(s0&&s0.ind&&d!=null&&(!lq||LIVE.date===day)){ const up=d>=0, P=Object.values(ix).filter(y=>y.ind===s0.ind&&y.t!==t).map(y=>[y.t,chg(y.t),y.co]).filter(y=>y[1]!=null), M=P.filter(y=>up?y[1]>=2:y[1]<=-2).sort((a,b)=>up?b[1]-a[1]:a[1]-b[1]);
+    h+=`<div class="lsq" dir="rtl">${esc(s0.indHe||s0.ind)} · ${day===nyToday()?'היום':'ב-'+dm(day)}<br><bdi>${M.length}</bdi> מתוך <bdi>${P.length}</bdi> ${up?'עלו':'ירדו'} 2% ומעלה</div>`+
+      M.slice(0,6).map(y=>`<div class="lsr"><button type="button" data-ocls="${esc(y[0])}" title="${esc(y[2]||'')}"><b>${esc(y[0])}</b><span class="${cl(y[1])}">${pc(y[1])}</span></button></div>`).join(''); }
+  return h; }
 function ocLsRender(box){ const el=box.querySelector('.ocls'); if(!el) return; const S=ocLsSrc(box), wide=innerWidth>=900, on=!!(OCLS.on&&box._full&&S.length&&wide);
   el.hidden=!on; box.classList.toggle('lson',on); box.classList.toggle('lsdock',on&&!!OCLS.dock); const bt=box.querySelector('[data-oclst]'); if(bt){ bt.classList.toggle('on',on); bt.disabled=!S.length; } if(!on){ el.innerHTML=''; box._lsL=null; return; }
   const cur=S.find(x=>x[0]===box._ls)||S.find(x=>x[0]===OCLS.src)||S[0]; box._ls=cur[0]; let ix={}; try{ ix=stockIndex()||{}; }catch(e){}
