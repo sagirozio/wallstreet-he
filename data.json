@@ -47139,7 +47139,7 @@
   }
  ],
  "overview": {
-  "asOf": "18.12.2026 · 20:05",
+  "asOf": "18.12.2026 · 21:15",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47198,9 +47198,9 @@
   ],
   "brief": [
    {
-    "h": "וול סטריט עולה, כל הסקטורים בירוק",
+    "h": "וול סטריט עולה לקראת הנעילה",
     "tone": "pos",
-    "t": "לפי Benzinga ה-S&P 500 בדרך לרצף הדו-יומי הטוב של 2026 (4.8% בשני ימים), כל 11 הסקטורים עולים ו-VIX ירד לכ-18; הערב איזון מחדש רבעוני ופקיעת אופציות בהיקף שיא של כ-$7.6 טריליון."
+    "t": "לפי Benzinga ה-S&P 500 בדרך לרצף הדו-יומי הטוב של 2026, כל 11 הסקטורים עולים ו-VIX יורד לכ-18; בסיום המסחר הערב איזון מחדש רבעוני ופקיעת אופציות בהיקף שיא של כ-$7.6 טריליון."
    },
    {
     "h": "Micron גוררת את מניות הזיכרון",
@@ -47213,9 +47213,9 @@
     "t": "Palo Alto Networks בשיא כל הזמנים, CrowdStrike ו-Zscaler עולות בכ-6.6% ו-Netskope בכ-10% אחרי העלאות יעד ב-Wells Fargo; Cisco עולה בכ-5% ומובילה את הדאו."
    },
    {
-    "h": "BlackBerry ומניות הקוונטים מזנקות",
+    "h": "קוונטים, BlackBerry ו-Darden מזנקות",
     "tone": "pos",
-    "t": "BlackBerry עולה בכ-14% אחרי דוח עם הכנסות של $164 מיליון (+15%) והעלאת התחזית השנתית; Quantinuum עולה בכ-11% אחרי ש-Jefferies העלתה את היעד ל-$75, ו-Rigetti בכ-10%."
+    "t": "Quantinuum עולה בכ-14% אחרי ש-Jefferies העלתה את היעד ל-$75 ו-Rigetti בכ-13%; BlackBerry עלתה בכ-14% אחרי העלאת התחזית, ו-Darden בכ-7% אחרי הדוח והסכם משלוחים בלעדי עם Uber."
    },
    {
     "h": "וושינגטון: פסגה עם קוריאה, חוק החקלאות",
@@ -47292,7 +47292,7 @@
    "from": 18.21,
    "note": "המדד ירד ב-14.3% ל-20.38 ביום שבו מניות השבבים הובילו את השוק לעליות חדות, לפי The Company Chronicle; לפני שבוע, ב-10.12, הוא נסגר סביב 26 לפי 24/7 Wall St. ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612182005,
+  "rev": 202612182115,
   "market": {
    "note": "סגירה ביום חמישי, 17.12.2026: יום עליות חד בוול סטריט בהובלת מניות השבבים, שהתחזקו לאורך עדותו של שר המסחר לוטניק בסנאט על יצוא השבבים לסין. מדד השבבים SOX עלה ב-8.65%, Nvidia עלתה ב-11.75% ל-$137.77, AMD ב-11.6% ו-Broadcom ב-7.87%. מדד ה-VIX ירד ב-14.3% ל-20.38, תשואת ה-10 שנים עלתה לכ-4.97%, הנפט הגולמי עלה בכ-2.9% לכ-$80.6 והזהב בכ-2.2%. אחרי הסגירה: Micron ירדה בכ-4%–5% למרות דוח שיא, ו-Nike ירדה בכ-2%. לפי The Company Chronicle, StockAnalysis ו-Yahoo Finance.",
    "idx": [
@@ -133186,6 +133186,63 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-18-europe-close",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה ננעלה בעלייה: ה-STOXX 600 עלה בכ-1.1%; MTU Aero Engines ירדה בכמעט 10%",
+   "body": "לפי DPA ה-STOXX 600 עלה ב-1.13%, ה-DAX ב-1.15%, ה-CAC 40 ב-0.99% וה-FTSE 100 ב-0.84%; ה-DAX סיים את השבוע בעלייה של כ-0.6% וה-CAC 40 בירידה של 0.8%. MTU Aero Engines ירדה בכמעט 10%; לפי Bloomberg החברה שוקלת הצעה ל-Melrose שתעלה על ההצעה של Advent ו-Bain בשווי של כ-8.8 מיליארד ליש״ט.",
+   "src": "Yahoo Finance (DPA), Bloomberg",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-week-higher-181828798.html",
+   "time": "20:18"
+  },
+  {
+   "id": "2026-12-18-uber-darden",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "UBER"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Uber עולה בכ-2% אחרי הסכם בלעדי עם Darden למשלוחים מ-9 רשתות מסעדות",
+   "body": "Uber Eats תהיה פלטפורמת המשלוחים הבלעדית של רשתות Darden המשתתפות, ובהן Olive Garden ו-LongHorn Steakhouse; Olive Garden תעלה לפלטפורמה בהדרגה מתחילת 2027. לפי Benzinga, Uber עלתה ב-2.05% ל-$60.15 ו-Darden ב-6.98% ל-$248.04.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/large-cap/26/12/64302086/uber-secures-exclusive-darden-delivery-deal-covering-nine-restaurant-brands",
+   "time": "18:46"
+  },
+  {
+   "id": "2026-12-18-nvda-compliance",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "Nvidia מהדקת את בקרת הייצוא: תדרוש מלקוחות ה-neocloud מידע על חשד להפרות",
+   "body": "לפי CNBC, Nvidia תבקש מספקיות הענן לדווח לה על לקוחות שהן יודעות או חושדות שמפרים את חוקי הייצוא של ארה״ב, יצרה תפקיד חדש של קצין ציות ראשי הכפוף למנכ״ל ולדירקטוריון, ובוחנת מודל שבו תשמור על הבעלות על שבבים שהיא מספקת.",
+   "src": "Yahoo Finance (CNBC)",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html",
+   "time": "17:22"
+  },
+  {
+   "id": "2026-12-18-pgr-fetch",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "PGR"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Progressive תרכוש את Fetch Pet Insurance מ-Warburg Pincus בכ-$1.2 מיליארד במזומן",
+   "body": "Fetch מבטחת יותר מ-600 אלף חיות מחמד. העסקה כפופה לתנאי השלמה מקובלים, ובהם אישורים רגולטוריים.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000080661/000008066126000396/progressivedecember2026ann.htm",
+   "time": "11:59"
+  },
   {
    "id": "2026-12-18-cruise-stocks-carnival",
    "date": "2026-12-18",
