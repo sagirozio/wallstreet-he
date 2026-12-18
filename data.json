@@ -133187,6 +133187,34 @@
  },
  "news": [
   {
+   "id": "2026-12-18-cruise-stocks-carnival",
+   "date": "2026-12-18",
+   "t": [
+    "CCL",
+    "RCL",
+    "NCLH"
+   ],
+   "tag": "תיירות",
+   "tone": "pos",
+   "title": "מניות השייט עולות בעקבות הדוח של Carnival: Royal Caribbean ו-Norwegian בכ-6%",
+   "body": "לפי The Motley Fool, נכון ל-12:31 שעון ניו יורק Carnival עלתה בכ-6.9% אחרי דוח חזק, ו-Norwegian Cruise Line ו-Royal Caribbean עלו בכ-6.4% וכ-6.3% בהתאמה יחד איתה.",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/",
+   "time": "19:31"
+  },
+  {
+   "id": "2026-12-18-trump-farm-bill-sign",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ב-Truth Social: יחתום בקרוב על חוק החקלאות שעבר בסנאט 88 מול 9",
+   "body": "בפוסט ב-18:34 (שעון ישראל) כתב טראמפ שהחוק עבר בסנאט 88 מול 9 ובבית הנבחרים 376 מול 43 ושהוא ייחתם בקרוב. לפי GSM Global News, החוק לחמש שנים כולל דחייה של שנתיים בהעברת עלויות תוכנית תלושי המזון (SNAP) למדינות ומכירת דלק E15 לאורך כל השנה.",
+   "src": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261218-trumpwatch-farmbill1.html",
+   "time": "18:34"
+  },
+  {
    "id": "2026-12-18-best-two-days-2026",
    "date": "2026-12-18",
    "t": [],
