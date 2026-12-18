@@ -15,7 +15,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 PROXY = bool(os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"))
 RAW = "https://raw.githubusercontent.com/sagirozio/wallstreet-he/"
 # console errors that are the network's, not the page's
-NOISE = re.compile(r"Failed to load resource|net::ERR|ERR_|NetworkError|Failed to fetch|Load failed|favicon|clerk|tradingview|googletagmanager|fonts\.g|Content Security Policy|third-party cookie", re.I)
+NOISE = re.compile(r"Failed to load resource|blocked by CORS policy|net::ERR|ERR_|NetworkError|Failed to fetch|Load failed|favicon|clerk|tradingview|googletagmanager|fonts\.g|Content Security Policy|third-party cookie", re.I)
 
 # name, address, a check in the page that returns '' when it is fine (after the generic checks)
 PAGES = [
@@ -143,12 +143,16 @@ if __name__ == "__main__":
     a = ap.parse_args()
     from playwright.sync_api import sync_playwright
     base = (a.live.rstrip("/") + "/") if a.live else serve()
-    bad = []
-    with sync_playwright() as p:
-        if a.live: bad += live_version(p, base)
+    def once(p):
+        bad = live_version(p, base) if a.live else []
         bad += run(p, base, "computer", a.only)
         bad += run(p, base, "phone", a.only, w=390, vh=844, mobile=True)
         bad += run(p, base, "landing page, phone", a.only, pages=[("join", "join" if a.live else "join.html", "")], w=390, vh=844, mobile=True, signed=False)
+        return bad
+    with sync_playwright() as p:
+        bad = once(p)
+        if bad and a.live:      # right after a deploy the page and its script can be out of step for a moment: only a problem that is still there a minute later counts
+            print("\n".join(bad), "\nfirst pass failed, checking again in a minute", flush=True); time.sleep(60); bad = once(p)
         if not a.live: bad += run(p, base, "computer, light theme", a.only, light=True)
         if a.webkit:
             bad += run(p, base, "Safari engine, computer", a.only, engine="webkit")

@@ -114,13 +114,16 @@ for g in d.get("guard") or []:
     except Exception: pass
 chk = T.get("check") or {}
 if chk.get("histTo") and (exp - dt.date.fromisoformat(chk["histTo"])).days > 4: P.append(f"מאגר המחירים של Massive עומד על {chk['histTo']}")
-# failed workflow runs in the last 24h
+# workflows whose newest finished run, in the last 24h, failed
 if TOK:
     try:
         req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/actions/runs?per_page=60", headers={"Authorization": f"Bearer {TOK}"})
         runs = json.loads(urllib.request.urlopen(req, timeout=30).read().decode())["workflow_runs"]
         since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
-        bad = sorted({r["name"] for r in runs if r.get("conclusion") == "failure" and dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) > since})
+        last = {}      # the newest finished run of each workflow (the list is newest first): a failure that a later run of the same workflow got past is not a problem any more
+        for r in runs:
+            if r.get("conclusion") in ("success", "failure"): last.setdefault(r["name"], r)
+        bad = sorted(n for n, r in last.items() if r["conclusion"] == "failure" and dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) > since)
         for b in bad: P.append(f"ריצה נכשלה ב-24 השעות האחרונות: {b}")
     except Exception as e: print("runs check failed", e)
 # self-repair: stale day data -> run the nightly update again (once per morning check; it is gated to run only when needed)
