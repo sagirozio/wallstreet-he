@@ -133143,6 +133143,21 @@
  },
  "news": [
   {
+   "id": "2026-12-17-prgs-prelim-q4-miss",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "PRGS"
+   ],
+   "tag": "דוחות",
+   "tone": "neg",
+   "title": "Progress Software: הכנסות הרבעון צפויות להיות מתחת לתחזית; המניה צונחת",
+   "body": "לפי נתונים ראשוניים, הכנסות הרבעון הרביעי צפויות להסתכם בכ-$288 מיליון, מתחת לתחזית החברה של $297–$305 מיליון; החברה ציינה עסקאות שנדחו לשנה הבאה, שיעורי סגירה נמוכים מהצפוי ושערי מטבע. הרווח המתואם צפוי להיות כ-$1.37 למניה, מעל התחזית. לפי Yahoo Finance המניה ירדה בכ-17% אחרי ההודעה; הדוח המלא יפורסם ב-19 בינואר.",
+   "src": "Progress Software (הודעה לעיתונות) / Yahoo Finance",
+   "url": "https://www.stocktitan.net/news/PRGS/progress-software-announces-preliminary-fourth-quarter-and-fiscal-bo17533igpav.html",
+   "time": "23:05"
+  },
+  {
    "id": "2026-12-17-tankers-eight-brent-90",
    "date": "2026-12-17",
    "t": [],
