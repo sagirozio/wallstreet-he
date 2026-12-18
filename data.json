@@ -4443,9 +4443,9 @@
    "revYoy": 6,
    "guide": "raised",
    "guideText": "תחזית הרווח המתואם לשנה עודכנה ל-$11.20–$11.35 למניה (קודם $11.10–$11.35); תחזית מכירות של כ-$13.75 מיליארד.",
-   "note": "המכירות בסניפים זהים עלו ב-3.0%, ב-Olive Garden ב-3.7%.",
+   "note": "הרבעון הסתיים ב-29.11.2026. המכירות עלו ב-6.0% ל-$3.29 מיליארד; המכירות בסניפים זהים עלו ב-3.0% (Olive Garden ‏3.7%, LongHorn Steakhouse ‏1.9%). הרווח המתואם עלה ל-$2.21 למניה מ-$2.08 לפני שנה; לפי GAAP ‏$2.21 לעומת $2.03.",
    "react": "לפי Finexus המניה עלתה בכ-4.5% במסחר המקדים.",
-   "ir": "https://www.earningswhispers.com/epsdetails/DRI",
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm",
    "hook": "הרף התחתון של תחזית הרווח הועלה"
   },
   {
@@ -4457,19 +4457,17 @@
    "q": "Q4 FY26",
    "epsAct": 0.24,
    "epsEst": 0.22,
-   "epsYoy": null,
+   "epsYoy": -29.4,
    "epsBasis": "מתואם",
    "revAct": 6.463,
    "revEst": 6.4605,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "revYoy": 2.1,
+   "guide": "given",
+   "guideText": "תחזית ראשונה ל-2027: רווח מתואם של כ-$2.50 למניה (רווח נקי מתואם של כ-$3.37 מיליארד), עלייה של כ-2.8% בתשואה נטו (net yields) בשער מטבע קבוע ו-EBITDA מתואם של כ-$7.43 מיליארד.",
+   "note": "הרבעון הסתיים ב-30.11.2026. ההכנסות עלו ב-2.1% ל-$6.46 מיליארד; הרווח המתואם ירד ל-$0.24 למניה מ-$0.34 לפני שנה. הרווח הנקי המתואם, $320 מיליון, עבר את תחזית ספטמבר ב-20%; הרווח לפי GAAP היה $257 מיליון ($0.19 למניה). בשנה כולה ההכנסות היו שיא של $27.7 מיליארד. הדיבידנד הרבעוני יעלה מ-$0.15 ל-$0.20.",
    "react": "המניה עולה ב-6.0% במסחר היום (נכון ל-17:14).",
-   "ir": "https://www.earningswhispers.com/epsdetails/CCL",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "ir": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html",
+   "hook": "תחזית רווח של כ-$2.50 למניה ל-2027 ודיבידנד גבוה ב-33%."
   },
   {
    "id": "BB-2026-12",
