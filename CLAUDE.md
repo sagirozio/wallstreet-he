@@ -18,14 +18,14 @@ Hebrew research site on US stocks, live at https://wallstreeter.co.il (GitHub Pa
 - No passwords or API keys in chat. Keys live only as GitHub secrets (SEC_UA, FINNHUB_KEY, MASSIVE_KEY, CLERK_SECRET_KEY, RESEND_KEY, ALPACA_KEY_ID, ALPACA_SECRET). Never ask for a Clerk secret key, a Google client secret or a Supabase service_role key. Never print a URL that holds a key.
 - Free data plans are for personal use: a display licence is needed before the site earns money; do not help hide unlicensed use. Alpaca data stays in the private lab (`lab-data`), never on the public site.
 - `update.yml` (nightly, uses secrets) runs only with the owner's explicit yes. A new GitHub workflow needs his explicit yes. Do not cancel running workflows; do not work around a denied action.
-- `ohlc.yml` and `housing.yml` may be dispatched freely. Clerk `unsafeMetadata` holds at most 8KB per user. No connection to the Blink broker.
+- `ohlc.yml` may be dispatched freely. Clerk `unsafeMetadata` holds at most 8KB per user. No connection to the Blink broker.
 
 ## Code layout
-- The page's source is `template.html` plus the files it includes from `src/` (`app.css`, `hub.js` screener, `journal.js`, `chart.js`, `housing.js`); the rest of the script is still in `template.html`. `python3 scripts/src.py > /tmp/full.html` gives the whole text (line numbers of the built script).
+- The page's source is `template.html` plus the files it includes from `src/` (`app.css`, `hub.js` screener, `journal.js`, `chart.js`); the rest of the script is still in `template.html`. `python3 scripts/src.py > /tmp/full.html` gives the whole text (line numbers of the built script).
 - Everything shares one global scope: a name declared twice stops the build. New CSS goes before `main.wrap{min-height:100vh}` in `src/app.css`.
 - `data.json` is the single source of data (written with `indent=1`); `scripts/build.py` derives `index.html`, `assets/`, `core.json`, `s/`, `stock/` and more. Never edit derived files by hand.
 - Data branches: `ohlc` (daily candles, `h/` hourly), `intra` and `live` (quotes during the day), `px`, `history`, `backup`, `lab-data`.
-- Hand-typed numbers (housing prices, median wage, mortgage rate) live in `manual.json` with the day they were last checked; the health check reports overdue ones.
+- Hand-typed numbers, when the site has any, live in `manual.json` as `{what, value, updated, every_days}`; the health check reports overdue ones. (The Israel housing page that used it was removed on 18.12.2026.)
 
 ## Changing the site
 1. `git pull --rebase` first. Change the sources only.

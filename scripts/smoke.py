@@ -23,7 +23,6 @@ PAGES = [
     ("breadth", "#breadth", "document.querySelectorAll('#breadth table tr, #snapshot table tr').length>5?'':'no breadth rows'"),
     ("sectors", "#sectors", ""),
     ("macro", "#macro", ""),
-    ("housing", "#housing", "(()=>{ const b=document.querySelector('[data-hstb=buy]'); if(!b) return 'no housing topics'; b.click(); return document.querySelector('#hsC1 svg')?'':'no housing chart'; })()"),
     ("upcoming", "#upcoming", ""),
     ("news", "#page/news", ""),
     ("spxEarn", "#spxEarn", "document.querySelector('#sxeChart svg')?'':'no earnings chart'"),

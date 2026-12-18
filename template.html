@@ -244,11 +244,6 @@
   </details>
 </section>
 
-<section id="housing" data-pg="market">
-  <h2>דיור בישראל</h2>
-  <p class="sub">כמה עולה דירה, כמה עולה לשכור, וכמה זה ביחס למשכורת. המספרים הרשמיים של הלמ"ס, בשפה פשוטה.</p>
-  <div id="hsBody"><div class="mut">טוען…</div></div>
-</section>
 <section id="spxEarn" data-pg="market">
   <h2>רווחי הסקטורים מול המדד</h2>
   <p class="sub">בכמה עלו או ירדו הרווחים של כל סקטור ב-S&amp;P 500 מול אותו רבעון בשנה הקודמת, ליד השינוי ברווחים של כל חברות המדד. העמודות הן הסקטור שנבחר בדירוג, והקו הכחול הוא המדד.</p>
@@ -683,7 +678,7 @@ function renderTop(){ $('topGrid').innerHTML=topReports().map(card).join(''); $(
 /* the menu: home + three areas (market = the state of the market, stocks = finding and reading stocks, research = testing ideas on history). ETFs are the third tab of the sectors page and IPOs the second tab of the week calendar, so neither has a menu tab. A page keeps its own section, hash and render; an area only says which pages share one row of tabs.
    Each tab: [hash, label, is it the page on screen (S = {pg, m: market sub, r: reports sub, x: research sub})] */
 const SUBNAV={
-  market:[['#breadth','רוחב שוק',S=>S.pg==='market'&&S.m==='snapshot'],['#sectors','סקטורים ותעשיות',S=>S.pg==='group'||(S.pg==='research'&&!['mlead','funds','gaps'].includes(S.x))],['#macro','מאקרו וריבית',S=>S.pg==='market'&&S.m==='macro'],['#housing','דיור בישראל',S=>S.pg==='market'&&S.m==='housing'],['#upcoming','לוח השבוע',S=>S.pg==='reports'&&(S.r==='upcoming'||S.r==='ipos')],['#page/news','חדשות',S=>S.pg==='news'],['#spxEarn','רווחים מול המדד',S=>S.pg==='market'&&S.m==='spxEarn']],
+  market:[['#breadth','רוחב שוק',S=>S.pg==='market'&&S.m==='snapshot'],['#sectors','סקטורים ותעשיות',S=>S.pg==='group'||(S.pg==='research'&&!['mlead','funds','gaps'].includes(S.x))],['#macro','מאקרו וריבית',S=>S.pg==='market'&&S.m==='macro'],['#upcoming','לוח השבוע',S=>S.pg==='reports'&&(S.r==='upcoming'||S.r==='ipos')],['#page/news','חדשות',S=>S.pg==='news'],['#spxEarn','רווחים מול המדד',S=>S.pg==='market'&&S.m==='spxEarn']],
   stocks:[['#stocksHub','סורק המניות',S=>S.pg==='stocks'],['#compare','השוואת גרפים',S=>S.pg==='compare'],['#reports','מאגר הדוחות',S=>(S.pg==='reports'&&S.r!=='upcoming'&&S.r!=='ipos')||S.pg==='archive']],
   research:[['#gaps','קפיצות בווליום',S=>S.pg==='research'&&S.x==='gaps'],['#mlead','מובילות ותיקי מעקב',S=>S.pg==='research'&&S.x==='mlead'],['#journal','יומן מסחר',S=>S.pg==='journal'],['#funds','קרנות (13F)',S=>S.pg==='research'&&S.x==='funds'],['#evidence','מבוסס ראיות',S=>S.pg==='market'&&S.m==='evidence']]
 };
@@ -736,7 +731,6 @@ function route(){
   if(pg!=='stock'&&pg!=='group') document.title = PG_TITLE[pg] ? `${PG_TITLE[pg]} | Wallstreeter` : BASE_TITLE;
   if(pg==='gloss'){ renderGloss(); if(h.startsWith('#glossary/')){ CURPG=pg; document.body.dataset.pg=pg; setNavH(); return; } }
   if(pg==='market'&&MSUB==='spxEarn') renderSpxEarn();
-  if(pg==='market'&&MSUB==='housing') renderHousing();
   if(pg==='research'&&XSUB==='etfs') renderEtfs();
   if(pg==='research'&&XSUB==='mlead') renderMlead();
   if(pg==='research'&&XSUB==='gaps') renderGaps();
@@ -792,7 +786,7 @@ function setNavH(){ const n=$('navbar'); if(n) document.documentElement.style.se
 const SD_MQ=matchMedia('(min-width:1200px)');
 const SD_IC={'#':'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>','#breadth':'<path d="M5 20v-9M10 20V5M15 20v-7M20 20V8"/>',
   '#sectors':'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
-  '#macro':'<path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>','#housing':'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>','#upcoming':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  '#macro':'<path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>','#upcoming':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
   '#page/news':'<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/>','#stocksHub':'<path d="M3 5h18l-7 8v6l-4-2v-4z"/>','#mlead':'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
   '#gaps':'<path d="M13 3 5 13h6l-1 8 8-10h-6z"/>','#compare':'<path d="M3 15l5-5 4 3 9-9"/><path d="M3 20l6-3 5 1 7-5" opacity=".55"/>','#reports':'<path d="M7 3h8l4 4v14H7z"/><path d="M10 12h6M10 16h6"/>','#funds':'<path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',
   '#spxEarn':'<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.6A9 9 0 0 1 20.4 9H15z"/>','#evidence':'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>','#watch':'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>','#journal':'<path d="M6 3h11a2 2 0 0 1 2 2v16H8a2 2 0 0 1-2-2z"/><path d="M6 19a2 2 0 0 1 2-2h11M10 8h5M10 12h5"/>'};
@@ -1996,7 +1990,6 @@ document.addEventListener('pointermove',pxMove); document.addEventListener('poin
 document.addEventListener('pointerleave',ev=>{ if(ev.target&&ev.target.classList&&ev.target.classList.contains('pxw')) pxOut(ev); },true);
 
 //#include src/chart.js
-//#include src/housing.js
 /* the news page as one picture, as it is filtered now (tab and search): main stories with their summary, then stock headlines with a ticker chip */
 function newsShotBlob(){ return new Promise((res,rej)=>{ (async()=>{
   const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444', CHIP=light?'#f1f3f6':'#1c2027';

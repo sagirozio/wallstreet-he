@@ -103,7 +103,7 @@ for r in (d.get("breadth", {}).get("rows") or [])[:5]:
     if (r.get("up") or 0) + (r.get("dn") or 0) < 400: P.append(f"רוחב שוק {r.get('d')}: חושב על {(r.get('up') or 0) + (r.get('dn') or 0)} מניות בלבד, מצופה ~500")
 # hand-typed numbers (manual.json) whose check against the source is overdue
 try:
-    for k, m in json.loads((root / "manual.json").read_text(encoding="utf8")).items():
+    for k, m in (json.loads((root / "manual.json").read_text(encoding="utf8")) if (root / "manual.json").exists() else {}).items():
         if isinstance(m, dict) and m.get("updated") and (dt.date.today() - dt.date.fromisoformat(m["updated"])).days > m.get("every_days", 120):
             P.append(f"מספר ידני לא נבדק מאז {m['updated']}: {m.get('what', k)} (manual.json: {k})")
 except Exception as e: print("manual check failed", e)
