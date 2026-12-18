@@ -619,7 +619,7 @@ function renderMktStatus(){
   let cls='closed', txt;
   if(wk&&m>=570&&m<end){ cls='open'; txt=`<b>הבורסה פתוחה</b> · ${end<960?'יום מקוצר, ':''}נסגרת ב-${ilTime(end/60|0,end%60)}<span class="mlg"> שעון ישראל</span>`; }
   else if(wk&&m>=240&&m<570){ cls='pre'; txt=`<b>מסחר מקדים</b> · הבורסה נפתחת היום ב-${ilTime(9,30)}<span class="mlg"> שעון ישראל</span>${end<960?` · יום מקוצר, עד ${ilTime(13,0)}`:''}`; }
-  else if(wk&&m>=end&&m<(end===960?1200:1020)){ cls='post'; txt=`<b>מסחר מאוחר</b> · ${end<960?'יום מקוצר, ':''}המסחר ממשיך עד ${ilTime(end===960?20:17,0)}`+postIdxTxt(); }   /* after-hours: until 20:00 New York; on an early-close day (13:00) until 17:00 */
+  else if(wk&&m>=end&&m<(end===960?1200:1020)){ cls='post'; txt=`<b>מסחר מאוחר</b> · ${end<960?'יום מקוצר, ':''}המסחר ממשיך עד ${ilTime(end===960?20:17,0)}`; }   /* after-hours: until 20:00 New York; on an early-close day (13:00) until 17:00 */
   else {
     const nd=new Date(ny); nd.setHours(0,0,0,0); if(!(wk&&m<240)) nd.setDate(nd.getDate()+1);
     while(nd.getDay()===0||nd.getDay()===6||MKT_HOL[mktIso(nd)]) nd.setDate(nd.getDate()+1);   /* the next session: not a weekend, not a holiday */
@@ -627,6 +627,8 @@ function renderMktStatus(){
     txt=`<b>הבורסה סגורה${hol?' היום':''}</b>${hol?` · ${hol}`:''} · נפתחת ${diff===0?'היום':diff===1?'מחר':'ביום '+DAYS_HE[nd.getDay()]} ב-${ilTime(9,30)}${diff===0?`, מסחר מקדים מ-${ilTime(4,0)}`:''}${nh?` (יום מקוצר, עד ${ilTime(13,0)})`:''}`;
   }
   $('mktStatus').className='mstat '+cls; $('mktStatus').innerHTML=`<i></i><span>${txt}</span>`;
+  { const mk=cls==='post'?'closed':cls, was=document.body.dataset.mk; document.body.dataset.mk=mk;   /* home: before the open the brief and the day's agenda lead, in the session the movers, after the close the day's recap */
+    if(mk!==was){ const rc=$('recap'); if(rc&&mk==='closed') rc.classList.add('open'); if(was) try{ renderIdx(); }catch(e){} } }
   try{ TP_ST=[cls,cls==='open'?'הבורסה פתוחה':cls==='pre'?'מסחר מקדים':cls==='post'?'מסחר מאוחר':'הבורסה סגורה']; renderTop(); }catch(e){}   /* the top bar (desktop) says the same in two words */
 }
 function renderAgenda(){
@@ -1769,25 +1771,30 @@ async function ghLive(branch,file,rawUrl){
   }
   return fetch(rawUrl+'?m='+Math.floor(Date.now()/60000),{cache:'no-store'});
 }
-/* home: our own index boxes (live.json idx, every few minutes; between sessions the last close) */
+/* home: our own index boxes (live.json idx, every few minutes; between sessions the last close). They are the page's one place for index figures:
+   before the open and after the close the four US indexes carry one more line, the move of their ETF in extended hours (premarket rows: SPY, QQQ, DIA, IWM),
+   and gold and oil sit beside bitcoin. Every asset has one change, from live.json (bitcoin: since midnight UTC, said in its box) */
 function renderIdx(){
   const b=$('ixBox'); if(!b) return;
-  const N=[['^GSPC','S&P 500'],['^IXIC','נאסד״ק'],['^DJI','דאו ג׳ונס'],['^RUT','ראסל 2000'],['^VIX','VIX'],['BTC-USD','ביטקוין'],['DX-Y.NYB','דולר DXY'],['ILS=X','דולר / שקל']], L=LIVE&&LIVE.idx||null;
+  const N=[['^GSPC','S&P 500'],['^IXIC','נאסד״ק'],['^DJI','דאו ג׳ונס'],['^RUT','ראסל 2000'],['^VIX','VIX'],['BTC-USD','ביטקוין'],['GC=F','זהב'],['CL=F','נפט'],['DX-Y.NYB','דולר DXY'],['ILS=X','דולר / שקל']], L=LIVE&&LIVE.idx||null;
   const ov={}; (((OVERVIEW||{}).market||{}).idx||[]).forEach(x=>ov[x.k]=x);
   const open=L&&mktOpen()&&LIVE.date===nyToday(), dd=String((LIVE||{}).date||'').split('-'), tm=(String((LIVE||{}).asOf||'').split('· ')[1]||'');
   const vx=(OVERVIEW||{}).vix, bt=(((FALLBACK.crypto||{}).rows||{})['BTC-USD']);
+  const pm=FALLBACK.premarket||{}, XK=TP_ST[0]==='pre'?'pre':TP_ST[0]==='post'?'post':'', XR={}, XE={'^GSPC':'SPY','^IXIC':'QQQ','^DJI':'DIA','^RUT':'IWM'};
+  if(XK&&pm.date===new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'})) (pm.rows||[]).forEach(r=>{ if(r.kind===XK) XR[r.t]=r; });   /* only the rows of the hours we are in: a morning row is not shown after the close */
+  const xl=k=>{ const r=XR[XE[k]]; return r?`<em class="ixx" title="${XK==='pre'?'מסחר מקדים':'מסחר מאוחר'}, לפי קרן הסל ${esc(r.t)}"><i>${XK==='pre'?'מקדים':'מאוחר'}</i><bdi class="num ${r.c>0?'up':r.c<0?'down':'flat'}">${pct(r.c,2)}</bdi></em>`:''; };
   const cells=N.map(([k,n])=>{ let v=null,c=null; if(L&&L[k]){ v=L[k][0]; c=L[k][1]; }
     else if(k==='^VIX'&&vx){ v=vx.v; c=vx.c; } else if(k==='BTC-USD'&&bt){ v=bt.p; c=bt.d; }
     else { const o=ov[n]||ov[n.replace(' ג׳ונס','')]; if(o){ v=parseFloat(String(o.v).replace(/,/g,'')); c=o.d; } }
-    if(v==null) return k==='DX-Y.NYB'||k==='ILS=X'?'':`<div class="ixc"><small>${n}</small><b class="num flat">—</b><span></span></div>`;
+    if(v==null) return k==='DX-Y.NYB'||k==='ILS=X'||k==='GC=F'||k==='CL=F'?'':`<div class="ixc"><small>${n}</small><b class="num flat">—</b><span></span></div>`;
     if(k==='ILS=X') return `<div class="ixc" title="שער הדולר בשקלים"><small>${n}</small><b class="num">₪${v.toFixed(3)}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span></div>`;
     if(k==='DX-Y.NYB') return `<a class="ixc" href="#stock/DXY" title="לדף המדד ולגרף"><small>${n}</small><b class="num">${v.toFixed(2)}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span></a>`;
-    if(k==='BTC-USD') return `<a class="ixc" href="#stock/BTC-USD" title="לדף המטבע ולגרף"><small>${n}</small><b class="num">$${Math.round(v).toLocaleString('en-US')}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span></a>`;
+    if(k==='BTC-USD') return `<a class="ixc" href="#stock/BTC-USD" title="לדף המטבע ולגרף"><small>${n}</small><b class="num">$${Math.round(v).toLocaleString('en-US')}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span><em title="השינוי נמדד מחצות לפי שעון UTC (02:00 בישראל בחורף, 03:00 בקיץ)">מחצות UTC</em></a>`;
     const HX={'^IXIC':'IXIC','^DJI':'DJI','^RUT':'RUT'}[k];
-    if(HX) return `<a class="ixc" href="#stock/${HX}" title="לדף המדד ולגרף"><small>${n}</small><b class="num">${v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span></a>`;
-    if(k==='^GSPC') return `<a class="ixc" href="#stock/SPX" title="לדף המדד ולגרף"><small>${n}</small><b class="num">${v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span></a>`;
+    if(HX) return `<a class="ixc" href="#stock/${HX}" title="לדף המדד ולגרף"><small>${n}</small><b class="num">${v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span>${xl(k)}</a>`;
+    if(k==='^GSPC') return `<a class="ixc" href="#stock/SPX" title="לדף המדד ולגרף"><small>${n}</small><b class="num">${v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span>${xl(k)}</a>`;
     return v==null?'':`<div class="ixc"><small>${n}</small><b class="num">${v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="num ${c>=0?'up':'down'}">${c==null?'':pct(c,2)}</span></div>`; }).join('');
-  b.innerHTML=cells; { const n=b.children.length; b.parentNode.style.setProperty('--ixn',n); b.parentNode.style.setProperty('--ixm',n>6?4:3); } const f=$('ixFoot'); if(f) f.innerHTML=open?`<i class="livedot"></i>לייב · ${esc(tm)}`:L&&dd.length===3?`סגירת ${+dd[2]}.${+dd[1]}`:'';
+  b.innerHTML=cells; { const n=b.children.length; b.parentNode.style.setProperty('--ixn',n); b.parentNode.style.setProperty('--ixm',n>6?4:3); } const f=$('ixFoot'); if(f) f.innerHTML=(open?`<i class="livedot"></i>לייב · ${esc(tm)}`:L&&dd.length===3?`סגירת ${+dd[2]}.${+dd[1]}`:'')+(Object.keys(XR).length?` · ${XK==='pre'?'מסחר מקדים':'מסחר מאוחר'} לפי קרנות הסל, עודכן ${esc((pm.asOf||'').split('·').pop().trim())} · Yahoo Finance, בעיכוב קל`:'');
 }
 /* after a live refresh: the price cells that changed flash green (up) or red (down) for a second */
 function liveFlash(prev){ if(!prev||!LIVE||!LIVE.q) return; const ch={}; let n=0; for(const t in LIVE.q){ const a=prev[t], b=LIVE.q[t]; if(a&&b&&a[0]!==b[0]){ ch[t]=b[0]>a[0]?'flu':'fld'; n++; } } if(!n) return;
@@ -2935,20 +2942,7 @@ function renderBriefSum(){
     else h=((o.market||{}).idx||[]).slice(0,3).map(x=>sp(esc(x.k).replace('דאו ג׳ונס','דאו'),x.d)).join(' · '); }
   $('briefSum').innerHTML=h;
 }
-function renderPremarket(){
-  const pm=FALLBACK.premarket||{}, rows=pm.rows||[];
-  const il=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jerusalem'})), day=il.getDay(), mins=il.getHours()*60+il.getMinutes();
-  const weekday = day>=1 && day<=5;
-  const today = il.getFullYear()+'-'+String(il.getMonth()+1).padStart(2,'0')+'-'+String(il.getDate()).padStart(2,'0');
-  let html='';
-  if(rows.length && pm.date===today){
-    const lbl = (rows[0].kind==='post'?'מסחר מאוחר':'מסחר מקדים')+gq('PRE');
-    html=`<span class="pml">${lbl}</span>`+rows.map(r=>`<span class="pmi"><b>${esc(r.n)}</b>${r.kind==='x'?'':` <span class="t">${esc(r.t)}</span>`} <span class="num pmp">$${pxFmt(r.p)}</span> <span class="num ${r.c>0?'up':r.c<0?'down':'flat'}">${pct(r.c,2)}</span></span>`).join('')+`<span class="pmt">עודכן ${esc(pm.asOf||'')} · בעיכוב קל · Yahoo Finance</span>`;
-  } else if(false){
-    html=`<span class="pml">מסחר מקדים${gq('PRE')}</span><span class="pmi">SPY ו-QQQ יוצגו כאן מ-11:00 (שעון ישראל), כשהמסחר המקדים בארה״ב נפתח, ויתעדכנו כל 15 דקות עד הפתיחה ב-16:30.</span>`;
-  }
-  $('pmBox').classList.toggle('hidden',!html); $('pmBox').innerHTML=html;
-}
+function renderPremarket(){ const b=$('pmBox'); if(b){ b.classList.add('hidden'); b.innerHTML=''; } try{ renderIdx(); }catch(e){} }   /* the pre-market / after-hours quotes are a line in the index boxes now (renderIdx) */
 renderPremarket();
 
 /* ---------- today's 10%+ movers strip ---------- */
