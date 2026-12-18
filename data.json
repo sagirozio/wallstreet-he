@@ -133187,6 +133187,33 @@
  },
  "news": [
   {
+   "id": "2026-12-18-williams-ai-rates",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "הפד",
+   "tone": "neg",
+   "title": "וויליאמס מהפד: ההשקעות ב-AI מעלות מחירים ומרמזות על ריבית גבוהה יותר",
+   "body": "נשיא הפד של ניו יורק, ג׳ון וויליאמס, אמר ב-CNBC שהוצאות ה-AI ״מעלות את המחירים לצרכנים ולעסקים במידה ניכרת״ ושזה מרמז על ריבית ״גבוהה במידת מה״, בלי לנקוב ביעד. הפד העלה את הריבית ב-9 בדצמבר לטווח של 4%–4.25%, ולפי CME FedWatch הסיכוי להעלאה נוספת בינואר כ-85%.",
+   "src": "Investing.com (Reuters)",
+   "url": "https://in.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5765462",
+   "time": "18:08"
+  },
+  {
+   "id": "2026-12-18-dan-oppenheimer",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "DAN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Dana עולה בכ-10%; Oppenheimer פתחה סיקור בהמלצת Outperform ויעד של $28",
+   "body": "Oppenheimer התחילה לסקר את יצרנית רכיבי ההנעה Dana בהמלצת Outperform ומחיר יעד של $28, ולפי GuruFocus זו הסיבה לעלייה במניה. בשעה 10:01 (שעון ניו יורק) נסחרה המניה ב-$19.73.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9264246/dana-dan-stock-is-up-45-today-oppenheimer-initiates-at-outperform",
+   "time": "17:01"
+  },
+  {
    "id": "2026-12-18-farm-bill-senate",
    "date": "2026-12-18",
    "t": [],
