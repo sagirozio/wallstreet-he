@@ -106,6 +106,9 @@ def run(p, base, name, only=None, pages=None, **kw):
                     if n < 20: r = (r + "; " if r else "") + "the chart did not draw"
                     else:
                         for tf in ("W", "M", "D"): pg.evaluate(f"(b=>b&&b.click())(document.querySelector('#ownCd [data-octf={tf}]'))"); pg.wait_for_timeout(250)
+                        # the "all tools" panel lists the tools, and a row presses the real button (the settings panel opens)
+                        m = pg.evaluate("(()=>{ const b=document.querySelector('#ownCd .tvb [data-ocmo]'); if(!b) return 'no all-tools button'; b.click(); const p=document.querySelector('#ownCd .ocMoP'); if(p.hidden||p.querySelectorAll('.mor').length<15) return 'the all-tools panel is empty'; p.querySelector('[data-ocmoa=stp]').click(); return document.querySelector('#ownCd .ocStP').hidden?'a row of the all-tools panel did not open its tool':''; })()")
+                        if m: r = (r + "; " if r else "") + m
                 if check and not r.replace("WIDE", ""):
                     c = pg.evaluate(check)
                     if c: r = (r + "; " if r else "") + c
