@@ -4436,19 +4436,17 @@
    "q": "Q2 FY27",
    "epsAct": 2.21,
    "epsEst": 2.28,
-   "epsYoy": null,
+   "epsYoy": 6.3,
    "epsBasis": "מתואם",
    "revAct": 3.2873,
    "revEst": 3.305,
-   "revYoy": null,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
-   "react": "",
+   "revYoy": 6,
+   "guide": "raised",
+   "guideText": "תחזית הרווח המתואם לשנה עודכנה ל-$11.20–$11.35 למניה (קודם $11.10–$11.35); תחזית מכירות של כ-$13.75 מיליארד.",
+   "note": "המכירות בסניפים זהים עלו ב-3.0%, ב-Olive Garden ב-3.7%.",
+   "react": "לפי Finexus המניה עלתה בכ-4.5% במסחר המקדים.",
    "ir": "https://www.earningswhispers.com/epsdetails/DRI",
-   "hook": "",
-   "auto": true,
-   "src": "finnhub"
+   "hook": "הרף התחתון של תחזית הרווח הועלה"
   },
   {
    "id": "BB-2026-12",
@@ -47118,7 +47116,7 @@
   }
  ],
  "overview": {
-  "asOf": "18.12.2026 · 15:00",
+  "asOf": "18.12.2026 · 15:40",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47179,7 +47177,7 @@
    {
     "h": "החוזים יורדים אחרי הראלי, לפני פקיעת שיא",
     "tone": "neg",
-    "t": "חוזי הנאסד״ק וה-S&P 500 נסחרים בירידה והדאו כמעט ללא שינוי, יום אחרי שהדאו עלה ב-1,057 נקודות; היום פוקעות אופציות בהיקף של כ-$7.6 טריליון לפי Citigroup, הפקיעה הגדולה אי פעם."
+    "t": "חוזי הנאסד״ק וה-S&P 500 נסחרים בירידה והדאו כמעט ללא שינוי, יום אחרי שהדאו עלה ב-1,057 נקודות; תשואת ה-10 שנים עלתה לכ-4.97%, והיום פוקעות אופציות בהיקף של כ-$7.6 טריליון לפי Citigroup."
    },
    {
     "h": "Micron יורדת במסחר המקדים למרות דוח שיא",
@@ -47271,7 +47269,7 @@
    "from": 18.21,
    "note": "המדד ירד ב-14.3% ל-20.38 ביום שבו מניות השבבים הובילו את השוק לעליות חדות, לפי The Company Chronicle; לפני שבוע, ב-10.12, הוא נסגר סביב 26 לפי 24/7 Wall St. ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612181500,
+  "rev": 202612181540,
   "market": {
    "note": "סגירה ביום חמישי, 17.12.2026: יום עליות חד בוול סטריט בהובלת מניות השבבים, שהתחזקו לאורך עדותו של שר המסחר לוטניק בסנאט על יצוא השבבים לסין. מדד השבבים SOX עלה ב-8.65%, Nvidia עלתה ב-11.75% ל-$137.77, AMD ב-11.6% ו-Broadcom ב-7.87%. מדד ה-VIX ירד ב-14.3% ל-20.38, תשואת ה-10 שנים עלתה לכ-4.97%, הנפט הגולמי עלה בכ-2.9% לכ-$80.6 והזהב בכ-2.2%. אחרי הסגירה: Micron ירדה בכ-4%–5% למרות דוח שיא, ו-Nike ירדה בכ-2%. לפי The Company Chronicle, StockAnalysis ו-Yahoo Finance.",
    "idx": [
@@ -47327,7 +47325,8 @@
       "star": false,
       "a": 1,
       "eps": 1.3,
-      "rev": 1.66
+      "rev": 1.66,
+      "n": "לפי החברה הדוח יפורסם ב-22.12 לפני הפתיחה, לא השבוע"
      },
      {
       "t": "CAG",
@@ -47336,7 +47335,8 @@
       "star": false,
       "a": 1,
       "eps": 0.35,
-      "rev": 2.95
+      "rev": 2.95,
+      "n": "לפי הודעות בשוק הדוח יפורסם ב-6.1.2027, לא השבוע"
      }
     ],
     "econ": "15:30 תביעות אבטלה ופילדלפיה פד · 17:00 התחלות בנייה · ריבית ECB ובנק אנגליה"
@@ -133163,6 +133163,287 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-18-oil-attacks-outside-hormuz",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט יורד מעט אך בדרך לעלייה שבועית של כ-5%; מחצית מתקיפות איראן בדצמבר היו מחוץ למצר הורמוז",
+   "body": "הברנט ירד ב-0.55% ל-$89.17 לחבית וה-WTI ב-0.82% ל-$80.25 (נכון ל-14:58 שעון ישראל). לפי Reuters איראן תקפה ביום חמישי לפחות שמונה מכליות ברחבי המזרח התיכון, שתיים מהן נפגעו ליד פוג׳יירה באמירויות; לפי Verisk Maplecroft מחצית מהתקיפות של איראן על כלי שיט בדצמבר היו מחוץ למצר הורמוז.",
+   "src": "Yahoo Finance / Reuters",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html",
+   "time": "15:07"
+  },
+  {
+   "id": "2026-12-18-meta-loses-ofcom-fees-case",
+   "date": "2026-12-18",
+   "t": [
+    "META"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "Meta הפסידה בבג״ץ בבריטניה: Ofcom רשאית לחשב קנסות ואגרות לפי ההכנסות העולמיות",
+   "body": "בית המשפט העליון בלונדון דחה היום את עתירת Meta נגד האופן שבו Ofcom קובעת את האגרות והקנסות המרביים לפי חוק הבטיחות ברשת. הקנס המרבי הוא 10% מההכנסות העולמיות הרלוונטיות או 18 מיליון ליש״ט, הגבוה מביניהם; לפי בית המשפט התקנות בתוך סמכות הפרלמנט וההחלטה לאמץ אותן לא הייתה בלתי סבירה.",
+   "src": "TNW",
+   "url": "https://thenextweb.com/news/meta-ofcom-ruling-online-safety-act-fines-worldwide-revenue",
+   "time": "13:27"
+  },
+  {
+   "id": "2026-12-17-next-totalenergies-train6",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "NEXT"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "NextDecade חתמה על הסכם מסגרת עם TotalEnergies לרכבת 6 ול-RG2; TotalEnergies תרכוש מניות ב-$121 מיליון",
+   "body": "TotalEnergies תקבל 25% בכל אחד ממיזמי רכבת 6 ו-RG2 (12 מיליון טון בשנה יחד) ותקנה כ-1.5 מיליון טון LNG בשנה מרכבת 6 למשך 20 שנה. בנוסף תרכוש מניות NextDecade בכ-$121 מיליון ותעלה את אחזקתה לכ-22.8%; הסגירה צפויה ברבעון הראשון של 2027.",
+   "src": "NextDecade (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001612720/000161272026000066/a20261217pressrelease.htm",
+   "time": "23:15"
+  },
+  {
+   "id": "2026-12-18-sig-coo-cfo-departs",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "SIG"
+   ],
+   "tag": "הנהלה",
+   "tone": "neg",
+   "title": "סמנכ״לית התפעול והכספים של Signet, ג׳ואן הילסון, תעזוב במרץ",
+   "body": "הילסון הודיעה לחברה ב-14.12 שתעזוב כדי לעבור לתפקיד מחוץ לענף התכשיטים; טרם נבחר מחליף והחברה שכרה חברת גיוס. Signet אישרה מחדש את תחזית הרבעון הרביעי והשנה, ומסרה שהיא \"בתוך טווחי התחזית\" כשנותרה כמחצית מהרבעון.",
+   "src": "Signet (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000832988/000083298826000298/fy27ex99112x18x26pressrele.htm",
+   "time": "14:38"
+  },
+  {
+   "id": "2026-12-18-rhp-keeps-opry",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "RHP"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Ryman Hospitality סיימה את הבחינה האסטרטגית: תשמור על השליטה ב-Opry Entertainment",
+   "body": "החברה החליטה לא לבצע עסקה בשלב זה; לפי ההסכמים עם המשקיעה Atairos תיפתח תקופה שבה תוכל לבקש הנפקה, אך החברה מדגישה שאין זו החלטה על הנפקה. אמצע תחזית ה-AFFO למניה ל-2026 עלה ל-$9.32 (מ-$9.29), ותחזית ה-EBITDAre של תחום הבידור ירדה ל-$117 מיליון (מ-$122 מיליון).",
+   "src": "Ryman (GlobeNewswire)",
+   "url": "https://finance.yahoo.com/real-estate/articles/ryman-hospitality-properties-inc-provides-114500582.html",
+   "time": "13:45"
+  },
+  {
+   "id": "2026-12-18-kkr-record-investing-earnings",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "KKR"
+   ],
+   "tag": "עדכון עסקי",
+   "tone": "pos",
+   "title": "KKR צופה רווחי השקעה של יותר מ-$2.75 מיליארד ברבעון, שיא רבעוני",
+   "body": "לפי עדכון ביניים שפרסמה החברה, סך רווחי ההשקעה (Total Investing Earnings, אחרי תגמול) ברבעון שמסתיים ב-31 בדצמבר צפויים לעבור $2.75 מיליארד, שיא רבעוני ל-KKR.",
+   "src": "KKR (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=60e7af471cc06f3fc1fd1c0196531c3e73e5bab7a0173d0b99ee186f1223f47a",
+   "time": "13:50"
+  },
+  {
+   "id": "2026-12-18-qcom-confirms-layoffs",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "QCOM"
+   ],
+   "tag": "הנהלה",
+   "tone": "neg",
+   "title": "Qualcomm אישרה בדיווח רגולטורי קיצוץ עובדים עולמי",
+   "body": "Qualcomm דיווחה היום ברשות שוק ההון על קיצוץ כוח אדם ברחבי העולם, אחרי ש-Reuters דיווחה עליו באוקטובר, על רקע ביקוש חלש לשבבי סמארטפונים ולמוצרי צריכה. מספר המשרות לא פורסם; בסוף שנת הכספים 2025 העסיקה החברה כ-52 אלף עובדים.",
+   "src": "Reuters / HCAMag",
+   "url": "https://finnhub.io/api/news?id=3865c5c641ad5691135b8c9633f31109bcc021e105a39f5647202a23c57e428b",
+   "time": "13:07"
+  },
+  {
+   "id": "2026-12-18-lly-foundayo-europe",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "LLY"
+   ],
+   "tag": "תרופות",
+   "tone": "pos",
+   "title": "Eli Lilly תתחיל לשווק את כדור ההרזיה Foundayo באירופה עוד החודש",
+   "body": "הנציבות האירופית אישרה ב-16.12 את Foundayo להרזיה ולסוכרת סוג 2; Lilly צופה השקות ראשונות לפני סוף 2026 ובכל השווקים הגדולים ב-2027, לפי תהליכי המחיר וההחזר בכל מדינה. ברבעון השלישי הכניס הכדור $184 מיליון מתוך הכנסות של $24.4 מיליארד.",
+   "src": "StockAnalysis / Lilly",
+   "url": "https://stockanalysis.com/news/lilly-foundayo-pill-european-approval/",
+   "time": "13:47"
+  },
+  {
+   "id": "2026-12-18-agco-ceo-award",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "AGCO"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "AGCO העניקה למנכ״ל אריק הנסוטיה מענק מניות מיוחד בשווי יעד של $15 מיליון",
+   "body": "המענק ניתן ב-14.12 כיחידות מניה מותנות ביצועים, שיבשילו לפי התשואה הכוללת של AGCO לעומת מדד MVIS Global Agribusiness בשנים 2027–2029, בטווח של 30% עד 200% מהיעד.",
+   "src": "AGCO (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000880266/000088026626000087/agco-20261214.htm",
+   "time": "04:58"
+  },
+  {
+   "id": "2026-12-18-drs-three-segments",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "DRS"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Leonardo DRS תתארגן מחדש בשלוש חטיבות החל מ-4 בינואר",
+   "body": "לפי הודעת החברה מ-16.12 החטיבות יהיו: אוויר, חלל ונתונים (בראשות קארי אוסנפורט), חשמל וימי (ג׳ון מילר) ומערכות משימה ויבשה (ג׳ון פיאט).",
+   "src": "Leonardo DRS / Quiver",
+   "url": "https://www.quiverquant.com/news/Leonardo+DRS+Announces+New+Three-Segment+Organizational+Structure+to+Support+Strategic+Growth",
+   "time": "10:14"
+  },
+  {
+   "id": "2026-12-17-mp-board-gorder",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "MP"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "MP Materials צירפה לדירקטוריון את ג׳ו גורדר, לשעבר מנכ״ל Valero",
+   "body": "גורדר, לשעבר יו״ר ומנכ״ל חברת הזיקוק Valero Energy, נבחר לדירקטוריון יצרנית העפרות הנדירות, לפי הודעת החברה מאמש.",
+   "src": "MP Materials (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=79ce6596ebaaebe660fd9e2984e54384beb0afdfb8c9e9c124add778c484c02c",
+   "time": "23:18"
+  },
+  {
+   "id": "2026-12-17-talo-borrowing-base",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "TALO"
+   ],
+   "tag": "מימון",
+   "tone": "pos",
+   "title": "Talos Energy הגדילה את מסגרת האשראי ל-$1 מיליארד",
+   "body": "החברה קיבלה $150 מיליון בהתחייבויות נוספות מהמלווים הקיימים, ובסיס האשראי עלה מ-$850 מיליון ל-$1.0 מיליארד אחרי הבדיקה החצי-שנתית.",
+   "src": "Talos (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=2219d8a5cd98e2dda20e444981409139be619d67525c4c70f66f0218dd41121a",
+   "time": "23:15"
+  },
+  {
+   "id": "2026-12-17-bros-brand-president",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "BROS"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Dutch Bros מינתה את טנה דוויליה לנשיאת המותג",
+   "body": "דוויליה, סמנכ״לית השיווק מאז 2023, תכהן בתפקיד החדש מ-1 בינואר 2027 ותמשיך להוביל את השיווק, לפי הודעת החברה.",
+   "src": "Dutch Bros (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=85d16af0236228f9abc5ce00ee3cc1067bea3a4a051e2f6a2191e7ecdaf7f65c",
+   "time": "23:05"
+  },
+  {
+   "id": "2026-12-18-hst-special-dividend",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "HST"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "Host Hotels הכריזה על דיבידנד רגיל של $0.20 ועוד דיבידנד מיוחד של $0.20",
+   "body": "שני הדיבידנדים ישולמו ב-15 בינואר 2027; במקביל נכנסה החברה למיזמים משותפים במלונות Westin Charlotte ו-JW Marriott Charlotte, שינוהלו בידי White Lodging.",
+   "src": "Simply Wall St",
+   "url": "https://finnhub.io/api/news?id=ecfbecb6f9664af9d09b8b67e56116a89ac9111d16c7d3cb59a41be157a43629",
+   "time": "09:13"
+  },
+  {
+   "id": "2026-12-17-fcf-buyback",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "FCF"
+   ],
+   "tag": "רכישה עצמית",
+   "tone": "pos",
+   "title": "First Commonwealth אישרה תוכנית רכישה עצמית חדשה של $25 מיליון",
+   "body": "הדירקטוריון של הבנק האזורי מפנסילבניה אישר תוכנית נוספת לרכישת מניות החברה בהיקף של $25.0 מיליון.",
+   "src": "First Commonwealth (GlobeNewswire)",
+   "url": "https://finnhub.io/api/news?id=1dab056424e0b7b3da6c1580f00cca059f3c27295315fe36d5c102b1af56c839",
+   "time": "23:54"
+  },
+  {
+   "id": "2026-12-18-gehc-tufts-alliance",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "GEHC"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "GE HealthCare חתמה על ברית של 10 שנים עם Tufts Medicine",
+   "body": "ההסכם יתחיל באחידות של ציוד ההדמיה ברשת בתי החולים של Tufts ויכלול ציוד ותוכנה, כולל כלי הדמיה מבוססי AI.",
+   "src": "Simply Wall St / Medical Device Network",
+   "url": "https://finnhub.io/api/news?id=4011369a93665b3544be7b264e2ed17fd5801db04eb1e1b9dcd7b488ffc8c6b0",
+   "time": "00:11"
+  },
+  {
+   "id": "2026-12-18-amlx-avexitide-nda",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "AMLX"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "Amylyx הגישה ל-FDA בקשה לאישור Avexitide להיפוגליקמיה אחרי ניתוח בריאטרי",
+   "body": "החברה הודיעה היום על הגשת בקשת NDA לתרופה למבוגרים עם היפוגליקמיה (ירידת סוכר) אחרי ניתוח בריאטרי.",
+   "src": "Amylyx (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=40e3d8d829f6d207145a5a3b5e2d993a9a4eb60cfc736d564506e2e0d0c242c3",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-12-18-sny-dupixent-japan-kids",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "SNY"
+   ],
+   "tag": "אישור",
+   "tone": "pos",
+   "title": "Dupixent של Sanofi ו-Regeneron אושרה ביפן לילדים עם אורטיקריה כרונית",
+   "body": "זו התרופה הביולוגית הראשונה שאושרה ביפן לילדים צעירים עם אורטיקריה ספונטנית כרונית; האישור מבוסס על תוכנית LIBERTY-CUPID, שבה התרופה הפחיתה את חומרת הגרד בילדים בני 2 עד 11.",
+   "src": "Sanofi",
+   "url": "https://finnhub.io/api/news?id=d74a39e24e10428b4972fdc90b63f60c08192b0e3919820ede0cbc47db727e94",
+   "time": "08:00"
+  },
+  {
+   "id": "2026-12-18-cvs-ellipsis-series-b",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "CVS"
+   ],
+   "tag": "השקעות",
+   "tone": "neu",
+   "title": "CVS Health הובילה במשותף סבב של $70 מיליון ב-Ellipsis Health",
+   "body": "זרוע ההשקעות CVS Health Ventures הובילה סבב B בחברה, שמפתחת מנהל טיפול מבוסס AI; Salesforce הצטרפה כשותפה לשילוב הכלים בתהליכי עבודה קליניים.",
+   "src": "Simply Wall St",
+   "url": "https://finnhub.io/api/news?id=6739e8614c3e0bd00dda5babef8bfb1ad765a75d74ce97f232d7aee299882beb",
+   "time": "13:09"
+  },
   {
    "id": "2026-12-18-fed-goolsbee-ai-inflation",
    "date": "2026-12-18",
