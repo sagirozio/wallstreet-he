@@ -133143,6 +133143,56 @@
  },
  "news": [
   {
+   "id": "2026-12-18-asia-futures-quad-witching",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "שווקים",
+   "tone": "neu",
+   "title": "אסיה עולה אחרי הראלי בוול סטריט; חוזי הנאסד״ק יורדים לפני יום פקיעת אופציות",
+   "body": "בבוקר יום שישי עלה הניקיי היפני בכ-1.2% ל-60,487 נקודות וההאנג סנג בכ-0.8%, אחרי שה-S&P 500 עלה אתמול ב-3.2%. לפי Newsquawk חוזי הנאסד״ק ירדו בכ-1.1% במהלך הלילה; תשואת האג״ח ל-10 שנים עומדת על כ-4.98%. היום מתקיים בארה״ב יום פקיעה רבעוני של אופציות וחוזים (Quad witching).",
+   "src": "AP · Newsquawk",
+   "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+   "time": "08:55"
+  },
+  {
+   "id": "2026-12-18-hormuz-irgc-four-tankers",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "גיאופוליטיקה",
+   "tone": "neg",
+   "title": "משמרות המהפכה: ארבע מכליות התפוצצו אחרי שעלו על מוקשים במצר הורמוז",
+   "body": "לפי הודעת משמרות המהפכה לסוכנות IRNA, ארבע מכליות שניסו לחצות את המצר בנתיבים לא מאושרים התפוצצו ביום חמישי, שתיים מהן במזרח המצר מצפון לנמל ח׳סב. הברנט נסחר בבוקר סביב $89.6 לחבית, כמעט ללא שינוי.",
+   "src": "AFP · AP",
+   "url": "https://www.humenglish.com/news/1000693/iran-says-four-oil-tankers-explode-after-hitting-mines-in-strait-of-hormuz",
+   "time": "08:09"
+  },
+  {
+   "id": "2026-12-17-nvda-revenue-share-clouds",
+   "date": "2026-12-17",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Bloomberg: Nvidia מציעה לספקיות ענן מחוץ לארה״ב מודל של חלוקת הכנסות על השבבים החדשים",
+   "body": "לפי הדיווח, Nvidia תשמור על הבעלות על השרתים במרכזי נתונים מחוץ לארה״ב ותקבל כ-$5 הראשונים לשעת השכרה; ספקית הענן תשמור את ההכנסה עד כ-$8 לשעה, ומעל זה ההכנסה תתחלק ביניהן. החברה מבקשת התחייבויות רב-שנתיות לשבבי Vera Rubin, והפרטים עוד עשויים להשתנות. המניה ירדה בכ-3% במסחר הלילי.",
+   "src": "Stocktwits (לפי Bloomberg)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-puts-finishing-touches-on-chip-rental-plan/cNdd9nxRaPI",
+   "time": "06:22"
+  },
+  {
+   "id": "2026-12-17-trump-warsh-disappointed",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: \"מאוכזב עד כה\" מיו״ר הפד וורש; צופה להאריך את הסכם הסחר עם סין",
+   "body": "בראיון למריה בארטירומו בפורום עסקי בפלורידה אמר טראמפ שהוא \"מאוכזב עד כה\" מיו״ר הפד קווין וורש ושלארה״ב צריכה להיות הריבית הנמוכה בעולם, כדי לצמצם את החוב. הפד העלה את הריבית פעמיים תחת וורש. לפי Newsquawk אמר טראמפ גם שהוא צופה להאריך את הסכם הסחר עם סין מעבר ל-10 בינואר ושהשבבים המתקדמים צריכים להישאר בשליטת ארה״ב.",
+   "src": "Reuters · Newsquawk",
+   "url": "https://kfgo.com/2026/12/17/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt/",
+   "time": "22:27"
+  },
+  {
    "id": "2026-12-17-prgs-prelim-q4-miss",
    "date": "2026-12-17",
    "k": "stock",
