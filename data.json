@@ -133519,6 +133519,47 @@
  },
  "news": [
   {
+   "id": "2026-12-17-futures-micron-night",
+   "date": "2026-12-17",
+   "t": [
+    "MU"
+   ],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "חוזי הנאסד״ק יורדים בכ-0.7% אחרי הדוח של Micron",
+   "body": "בערב יום חמישי (שעון ניו יורק) ירדו החוזים על הנאסד״ק 100 בכ-0.7% והחוזים על S&P 500 בכ-0.3%, בעוד החוזים על הדאו עלו ב-29 נקודות. מניית Micron ירדה ביותר מ-5% במסחר המאוחר, אחרי שתחזית ההכנסות שלה לרבעון הבא, כ-$68 מיליארד, נפלה מהתחזיות הגבוהות בוול סטריט של יותר מ-$70 מיליארד.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
+   "time": "02:29"
+  },
+  {
+   "id": "2026-12-17-asia-open-boj-wait",
+   "date": "2026-12-17",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה: הניקיי עולה בכ-1.4% לפני החלטת בנק יפן; מניות הזיכרון יורדות",
+   "body": "בפתיחת יום שישי עלה הניקיי 225 ב-1.44% ל-60,626 נקודות, הקוספי הקוריאני ב-0.3% ומדד ASX 200 האוסטרלי ב-0.53%, בהמתנה להחלטת הריבית של בנק יפן. מניות הזיכרון ירדו בעקבות Micron: SK Hynix ירדה ב-1.23% ו-Kioxia ב-2.37% בדקות הראשונות.",
+   "src": "JBizNews / TradingKey",
+   "url": "https://jbiznews.com/japan-stocks-rise-as-markets-await-bank-of-japan-decision-december-18/",
+   "time": "03:00"
+  },
+  {
+   "id": "2026-12-17-amzn-nyc-delivery-act",
+   "date": "2026-12-17",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "מועצת העיר ניו יורק אישרה 41-8 חוק שמגביל את שליטת Amazon בשליחים",
+   "body": "חוק Delivery Protection Act מחייב מפעילי משלוחים שעובדים עם חברות שליחויות חיצוניות לא לנהל, לנטר או לאסוף מידע על השליחים שלהן. Amazon מתנגדת לחוק והזהירה מעלייה של עד $5 בהזמנה ומפגיעה במשרות. לראש העיר זוהראן ממדאני, שתומך בחוק, יש 30 יום לחתום או להטיל וטו.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/york-city-passes-bill-tightening-212900174.html",
+   "time": "23:29"
+  },
+  {
    "id": "2026-12-17-japan-cpi-nov",
    "date": "2026-12-17",
    "t": [],
