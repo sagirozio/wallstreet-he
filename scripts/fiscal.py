@@ -50,7 +50,10 @@ def calendar(t, rs=None):
     (Sep 27 / Oct 10 for 52/53-week years). None when unknown."""
     rs = rows(t) if rs is None else rs
     q4 = next((r for r in rs if r[2] == 4), None)
-    if not q4: return None
+    if not q4:   # no Finnhub rows: a year whose last 4 SEC quarters all end 4+ weeks off a calendar quarter-end is not a calendar year (AVO: October)
+        ds = [dt.date.fromisoformat(x) for x in (fund(t).get("q") or [])[-4:]]
+        off = lambda e: min(abs((e - _qend(e)).days), abs((e - _qend(e - dt.timedelta(days=95))).days))
+        return False if len(ds) == 4 and all(off(e) > 25 for e in ds) else None
     if str(q4[0])[5:7] != "12": return False
     fq = fund(t).get("q") or []
     if not fq: return None   # no SEC quarters (foreign filer): Finnhub's December Q4 can be a year ending in October (BMO)
@@ -122,5 +125,7 @@ if __name__ == "__main__":   # self-check on the cases this module was written f
     _fund["Y"] = {"q": ["2026-09-27"]}; _fund["Z"] = {"q": ["2026-10-31"]}; _fund["P"] = {"q": ["2025-12-27", "2026-03-21", "2026-06-13", "2026-09-05"]}
     r4 = [["2025-12-31", 2025, 4, 0, 0]]
     assert calendar("Y", r4) and not calendar("Z", r4) and calendar("P", r4)
+    _fund["A"] = {"q": ["2026-01-31", "2026-04-30", "2026-07-31", "2026-10-31"]}   # AVO, no Finnhub rows
+    assert calendar("A", []) is False and calendar("P", []) is None and calendar("Y", []) is None and label("A", 4, 2026) == "Q4 FY26"
     assert qname("Q2 FY27") == (2, 27) and qname("Q3 2026") == (3, 26)
     print("ok")
