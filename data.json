@@ -133059,6 +133059,21 @@
  },
  "news": [
   {
+   "id": "2026-12-18-bsx-penumbra-eu",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "BSX"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "האיחוד האירופי אישר בתנאים את רכישת Penumbra על ידי Boston Scientific",
+   "body": "לפי Reuters, הנציבות האירופית אישרה ביום שישי את העסקה בהיקף $14.5 מיליארד, שהוכרזה בינואר, בתנאי ש-Boston Scientific תעמוד בהתחייבויות שהציעה. החברה הציעה למכור את פעילות סלילי האמבוליזציה לכלי דם היקפיים שלה כדי לענות על חששות לפגיעה בתחרות.",
+   "src": "Reuters",
+   "url": "https://whtc.com/2026/12/18/eu-gives-conditional-clearance-to-boston-scientifics-takeover-of-penumbra/",
+   "time": "17:27"
+  },
+  {
    "id": "2026-12-18-trump-korea-troops-trade",
    "date": "2026-12-18",
    "t": [],
