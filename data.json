@@ -133177,6 +133177,32 @@
  },
  "news": [
   {
+   "id": "2026-12-18-trump-iran-no-oil-two-weeks",
+   "date": "2026-12-18",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ על איראן: ״בעוד שבועיים לא יהיה להם נפט״",
+   "body": "בדברים לעיתונאים במאר-א-לאגו, במהלך הפגישה עם נשיא דרום קוריאה לי, אמר טראמפ שהסגר הימי על איראן הוא ״אולי הגדול בהיסטוריה״ ושנדרש חוק ביטחון ש״יאפשר לנו לסיים את העבודה עם איראן״. לפי הדיווח, הברנט נסחר ביום שישי סביב $89 לחבית.",
+   "src": "Udayavani",
+   "url": "https://udayavani.com/international/in-another-two-weeks-they-will-have-no-oil-trump-says-us-wants-to-finish-the-job-with-iran-688675?lang=en",
+   "time": "05:22"
+  },
+  {
+   "id": "2026-12-18-bis-entity-list-47-ai-chips",
+   "date": "2026-12-18",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "משרד המסחר הוסיף 47 גופים לרשימה השחורה, רובם בגלל הברחת שבבי AI",
+   "body": "לפי הכלל של ה-BIS, 43 מהגופים קשורים לשבבי AI, לשרתים ולמחשוב, ב-12 יעדים בהם ברזיל, צרפת, יפן ואיחוד האמירויות; נוספה גם יחידה של Megaspeed באינדונזיה. הייצוא אליהם יחייב רישיון עם חזקת סירוב; הכלל עצמו אינו מזכיר את Nvidia, והוא יפורסם ברשומות הפדרליות ב-22 בדצמבר.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026",
+   "time": "20:53"
+  },
+  {
    "id": "2026-12-18-houthis-saudi-energy-attacks",
    "date": "2026-12-18",
    "t": [],
