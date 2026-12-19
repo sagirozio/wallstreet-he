@@ -133059,6 +133059,21 @@
  },
  "news": [
   {
+   "id": "2026-12-18-sec-scraps-trade-through-rule",
+   "date": "2026-12-18",
+   "t": [
+    "NDAQ",
+    "ICE"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "ה-SEC ביטלה את כלל ה-Trade-Through מ-2005 בשינוי רחב במבנה שוק המניות",
+   "body": "רשות ניירות הערך האמריקאית אישרה ביום שישי ביטול של כלל 611 ב-Regulation NMS, שחייב לבצע הוראות במחיר הטוב ביותר המוצג בבורסות, ושל כלל 610(e) שאסר ציטוטים נעולים וחוצים. יו״ר ה-SEC פול אטקינס אמר שהכללים הגבילו את בחירת המשקיעים, פגעו ביעילות השוק והרתיעו חדשנות; השינוי ייכנס לתוקף 180 יום אחרי פרסומו ב-Federal Register.",
+   "src": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sec-scraps-decades-old-stock-002822377.html",
+   "time": "02:28"
+  },
+  {
    "id": "2026-12-18-bsx-penumbra-eu",
    "date": "2026-12-18",
    "k": "stock",
