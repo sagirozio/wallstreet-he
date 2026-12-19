@@ -133177,6 +133177,21 @@
  },
  "news": [
   {
+   "id": "2026-12-19-iraq-chevron-exxon-fields",
+   "date": "2026-12-19",
+   "k": "stock",
+   "t": [
+    "CVX"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "עיראק אישרה תנאים מקדמיים ל-Chevron ול-Exxon Mobil לפיתוח שדות נפט",
+   "body": "לפי Bloomberg, ממשלת עיראק אישרה תנאים מקדמיים ל-Chevron לפיתוח שדות West Qurna 2 ו-Nasiriyah, ול-Exxon Mobil לפיתוח שדה Majnoon, בחוזי חלוקת רווחים הצמודים למחיר הנפט. יעד התפוקה של West Qurna 2 ו-Majnoon יחד הוא כמעט 1.8 מיליון חביות ביום; Chevron מסרה שהיא פועלת לסיים את המשא ומתן ״בחודשים הקרובים״.",
+   "src": "Investing.com / Bloomberg",
+   "url": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-chevron-exxon-163242474.html",
+   "time": "18:32"
+  },
+  {
    "id": "2026-12-19-irgc-tankers-mines",
    "date": "2026-12-19",
    "t": [],
