@@ -133177,6 +133177,33 @@
  },
  "news": [
   {
+   "id": "2026-12-19-trump-korea-defense-cost-3b",
+   "date": "2026-12-19",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "Korea Herald: טראמפ ביקש מסיאול לחדש הסכם חלוקת עלויות ביטחון של $3 מיליארד בשנה",
+   "body": "לפי Korea Herald, בפסגה במאר-א-לאגו ביקש טראמפ לחדש את הסכם חלוקת עלויות הביטחון בהיקף $3 מיליארד בשנה, שלדבריו הושג בכהונתו הראשונה; בנושא לא הושג הסכם. לפי הדיווח, Samsung Electronics הציגה השקעה של עד $133 מיליארד בטקסס ו-SK בוחנת $44 מיליארד, וסיאול מקווה לחדש את המגעים בדרג העבודה בתחילת השנה הבאה, בלי לוח זמנים.",
+   "src": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10974787",
+   "time": "09:25"
+  },
+  {
+   "id": "2026-12-18-berkshire-delta-stake",
+   "date": "2026-12-18",
+   "t": [
+    "DAL"
+   ],
+   "k": "stock",
+   "tag": "משקיעים",
+   "tone": "pos",
+   "title": "Berkshire Hathaway חושפת אחזקה של מעל 10% ב-Delta Air Lines",
+   "body": "לפי טופסי Form 3 ו-Form 4 שהוגשו ל-SEC, Berkshire Hathaway מחזיקה דרך National Indemnity כ-69.6 מיליון מניות Delta, אחרי שקנתה ב-16 עד 18 בדצמבר כ-3.82 מיליון מניות במחיר ממוצע של כ-$80.83, בסך כ-$308 מיליון. החברה דיווחה כבעלת 10% מהמניות.",
+   "src": "SEC (via The Filing Fool)",
+   "url": "https://www.thefilingfool.com/filing/0001193125-26-503585",
+   "time": "04:06"
+  },
+  {
    "id": "2026-12-18-trump-bessent-lutnick-straightened-out",
    "date": "2026-12-18",
    "t": [
