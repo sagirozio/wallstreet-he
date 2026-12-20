@@ -133177,6 +133177,33 @@
  },
  "news": [
   {
+   "id": "2026-12-20-irgc-mines-two-tankers",
+   "date": "2026-12-20",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "משמרות המהפכה: שתי מכליות נוספות עלו על מוקשים במצר הורמוז",
+   "body": "לפי הודעת חיל הים של משמרות המהפכה, שצוטטה ב-IRNA וב-Trend, שתי מכליות נפט שניסו לעבור במצר בנתיב שלא תואם עם איראן עלו על מוקשים ובהן פרצו שריפות, מצפון לאי ע׳נאם. הטענה לא אומתה בידי גורם ימי עצמאי, ושמות המכליות לא פורסמו.",
+   "src": "Trend",
+   "url": "https://www.trend.az/world/4259899.html",
+   "time": "20:02"
+  },
+  {
+   "id": "2026-12-20-starship-flight16-abort",
+   "date": "2026-12-20",
+   "k": "stock",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "חלל",
+   "tone": "neg",
+   "title": "SpaceX: שיגור Starship בטיסה 16 בוטל בשל דליפה בכן השיגור",
+   "body": "לפי Space.com, SpaceX עצרה את ניסיון השיגור של Starship ביום ראשון בגלל דליפת דלק במערכות הקרקע של כן השיגור, והניסיון הבא נקבע ל-21 בדצמבר.",
+   "src": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+   "time": "23:55"
+  },
+  {
    "id": "2026-12-20-senate-rejects-ftc-mufarrige",
    "date": "2026-12-20",
    "t": [],
