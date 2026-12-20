@@ -133177,6 +133177,20 @@
  },
  "news": [
   {
+   "id": "2026-12-20-senate-passes-chip-export-bills",
+   "date": "2026-12-20",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "קונגרס",
+   "tone": "neu",
+   "title": "הסנאט העביר את חבילת חוקי הפיקוח על ייצוא שבבי AI לסין; ההצבעה בבית הנבחרים צפויה ביום שני",
+   "body": "לפי Fox Business, הסנאט אישר מוקדם ביום ראשון את החבילה, הכוללת את AI OVERWATCH (הגבלת ייצוא שבבי AI מתקדמים לסין), Chip Security Act (מנגנוני אבטחה נגד הסטת שבבים) ו-MATCH (תיאום הפיקוח על ציוד לייצור שבבים עם בעלות הברית). תוצאת ההצבעה והנוסח הסופי לא פורסמו. לפי Bloomberg, בית הנבחרים צפוי לדון בה ביום שני בהליך מזורז שדורש רוב של שני שלישים.",
+   "src": "Fox Business",
+   "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+   "time": "18:49"
+  },
+  {
    "id": "2026-12-20-house-chip-export-bills-monday",
    "date": "2026-12-20",
    "t": [
