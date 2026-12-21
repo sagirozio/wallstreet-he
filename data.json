@@ -47181,7 +47181,7 @@
   }
  ],
  "overview": {
-  "asOf": "21.12.2026 · 20:05",
+  "asOf": "21.12.2026 · 21:05",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47240,14 +47240,14 @@
   ],
   "brief": [
    {
-    "h": "ה-S&P 500 עולה, הנאסד״ק 100 יורד מעט",
+    "h": "ה-S&P 500 עולה, הנאסד״ק 100 סביב האפס",
     "tone": "neu",
-    "t": "ה-S&P 500 והדאו עולים והנאסד״ק 100 נסוג מעט: Alphabet עולה כ-3% אחרי השקת Gemini Helium, ומנגד KLA,‏ Applied Materials ו-Lam Research יורדות כ-5% ו-Anthropic כ-8%; מניות הצריכה הבסיסית יורדות ותשואת ה-10 שנים מעל 5%."
+    "t": "ה-S&P 500 והדאו עולים והנאסד״ק 100 יציב: התקשורת עולה כ-2% בהובלת Alphabet ‏(כ-3%) ו-Meta, ומנגד KLA,‏ Applied Materials ו-Lam Research יורדות כ-5% ו-Anthropic כ-7%; הקמעונאות והצריכה הבסיסית יורדות ותשואת ה-10 שנים 5.01%."
    },
    {
-    "h": "AST SpaceMobile ו-Hesai עולות, Viking צונחת",
+    "h": "AST SpaceMobile ו-Roblox עולות, Viking צונחת",
     "tone": "neu",
-    "t": "AST SpaceMobile עולה בכ-14% אחרי שהמיזם של AT&T, ‏T-Mobile ו-Verizon בחר בה כשותפת הלוויין הראשונה, ו-Hesai בכ-10% אחרי חידוש הסכם האספקה עם Sharpa; Viking Therapeutics יורדת בכ-26% אחרי עסקת AbbVie–Raynovent, ו-Vita Coco בכ-12% ללא הודעה מהחברה."
+    "t": "AST SpaceMobile עולה בכ-16% אחרי שהמיזם של AT&T, ‏T-Mobile ו-Verizon בחר בה כשותפת הלוויין הראשונה, ו-Roblox בכ-10% אחרי ש-Oppenheimer העלתה את היעד ל-$84; Viking Therapeutics יורדת בכ-26% אחרי עסקת AbbVie–Raynovent."
    },
    {
     "h": "הערב: ההצבעה על חוקי ייצוא השבבים",
@@ -47334,7 +47334,7 @@
    "from": 18.21,
    "note": "המדד ירד ל-17.39 מ-20.38 ביום חמישי ומ-25.40 ביום שלישי, לפי The Company Chronicle; ביום שישי שעבר, 11.12, הוא נסגר ב-23.25 לפי ad-hoc-news. ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612212005,
+  "rev": 202612212105,
   "market": {
    "note": "סגירה ביום שישי, 18.12.2026: יום עליות שלישי ברציפות ביום פקיעת אופציות רבעונית. בסיכום שבועי ה-S&P 500 עלה ב-3.3%, הנאסד״ק ב-5.5% והדאו ב-1.2%. מניות הסייבר הובילו (CIBR עלתה ב-4.3%), מדד השבבים SOX כמעט ללא שינוי (0.14%+), Nvidia עלתה ב-2.5% ו-Micron ירדה ב-6.2%. תשואת ה-10 שנים 4.98%, הנפט WTI סביב $81 והזהב ירד בכ-1.7%. לפי AP ו-The Company Chronicle.",
    "idx": [
@@ -133621,6 +133621,65 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-21-rubio-iran-hormuz",
+   "date": "2026-12-21",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "רוביו: המלחמה עם איראן אינה קרובה לפתרון; התנועה בהורמוז חזרה לכ-80% מהרגיל",
+   "body": "בראיון ל-Fox News אמר מזכיר המדינה מרקו רוביו שארה״ב אינה קרובה יותר לפתרון, אך ש-20–30 ספינות נפט ואנרגיה עוברות במצר הורמוז מדי לילה ושאיראן ממשיכה לירות על ספינות ״כל לילה או כל שני לילות״. לפי JMIC, 12 ספינות נפגעו במצר מאז 1 בדצמבר.",
+   "src": "Outlook India",
+   "url": "https://www.outlookindia.com/international/strait-of-hormuz-ships-hit-rubio-iran-war-deadlock",
+   "time": "10:28"
+  },
+  {
+   "id": "2026-12-21-sectors-comm-retail",
+   "date": "2026-12-21",
+   "t": [
+    "GOOGL",
+    "META",
+    "FIVE",
+    "TGT"
+   ],
+   "tag": "מגזרים",
+   "tone": "neu",
+   "title": "התקשורת מובילה בכ-2%, הקמעונאות יורדת: Five Below ו-Target נחלשות",
+   "body": "סקטור שירותי התקשורת (XLC) עולה בכ-2% בזכות Alphabet ו-Meta (+2.2%), והאנרגיה בכ-1.2%; מנגד מדד הקמעונאות XRT יורד בכ-1.4%, עם Five Below‏ (6.8%-) ו-Target‏ (4.6%-), והצריכה הבסיסית בכ-1.2% על רקע תשואת 10 שנים של 5.01%.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
+   "time": "19:56"
+  },
+  {
+   "id": "2026-12-21-gm-nasdaq100",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "GM"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "General Motors עולה בכ-4.8% ביום הצטרפותה לנאסד״ק 100",
+   "body": "לפי AP, מניית General Motors עלתה בכ-4.8% ביום הראשון שלה במדד הנאסד״ק 100, אחרי שעברה בנובמבר מה-NYSE לנאסד״ק. קרנות המחקות את המדד רוכשות את המניות שנכנסות אליו.",
+   "src": "AP / Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain",
+   "time": "18:44"
+  },
+  {
+   "id": "2026-12-21-rblx-oppenheimer",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "RBLX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Roblox מזנקת בכ-10% אחרי ש-Oppenheimer העלתה את מחיר היעד ל-$84 מ-$55",
+   "body": "האנליסט מרטין יאנג מ-Oppenheimer חזר על המלצת Outperform וכתב שהמעורבות ממשיכה להאיץ: בשבוע של 14 בדצמבר הממוצע היומי של משתמשים בו-זמניים היה גבוה ב-24% מבסיס נובמבר, לעומת ירידה של 1.3% באותו שבוע ב-2025. המניה עלתה בכ-9.9% ל-$78.93.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64352281/roblox-stock-soars-as-analyst-sees-engagement-accelerating",
+   "time": "20:01"
+  },
   {
    "id": "2026-12-21-nke-williams-sell",
    "date": "2026-12-21",
