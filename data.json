@@ -133178,6 +133178,355 @@
  },
  "news": [
   {
+   "id": "2026-12-21-europe-open-defence-tech",
+   "date": "2026-12-21",
+   "t": [
+    "NVS"
+   ],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה נפתחה בעלייה קלה בהובלת הביטחון והטכנולוגיה",
+   "body": "ה-STOXX 600 עלה ב-0.12% ל-644.52 נקודות נכון ל-08:10 GMT; סקטור הביטחון עלה ב-1.7%, הטכנולוגיה ב-0.9% והבריאות ירדה ב-0.7%. Infineon ו-STMicroelectronics עלו בכ-2.5%, ו-MTU Aero Engines עלתה ב-5% אחרי דיווחים ביום שישי שהיא שוקלת הצעה ל-Melrose.",
+   "src": "Global Banking & Finance / Reuters",
+   "url": "https://www.globalbankingandfinance.com/european-shares-edge-up-strength-defence-tech/",
+   "time": "10:20"
+  },
+  {
+   "id": "2026-12-21-copper-los-bronces",
+   "date": "2026-12-21",
+   "t": [],
+   "tag": "סחורות",
+   "tone": "neu",
+   "title": "הנחושת מעל $12,000 לטון אחרי שצ׳ילה הורתה להשבית את מכרה Los Bronces",
+   "body": "בית משפט בצ׳ילה התיר לרגולטור הסביבה להשעות ל-10 ימים את מכרה הנחושת Los Bronces של Anglo American בגלל זליגות לנהר שמספק מי שתייה לסנטיאגו, והחברה הודיעה בשבת שתציית. המכרה הפיק 164.6 אלף טון נחושת בשנה שעברה, והנחושת בלונדון עלתה ב-1.41% ל-$12,125 לטון.",
+   "src": "Business Recorder",
+   "url": "https://brecorder.com/news/40454604/copper-climbs-above-12000-as-chile-orders-halt-at-los-bronces-mine",
+   "time": "09:19"
+  },
+  {
+   "id": "2026-12-21-futures-nasdaq-leads",
+   "date": "2026-12-21",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "בלילה: חוזי הנאסד״ק 100 עלו ב-0.4%, חוזי הדאו ירדו מעט",
+   "body": "לפי StockTwits ב-Yahoo Finance, בשעות הלילה חוזי הנאסד״ק 100 עלו ב-0.42%, חוזי ה-S&P 500 ב-0.09% וחוזי הדאו ירדו ב-0.16%. ביום שישי ה-S&P 500 נסגר ב-7,301.33 נקודות, ובשבוע כולו עלה הנאסד״ק ב-5.51%.",
+   "src": "Yahoo Finance / StockTwits",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-futures-slip-p-500-040133927.html",
+   "time": "06:01"
+  },
+  {
+   "id": "2026-12-21-senate-confirms-johnson-cfpb",
+   "date": "2026-12-21",
+   "t": [
+    "COF"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "הסנאט אישר את בריאן ג׳ונסון, מועמדו של טראמפ, לראשות ה-CFPB",
+   "body": "ההצבעה ביום ראשון הסתיימה ב-50 מול 47. ג׳ונסון מכהן מנובמבר 2024 כממונה הציות בתחום כרטיסי האשראי ב-Capital One, ובקדנציה הראשונה של טראמפ שימש סגן מנהל הלשכה. לפי PYMNTS, ה-CFPB בוחנת מחדש את כלל ה-open banking, כולל השאלה אם בנקים יוכלו לגבות עמלות על גישה לנתוני לקוחות.",
+   "src": "PYMNTS",
+   "url": "https://www.pymnts.com/legal/2026/senate-approves-trumps-pick-to-head-cfpb/",
+   "time": "00:56"
+  },
+  {
+   "id": "2026-12-20-trump-tariffs-ontario-texas",
+   "date": "2026-12-20",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ב-Truth Social: ״המכסים מחזירים חברות לארה״ב״",
+   "body": "בפוסט ביום ראשון קישר טראמפ לכתבה ב-Toronto Star על חברה מאונטריו שלפי הפוסט משלמת $500 אלף בשבוע במכסים אמריקאיים ומעבירה שני קווי ייצור לטקסס.",
+   "src": "Truth Social",
+   "url": "https://www.trumpstruth.org/statuses/44013",
+   "time": "23:37"
+  },
+  {
+   "id": "2026-12-21-ndaa-stalls-year-end",
+   "date": "2026-12-21",
+   "t": [
+    "LMT",
+    "RTX"
+   ],
+   "tag": "קונגרס",
+   "tone": "neg",
+   "title": "SBS: אישור חוק תקציב הביטחון השנה ירד למעשה מהפרק",
+   "body": "לפי SBS הקוריאנית, העברת חוק ה-NDAA עד סוף השנה נכשלה למעשה בקונגרס, לראשונה מזה 65 שנה. קודם לכן בית הנבחרים דחה שלוש פעמים את החוק בהיקף $1.15 טריליון.",
+   "src": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901911",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-21-trendforce-mfc-shortage",
+   "date": "2026-12-21",
+   "t": [
+    "AMAT",
+    "LRCX"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "TrendForce: מחסור בבקרי זרימה עלול לעכב משלוחי ציוד שבבים מינואר 2027",
+   "body": "לפי TrendForce, מחסור בבקרי זרימת גז (MFC) מאיים על אספקת ציוד ייצור שבבים מינואר 2027; Applied Materials,‏ Lam Research ו-Tokyo Electron מתחרות על התפוקה של HORIBA, שמחזיקה כ-60% מהשוק. Samsung הזמינה רכיבים בכ-138.4 מיליארד וון מספקים קוריאניים.",
+   "src": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/21/news-samsung-sk-hynix-reportedly-step-in-to-source-mfcs-as-component-shortages-may-delay-chip-tool-deliveries-in-2027/",
+   "time": "10:50"
+  },
+  {
+   "id": "2026-12-21-altria-jt-fourth-bid-imperial",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "MO"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Altria ו-Japan Tobacco הגישו הצעה רביעית ל-Imperial Brands: ‏£38.50 למניה",
+   "body": "ההצעה במזומן משקפת פרמיה של 42% על מחיר ממוצע ל-3 חודשים של £27.12, ועד £39.77 כולל דיבידנדים; Imperial דחתה את ההצעה השלישית של £38. המועד האחרון להגשת הצעה מחייבת או לפרישה הוא 24 בדצמבר ב-17:00 שעון לונדון.",
+   "src": "Business Wire / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/altria-announces-further-improved-possible-071100097.html",
+   "time": "09:11"
+  },
+  {
+   "id": "2026-12-21-novartis-ianalumab-itp-miss",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "NVS"
+   ],
+   "tag": "ניסויים",
+   "tone": "neg",
+   "title": "Novartis: ianalumab החטיאה את היעד הראשי בניסוי שלב 3 ב-ITP",
+   "body": "לפי Reuters, ianalumab בשילוב סטרואידים בחולים חדשים ב-ITP לא השיגה מובהקות סטטיסטית בתגובת טסיות יציבה אחרי 12 חודשים, והחברה לא מסרה תוכנית הגשה. המניה ירדה ב-1.3% באירופה בבוקר.",
+   "src": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/healthcare/articles/novartis-drug-ianalumab-misses-main-070021690.html",
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-21-drdgold-sibanye-cooke4",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "DRD"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "DRDGOLD תרכוש נכסי זהב מ-Sibanye-Stillwater תמורת מניות",
+   "body": "DRDGOLD תרכוש את סכר הזנב Cooke 4 South ואת מפעל Kloof No. 2 בתמורה למניות חדשות בשווי של כ-818 מיליון ראנד (כ-$46 מיליון). העסקה מוסיפה כ-435 אלף אונקיות למשאבי הזהב (כ-7%), וצפויה להיסגר בסביבות אפריל 2027.",
+   "src": "Rio Times",
+   "url": "https://www.riotimesonline.com/drdgold-buys-sibanye-stillwater-west-rand-gold-assets-december-2026/",
+   "time": "08:37"
+  },
+  {
+   "id": "2026-12-21-sibanye-stake-drdgold-rises",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "SBSW"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Sibanye-Stillwater תגדיל את אחזקתה ב-DRDGOLD ל-51.21%",
+   "body": "Sibanye מוכרת ל-DRDGOLD את Cooke 4 South ואת מפעל Kloof No. 2 תמורת מניות DRDGOLD, ואחזקתה בחברה תעלה מ-50.02% ל-51.21%. העסקה טעונה אישור בעלי המניות.",
+   "src": "Rio Times",
+   "url": "https://www.riotimesonline.com/drdgold-buys-sibanye-stillwater-west-rand-gold-assets-december-2026/",
+   "time": "08:37"
+  },
+  {
+   "id": "2026-12-21-strategy-orange-dot-hint",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "סיילור רמז ביום ראשון על רכישת ביטקוין נוספת של Strategy",
+   "body": "מייקל סיילור פרסם ״An orange dot for Christmas״, רמז שקדם בעבר לרכישות. לפי הדיווח האחרון מ-14 בדצמבר, Strategy מחזיקה 853,500 ביטקוין בעלות ממוצעת של $75,392, והביטקוין נסחר בבוקר סביב $45,964.",
+   "src": "CoinMarketCap",
+   "url": "https://coinmarketcap.com/academy/article/strategy-bitcoin-buy-hint-saylor-orange-dot-christmas",
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-21-tesla-korea-fsd-review",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "דרום קוריאה החלה בבדיקה טכנית של FSD בטסלות מתוצרת סין",
+   "body": "לפי SBS, מכון KATRI ערך ב-18 בדצמבר סקירה טכנית ראשונה, בלי ניסוי ברכבים. כ-180 אלף מתוך 240 אלף מכוניות Tesla בקוריאה מיוצרות בסין ואינן יכולות כעת להשתמש ב-FSD.",
+   "src": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903153",
+   "time": "09:18"
+  },
+  {
+   "id": "2026-12-21-nadella-new-physics-cyber",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "נאדלה: AI הופך מתקפות סייבר לזולות ומהירות יותר",
+   "body": "מנכ״ל Microsoft כתב ב-X ביום ראשון שמגינים צריכים יתרון מבני מול ״הפיזיקה החדשה של הסייבר״. לפי Benzinga, Microsoft הקדימה בשנתיים, לסוף 2027, את היעד למעבר להצפנה עמידה למחשבים קוונטיים.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64328211/satya-nadella-microsoft-ai-cyber-defense-permanent-tax-new-physics-of-cyber",
+   "time": "06:13"
+  },
+  {
+   "id": "2026-12-20-nvidia-sheba-sderot",
+   "date": "2026-12-20",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "Nvidia תסייע בהקמת מרכז מחקר בריאות מבוסס AI בשדרות עם שיבא",
+   "body": "לפי Reuters, רשות החדשנות תעניק כ-69 מיליון שקל (כ-$21 מיליון) למרכז, שבמסגרתו כ-10,000 תושבים ייכללו במעקב בריאותי ארוך טווח.",
+   "src": "Reuters / WHBL",
+   "url": "https://whbl.com/2026/12/20/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/",
+   "time": "20:33"
+  },
+  {
+   "id": "2026-12-20-alphabet-eu-tax-report",
+   "date": "2026-12-20",
+   "k": "stock",
+   "t": [
+    "GOOGL"
+   ],
+   "tag": "מסים",
+   "tone": "neu",
+   "title": "Alphabet שילמה $362 מיליון מס על $1.2 מיליארד רווח ב-26 מדינות האיחוד מחוץ לאירלנד",
+   "body": "כך עולה מהדוח הראשון של החברה לפי מדינה באיחוד האירופי, לשנת 2025. Google Ireland רשמה הכנסות של כ-$101 מיליארד, רווח של $6.2 מיליארד ומס של $1.1 מיליארד.",
+   "src": "GuruFocus / Reuters",
+   "url": "https://www.gurufocus.com/news/9265347/googl-alphabet-pays-only-362m-in-eu-taxes-outside-ireland",
+   "time": "17:10"
+  },
+  {
+   "id": "2026-12-20-cvs-pharmacist-medicare-bill",
+   "date": "2026-12-20",
+   "k": "stock",
+   "t": [
+    "CVS"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "הסנאט העביר חוק שמרחיב את Medicare לבדיקות וטיפולים בבתי מרקחת; CVS בירכה",
+   "body": "החוק, שעבר בבית הנבחרים ב-358 מול 6, יכסה מ-2029 בדיקה וטיפול של רוקחים בקורונה, שפעת, RSV ודלקת גרון, ויאסור spread pricing ב-Medicaid. החוק עובר לחתימת הנשיא טראמפ.",
+   "src": "Trend & Ticker",
+   "url": "https://trendandticker.com/news/markets/insurance/2026-12-20/cvs-health-cvs-medicare-pharmacist-flu-strep-coverage",
+   "time": "14:06"
+  },
+  {
+   "id": "2026-12-19-lockheed-f35-long-lead",
+   "date": "2026-12-19",
+   "k": "stock",
+   "t": [
+    "LMT"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Lockheed Martin קיבלה $276.3 מיליון לחלקים ל-33 מטוסי F-35",
+   "body": "ההרחבה לחוזה מממנת רכש מוקדם של חלקים למנות 20 ו-22, וכמעט כולה ($276.2 מיליון) ממומנת על ידי לקוחות זרים.",
+   "src": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/19/us-orders-276m-in-long-lead-f-35-parts-almost-all-paid-by-foreign-buyers",
+   "time": "14:03"
+  },
+  {
+   "id": "2026-12-19-boeing-apache-reman",
+   "date": "2026-12-19",
+   "k": "stock",
+   "t": [
+    "BA"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Boeing קיבלה $255 מיליון לשיפוץ 6 מסוקי Apache",
+   "body": "העבודה תבוצע במסה שבאריזונה; ההיקף המצטבר של החוזה הגיע ל-$4.69 מיליארד, לפי רשימת חוזי הפנטגון מ-18 בדצמבר.",
+   "src": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261218-mail-war1218.html",
+   "time": "11:24"
+  },
+  {
+   "id": "2026-12-19-cigna-tricare-option",
+   "date": "2026-12-19",
+   "k": "stock",
+   "t": [
+    "CI"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "Cigna: הפנטגון מימש אופציה של $940.7 מיליון לתוכנית התרופות של TRICARE",
+   "body": "Evernorth Federal Services של Cigna קיבלה את האופציה החמישית מתוך שבע לשנת 2027, הזכייה הגדולה ברשימת החוזים מ-18 בדצמבר.",
+   "src": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261218-mail-war1218.html",
+   "time": "11:24"
+  },
+  {
+   "id": "2026-12-19-copart-credit-expansion",
+   "date": "2026-12-19",
+   "k": "stock",
+   "t": [
+    "CPRT"
+   ],
+   "tag": "מימון",
+   "tone": "neu",
+   "title": "Copart הגדילה את מסגרת האשראי ב-$500 מיליון והוסיפה הלוואה של $1.75 מיליארד",
+   "body": "לפי ההודעה מיום שישי אחרי הנעילה, החברה הגדילה את מסגרת האשראי המתחדשת ב-$500 מיליון והוסיפה הלוואת Term Loan A של $1.75 מיליארד.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-18/",
+   "time": "00:20"
+  },
+  {
+   "id": "2026-12-19-hims-glemway-launch",
+   "date": "2026-12-19",
+   "k": "stock",
+   "t": [
+    "HIMS"
+   ],
+   "tag": "מוצרים",
+   "tone": "pos",
+   "title": "Hims & Hers תציע את זריקת ההרזיה Glemway של Novo Nordisk מ-$149 לחודש",
+   "body": "במסגרת שיתוף פעולה עם Novo, התרופה זמינה בפלטפורמה בתשלום עצמי של $149 לחודש עם מנוי Care+; המשלוחים יתחילו בתחילת ינואר.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/healthcare/articles/hims-hers-adds-novos-glemway-221000921.html",
+   "time": "00:10"
+  },
+  {
+   "id": "2026-12-18-bellring-chair-vitale-dies",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "BRBR"
+   ],
+   "tag": "הנהלה",
+   "tone": "neg",
+   "title": "יו״ר BellRing Brands, רוברט ויטאלה, הלך לעולמו",
+   "body": "ויטאלה היה בחופשה רפואית מ-18 בנובמבר; בדיווח ל-SEC לא נקבע מחליף.",
+   "src": "SEC 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001772016/000162828026080440/brbr-20261218.htm",
+   "time": "23:10"
+  },
+  {
+   "id": "2026-12-18-post-holdings-vitale-dies",
+   "date": "2026-12-18",
+   "k": "stock",
+   "t": [
+    "POST"
+   ],
+   "tag": "הנהלה",
+   "tone": "neg",
+   "title": "היו״ר הפעיל של Post Holdings, רוברט ויטאלה, הלך לעולמו",
+   "body": "ויטאלה כיהן גם כיו״ר BellRing Brands והיה בחופשה רפואית מ-18 בנובמבר.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-18/",
+   "time": "23:05"
+  },
+  {
    "id": "2026-12-21-asia-close-nikkei-kospi",
    "date": "2026-12-21",
    "t": [],
