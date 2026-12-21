@@ -1,6 +1,6 @@
 """Nightly: industry (theme) performance + per-industry stock lists, from Yahoo Finance.
-Universe: US equities with market cap > $1B and avg daily volume >= 500k (Yahoo screener). Industry names match Finviz's.
-Group performance = equal-weight average of members (Finviz-style windows)."""
+Universe: US equities with market cap > $1B and avg daily volume >= 500k (Yahoo screener); the industry names are Yahoo's.
+Group performance = the median of the members' returns, each window counted in trading days. Our own calculation: no outside site's group figures are used."""
 import urllib.request, json, pathlib, time
 import pandas as pd, yfinance as yf
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).parent)); import cuphandle as _cup
