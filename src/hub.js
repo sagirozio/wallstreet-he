@@ -385,7 +385,6 @@ function qvShow(){
     <div class="q2tb qvtabs" role="tablist"><button data-qt="ch">גרף</button><button data-qt="rp">פיננסים</button><button data-qt="nw">חדשות</button></div>
     <div class="qvb" id="qvBody"></div>
     <div class="q2f"><span>מידע בלבד, לא ייעוץ השקעות</span><a class="qvgo" href="#stock/${encodeURIComponent(t)}">לדף המניה המלא ←</a></div>`;
-  { const bg=OCPREF.bg, lt=document.documentElement.classList.contains('light'); if(bg&&(ocLum(bg)<.55)===!lt) p.style.setProperty('--panel',bg); else p.style.removeProperty('--panel'); }   /* one surface: a chart background the reader chose is the window's too (while it suits the theme) */
   qvTab(QV.tab); try{ ocClock(); }catch(e){}
   if(!SDET[t]) loadDet(t).then(d=>{ const el=$('qvDesc'); if(el&&QV.L[QV.i]===t) el.textContent=((d||{}).p||{}).desc||''; });
 }

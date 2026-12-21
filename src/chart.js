@@ -673,7 +673,8 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
   const cw=(W-pl-pr)/nn, X=i=>pl+cw*(i+.5), Xi=i=>pl+cw*(i-s0+.5), Y=LG?v=>pt+(lhi-Math.log(v>0?v:lo))/(lhi-llo)*ph:v=>pt+(hi-v)/(hi-lo)*ph, UP=/^#[0-9a-f]{6}$/i.test(OCPREF.cu||'')?OCPREF.cu:'#2ea463', DN=/^#[0-9a-f]{6}$/i.test(OCPREF.cd||'')?OCPREF.cd:'#ef4444', R=v=>v.toFixed(2);
   box._g={W,H,pl,pr,pt,pb,ph,cw,lo,hi,s0,vh:0,vmx:0,lg:LG,dpr:DPR,ox,oy,gn:GN,ex:exact};
   /* look: background colour, watermark, horizontal / vertical grid lines (the visitor's choice); the text and grid colours follow a light or a dark background */
-  const BG=OCPREF.bg||'', dark=BG?ocLum(BG)<.55:!document.documentElement.classList.contains('light'), GR=dark?'#24272e':'#e3e6eb', TX=dark?'#7d8590':'#5b6470', INK=dark?'#e6edf3':'#111827';
+  /* the quick-view window is one surface in the site's own colour: the background the reader chose for the chart applies on the stock page and in full screen, not inside the window (a black chart in a dark-grey window, or the whole window turned black, both read as too heavy) */
+  const BG=box.classList.contains('qvoc')&&!box._full?'':OCPREF.bg||'', dark=BG?ocLum(BG)<.55:!document.documentElement.classList.contains('light'), GR=dark?'#24272e':'#e3e6eb', TX=dark?'#7d8590':'#5b6470', INK=dark?'#e6edf3':'#111827';
   let o=BG?`<rect class="bg" width="${W}" height="${H}" fill="${BG}"/>`:'';
   if(OCPREF.wm){ const fs=Math.round(Math.min((W-pl-pr)*.11,ph*.24)), ww=+OCPREF.wmw||2;   /* weight: thin = light face, normal = regular face, heavy = bold */
     o+=`<text class="wm" x="${pl+(W-pl-pr)/2}" y="${pt+ph/2}" font-size="${fs}" font-weight="${ww<2?300:ww<3?400:700}" fill="${INK}" opacity="${(Math.max(2,Math.min(40,+OCPREF.wmo||6))*.7/100).toFixed(3)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}, 1${tf}</text>`;
