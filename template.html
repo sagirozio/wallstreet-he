@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<style>html.boot body{visibility:hidden}</style><script>(function(){var d=document.documentElement;d.classList.add("boot");try{if(localStorage.getItem("theme")==="light"){d.classList.add("light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#f6f7f9"}}catch(e){}window.__unboot=function(){d.classList.remove("boot")};setTimeout(window.__unboot,4000);addEventListener("error",window.__unboot)})()</script>
+<style>html.boot body{visibility:hidden}</style><script>(function(){var d=document.documentElement;d.classList.add("boot");try{var t=localStorage.getItem("theme");if(t==="light"||t==="black"){d.classList.add(t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f6f7f9":"#000000"}}catch(e){}window.__unboot=function(){d.classList.remove("boot")};setTimeout(window.__unboot,4000);addEventListener("error",window.__unboot)})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* The site is for signed-in visitors. Anyone else is sent to the landing page (join.html), where sign-up happens;
    only the legal pages (#terms, #accessibility) stay open. The link they came for is kept (lpNext) and opened after sign-up.
@@ -43,7 +43,7 @@
 <div class="strip" id="stripWrap"><div class="in" id="strip"></div></div>
 <header><div class="wrap">
   <div class="top"><a class="logo" href="#"><svg class="lgi" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="lgg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#4ade80"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#0b1220"/><rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#1f2a3d" stroke-width="1.5"/><g fill="#ffffff"><rect x="13" y="34" width="8" height="16" rx="2"/><rect x="16" y="30" width="2" height="24" rx="1"/><rect x="28" y="26" width="8" height="20" rx="2"/><rect x="31" y="21" width="2" height="29" rx="1"/><rect x="43" y="16" width="8" height="22" rx="2"/><rect x="46" y="11" width="2" height="31" rx="1"/></g></svg><span class="lgt"><span class="lgn"><span class="lgm" dir="ltr">Wallstreeter</span><b class="lge">וולסטריטר</b></span><small class="tagline">השוק האמריקאי, בגובה העיניים</small></span></a>
-  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div class="stamp">עודכן: 16.11.2026 · נתוני מסחר עד סגירת יום שישי 13.11</div><span id="authBox" class="hidden"></span><button class="thbtn" id="thBtn" type="button" aria-label="מעבר בין מצב כהה למצב בהיר" title="מצב בהיר / כהה"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button><button class="bell hidden" id="bellBtn" aria-label="התראות">🔔 התראות <span class="cnt hidden" id="bellCnt">0</span></button></div></div>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div class="stamp">עודכן: 16.11.2026 · נתוני מסחר עד סגירת יום שישי 13.11</div><span id="authBox" class="hidden"></span><button class="thbtn" id="thBtn" type="button" aria-label="החלפת ערכת צבעים: כהה, שחורה, בהירה" title="ערכת צבעים: כהה, שחורה, בהירה"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button><button class="bell hidden" id="bellBtn" aria-label="התראות">🔔 התראות <span class="cnt hidden" id="bellCnt">0</span></button></div></div>
 </div></header>
 <nav id="sdb" aria-label="תפריט האתר"><a class="sdl" href="#"><svg aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b1220"/><g fill="#ffffff"><rect x="13" y="34" width="8" height="16" rx="2"/><rect x="16" y="30" width="2" height="24" rx="1"/><rect x="28" y="26" width="8" height="20" rx="2"/><rect x="31" y="21" width="2" height="29" rx="1"/><rect x="43" y="16" width="8" height="22" rx="2"/><rect x="46" y="11" width="2" height="31" rx="1"/></g></svg><span dir="ltr">Wallstreeter</span></a><div id="sdbN"></div><p class="sdf">מידע בלבד, לא ייעוץ השקעות</p></nav>
 <div id="tpb"><span id="tpSt"></span><div id="tpIx"></div><span id="tpSr"></span><span id="tpAu"></span></div>
@@ -763,14 +763,19 @@ window.addEventListener('hashchange',route);
 /* "/" from anywhere (outside a text field) puts the cursor in the stock search */
 document.addEventListener('keydown',e=>{ if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey) return; const tg=e.target; if(tg&&(/^(INPUT|SELECT|TEXTAREA)$/.test(tg.tagName)||tg.isContentEditable)) return; const q=$('gq'); if(q&&q.offsetParent){ e.preventDefault(); q.focus(); q.select(); } });
 /* light / dark theme: saved in this browser; charts drawn in JS read it when they draw, so the page is drawn again */
-function thSet(light){ const d=document.documentElement; d.classList.toggle('light',light); try{ localStorage.setItem('theme',light?'light':'dark'); }catch(e){} const m=document.querySelector('meta[name="theme-color"]'); if(m) m.content=light?'#f6f7f9':'#0c0d10'; try{ route(); }catch(e){} try{ ocEach(ocDraw); }catch(e){} }
-document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('#thBtn')) thSet(!document.documentElement.classList.contains('light')); });
+/* three colour themes: dark (the default), black (the dark theme on black surfaces: html.black only swaps the surface variables, so scripts and charts treat it as dark) and light.
+   The button steps through them in that order; the choice is kept in this browser */
+const TH_HE={dark:'כהה',black:'שחורה',light:'בהירה'}, TH_BG={dark:'#0c0d10',black:'#000000',light:'#f6f7f9'}, TH_NEXT={dark:'black',black:'light',light:'dark'};
+const thCur=()=>{ const c=document.documentElement.classList; return c.contains('light')?'light':c.contains('black')?'black':'dark'; };
+function thLabel(){ const t=thCur(), b=$('thBtn'), s=`ערכת צבעים: ${TH_HE[t]}. לחיצה: ${TH_HE[TH_NEXT[t]]}`; if(b){ b.title=s; b.setAttribute('aria-label',s); } }
+function thSet(t){ if(!TH_HE[t]) t='dark'; const d=document.documentElement; d.classList.toggle('light',t==='light'); d.classList.toggle('black',t==='black'); try{ localStorage.setItem('theme',t); }catch(e){} const m=document.querySelector('meta[name="theme-color"]'); if(m) m.content=TH_BG[t]; thLabel(); try{ route(); }catch(e){} try{ ocEach(ocDraw); }catch(e){} }
+document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('#thBtn')){ thSet(TH_NEXT[thCur()]); toast('ערכת צבעים: '+TH_HE[thCur()]); } });
 /* phones: the "more" sheet of the bottom bar (my list, symbol lists, light / dark: what the menu does not have) */
 function moreClose(){ const sh=$('moreSheet'), b=$('bnMore'); if(!sh||sh.hidden) return; sh.hidden=true; $('moreBg').classList.remove('on'); if(b) b.setAttribute('aria-expanded','false'); }
 document.addEventListener('click',e=>{ if(!e.target.closest) return; const sh=$('moreSheet'); if(!sh) return;
-  if(e.target.closest('#bnMore')){ if(sh.hidden){ sh.hidden=false; $('moreBg').classList.add('on'); $('bnMore').setAttribute('aria-expanded','true'); const l=document.documentElement.classList.contains('light'); $('moreTheme').querySelector('span').textContent=l?'מצב כהה':'מצב בהיר'; const f=sh.querySelector('a'); if(f) f.focus(); } else moreClose(); return; }
+  if(e.target.closest('#bnMore')){ if(sh.hidden){ sh.hidden=false; $('moreBg').classList.add('on'); $('bnMore').setAttribute('aria-expanded','true'); $('moreTheme').querySelector('span').textContent='ערכת צבעים: '+TH_HE[thCur()]+' (הבאה: '+TH_HE[TH_NEXT[thCur()]]+')'; const f=sh.querySelector('a'); if(f) f.focus(); } else moreClose(); return; }
   if(e.target.closest('#moreClip')){ moreClose(); renderClip(); setTimeout(()=>$('clipFab').click(),0); return; }   /* after this click is over, so its own "outside" handling does not close the panel */
-  if(e.target.closest('#moreTheme')){ moreClose(); thSet(!document.documentElement.classList.contains('light')); return; }
+  if(e.target.closest('#moreTheme')){ moreClose(); thSet(TH_NEXT[thCur()]); toast('ערכת צבעים: '+TH_HE[thCur()]); return; }
   if(e.target.closest('#moreBg')||e.target.closest('#moreSheet a')) moreClose(); });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') moreClose(); });
 /* home movers on touch screens: the first tap floats the reason, a tap on the open card goes to the stock */
@@ -788,7 +793,7 @@ document.addEventListener('click',e=>{ const r=e.target.closest&&e.target.closes
   addEventListener('scroll',()=>{ if(B&&B.classList.contains('on')) hide(); },{passive:true,capture:true}); })();
 /* phones, home page: the brief shows a headline and one line; a tap opens the rest */
 document.addEventListener('click',e=>{ const li=e.target.closest&&e.target.closest('#briefList li'); if(li&&!e.target.closest('a')) li.classList.toggle('open'); });
-try{ if(document.documentElement.classList.contains('light')){ const m=document.querySelector('meta[name="theme-color"]'); if(m) m.content='#f6f7f9'; } }catch(e){}
+try{ const m=document.querySelector('meta[name="theme-color"]'); if(m) m.content=TH_BG[thCur()]; thLabel(); }catch(e){}
 function setNavH(){ const n=$('navbar'); if(n) document.documentElement.style.setProperty('--navh', (SD_MQ.matches?44:n.offsetHeight)+'px'); }
 /* ---------- desktop shell: side menu + top bar (CSS shows them from 1200px). The menu lists every page of the two areas (the same SUBNAV the tab row uses);
    the search box, the account button, the theme button and the alerts bell are the same elements as on phones, moved into the top bar and back, so their behaviour is one code path ---------- */
