@@ -133622,6 +133622,36 @@
  },
  "news": [
   {
+   "id": "2026-12-21-nke-williams-sell",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "NKE"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Williams Trading הורידה את Nike להמלצת Sell",
+   "body": "האנליסט Sam Poser הוריד את Nike מ-Hold ל-Sell וחתך את מחיר היעד ל-$21 מ-$28, בנימוק של עלויות תשומה, מטבע, מכסים ועיכובי משלוח, ושל תחזית ״רעועה יותר״ בצפון אמריקה (כ-45% מההכנסות). Oppenheimer נשארה ב-Outperform אבל מציינת דאגה גוברת לגבי הטווח הקרוב.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-sell-analysts-warn-140648546.html",
+   "time": "16:06"
+  },
+  {
+   "id": "2026-12-21-nvda-wsj-china-compliance",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "WSJ: מכירות Nvidia בסין נשענו על פיקוח חלש וקיצורי דרך בציות",
+   "body": "לפי ה-Wall Street Journal, Nvidia מכרה שבבים ללקוחות שמספקים שירותי מחשוב מרחוק לחברות סיניות תוך פיקוח חלש וקיצורי דרך בציות. המנכ״ל ג׳נסן הואנג אמר למחוקקים שהחברה תחזק את הפיקוח על שרשרת האספקה ותמנה לראשונה מנהל ציות ראשי.",
+   "src": "WSJ via TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/nvidia-gains-ground-in-china-through-compliance-workarounds-wsj-reports-thefly-news",
+   "time": "12:50"
+  },
+  {
    "id": "2026-12-21-spacex-trump-accounts",
    "date": "2026-12-21",
    "t": [
