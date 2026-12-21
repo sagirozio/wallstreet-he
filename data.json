@@ -47194,7 +47194,7 @@
   }
  ],
  "overview": {
-  "asOf": "21.12.2026 · 23:02",
+  "asOf": "22.12.2026 · 00:01",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47253,29 +47253,29 @@
   ],
   "brief": [
    {
-    "h": "וול סטריט לקראת הסגירה: ה-S&P 500 והדאו עולים",
+    "h": "וול סטריט נסגרה בעליות, יום רביעי ברציפות",
     "tone": "pos",
-    "t": "ה-S&P 500 והדאו עולים והנאסד״ק 100 סביב האפס: Alphabet עולה כ-2.7% ו-Meta כ-1.5%, ומנגד KLA,‏ Applied Materials ו-Lam Research יורדות כ-3.6%–4.3% ו-Anthropic כ-4%; הקמעונאות והצריכה הבסיסית יורדות ותשואת ה-10 שנים סביב 5%."
+    "t": "ה-S&P 500 נסגר ב-7,349.16 נקודות והנאסד״ק ב-25,017.28, היום הרביעי ברציפות של עליות; Meta עלתה בכ-3% אחרי ש-RBC בחרה בה לרעיון מוביל ל-2027, ומניות ציוד השבבים, ASML ו-AMD ירדו לקראת ההצבעה על חוק הייצוא."
    },
    {
-    "h": "AST SpaceMobile,‏ Agility ו-Rivian עולות; Viking צונחת",
+    "h": "חוק ייצוא השבבים עבר 331–0 ועובר לטראמפ",
     "tone": "neu",
-    "t": "Agility Robotics עולה בכ-20% אחרי ש-Morgan Stanley צירפה אותה לרשימת ההומנואידים, AST SpaceMobile בכ-16% אחרי שנבחרה כשותפת הלוויין של AT&T,‏ T-Mobile ו-Verizon ו-Rivian בכ-10% בלי הודעה חדשה; Viking Therapeutics יורדת בכ-28% אחרי עסקת AbbVie–Raynovent ו-Nebius בכ-7% אחרי הורדת המלצה של Cantor."
+    "t": "בית הנבחרים אישר את Export Controls Modernization Act ברוב של 331 מול 0, אחרי שעבר בסנאט פה אחד ביום ראשון; החוק מחייב מנגנוני זיהוי הברחה בשבבים מתקדמים ולוחץ על בעלות הברית להגביל מכירת ציוד שבבים לסין."
    },
    {
-    "h": "עכשיו: ההצבעה על חוקי ייצוא השבבים",
+    "h": "Agility ו-AST SpaceMobile זינקו, Viking צנחה",
     "tone": "neu",
-    "t": "בית הנבחרים מצביע בסביבות 23:00 בישראל, בהליך שמחייב רוב של שני שלישים, על חבילת S.6088 שעברה בסנאט פה אחד ועל חמש הצעות חוק נוספות לפיקוח על ייצוא שבבים לסין, וסין הודיעה שתנקוט ״צעדים נחרצים״ נגדן."
+    "t": "Agility Robotics עלתה בכ-19.9% ו-AST SpaceMobile בכ-16.7%, ומנגד Viking Therapeutics צנחה בכ-27.7% אחרי עסקת ההשמנה של AbbVie עם Raynovent ו-Vita Coco ירדה בכ-12.3%."
    },
    {
-    "h": "הזהב והביטקוין יורדים, אירופה נסגרה בעליות",
-    "tone": "neu",
-    "t": "הזהב יורד בכ-1.3% לכ-$3,636 לאונקיה והביטקוין בכ-3.4% לכ-$44.8 אלף, נפט WTI סביב $81.7; באירופה ה-DAX נסגר בעלייה של 1.3% בהובלת מניות הביטחון."
+    "h": "תשואת ה-10 שנים מעל 5%, הביטקוין יורד",
+    "tone": "neg",
+    "t": "תשואת ה-10 שנים עלתה ל-5.01% וה-30 שנים ל-5.40%; הביטקוין ירד בכ-3.4% לכ-$44.8 אלף, הזהב בכ-1.4% לכ-$3,633 ונפט WTI סביב $81.9."
    },
    {
-    "h": "PCE ו-GDP ביום רביעי",
+    "h": "השבוע: אמון הצרכנים, PCE ו-GDP",
     "tone": "neu",
-    "t": "הצפי ל-PCE הליבה לנובמבר הוא +0.2% בחודש אחרי +0.3% באוקטובר, ולאומדן השלישי של GDP ברבעון השלישי 4.3%; ביום חמישי המסחר ייסגר מוקדם וביום שישי הבורסות סגורות."
+    "t": "ביום שלישי מדד אמון הצרכנים, ביום רביעי PCE לנובמבר (צפי ליבה +0.2% בחודש) והאומדן השלישי של GDP ברבעון השלישי (צפי 4.3%); ביום חמישי המסחר ייסגר מוקדם וביום שישי הבורסות סגורות."
    }
   ],
   "macro": {
@@ -47341,35 +47341,35 @@
    ]
   },
   "vix": {
-   "v": 17.39,
-   "c": -14.67,
-   "week": -25.2,
-   "from": 18.21,
-   "note": "המדד ירד ל-17.39 מ-20.38 ביום חמישי ומ-25.40 ביום שלישי, לפי The Company Chronicle; ביום שישי שעבר, 11.12, הוא נסגר ב-23.25 לפי ad-hoc-news. ב-2.12 הוא נסגר לפי FRED ב-18.21."
+   "v": 17.0,
+   "c": -2.24,
+   "week": -2.24,
+   "from": 17.39,
+   "note": "המדד ירד לכ-17.0 מ-17.39 בסגירת יום שישי (נתוני המסחר באתר; Yahoo Finance הראה 17.02 לפני הסגירה). ביום שישי שעבר, 11.12, הוא נסגר ב-23.25."
   },
-  "rev": 202612212302,
+  "rev": 202612220001,
   "market": {
-   "note": "סגירה ביום שישי, 18.12.2026: יום עליות שלישי ברציפות ביום פקיעת אופציות רבעונית. בסיכום שבועי ה-S&P 500 עלה ב-3.3%, הנאסד״ק ב-5.5% והדאו ב-1.2%. מניות הסייבר הובילו (CIBR עלתה ב-4.3%), מדד השבבים SOX כמעט ללא שינוי (0.14%+), Nvidia עלתה ב-2.5% ו-Micron ירדה ב-6.2%. תשואת ה-10 שנים 4.98%, הנפט WTI סביב $81 והזהב ירד בכ-1.7%. לפי AP ו-The Company Chronicle.",
+   "note": "סגירה ביום שני, 21.12.2026: יום עליות רביעי ברציפות בתחילת השבוע המקוצר של חג המולד. Meta ו-Microsoft עלו, ומניות ציוד השבבים, ASML ו-AMD ירדו לקראת ההצבעה בבית הנבחרים על חוק ייצוא השבבים, שאושר אחרי הסגירה ברוב של 331 מול 0. תשואת ה-10 שנים 5.01%, ה-30 שנים 5.40%, הביטקוין ירד בכ-3.4% והזהב בכ-1.4%. לפי AP ו-Yahoo Finance.",
    "idx": [
     {
      "k": "S&P 500",
-     "v": "7,301.33",
-     "d": 1.46
+     "v": "7,349.16",
+     "d": 0.66
     },
     {
      "k": "נאסד״ק",
-     "v": "24,888.18",
-     "d": 1.92
+     "v": "25,017.28",
+     "d": 0.52
     },
     {
      "k": "דאו ג׳ונס",
-     "v": "49,574.63",
-     "d": 1.23
+     "v": "49,799.83",
+     "d": 0.45
     },
     {
      "k": "ראסל 2000",
-     "v": "2,687.17",
-     "d": 0.72
+     "v": "2,695.66",
+     "d": 0.32
     }
    ]
   }
@@ -47396,22 +47396,22 @@
    {
     "d": "שלישי 22.12",
     "items": [],
-    "econ": ""
+    "econ": "אמון הצרכנים (Conference Board) · 10:00"
    },
    {
     "d": "רביעי 23.12",
     "items": [],
-    "econ": ""
+    "econ": "PCE לנובמבר, GDP לרבעון השלישי (אומדן שלישי) והזמנות מוצרים בני-קיימא · 08:30; מכירות בתים חדשים · 10:00"
    },
    {
     "d": "חמישי 24.12",
     "items": [],
-    "econ": ""
+    "econ": "ערב חג המולד: המסחר נסגר מוקדם"
    },
    {
     "d": "שישי 25.12",
     "items": [],
-    "econ": ""
+    "econ": "חג המולד: הבורסות סגורות"
    }
   ],
   "rev": 202612212331
@@ -133534,6 +133534,464 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-21-house-passes-chip-export-act",
+   "date": "2026-12-21",
+   "t": [
+    "NVDA",
+    "ASML"
+   ],
+   "tag": "קונגרס",
+   "tone": "neu",
+   "title": "בית הנבחרים אישר 331–0 את חוק הפיקוח על ייצוא שבבים; החוק עובר לטראמפ",
+   "body": "לפי Yahoo Finance ו-Reuters, בית הנבחרים אישר ביום שני את Export Controls Modernization Act of 2026, שעבר בסנאט ביום ראשון, ברוב של 331 מול 0. החבילה כוללת את AI OVERWATCH (פיקוח של הקונגרס על מכירת שבבים לסין), Chip Security Act (מנגנוני זיהוי הברחה בשבבים מתקדמים) ו-MATCH Act (לחץ על חברות זרות להגביל מכירת ציוד לייצור שבבים לסין). החוק עובר לחתימת הנשיא טראמפ, שלא הגיב ישירות על החבילה.",
+   "src": "Yahoo Finance / Reuters",
+   "url": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html",
+   "time": "23:40"
+  },
+  {
+   "id": "2026-12-21-trump-accounts-uber-fannie-match",
+   "date": "2026-12-21",
+   "t": [
+    "UBER"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ במאר-א-לאגו: Uber,‏ Fannie Mae ו-Freddie Mac יוסיפו הפקדות ל-Trump Accounts",
+   "body": "לפי Forbes, באירוע עם הנשיא טראמפ הודיע מנכ״ל Uber דארה חוסרושאהי שהחברה תשווה את הפקדת הממשלה של $1,000 לילדי הנהגים והשליחים הפעילים ביותר שלה, וראש הסוכנות הפדרלית לדיור ביל פולטה הודיע ש-Fannie Mae ו-Freddie Mac יאפשרו ל-15,000 עובדיהן השוואה של עד $2,500 בשנה. לפי בסנט, נפתחו כ-70 מיליון חשבונות, כ-9 מיליון נתבעו וההפקדות עברו $13 מיליארד.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/21/trump-announces-new-trump-account-donations-from-uber-frannie-mae-and-freddie-mac/",
+   "time": "23:26"
+  },
+  {
+   "id": "2026-12-21-house-death-bets-act",
+   "date": "2026-12-21",
+   "t": [],
+   "tag": "קונגרס",
+   "tone": "neu",
+   "title": "בית הנבחרים אישר איסור על שווקי תחזיות להימורים על מלחמה ומוות",
+   "body": "לפי The Hill, בית הנבחרים אישר בהצבעה קולית את DEATH BETS Act, שאוסר על שווקי תחזיות לרשום חוזים על מלחמה, פעולות צבאיות או מוות. הסנאט אישר את החוק קודם לכן, והוא עובר לחתימת הנשיא טראמפ.",
+   "src": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/amp/",
+   "time": "22:15"
+  },
+  {
+   "id": "2026-12-21-wall-street-close-4th-day",
+   "date": "2026-12-21",
+   "t": [
+    "META",
+    "MSFT",
+    "KLAC"
+   ],
+   "tag": "סגירה",
+   "tone": "pos",
+   "title": "וול סטריט נסגרה בעליות, יום רביעי ברציפות",
+   "body": "לפי AP, ה-S&P 500 עלה ב-47.83 נקודות (כ-0.7%) ל-7,349.16, הדאו ב-225.20 נקודות ל-49,799.83, הנאסד״ק ב-129.10 נקודות ל-25,017.28 וראסל 2000 ב-8.49 נקודות ל-2,695.66. לפי Yahoo Finance זה היום הרביעי ברציפות של עליות, בתחילת שבוע מקוצר לקראת חג המולד.",
+   "src": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+   "time": "23:18"
+  },
+  {
+   "id": "2026-12-21-yields-30y-oil-close",
+   "date": "2026-12-21",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neg",
+   "title": "תשואת ה-30 שנים ב-5.40%; הנפט עלה והביטקוין ירד בכ-4%",
+   "body": "לפי Yahoo Finance, תשואת ה-10 שנים עלתה ל-5.01%, מעל 5% לראשונה מזה שבועיים, תשואת ה-30 שנים הגיעה ל-5.40% וה-5 שנים ל-4.84%, לפני נתוני האינפלציה של השבוע. הנפט עלה בכ-1.4% לכ-$81.8 בהמשך לעלייה של כ-6% בשבוע שעבר על רקע התקיפות באיראן ותקיפת החות׳ים בנמל סעודי, הזהב ירד בכ-1.2% לכ-$3,633 והביטקוין בכ-4% לכ-$44.6 אלף.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "time": "22:50"
+  },
+  {
+   "id": "2026-12-21-openai-gpt-ada",
+   "date": "2026-12-21",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "OpenAI הציגה את GPT-Ada, שיוצע רק לקבוצה נבחרת של חברות",
+   "body": "לפי Yahoo Finance, OpenAI חשפה ביום שני את GPT-Ada ותציע אותו רק לקבוצה נבחרת של חברות ולא בתוך ChatGPT, שבו משתמשים יותר ממיליארד בני אדם בשבוע, על רקע התחרות עם Anthropic על גישה לארגונים.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=b74e9f18799b00a676cb0279d3ee6463e12481faac9ac16ca313470c79ee7b68",
+   "time": "21:30"
+  },
+  {
+   "id": "2026-12-21-amzn-vistra-nuclear-instinct",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Amazon עולה כ-1.4% אחרי הסכם גרעין ל-20 שנה עם Vistra",
+   "body": "לפי Yahoo Finance, Amazon חתמה עם Vistra על הסכם ל-20 שנה לרכישת 1,872 מגה-וואט מתחנת הגרעין Beaver Valley ועל תוכנית לבחון תחנת כורים קטנים בהספק 960 מגה-וואט; מניית Amazon עלתה בכ-1.44% ו-Vistra בכ-5.2%. בנוסף הודיעה Amazon שמשתמשי עוזר ה-AI של Instinct בארה״ב יוכלו לקבל המלצות מוצרים מ-Alexa for Shopping.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=bf22954737d45e9f9ef038c5fa40eb95a6d6626414fead4d75fa87f3f105cf11",
+   "time": "21:25"
+  },
+  {
+   "id": "2026-12-21-meta-rbc-best-idea",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "META"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Meta עולה כ-3% אחרי ש-RBC בחרה בה כרעיון מוביל ל-2027",
+   "body": "לפי Yahoo Finance, RBC הכלילה את Meta ברשימת הרעיונות המובילים שלה ל-2027 וציינה את האימוץ של Muse ״לפני מונטיזציה מלאה״; זאת שבוע אחרי ש-JPMorgan בחרה בה גם כן. המניה עלתה בכ-2.98% במהלך המסחר.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=9361de977b504ad6a71b32184ae2a1e4ae71b954d58046923868922675e0b304",
+   "time": "21:26"
+  },
+  {
+   "id": "2026-12-21-msft-citi-target-650",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Citi הורידה את מחיר היעד ל-Microsoft ל-$650 ושמרה על המלצת קנייה",
+   "body": "לפי Yahoo Finance, Citi הורידה את מחיר היעד ל-$650 מ-$680, כ-41% מעל מחיר המניה, והשאירה את ההמלצה החיובית. המניה עלתה בכ-1.9% במהלך המסחר.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=430150fc7f28aaf5e0c4e8e439ba94eb804099b869d4c013096645be5bf7b097",
+   "time": "21:26"
+  },
+  {
+   "id": "2026-12-21-crwv-leaves-ndx-cantor",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "CRWV"
+   ],
+   "tag": "מדדים",
+   "tone": "neg",
+   "title": "CoreWeave יורדת כ-3.4% ביום יציאתה מהנאסד״ק 100; Cantor העלתה יעד ל-$104",
+   "body": "לפי Yahoo Finance, המניה ירדה בכ-3.39% בזמן שקרנות מחקות מדד מכרו אותה ביום היציאה מהמדד. Cantor Fitzgerald העלתה את מחיר היעד ל-$104 והשאירה אותה ברשימת הבחירות המובילות שלה ל-2027.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=aeb27e5c11e5ce349f87f449ae25519894dac05cb55b0a88874e2702454757ad",
+   "time": "21:26"
+  },
+  {
+   "id": "2026-12-21-asml-match-act",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "ASML יורדת כ-2.7% לקראת חוק שמגביל מכירת מכונות DUV לסין",
+   "body": "לפי Yahoo Finance, ה-MATCH Act שבחבילת הייצוא של הסנאט חל על מכונות ה-DUV immersion ש-ASML מוכרת לסין, ולפי הכתבה מכירות אלה היוו 23% ממכירות המערכות שלה ברבעון האחרון. בית הנבחרים אישר את החבילה בערב.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=19512f4300f7809e21f2bbc9137b13685cd0a6276c8ca25dd1e9b060feb2e1a6",
+   "time": "21:26"
+  },
+  {
+   "id": "2026-12-21-amd-china-curbs",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "AMD"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "AMD יורדת כ-2.4% עם מניות השבבים לפני ההצבעה על חוק הייצוא",
+   "body": "לפי Yahoo Finance, המניה ירדה יחד עם יצרניות שבבים אחרות לקראת ההצבעה בבית הנבחרים, אף ש-AMD אמרה למשקיעים שמכירות מעבדי מרכזי הנתונים שלה בסין אינן מהותיות.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=00869defee759ec21c98938996968890b41d4f35bfdb1abc5b8ca4c8cfebb1b1",
+   "time": "21:25"
+  },
+  {
+   "id": "2026-12-21-app-needham-550",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "APP"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Needham העלתה את מחיר היעד ל-AppLovin ל-$550 בעקבות עסקת Criteo",
+   "body": "לפי Yahoo Finance, Needham רואה ברכישת Criteo דרך זולה ל-AppLovin לגוון את פעילותה מעבר לפרסום במשחקי מובייל.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=8a1d142c6bfd9eeb4b302dbd8ce17b1ff090f3e3040149153f5927870cc093dd",
+   "time": "20:33"
+  },
+  {
+   "id": "2026-12-21-dri-jefferies-235",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "DRI"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Jefferies ו-Morgan Stanley העלו את מחירי היעד ל-Darden",
+   "body": "לפי Yahoo Finance, Jefferies העלתה את היעד ל-$235 מ-$220 בזכות ביקוש צרכני יציב והמכירות הנוספות הצפויות מהשותפות הבלעדית עם Uber Eats, ו-Morgan Stanley העלתה את היעד ל-$275 מ-$257 עם המלצת Overweight. השותפות הוכרזה ב-18 בדצמבר, ו-Olive Garden תעבור ראשונה בתחילת 2027.",
+   "src": "Yahoo Finance / Benzinga",
+   "url": "https://finnhub.io/api/news?id=f2a5aa9d7f8687fd85862f08d9b4f816385cc437684cf3c6dba279f4e9efdca2",
+   "time": "21:00"
+  },
+  {
+   "id": "2026-12-21-ba-777x-ge9x",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "BA"
+   ],
+   "tag": "תעופה",
+   "tone": "neu",
+   "title": "Boeing: תיקון מנוע ה-GE9X קריטי לאישור ה-777X; הניסויים הגיעו ל-75%",
+   "body": "לפי Investing.com, Boeing אמרה ביום שני שפתרון בעיית העמידות במנוע GE9X של GE Aerospace הוא קריטי לקבלת האישור הרגולטורי ולתחילת המסירות של ה-777X, ושניסויי ההסמכה הגיעו ל-75%. מניית Boeing עלתה בכ-2.5%.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=96a6f85a58d830db3baa19812f3dac5592ef82a29f26d9c9f6c9001e65514dbb",
+   "time": "20:52"
+  },
+  {
+   "id": "2026-12-21-gap-layoffs-215",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "GAP"
+   ],
+   "tag": "קמעונאות",
+   "tone": "neg",
+   "title": "Gap: פיטורים וסגירת חנויות שיפגעו לפחות ב-215 משרות",
+   "body": "לפי דיווחים למדינות שבחנה Investing.com, הפיטורים וסגירת החנויות יפגעו לפחות ב-215 משרות במטה בסן פרנסיסקו ובארבע חנויות בארה״ב.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=8b43de09da9464aaeaada91d39ae6db894cf3006710226be9cffecd4f2b3d90c",
+   "time": "20:44"
+  },
+  {
+   "id": "2026-12-21-sndk-wells-fargo-100",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "זיכרון",
+   "tone": "neg",
+   "title": "Sandisk יורדת כ-4% על רקע ירידת מחירי ה-NAND ויעד של $100 מ-Wells Fargo",
+   "body": "לפי Yahoo Finance, המניה ירדה בכ-4.11%; מחיר היעד של Wells Fargo, ‏$100, ממשיך להכביד, ולפי הכתבה כמחצית מתפוקת שנת הכספים 2027 של החברה אינה מכוסה בחוזים ארוכי טווח למרות מרווח גולמי של 85%.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=7780c360df6f6706e10966a141fbb5e87fb9a298a7aeb91c1b61a535abb32e76",
+   "time": "21:26"
+  },
+  {
+   "id": "2026-12-21-pltr-500b-faa",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "PLTR"
+   ],
+   "tag": "תוכנה",
+   "tone": "pos",
+   "title": "Palantir עולה כ-2% ושוויה עובר $500 מיליארד; ה-FAA מרחיבה את הקשר עמה",
+   "body": "לפי Yahoo Finance, המניה עלתה בכ-2.11% ושווי השוק עבר $500 מיליארד. רשות התעופה האמריקאית (FAA) מתכננת להאריך את ההתקשרות עם החברה וציינה שיש מעט חלופות.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=24d2a8c9c2b38b722afb0fc72713bad61cb4ff5bc8a0ba1090e2a626dd101b08",
+   "time": "21:26"
+  },
+  {
+   "id": "2026-12-21-tt-baltimore-aircoil",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "TT"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Trane Technologies תרכוש את Baltimore Aircoil תמורת $6.75 מיליארד",
+   "body": "לפי הודעת החברה, Trane תרכוש את Baltimore Aircoil מ-Amsted Industries תמורת $6.75 מיליארד, או $6.23 מיליארד בניכוי הטבות מס, כ-16.3 פעמים ה-EBITDA המתואם הצפוי לשנת הכספים 2027. המימון במזומן ובחוב, הסגירה צפויה בסוף הרבעון השני של 2027, והעסקה צפויה להגדיל את הרווח המתואם למניה בשנה המלאה הראשונה.",
+   "src": "Trane Technologies (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "time": "14:30"
+  },
+  {
+   "id": "2026-12-21-abbv-raynovent",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "ABBV"
+   ],
+   "tag": "ביוטק",
+   "tone": "neu",
+   "title": "AbbVie רוכשת זכויות לתרופת השמנה סינית: $150 מיליון מראש ועד $2.05 מיליארד באבני דרך",
+   "body": "לפי Yahoo Finance, AbbVie חתמה על הסכם בלעדי עם Guangdong Raynovent Biotech לזכויות על RAY1225, תרופה משולבת GLP-1/GIP במתן פעם בשבועיים, מחוץ לסין רבתי: $150 מיליון מראש ועד $2.05 מיליארד באבני דרך. מניית Viking Therapeutics צנחה בעקבות העסקה.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=687daf5dcb97cf3b7e5fa839d1c82d0c5d68a0c4f1e34278631d818ba89af893",
+   "time": "20:11"
+  },
+  {
+   "id": "2026-12-21-hawk-jumps-no-news",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "HAWK"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "HawkEye 360 עולה בכ-13% ללא הודעה מהחברה",
+   "body": "לפי GuruFocus, המניה עלתה בכ-13% ל-$23.06 עד 15:30 שעון ניו יורק, לשווי של כ-$2.29 מיליארד, בלי הודעה של החברה, פעולת אנליסטים או מסחר בעלי עניין. באותו יום זינקה AST SpaceMobile אחרי שנבחרה כשותפת הלוויין של AT&T,‏ T-Mobile ו-Verizon.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9266306/hawkeye-360-hawk-stock-jumps-130-today",
+   "time": "22:30"
+  },
+  {
+   "id": "2026-12-21-nvda-huang-memo",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "ג׳נסן הואנג התנצל במכתב לעובדי Nvidia: ״I'm all in״",
+   "body": "לפי Investing.com, הואנג כתב לעובדים שהשבועות האחרונים היו ״קשים מאוד עבורכם ומשפילים עבורי״, התחייב לבנות מחדש את האמון וציין ש-Nvidia מחזקת את ההגנה על הטכנולוגיה שלה, עם הנהלה חדשה לציות, אבטחה ומודיעין ופיקוח של הדירקטוריון.",
+   "src": "Investing.com via Yahoo",
+   "url": "https://finance.yahoo.com/technology/articles/huang-apologizes-nvidia-staff-says-192550149.html",
+   "time": "21:25"
+  },
+  {
+   "id": "2026-12-21-xom-mizuho-upgrade",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "XOM"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Mizuho העלתה את ExxonMobil ל-Outperform",
+   "body": "לפי Investing.com, Mizuho העלתה את ההמלצה ל-Outperform מ-Neutral ואת מחיר היעד ל-$192 מ-$187, בטענה שהחולשה במניה לאחרונה יצרה נקודת כניסה אטרקטיבית.",
+   "src": "Investing.com",
+   "url": "https://finnhub.io/api/news?id=2e071510fd1b9848f4f617360c1ef428e7b661685f37bffc404d0a1a3f115324",
+   "time": "17:01"
+  },
+  {
+   "id": "2026-12-21-panw-citizens-525",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "PANW"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Citizens JMP העלתה את מחיר היעד ל-Palo Alto Networks ל-$525",
+   "body": "לפי Yahoo Finance, Citizens JMP השאירה את ההמלצה Market Outperform והעלתה את היעד ל-$525 מ-$415, כ-8% מעל מחיר הסגירה ב-18 בדצמבר.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=8d2d8c66bc95aa884047ea6bd8ba7d89be4647f425d35d2de101c504ef891598",
+   "time": "19:47"
+  },
+  {
+   "id": "2026-12-21-pgr-fetch-pet",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "PGR"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Progressive תרכוש את Fetch Pet Insurance תמורת $1.2 מיליארד",
+   "body": "לפי Yahoo Finance, Progressive הודיעה על רכישת חברת ביטוח חיות המחמד Fetch תמורת $1.2 מיליארד.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=a6eeb5b35dd7c550fe0234e0ff1c81c514538a88a50b3883c2a2d96c9200dc15",
+   "time": "15:50"
+  },
+  {
+   "id": "2026-12-21-cpay-cfo-greene",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "CPAY"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Corpay מינתה את סטיב גרין לסמנכ״ל הכספים",
+   "body": "לפי הודעת החברה, סטיב גרין ייכנס לתפקיד סמנכ״ל הכספים ב-15 בינואר 2027 ויוביל את מערך הכספים.",
+   "src": "Corpay (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=bdaa2dcafcfc97133dcd4df8ae24560401ba94ee2cba75a09ba309bd9a53060d",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-12-21-invh-compass-upgrade",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "INVH"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Compass Point העלתה את Invitation Homes להמלצת Buy",
+   "body": "לפי Benzinga, Compass Point העלתה את ההמלצה ל-Buy מ-Neutral וקבעה מחיר יעד של $34.",
+   "src": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=ff48bfed5e5e23248185a85603ca791f7f5cfe9bc1fb271d77f2a88d4c73990c",
+   "time": "11:32"
+  },
+  {
+   "id": "2026-12-21-dg-stifel-upgrade",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "DG"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Stifel העלתה את Dollar General להמלצת Buy",
+   "body": "לפי 24/7 Wall St (דרך Yahoo), Stifel העלתה את Dollar General להמלצת Buy, בין שורת פעולות אנליסטים במניות דיבידנד ביום שני.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=ebc0408cd343fbc633f5a09e9680453e4eeda820ab644a10ff1055a100e9f146",
+   "time": "15:47"
+  },
+  {
+   "id": "2026-12-21-strl-birdsong",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "STRL"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Sterling Infrastructure תרכוש את Birdsong תמורת $405 מיליון",
+   "body": "לפי Zacks (דרך Yahoo), הרכישה צפויה להרחיב את היכולת של Sterling בתחום ה-E-Infrastructure, שצבר הפרויקטים הפוטנציאליים בו מתקרב ל-$7 מיליארד.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=819a6696b20a4f285daa3813d5a27a1491cd135f374cd0f68f30f480262cb1ea",
+   "time": "18:52"
+  },
+  {
+   "id": "2026-12-21-hood-cantor-105",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Cantor הורידה את מחיר היעד ל-Robinhood ל-$105",
+   "body": "לפי Benzinga, Cantor Fitzgerald השאירה את ההמלצה Overweight והורידה את היעד ל-$105 מ-$120.",
+   "src": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=76a0340c50a3ba3e60ad2b8d336c2cef216b05e4ed7bac358cf789a568bf9c8c",
+   "time": "10:31"
+  },
+  {
+   "id": "2026-12-21-iren-cantor-24",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "IREN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Cantor חתכה את מחיר היעד ל-IREN ל-$24 מ-$47",
+   "body": "לפי Benzinga, Cantor Fitzgerald השאירה את ההמלצה Overweight והורידה את היעד ל-$24 מ-$47; באותו בוקר הורידה גם את היעדים ל-Hut 8,‏ Riot,‏ TeraWulf ו-Galaxy Digital.",
+   "src": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=6f2e3dbb42f7187bd1ff6509cfb3dbe331a302ca77fbdd81004cbd16d418c2b9",
+   "time": "10:12"
+  },
   {
    "id": "2026-12-21-rivn-rally",
    "date": "2026-12-21",
