@@ -109,6 +109,10 @@ def run(p, base, name, only=None, pages=None, **kw):
                         # the "all tools" panel lists the tools, and a row presses the real button (the settings panel opens)
                         m = pg.evaluate("(()=>{ const b=document.querySelector('#ownCd .tvb [data-ocmo]'); if(!b) return 'no all-tools button'; b.click(); const p=document.querySelector('#ownCd .ocMoP'); if(p.hidden||p.querySelectorAll('.mor').length<15) return 'the all-tools panel is empty'; p.querySelector('[data-ocmoa=stp]').click(); return document.querySelector('#ownCd .ocStP').hidden?'a row of the all-tools panel did not open its tool':''; })()")
                         if m: r = (r + "; " if r else "") + m
+                        # the quick-view window: header, figures strip and a chart that drew, with no frame of its own
+                        pg.evaluate("qvOpen('NVDA',['AMD','NVDA','MSFT'])"); pg.wait_for_timeout(2200)
+                        m = pg.evaluate("(()=>{ const q=document.getElementById('qv'); if(!q||!q.classList.contains('on')) return 'the quick-view window did not open'; const s=q.querySelector('.ocS'); if(!q.querySelector('.q2st').children.length) return 'quick view: no figures'; if(!s||s.childElementCount<20) return 'quick view: the chart did not draw'; if(s.getBoundingClientRect().bottom>q.querySelector('.q2f').getBoundingClientRect().top+1) return 'quick view: the chart runs under the footer'; qvClose(); return ''; })()")
+                        if m: r = (r + "; " if r else "") + m
                 if check and not LOOSE and not r.replace("WIDE", ""):
                     c = pg.evaluate(check)
                     if c: r = (r + "; " if r else "") + c

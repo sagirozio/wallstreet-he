@@ -342,11 +342,12 @@ async function qvFund(t,el,hasRc,det){ let f=FUNDC[t]; let eh=''; try{ eh=ehBloc
     +`</tbody></table></div><p class="q2fn">השינוי באחוזים: מול אותו רבעון שנה קודם. מהדוחות לרשות ניירות הערך (SEC). מידע בלבד, לא ייעוץ השקעות.</p>`
     +(()=>{ try{ return growthChart(f)||''; }catch(_){ return ''; } })()
     +`<a class="q2fl" href="#stock/${encodeURIComponent(t)}">כל הדוחות והגרפים בדף המניה ←</a>`; }
-function qvTab(k){ QV.tab=k; const p=$('qv'), t=QV.L[QV.i]; if(!p||!t) return;
+const qvZoom=()=>{ const b=$('qv')&&$('qv').querySelector('.qvoc.ocbox'); if(b&&b._n&&!qvIsEtf(b._t)) QV.n=Math.max(15,Math.round(b._n*OC_TF[b._tf||'D'][1])); };   /* the span on screen, in trading days, before the chart is replaced */
+function qvTab(k){ qvZoom(); QV.tab=k; const p=$('qv'), t=QV.L[QV.i]; if(!p||!t) return;
   if(qvIsEtf(t)){ qvTabEtf(k,t); return; }
   p.querySelectorAll('.qvtabs button').forEach(b=>b.classList.toggle('on',b.dataset.qt===k));
   const box=$('qvBody'); if(!box) return;
-  if(k==='ch'){ box.innerHTML='<div class="qvoc"></div>'; ocMount(box.firstChild,t); box.insertAdjacentHTML('beforeend','<div class="cupq"></div>'); cupInto(box.querySelector('.cupq'),t); return; }
+  if(k==='ch'){ box.innerHTML='<div class="qvoc"></div>'; ocMount(box.firstChild,t,{n:QV.n||126});   /* the window opens on six months (QV.n, in trading days); a zoom the reader makes inside it stays while paging and switching tabs (qvZoom) */ box.insertAdjacentHTML('beforeend','<div class="cupq"></div>'); cupInto(box.querySelector('.cupq'),t); return; }
   if(k!=='ch'&&gateOn()&&!accOn()){ box.innerHTML=''; gateBox(box,k==='rp'?'הדוחות של המניה':'כל החדשות של המניה'); return; }
   box.innerHTML='<div class="empty">טוען…</div>';
   loadDet(t).then(det=>{ if(QV.L[QV.i]!==t||QV.tab!==k) return;
@@ -363,27 +364,29 @@ function qvQuote(t){ const ix=stockIndex(), s=ix[t]||{t,co:t}, r=s.r||{}, L=live
 /* the stock card's header price (price, change, when; pre-market / after-hours line) and its figures row, refreshed with the live quotes */
 function qvPx(t){ const r=(stockIndex()[t]||{}).r||{}, L=liveQ(t), px=L?L[0]:null, d=L&&liveOn()?L[1]:r.d;
   return `<b class="num">${px!=null?'$'+(px>=1000?Math.round(px).toLocaleString('en-US'):px.toFixed(2)):'—'}</b> ${d==null?'':`<span class="num ${d>=0?'up':'down'}" dir="ltr">${d>0?'+':''}${d.toFixed(2)}%</span>`}<small>${liveStamp()||'מחיר סגירה'}</small>${extLines(t)}`; }
-function qvStats(t){ const s=stockIndex()[t]||{}, r=s.r||{}, x=(SCR||{})[t]||{}, p1=v=>v==null?'—':`<span class="${v>=0?'up':'down'}" dir="ltr">${v>0?'+':''}${v.toFixed(1)}%</span>`, c=(l,v)=>`<div><small>${l}</small><b class="num">${v}</b></div>`;
-  return c('RS',r.rs??'—')+c('YTD',p1(r.ytd))+c('חודש',p1(r.m))+c('שווי שוק',s.cap?'$'+esc(s.cap):'—')+c('מהשיא',p1(r.hi))+(x.pe!=null?c('P/E',x.pe.toFixed(1)):'')+(x.e?c('דוח הבא',dm(x.e)):''); }
+/* one strip of figures: a figure the stock does not have is left out (no dashes), ADR sits with the rest, and the sector and industry close the strip */
+function qvStats(t){ const s=stockIndex()[t]||{}, r=s.r||{}, x=(SCR||{})[t]||{}, p1=v=>`<span class="${v>=0?'up':'down'}" dir="ltr">${v>0?'+':''}${v.toFixed(1)}%</span>`, c=(l,v)=>`<div><small>${l}</small><b class="num">${v}</b></div>`;
+  return (r.rs!=null?c('RS',r.rs):'')+(r.ytd!=null?c('YTD',p1(r.ytd)):'')+(r.m!=null?c('חודש',p1(r.m)):'')+(s.cap?c('שווי שוק','$'+esc(s.cap)):'')+(r.hi!=null?c('מהשיא',p1(r.hi)):'')+(x.pe!=null?c('P/E',x.pe.toFixed(1)):'')+(r.adr!=null?c('ADR',r.adr.toFixed(1)+'%'):'')+(x.e?c('דוח הבא',dm(x.e)):'')+
+    (s.sec||s.ind?`<div class="q2sx"><small>סקטור · תעשייה</small><span dir="ltr">${s.sec?`<a href="#sector/${encodeURIComponent(s.sec)}">${esc(s.sec)}</a>`:''}${s.sec&&s.ind?' · ':''}${s.ind?`<a href="#ind/${encodeURIComponent(s.ind)}">${esc(s.ind)}</a>`:''}${r.adr!=null?`<i class="q2sa"> · ADR ${r.adr.toFixed(1)}%</i>`:''}</span></div>`:''); }
 /* a fund in the window: the list was opened as funds, or the symbol is a fund and not a stock (a fund link on an index page, a mixed list) */
 const qvIsEtf=t=>QV.etf||(!stockIndex()[t]&&!!etfRow(t));
 function qvShow(){
-  const t=QV.L[QV.i], p=$('qv'); if(!t||!p) return;
+  const t=QV.L[QV.i], p=$('qv'); if(!t||!p) return; qvZoom();
   if(qvIsEtf(t)){ qvShowEtf(t,p); return; }
   const ix=stockIndex(), s=ix[t]||{t,co:t}, r=s.r||{}, L=liveQ(t), px=L?L[0]:null, d=L&&liveOn()?L[1]:r.d, x=(SCR||{})[t]||{};
   const pc=v=>v==null?'—':`<span class="${v>=0?'up':'down'}" dir="ltr">${v>0?'+':''}${v.toFixed(2)}%</span>`;
   const tile=(l,v)=>`<div><small>${l}</small><b class="num">${v}</b></div>`, n=QV.L.length;
   p.innerHTML=`<div class="q2h">
-      <div class="q2id"><span class="q2lg" aria-hidden="true">${esc(t.slice(0,4))}</span><div><span class="q2tk" dir="ltr"><b class="num">${esc(t)}</b>${n>1?`<span class="q2pos num">${QV.i+1}/${n}</span>`:''}<button class="q2cp" data-qclip="${esc(t)}" title="העתק סימול והוסף לרשימות" aria-label="העתק סימול">⧉</button></span><small dir="auto">${esc(s.co||'')}</small></div></div>
+      <div class="q2id"><span class="q2lg" aria-hidden="true">${esc(t.slice(0,4))}</span><div><div class="q2nm"><span class="q2tk" dir="ltr"><b class="num">${esc(t)}</b><button class="q2cp" data-qclip="${esc(t)}" title="העתק סימול והוסף לרשימות" aria-label="העתק סימול">⧉</button></span><small dir="auto">${esc(s.co||'')}</small></div><span class="q2sub">${n>1?`<bdi class="num">${QV.i+1}</bdi> מתוך <bdi class="num">${n}</bdi> ברשימה · `:''}<span class="ocCl"></span></span></div></div>
       <div class="q2px" id="qvPx">${qvPx(t)}</div>
       <span class="q2ic">${n>1?`<button data-qn="-1" aria-label="המניה הקודמת" ${QV.i?'':'disabled'}>›</button><button data-qn="1" aria-label="המניה הבאה" ${QV.i<n-1?'':'disabled'}>‹</button>`:''}${watchBtn(t)}<button class="qvx" aria-label="סגירה">✕</button></span></div>
-    <div class="q2tg">${s.sec?`<a href="#sector/${encodeURIComponent(s.sec)}"><bdi>${esc(s.sec)}</bdi></a>`:''}${s.ind?`<a href="#ind/${encodeURIComponent(s.ind)}"><bdi>${esc(s.ind)}</bdi></a>`:''}${r.adr!=null?`<span>ADR <b class="num">${r.adr.toFixed(1)}%</b></span>`:''}</div>
+    <div class="q2st" id="qvSt">${qvStats(t)}</div>
     <p class="q2d" id="qvDesc" dir="rtl">${esc(((SDET[t]||{}).p||{}).desc||'')}</p>
     <div class="q2tb qvtabs" role="tablist"><button data-qt="ch">גרף</button><button data-qt="rp">פיננסים</button><button data-qt="nw">חדשות</button></div>
-    <div class="q2st" id="qvSt">${qvStats(t)}</div>
     <div class="qvb" id="qvBody"></div>
     <div class="q2f"><span>מידע בלבד, לא ייעוץ השקעות</span><a class="qvgo" href="#stock/${encodeURIComponent(t)}">לדף המניה המלא ←</a></div>`;
-  qvTab(QV.tab);
+  { const bg=OCPREF.bg, lt=document.documentElement.classList.contains('light'); if(bg&&(ocLum(bg)<.55)===!lt) p.style.setProperty('--panel',bg); else p.style.removeProperty('--panel'); }   /* one surface: a chart background the reader chose is the window's too (while it suits the theme) */
+  qvTab(QV.tab); try{ ocClock(); }catch(e){}
   if(!SDET[t]) loadDet(t).then(d=>{ const el=$('qvDesc'); if(el&&QV.L[QV.i]===t) el.textContent=((d||{}).p||{}).desc||''; });
 }
 /* ETF ID card: the same floating window, with the fund's chart, returns and top holdings */
@@ -462,7 +465,7 @@ function qvTabEtf(k,t){ QV.tab=k; const p=$('qv'), box=$('qvBody'), r=etfRow(t);
 function qvOpen(t,list,etf){
   if(!etf&&!stockIndex()[t]&&!etfRow(t)){ location.hash='#stock/'+encodeURIComponent(t); return; }   /* the window has no header for it (an index fund like SPY, a sector fund, an index, crypto): its full page opens */
   let p=$('qv'); if(!p){ p=document.createElement('aside'); p.id='qv'; p.setAttribute('role','dialog'); p.setAttribute('aria-modal','true'); p.setAttribute('aria-label','תצוגה מהירה'); document.body.appendChild(p); const bg=document.createElement('div'); bg.id='qvBg'; document.body.appendChild(bg); bg.addEventListener('click',qvClose); }
-  QV.L=(list&&list.length?list:[t]).filter(x=>x===t||etf||stockIndex()[x]||etfRow(x)); QV.i=Math.max(0,QV.L.indexOf(t));   /* ‹ › skip what the window cannot show */ QV.tab='ch'; QV.etf=!!etf;
+  QV.L=(list&&list.length?list:[t]).filter(x=>x===t||etf||stockIndex()[x]||etfRow(x)); QV.i=Math.max(0,QV.L.indexOf(t));   /* ‹ › skip what the window cannot show */ QV.tab='ch'; QV.etf=!!etf; QV.n=126;
   qvShow(); p.classList.add('on'); $('qvBg').classList.add('on'); document.body.classList.add('qvon'); qvNear();
 }
 function qvFrom(el,sel,tk){   /* the list around the clicked stock (its table / list / section) becomes the ‹ › sequence */
