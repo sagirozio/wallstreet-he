@@ -133622,6 +133622,48 @@
  },
  "news": [
   {
+   "id": "2026-12-21-aglt-btig-ces",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "AGLT"
+   ],
+   "tag": "רובוטיקה",
+   "tone": "pos",
+   "title": "Agility Robotics עולה בכ-9%–12%, בהמשך לזינוק של כ-30% בחמישה ימים",
+   "body": "לפי GuruFocus, העלייה נקשרת לתוכנית להציג את הרובוט ההומנואידי Digit 5 בתערוכת CES 2027 ולהמלצת Buy של BTIG; ביום ראשון אמרה החברה שהיא מתכננת משלוחים ראשונים של Digit 5 במחצית הראשונה של 2027, עם הזמנות מחייבות בכ-$300 מיליון. המניה עלתה כמעט 97% בחודש האחרון.",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9266058/aglt-stock-jumps-9-on-digit-5-ces-2027-plans",
+   "time": "18:01"
+  },
+  {
+   "id": "2026-12-21-dal-berkshire",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "DAL"
+   ],
+   "tag": "אחזקות",
+   "tone": "pos",
+   "title": "Berkshire Hathaway הגדילה את אחזקתה ב-Delta מעל 10%; המניה עלתה לפני הפתיחה",
+   "body": "לפי דיווח ל-SEC מיום שישי, Berkshire קנתה 3.8 מיליון מניות Delta Air Lines בין רביעי לשישי, בממוצע $80.83 למניה (כ-$308 מיליון), ומחזיקה כעת 69.6 מיליון מניות, כ-10.6% מהחברה ($5.68 מיליארד). המניה עלתה כ-1.7% לפני הפתיחה.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/delta-shares-rise-berkshire-spends-145622520.html",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-21-trump-3pt-cut",
+   "date": "2026-12-21",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ב-Truth Social: הורדת ריבית של 3 נקודות אחוז תניב $20 טריליון בעשור",
+   "body": "בפוסט ב-Truth Social במוצאי יום ראשון טען הנשיא טראמפ שהורדת הריבית בשלוש נקודות אחוז תניב לארה״ב תועלת של כ-$20 טריליון בעשור הקרוב, בלי לפרט חישוב, לפי Seeking Alpha.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade",
+   "time": "00:15"
+  },
+  {
    "id": "2026-12-21-chip-equipment-house-vote",
    "date": "2026-12-21",
    "t": [
