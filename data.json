@@ -47181,7 +47181,7 @@
   }
  ],
  "overview": {
-  "asOf": "21.12.2026 · 16:10",
+  "asOf": "21.12.2026 · 16:40",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47245,9 +47245,9 @@
     "t": "חוזי המניות בארה״ב עולים לפני הפתיחה: Nvidia ו-Alphabet עולות כ-3% אחרי ש-Citadel Securities הפכה אופטימית לגבי AI ואחרי השקת Gemini Helium; FedWatch מתמחר כ-83% סיכוי להעלאת ריבית בינואר."
    },
    {
-    "h": "Mineralys, X-Energy ו-XPeng בולטות לפני הפתיחה",
+    "h": "X-Energy, AST SpaceMobile ו-Mineralys בולטות",
     "tone": "pos",
-    "t": "X-Energy עולה בכ-17% אחרי הסכם עם Amazon ו-Vistra על עד 12 כורים קטנים, Mineralys בכ-11% אחרי אישור ה-FDA לתרופה ללחץ דם Lohypto, ו-XPeng בכ-9% אחרי דיווח על הפרדת יחידת השבבים שלה."
+    "t": "AST SpaceMobile עולה בכ-18% בהמשך לניסוי FirstNet עם AT&T, Mineralys בכ-17% אחרי אישור ה-FDA ל-Lohypto, X-Energy בכ-16% אחרי ההסכם עם Amazon ו-Vistra על עד 12 כורים קטנים, ו-Ondas בכ-11% אחרי חוזה נגד רחפנים מהצבא."
    },
    {
     "h": "היום: הצבעה על חוקי ייצוא השבבים",
@@ -47334,7 +47334,7 @@
    "from": 18.21,
    "note": "המדד ירד ל-17.39 מ-20.38 ביום חמישי ומ-25.40 ביום שלישי, לפי The Company Chronicle; ביום שישי שעבר, 11.12, הוא נסגר ב-23.25 לפי ad-hoc-news. ב-2.12 הוא נסגר לפי FRED ב-18.21."
   },
-  "rev": 202612211610,
+  "rev": 202612211640,
   "market": {
    "note": "סגירה ביום שישי, 18.12.2026: יום עליות שלישי ברציפות ביום פקיעת אופציות רבעונית. בסיכום שבועי ה-S&P 500 עלה ב-3.3%, הנאסד״ק ב-5.5% והדאו ב-1.2%. מניות הסייבר הובילו (CIBR עלתה ב-4.3%), מדד השבבים SOX כמעט ללא שינוי (0.14%+), Nvidia עלתה ב-2.5% ו-Micron ירדה ב-6.2%. תשואת ה-10 שנים 4.98%, הנפט WTI סביב $81 והזהב ירד בכ-1.7%. לפי AP ו-The Company Chronicle.",
    "idx": [
@@ -133621,6 +133621,36 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-21-asts-firstnet-premarket",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "ASTS"
+   ],
+   "tag": "לוויין",
+   "tone": "pos",
+   "title": "AST SpaceMobile מזנקת בכ-18% לפני הפתיחה, בהמשך לעלייה בעקבות ניסוי FirstNet",
+   "body": "המניה ממשיכה את העלייה של 8.3% ביום שישי, מאז ש-AST SpaceMobile ו-AT&T הודיעו ב-16.12 על שיחות קול ונתונים חיות שעברו בין רשת FirstNet ללווייני BlueBird. לפי Unusual Whales, המניה עדיין נמוכה ב-61% מתחילת השנה.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/ast-spacemobile-stock-premarket-gain-firstnet-handoff-2026-12-21",
+   "time": "16:02"
+  },
+  {
+   "id": "2026-12-21-onds-army-premarket",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "ONDS"
+   ],
+   "tag": "ביטחון",
+   "tone": "pos",
+   "title": "Ondas עולה בכ-11% לפני הפתיחה, בהמשך לחוזה נגד רחפנים מצבא ארה״ב",
+   "body": "לפי Benzinga, העלייה באה אחרי שיחידת DZYNE של Ondas זכתה בשבוע שעבר בחוזה מסגרת של צבא ארה״ב בהיקף של עד $500 מיליון למערכות נגד רחפנים; ההזמנה הראשונה בחוזה היא כ-$866 אלף.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64330941/whats-going-on-with-ondas-stock-monday-2",
+   "time": "13:38"
+  },
   {
    "id": "2026-12-21-fedwatch-jan-hike-83",
    "date": "2026-12-21",
