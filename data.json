@@ -137378,6 +137378,66 @@
  },
  "news": [
   {
+   "id": "2026-12-22-orcl-slide",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "ORCL"
+   ],
+   "tag": "ענן",
+   "tone": "neg",
+   "title": "Oracle יורדת כ-3.9% על רקע עיכוב בצנרת הגז לאתר Project Jupiter ודאגות סביב OpenAI",
+   "body": "לפי Investing.com, המניה ירדה באמצע המסחר ל-$116.29. האתר מציין שצנרת הגז הטבעי למרכז הנתונים Project Jupiter בניו מקסיקו צפויה לפעול רק במאי 2027, כתשעה חודשים אחרי המועד המקורי, ומזכיר דיווחים ש-OpenAI מפספסת את יעדי ההכנסות שלה ואת האזהרות של מייקל ברי לגבי ההתקשרות של Oracle עם OpenAI.",
+   "src": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5100705",
+   "time": "19:09"
+  },
+  {
+   "id": "2026-12-22-glxy-drop",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "GLXY"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "Galaxy Digital יורדת כ-10% אחרי פסק דין של $100 מיליון לטובת BitGo וחיתוך יעד ב-Cantor",
+   "body": "בית המשפט לענייני חברות בדלאוור קבע ש-Galaxy הפרה שלא כדין את הסכם המיזוג עם BitGo בהיקף $1.2 מיליארד וחייב אותה לשלם $100 מיליון פיצויים בתוספת ריבית. בנוסף, Cantor Fitzgerald הורידה את מחיר היעד ל-Galaxy ל-$16 מ-$30 והשאירה את המלצת Overweight.",
+   "src": "The Block / MarketBeat",
+   "url": "https://theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+   "time": "18:20"
+  },
+  {
+   "id": "2026-12-22-cbrs-drop",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "CBRS"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Cerebras יורדת כ-11% עם מכירות מניות השבבים סביב חוק ייצוא השבבים",
+   "body": "לפי GuruFocus, הירידה נובעת מגל מכירות חדש במניות הטכנולוגיה והשבבים על רקע הדיווחים על מדיניות ייצוא השבבים המתקדמים; לפני הירידה עלתה המניה כ-11% בחמישה ימים וכ-71% בחודש האחרון.",
+   "src": "GuruFocus",
+   "url": "https://gurufocus.com/news/9267850/cbrs-stock-falls-8-on-chip-export-policy-concerns",
+   "time": "18:00"
+  },
+  {
+   "id": "2026-12-22-iren-drop",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "IREN"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "IREN יורדת כ-10% על רקע חששות מימון ועיכוב ביעד ההכנסות בענן ה-AI",
+   "body": "לפי Longbridge, המשקיעים מודאגים מהמימון הנוסף של כ-$6 מיליארד שהחברה עוד צריכה לתשתיות AI ומדחיית היעד להכנסות שנתיות של $4 מיליארד ל-31 בינואר 2027, ואולי לסוף פברואר; הירידה מגיעה יחד עם ירידה רחבה במניות הטכנולוגיה, יום אחרי ש-Cantor הורידה את מחיר היעד ל-$24 מ-$47.",
+   "src": "Longbridge / TokenPost",
+   "url": "https://longbridge.com/en/news/309507861",
+   "time": "17:58"
+  },
+  {
    "id": "2026-12-22-snps-chip-bill-selloff",
    "date": "2026-12-22",
    "k": "stock",
