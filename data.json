@@ -133535,6 +133535,21 @@
  },
  "news": [
   {
+   "id": "2026-12-22-china-mofcom-chip-bill-countermeasures",
+   "date": "2026-12-22",
+   "t": [
+    "NVDA",
+    "ASML"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "משרד המסחר של סין מאיים ב״צעדי נגד נחרצים״ אחרי אישור חוק השבבים בבית הנבחרים",
+   "body": "לפי Dow Jones, משרד המסחר הסיני אמר ביום שלישי שהחוק שאושר בבית הנבחרים 331–0 ״מותח את מושג הביטחון הלאומי ומשבש קשות את הסחר העולמי״, וסין תנקוט ״צעדי נגד נחרצים״ אם ארה״ב תמשיך בדרכה. לפי ה-Financial Times, הוועדה הלאומית לפיתוח ורפורמה של סין דרשה בשבוע שעבר מ-ChangXin Memory ו-Yangtze Memory לדווח על מלאי מכונות ה-DUV וחלקי החילוף שלהן; Reuters ציינה שלא הצליחה לאמת את הדיווח. הפסקת האש בסחר בין ארה״ב לסין פוקעת ב-10 בינואר.",
+   "src": "MarketScreener (Dow Jones)",
+   "url": "https://www.marketscreener.com/news/china-threatens-to-retaliate-against-u-s-export-controls-ce7850d3df89f226",
+   "time": "08:15"
+  },
+  {
    "id": "2026-12-21-dkng-california-suit",
    "date": "2026-12-21",
    "k": "stock",
