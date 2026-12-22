@@ -133563,6 +133563,408 @@
  },
  "news": [
   {
+   "id": "2026-12-22-us-futures-mixed-nasdaq-down",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים בארה״ב מעורבים: הנאסד״ק יורד כ-1%, הדאו עולה",
+   "body": "לפי SquawkNews, נכון ל-10:15 שעון ישראל החוזים על הנאסד״ק ירדו 0.99% ועל ה-S&P 500 ירדו 0.24%, בעוד החוזים על הדאו עלו 0.26% והראסל 2000 ירד 0.09%. ב-02:15 שעון ישראל עוד נסחרו כל המדדים בעליות קלות של כ-0.1%; הירידה בנאסד״ק התרחבה במהלך המסחר באסיה, שבו מניות השבבים ירדו על רקע חוק הגבלות הייצוא.",
+   "src": "SquawkNews",
+   "url": "https://squawknews.com/brief/livecast/2026-12-22",
+   "time": "10:15"
+  },
+  {
+   "id": "2026-12-22-europe-open-banks-up-tech-down",
+   "date": "2026-12-22",
+   "t": [
+    "ASML"
+   ],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה עולה בהובלת הבנקים; מניות הטכנולוגיה והשבבים יורדות",
+   "body": "ה-STOXX 600 עלה 0.62% ל-651.14 נקודות. מדד הבנקים עלה 1.3% (Société Générale ב-1.8%) ומניות התעופה והביטחון כ-1%, ומנגד מדד הטכנולוגיה ירד 1.1% ו-ASML, ‏Aixtron ו-BE Semiconductor ירדו כל אחת כמעט 3%. Reckitt צנחה 6.7%.",
+   "src": "IUX / Reuters",
+   "url": "https://www.iux24.com/news/european-shares-rise-as-banks-and-defence-stocks-advance-while-tech-lags-behind-20261222/",
+   "time": "10:22"
+  },
+  {
+   "id": "2026-12-22-oil-flat-saudi-supply-hormuz",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט כמעט ללא שינוי: עליית ההיצע הסעודי מקזזת את סיכוני השיט",
+   "body": "לפי Reuters, ב-06:44 שעון ישראל הברנט ירד 12 סנט ל-$90.49 לחבית ו-WTI ירד 16 סנט ל-$81.51. יצוא הנפט הגולמי של סעודיה עלה ב-16.5% באוקטובר ל-6.27 מיליון חביות ביום, הגבוה מאז פברואר, ומנגד ספינת צובר ומכלית נפגעו מקליעים במצר הורמוז.",
+   "src": "Business Recorder / Reuters",
+   "url": "https://brecorder.com/news/40454754/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks",
+   "time": "06:50"
+  },
+  {
+   "id": "2026-12-22-state-dept-saudi-missile-warning-12b",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "מחלקת המדינה אישרה מכירה אפשרית של מערכת התרעה מטילים ותקשורת לוויינית לסעודיה בכ-$12 מיליארד",
+   "body": "לפי Investing.com, העסקה כוללת לווייני התרעה מפני טילים בליסטיים, תחנות קרקע לשליטה בלוויינים וציוד אבטחת תקשורת; הקונגרס קיבל הודעה ב-18 בדצמבר. מחלקת המדינה ציינה שהקבלן הראשי ייבחר במכרז תחרותי, ולכן לא נמסר שם של חברה.",
+   "src": "Investing.com",
+   "url": "https://za.investing.com/news/stock-market-news/us-approves-12b-missile-warning-system-sale-to-saudi-arabia-93CH-4639854",
+   "time": "07:24"
+  },
+  {
+   "id": "2026-12-22-white-house-silent-chip-export-bill",
+   "date": "2026-12-22",
+   "t": [
+    "NVDA",
+    "ASML"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "הבית הלבן טרם אמר אם טראמפ יחתום על חוק הגבלות ייצוא השבבים",
+   "body": "לפי Nacionale, הבית הלבן לא השיב לשאלות ABC News, ולפי Semafor הממשל תומך בחלקים מחבילת החוקים ומתנגד לאחרים: גורמים הזהירו שחוק MATCH עלול לפגוע ביפן ובהולנד וכינו את דרישות המעקב בחוק AI OVERWATCH ״רחבות מדי״. לפי החוקה לנשיא יש 10 ימים, לא כולל ימי ראשון, לחתום או להחזיר את החוק מרגע שיוגש לו; החוק עבר בבית הנבחרים 331–0.",
+   "src": "Nacionale / Semafor",
+   "url": "https://www.nacionale.com/en/articles/will-trump-sign-chip-export-control-bill-house-passes-331-0-nvidia-what-happens-next",
+   "time": "03:27"
+  },
+  {
+   "id": "2026-12-22-doe-dpa-refineries-delek-pbf",
+   "date": "2026-12-22",
+   "t": [
+    "PBF",
+    "DK"
+   ],
+   "tag": "ממשל",
+   "tone": "pos",
+   "title": "משרד האנרגיה יממן הרחבת שבעה בתי זיקוק של PBF ו-Delek מכספי חוק ייצור הביטחון",
+   "body": "לפי Reuters, PBF Energy תקבל $15.3 מיליון לבתי הזיקוק Chalmette,‏ Torrance ו-Paulsboro, ו-Delek US כ-$10.9 מיליון לבתי הזיקוק Big Spring,‏ El Dorado,‏ Tyler ו-Krotz Springs, בסך הכל כ-$26 מיליון. לבתי הזיקוק יוזרמו גם $104 מיליון ממימון פרטי.",
+   "src": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/delek-pbf-refineries-26-million-230639912.html",
+   "time": "01:06"
+  },
+  {
+   "id": "2026-12-22-commerce-rule-china-remote-compute",
+   "date": "2026-12-22",
+   "t": [
+    "NVDA",
+    "ORCL",
+    "MSFT"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "Bloomberg: משרד המסחר מסיים כלל שיחסום גישה סינית מרחוק לכוח מחשוב בארה״ב",
+   "body": "לפי הדיווח, טיוטת הכלל ״Restricting Foreign Country of Concern Access to U.S. Data Centers״ הועברה לבחינת הבית הלבן ב-16 בדצמבר, ושר המסחר לוטניק אמר לסנאטורים שהוא צפוי להתפרסם בתוך כשבועיים. הכלל נועד לסגור פרצה שמאפשרת לחברות סיניות לשכור שבבי Nvidia מתקדמים במרכזי נתונים בארה״ב; Oracle ו-Microsoft הוזכרו כספקיות ענן שהשכירו כוח מחשוב ללקוחות סיניים.",
+   "src": "Bloomberg (via TLDR Daily News)",
+   "url": "https://tldrdailynews.com/news/business/technology-and-policy/commerce-to-finalize-rule-blocking-chinese-firms-from-us-cloud-access-twpsodcskq",
+   "time": "05:54"
+  },
+  {
+   "id": "2026-12-22-trump-eisenkot-meeting-today",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ייפגש היום במאר-א-לאגו עם ראש ממשלת ישראל איזנקוט; איראן בראש סדר היום",
+   "body": "לפי לוח הזמנים של הבית הלבן שפרסמה Mace News, הפגישה נקבעה ל-17:00 שעון החוף המזרחי (24:00 בישראל), אחרי תדריך מודיעין ב-15:30. לפי Newsquawk, איראן צפויה להיות הנושא המרכזי; ביום שני כתב טראמפ ב-Truth Social כי ארה״ב ״עומדת לנצח במלחמה עם איראן״.",
+   "src": "Mace News (TradingView) / Newsquawk",
+   "url": "https://www.tradingview.com/news/macenews:f0b5fb618094b:0-tuesday-sunday-white-house-schedule-florida-president-trump-wednesday-meets-with-the-new-prime-minister-of-israel/",
+   "time": "09:07"
+  },
+  {
+   "id": "2026-12-22-today-consumer-confidence-20y-auction",
+   "date": "2026-12-22",
+   "t": [
+    "PAYX",
+    "KBH"
+   ],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "היום: אמון הצרכנים של ה-Conference Board ומכרז אג״ח ל-20 שנה",
+   "body": "ב-17:00 שעון ישראל יתפרסם מדד אמון הצרכנים לדצמבר, עם צפי ל-101.5 אחרי 103.3 בנובמבר, וב-20:00 יתקיים מכרז אג״ח ל-20 שנה כשהתשואות מעל 5%. Paychex מדווחת לפני הפתיחה ו-KB Home אחרי הסגירה.",
+   "src": "AktienCheck",
+   "url": "https://aktiencheck.de/en/artikel/wallstreet-morning-briefing-22-12-2026",
+   "time": "06:46"
+  },
+  {
+   "id": "2026-12-22-uk-gdp-q3-revised-down",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neg",
+   "title": "בריטניה: הצמיחה ברבעון השלישי תוקנה כלפי מטה ל-0.6%",
+   "body": "לפי האומדן הסופי, התמ״ג הבריטי צמח ב-0.6% ברבעון השלישי לעומת הרבעון הקודם, לעומת 0.7% באומדן הראשוני ובצפי בסקר Reuters. בהשוואה שנתית הצמיחה תוקנה ל-1.8% מ-1.9%.",
+   "src": "SquawkNews",
+   "url": "https://squawknews.com/brief/livecast/2026-12-22",
+   "time": "09:05"
+  },
+  {
+   "id": "2026-12-22-dollar-106-rate-hike-pricing",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neg",
+   "title": "הדולר סביב 106.2; השווקים מתמחרים 61 נקודות בסיס של העלאות ריבית עד ספטמבר 2027",
+   "body": "לפי Newsquawk, מדד הדולר עלה 0.1% ל-106.24 והדולר-ין ירד 0.1% ל-161.56, על רקע חשש מהתערבות של יפן. בשוק מתמחרים העלאות ריבית של הפד בהיקף 61 נקודות בסיס עד ספטמבר 2027, לעומת 57.5 ביום שישי; תשואת ה-10 שנים עומדת על 5.01%.",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---22nd-december-2026",
+   "time": "08:10"
+  },
+  {
+   "id": "2026-12-22-sap-pigment",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "SAP"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "SAP נכנסה למשא ומתן בלעדי לרכישת Pigment",
+   "body": "SAP ובעלי המניות של Pigment, פלטפורמת תכנון ארגוני מבוססת AI, נכנסו למגעים בלעדיים לרכישה; התנאים לא פורסמו. לפי SAP, Pigment תהפוך לפלטפורמת התכנון המועדפת שלה, והשלמת העסקה צפויה במחצית הראשונה של 2027, בכפוף לאישורים.",
+   "src": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+   "time": "09:30"
+  },
+  {
+   "id": "2026-12-22-ctsh-panw-prisma-airs",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "CTSH"
+   ],
+   "tag": "סייבר",
+   "tone": "neu",
+   "title": "Cognizant מרחיבה את שיתוף הפעולה עם Palo Alto Networks לאבטחת AI",
+   "body": "Cognizant הוסיפה את Prisma AIRS של Palo Alto Networks לשירותי ה-Secure AI שלה; השותפות, שהחלה ב-2024 באבטחת ענן ורשת, מתרחבת לניהול סיכוני AI. מרכז המצוינות של Cognizant בחן את המוצר בשמונה תרחישי שימוש.",
+   "src": "PR Newswire / Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html",
+   "time": "07:00"
+  },
+  {
+   "id": "2026-12-22-lrcx-mizuho-pt-cut",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "LRCX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Mizuho הורידה את מחיר היעד ל-Lam Research ל-$275 מ-$360",
+   "body": "Mizuho שמרה על המלצת Outperform וחתכה את היעד בכ-24%, יום אחרי ש-Lam ירדה בכ-4.6% עם מניות ציוד השבבים לקראת אישור חוק הגבלות הייצוא.",
+   "src": "Price-Target.com / EverHint",
+   "url": "https://price-target.com/weekly/2026-12-21/",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-22-amd-mizuho-pt-620",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "AMD"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Mizuho העלתה את מחיר היעד ל-AMD ל-$620 מ-$610",
+   "body": "Mizuho שמרה על המלצת Outperform והעלתה את היעד בכ-2%. AMD ירדה ביום שני בכ-2.4% עם מניות השבבים לפני ההצבעה על חוק הייצוא.",
+   "src": "Price-Target.com",
+   "url": "https://price-target.com/weekly/2026-12-21/",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-22-uber-truist-pt-94",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "UBER"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Truist הורידה את מחיר היעד ל-Uber ל-$94 מ-$112",
+   "body": "Truist שמרה על המלצת Buy וחתכה את היעד בכ-16%.",
+   "src": "Price-Target.com",
+   "url": "https://price-target.com/weekly/2026-12-21/",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-22-spcx-freedom-initiation",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Freedom Broker החלה לסקר את SpaceX בהמלצת Buy ויעד של $220",
+   "body": "Freedom Broker פתחה בסיקור המניה ביום שני, לפי ריכוז שינויי ההמלצות של Price-Target.com.",
+   "src": "Price-Target.com",
+   "url": "https://price-target.com/weekly/2026-12-21/",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-22-trgp-7b-term-loan",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "TRGP"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Targa חתמה על הלוואה של $7 מיליארד למימון רכישת Kinetik",
+   "body": "לפי דיווח 8-K, מדובר בהלוואה לא מובטחת שתימשך בבת אחת ביום השלמת המיזוג עם Kinetik, ותשמש לתשלום החלק במזומן, לפירעון חובות Kinetik ולעמלות. במקביל הוגדלה מסגרת האשראי המתחדשת של Targa ל-$4 מיליארד מ-$3.5 מיליארד; Citibank ו-Bank of America הם הסוכנים המנהלים.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526503758/d160598d8k.htm",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-22-asml-europe-drop-chip-bill",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "ASML יורדת בכ-3% באמסטרדם אחרי אישור חוק הייצוא בקונגרס",
+   "body": "ASML,‏ Aixtron ו-BE Semiconductor ירדו כל אחת כמעט 3% בפתיחת המסחר באירופה, ומדד הטכנולוגיה האירופי ירד 1.1%. החוק שעבר בבית הנבחרים לוחץ על בעלות הברית להגביל מכירת ציוד שבבים לסין.",
+   "src": "IUX / Reuters",
+   "url": "https://www.iux24.com/news/european-shares-rise-as-banks-and-defence-stocks-advance-while-tech-lags-behind-20261222/",
+   "time": "10:22"
+  },
+  {
+   "id": "2026-12-21-crbg-eqh-merger-approvals",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "CRBG"
+   ],
+   "tag": "עסקאות",
+   "tone": "pos",
+   "title": "Corebridge ו-Equitable קיבלו את כל האישורים למיזוג; ההשלמה צפויה ב-1 בינואר",
+   "body": "המיזוג במניות צפוי להיסגר ב-1 בינואר 2027, וחברת האם החדשה, Equitable Financial, צפויה להתחיל להיסחר בבורסת ניו יורק ב-4 בינואר תחת הסימול EQF.",
+   "src": "SEC (Equitable 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001333986/000095014226003343/eh260869028_ex9901.htm",
+   "time": "11:20"
+  },
+  {
+   "id": "2026-12-22-payx-reports-today",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "PAYX"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Paychex מדווחת היום לפני הפתיחה; הצפי לרווח של כ-$1.27–1.28 למניה",
+   "body": "הצפי להכנסות ברבעון השני של שנת הכספים 2027 עומד על כ-$1.62–1.63 מיליארד, לפי Benzinga ו-Gotrade; שיחת הוועידה ב-16:30 שעון ישראל. במסחר המאוחר ביום שני עלתה המניה ב-0.5% ל-$107.96.",
+   "src": "Benzinga / Gotrade",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday",
+   "time": "09:59"
+  },
+  {
+   "id": "2026-12-22-kbh-reports-tonight",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "KBH"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "KB Home מדווחת הערב אחרי הסגירה; הצפי לרווח של $1.22 למניה",
+   "body": "לפי Benzinga, הצפי להכנסות הוא $1.56 מיליארד. במסחר המאוחר ביום שני ירדה המניה ב-0.2% ל-$37.61.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64365819/paychex-kb-home-and-3-stocks-to-watch-heading-into-tuesday",
+   "time": "09:59"
+  },
+  {
+   "id": "2026-12-22-tak-entyvio-pediatric-fda",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "TAK"
+   ],
+   "tag": "ביוטק",
+   "tone": "pos",
+   "title": "ה-FDA אישר את Entyvio של Takeda בעירוי לילדים עם קוליטיס כיבית ו-Crohn's",
+   "body": "האישור חל על Entyvio (vedolizumab) בעירוי תוך-ורידי לטיפול בקוליטיס כיבית ובמחלת Crohn's פעילות בדרגה בינונית עד קשה בילדים, לפי הודעת Takeda.",
+   "src": "Business Wire / StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-21/",
+   "time": "00:29"
+  },
+  {
+   "id": "2026-12-22-cc-igas-itc",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "CC"
+   ],
+   "tag": "משפטי",
+   "tone": "neu",
+   "title": "Chemours פתחה בהליכים נגד iGas בטענה להפרת קניין רוחני בגזי קירור",
+   "body": "Chemours הגישה תלונה לנציבות הסחר הבינלאומי של ארה״ב (ITC) בבקשה למנוע יבוא של מוצרי iGas, כדי להגן על הקניין הרוחני של טכנולוגיית גזי הקירור שלה בארה״ב.",
+   "src": "Business Wire / StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-21/",
+   "time": "00:50"
+  },
+  {
+   "id": "2026-12-22-sols-refrigerant-imports-suit",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "SOLS"
+   ],
+   "tag": "משפטי",
+   "tone": "neu",
+   "title": "Solstice Advanced Materials תובעת לחסום יבוא של גזי קירור שלטענתה מפרים פטנטים",
+   "body": "ההודעה פורסמה ביום שני אחרי הסגירה, באותה שעה שבה הודיעה Chemours על הליכים דומים נגד iGas.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-21/",
+   "time": "00:50"
+  },
+  {
+   "id": "2026-12-22-voyg-nasa-lander-160m",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "VOYG"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "Voyager Technologies זכתה בכ-$160 מיליון ממשימת נחתת ירח נוספת של נאס״א",
+   "body": "החוזה הוא למשימה השנייה של נחתת בקטגוריית 650 ק״ג במסגרת תוכניות CLPS ו-Moon Base של נאס״א. בנפרד הודיעה Voyager שהיא ו-Max Space זכו בחוזה נוסף בתוכנית Moon Base.",
+   "src": "Business Wire / StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-21/",
+   "time": "00:46"
+  },
+  {
+   "id": "2026-12-22-nov-general-counsel-retires",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "NOV"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "NOV: היועץ המשפטי קרייג ויינסטוק יפרוש בסוף השנה",
+   "body": "ויינסטוק, סגן נשיא בכיר, יועץ משפטי ומזכיר החברה, יפרוש מתפקידיו ב-31 בדצמבר 2026; במסגרת השינויים הוזכר ברנט בנואה, כיום סגן היועץ המשפטי.",
+   "src": "GlobeNewswire / StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-21/",
+   "time": "00:30"
+  },
+  {
+   "id": "2026-12-21-sfbs-dividend-16",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "SFBS"
+   ],
+   "tag": "דיבידנד",
+   "tone": "pos",
+   "title": "ServisFirst Bancshares העלתה את הדיבידנד הרבעוני ב-16%",
+   "body": "הבנק האזורי הודיע על ההעלאה ביום שני אחרי סגירת המסחר.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/news/2026-12-21/",
+   "time": "23:15"
+  },
+  {
    "id": "2026-12-22-asia-close-kospi-chips",
    "date": "2026-12-22",
    "t": [],
