@@ -133535,6 +133535,36 @@
  },
  "news": [
   {
+   "id": "2026-12-21-dkng-california-suit",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "DKNG"
+   ],
+   "tag": "משפטי",
+   "tone": "neg",
+   "title": "התובע הכללי של קליפורניה תבע את DraftKings בטענה להפעלת הימורי ספורט לא חוקיים",
+   "body": "רוב בונטה הגיש תביעה בבית המשפט העליון של מחוז סקרמנטו נגד תחרויות הפנטזי היומיות של DraftKings, בטענה שהן הימורים אסורים לפי חוק המדינה; לפי ESPN, התביעה מבקשת צו קבוע שיאסור את התחרויות בקליפורניה, השבת רווחים וקנסות אזרחיים. DraftKings הודיעה שתמשיך לפעול במדינה ותתגונן בתוקף, וטוענת שפנטזי בין משתמשים הוא משחק של מיומנות.",
+   "src": "KCRA / ESPN",
+   "url": "https://www.kcra.com/article/california-ag-bonta-sues-draftkings-sports-betting/74764123",
+   "time": "00:21"
+  },
+  {
+   "id": "2026-12-21-jpm-gsib-surcharge-cap",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "JPM"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "JPMorgan ו-Bank of America ישמרו ב-2027 על תוספת ההון הנוכחית למערכתיים",
+   "body": "לפי הכללים הסופיים של הפד, ה-FDIC וה-OCC, תוספת ההון לבנקים מערכתיים (GSIB) של JPMorgan תישאר ב-4.5% ב-2027 במקום לעלות ל-5.0%, ושל Bank of America ב-3.0% במקום 3.5%; שיטת החישוב החדשה תיכנס לתוקף ב-1 בינואר 2028.",
+   "src": "securities.io / MT Newswires",
+   "url": "https://www.securities.io/fed-caps-jpmorgan-chase-and-bank-of-america-surcharges-for-2027/",
+   "time": "23:16"
+  },
+  {
    "id": "2026-12-21-iff-icahn",
    "date": "2026-12-21",
    "k": "stock",
