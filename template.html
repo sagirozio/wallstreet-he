@@ -222,6 +222,12 @@
   <p class="sub">רשימות של מניות מובילות לפי כללים קבועים, מתעדכנות אחרי כל יום מסחר. מידע בלבד, לא ייעוץ השקעות.</p>
   <div id="mlBody"><div class="empty">טוען…</div></div>
 </section>
+<section id="rotation" data-pg="market">
+  <h2>מפת רוטציה<button class="gq" data-gl="ROTMAP" aria-label="הסבר">?</button></h2>
+  <p class="sub">איפה כל סקטור ותעשייה עומדים מול S&P 500: חוזק ב-3 חודשים מול מומנטום בחודש האחרון, ולאן הם זזו ב-5 השבועות האחרונים. מידע בלבד, לא ייעוץ השקעות.</p>
+  <div class="mltb" id="rmTabs" role="group" aria-label="תצוגה"><button type="button" data-rmv="sec">סקטורים</button><button type="button" data-rmv="ind">תעשיות</button></div>
+  <div id="rmBody"><div class="empty">טוען…</div></div>
+</section>
 <section id="gaps" data-pg="research">
   <h2>קפיצות בווליום</h2>
   <p class="sub">מניות שקפצו בווליום חריג: מה מחזיק עכשיו, ומה קרה אחרי כל קפיצה מ-2017. מידע בלבד, לא ייעוץ השקעות.</p>
@@ -681,7 +687,7 @@ function renderTop(){ $('topGrid').innerHTML=topReports().map(card).join(''); $(
 /* the menu: home + five areas (market = the market today, stocks = finding and reading stocks, research = leaders and jumps, mine = the reader's lists and journal, more = pages opened rarely). ETFs are the third tab of the sectors page and IPOs the second tab of the week calendar, so neither has a menu tab. A page keeps its own section, hash and render; an area only says which pages share one row of tabs.
    Each tab: [hash, label, is it the page on screen (S = {pg, m: market sub, r: reports sub, x: research sub})] */
 const SUBNAV={
-  market:[['#breadth','רוחב שוק',S=>S.pg==='market'&&S.m==='snapshot'],['#sectors','סקטורים ותעשיות',S=>S.pg==='group'||(S.pg==='research'&&!['mlead','funds','gaps'].includes(S.x))],['#macro','מאקרו וריבית',S=>S.pg==='market'&&S.m==='macro'],['#page/news','חדשות',S=>S.pg==='news'],['#upcoming','לוח השבוע',S=>S.pg==='reports'&&(S.r==='upcoming'||S.r==='ipos')]],
+  market:[['#breadth','רוחב שוק',S=>S.pg==='market'&&S.m==='snapshot'],['#sectors','סקטורים ותעשיות',S=>S.pg==='group'||(S.pg==='research'&&!['mlead','funds','gaps'].includes(S.x))],['#macro','מאקרו וריבית',S=>S.pg==='market'&&S.m==='macro'],['#rotation','מפת רוטציה',S=>S.pg==='market'&&S.m==='rotation'],['#page/news','חדשות',S=>S.pg==='news'],['#upcoming','לוח השבוע',S=>S.pg==='reports'&&(S.r==='upcoming'||S.r==='ipos')]],
   stocks:[['#stocksHub','סורק המניות',S=>S.pg==='stocks'],['#reports','מאגר הדוחות',S=>(S.pg==='reports'&&S.r!=='upcoming'&&S.r!=='ipos')||S.pg==='archive'],['#spxEarn','רווחים מול המדד',S=>S.pg==='market'&&S.m==='spxEarn'],['#compare','השוואת גרפים',S=>S.pg==='compare']],
   research:[['#mlead','מובילות ותיקי מעקב',S=>S.pg==='research'&&S.x==='mlead'],['#gaps','קפיצות בווליום',S=>S.pg==='research'&&S.x==='gaps']],
   mine:[['#watch','הרשימות שלי',S=>S.pg==='watch'],['#journal','יומן מסחר',S=>S.pg==='journal']],
@@ -740,6 +746,7 @@ function route(){
   if(pg!=='stock'&&pg!=='group') document.title = PG_TITLE[pg] ? `${PG_TITLE[pg]} | Wallstreeter` : BASE_TITLE;
   if(pg==='gloss'){ renderGloss(); if(h.startsWith('#glossary/')){ CURPG=pg; document.body.dataset.pg=pg; setNavH(); return; } }
   if(pg==='market'&&MSUB==='spxEarn') renderSpxEarn();
+  if(pg==='market'&&MSUB==='rotation') renderRotMap();
   if(pg==='research'&&XSUB==='etfs') renderEtfs();
   if(pg==='research'&&XSUB==='mlead') renderMlead();
   if(pg==='research'&&XSUB==='gaps') renderGaps();
@@ -800,7 +807,7 @@ function setNavH(){ const n=$('navbar'); if(n) document.documentElement.style.se
 const SD_MQ=matchMedia('(min-width:1200px)');
 const SD_IC={'#':'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>','#breadth':'<path d="M5 20v-9M10 20V5M15 20v-7M20 20V8"/>',
   '#sectors':'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
-  '#macro':'<path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>','#upcoming':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  '#rotation':'<path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/><circle cx="12" cy="12" r="1.6"/>','#macro':'<path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>','#upcoming':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
   '#page/news':'<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/>','#stocksHub':'<path d="M3 5h18l-7 8v6l-4-2v-4z"/>','#mlead':'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
   '#gaps':'<path d="M13 3 5 13h6l-1 8 8-10h-6z"/>','#compare':'<path d="M3 15l5-5 4 3 9-9"/><path d="M3 20l6-3 5 1 7-5" opacity=".55"/>','#reports':'<path d="M7 3h8l4 4v14H7z"/><path d="M10 12h6M10 16h6"/>','#funds':'<path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',
   '#spxEarn':'<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.6A9 9 0 0 1 20.4 9H15z"/>','#evidence':'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>','#watch':'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>','#journal':'<path d="M6 3h11a2 2 0 0 1 2 2v16H8a2 2 0 0 1-2-2z"/><path d="M6 19a2 2 0 0 1 2-2h11M10 8h5M10 12h5"/>'};
@@ -1008,6 +1015,7 @@ $('gqRes').addEventListener('click',e=>{ const a=e.target.closest('a'); if(a){ e
 $('gq').addEventListener('blur',()=>setTimeout(()=>$('gqRes').classList.add('hidden'),150));
 
 //#include src/hub.js
+//#include src/rotmap.js
 /* ---------- thematic ETFs (מחקר → תעודות סל) ---------- */
 const ETF={g:'',sort:'m',dir:-1,open:new Set()};
 /* ---------- hover preview (mouse only): the pointer rests on a stock's symbol anywhere on the site -> a small card with the last 6 months as candles, the price and the day's change.
@@ -2607,6 +2615,8 @@ document.addEventListener('mouseover',e=>{ const c=e.target.closest&&e.target.cl
   box.classList.toggle('hl',k!=null); box.querySelectorAll('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===k)); });
 /* ---------- glossary: "?" buttons open a short explanation ---------- */
 const GLOSS={
+STAGE:['שלבים (Stage Analysis)','שיטה שמחלקת את חיי המניה לארבעה שלבים לפי ממוצע 30 שבועות (הממוצע של 30 הסגירות השבועיות האחרונות). שלב 1, בסיס: אחרי ירידה הממוצע מתיישר. שלב 2, מגמת עלייה: המחיר מעל ממוצע עולה. שלב 3, פסגה: אחרי עלייה הממוצע מתיישר, או שהמחיר יורד מתחתיו. שלב 4, מגמת ירידה: המחיר מתחת לממוצע יורד. כך זה מחושב באתר: ממוצע "עולה" = עלה 1% ומעלה ב-4 שבועות, "יורד" = ירד 1% ומעלה. כל מצב אחר הוא שלב 1 אם השלב הברור האחרון היה 4, ושלב 3 אם הוא היה 2. הסף של 1% הוא בחירה של האתר: בשיטה המקורית השלב נקבע בעין. מניה עם פחות מ-34 שבועות מסחר לא מסווגת. הסיווג מתאר את העבר ואינו חוזה את ההמשך.'],
+ROTMAP:['מפת רוטציה','גרף שמראה איפה כל סקטור ותעשייה עומדים מול מדד S&P 500. הציר האופקי: תשואת 3 חודשים (63 ימי מסחר) פחות תשואת המדד, בנקודות אחוז. הציר האנכי: אותו חישוב לחודש האחרון (21 ימי מסחר). מובילים = חזקים מהמדד בשתי התקופות. נחלשים = חזקים ב-3 חודשים וחלשים בחודש האחרון. חלשים = חלשים בשתי התקופות. משתפרים = חלשים ב-3 חודשים וחזקים בחודש האחרון. הזנב מראה איפה הנקודה הייתה כל 5 ימי מסחר, 5 שבועות אחורה. סקטור נמדד לפי קרן הסל שלו, תעשייה לפי חציון המניות שלה באתר. המפה מתארת את העבר ואינה חוזה את ההמשך.'],
   RS:['RS – חוזק יחסי','דירוג מ-1 עד 99 שמשווה את ביצועי המניה ב-12 החודשים האחרונים למניות מדד S&P 500. 3 החודשים האחרונים נספרים כפול. RS 90 אומר שהמניה חזקה מ-90% ממניות המדד. זה נתון על העבר בלבד: הוא לא חוזה את ההמשך ואינו המלצה. לתעשיות מחושב אותו דירוג, מול אותן מניות.'],
   SCREEN:['סורק מניות','כלי שמסנן את כל המניות באתר לפי תנאים שבוחרים. P/E (מכפיל רווח) = שווי החברה חלקי הרווח הנקי ב-4 הרבעונים האחרונים; ככל שהוא נמוך יותר, משלמים פחות על כל דולר רווח. צמיחה = השינוי בהכנסות ברבעון האחרון לעומת אותו רבעון אשתקד. מהשיא = כמה אחוזים המניה מתחת למחיר הסגירה הגבוה ביותר שלה ב-52 השבועות האחרונים.'],
   ANALYST:['אנליסטים ותחזיות','אנליסטים בבתי השקעות מפרסמים דירוג לכל מניה (קנייה, החזק, מכירה) ותחזית לרווח ולהכנסות ברבעון הבא. הממוצע של התחזיות נקרא קונצנזוס, והשוק משווה אליו את הדוח. הדירוגים נוטים להיות אופטימיים, ולכן שינוי במגמה (יותר או פחות ממליצי קנייה) מעניין יותר מהמספר עצמו.'],
@@ -2718,7 +2728,7 @@ const GLM={
   GUIDE:['r','Guidance'],P_CUP:['p','Cup with Handle'],P_FLAT:['p','Flat Base'],P_DBL:['p','Double Bottom'],P_BRK:['p','Volume Breakout','מחזור ממוצע 2M, ביום הפריצה 5M = ‎+150%','#gaps','קפיצות בווליום'],P_PULL:['p','Pullback to MA'],P_CLIMAX:['p','Climax Top'],P_RSLEAD:['p','RS Line Leading','','#stock/NVDA','גרף מניה › קו RS'],EPSSTREAK:['r','EPS Streak','4 רבעונים ברצף עם צמיחה של 18%, 25%, 31%, 40% = רצף של 4'],EPS4Q:['r','Trailing 4Q EPS growth','‎$8 ב-4 הרבעונים האחרונים מול ‎$6 לפניהם = ‎+33%'],NEXTREP:['r','Next Earnings Date','','#upcoming','לוח השבוע'],YOY:['r','Year over Year','EPS ‎$1.20 לעומת ‎$1.00 לפני שנה = ‎+20%'],BMO:['r','BMO / AMC','','#upcoming','לוח השבוע'],FY:['r','Fiscal Year'],CALL:['r','Earnings Call'],ANALYST:['r','Analysts'],
   F_Q:['f','Quarterly'],F_REVOP:['f','Revenue / Operating Income'],F_GP:['f','Gross Profit / OpEx'],F_NI:['f','Net Income'],F_EPS:['f','Diluted EPS'],MARGIN:['f','Margins','רווח גולמי ‎$40 מהכנסות ‎$100 = שולי רווח גולמי 40%'],F_BAL:['f','Balance Sheet'],FCF:['f','Free Cash Flow'],DEBT:['f','Net Debt'],ROE:['f','Return on Equity','רווח שנתי ‎$20B / הון עצמי ‎$100B = ROE של 20%'],
   PE:['v','P/E','מחיר ‎$100 / EPS שנתי ‎$5 = מכפיל 20'],FPE:['v','Forward P/E'],PS:['v','P/S'],PEG:['v','PEG','מכפיל 30 / צמיחה של 30% בשנה = PEG 1'],DIV:['v','Dividend Yield','דיבידנד ‎$2 בשנה / מחיר ‎$50 = תשואה 4%'],EVEBITDA:['v','EV/EBITDA'],
-  RS:['t','RS Rating','RS 90 = חזקה מ-90% ממניות S&P 500','#themes','טבלת תעשיות'],MA:['t','Moving Average','','#themes','טבלת תעשיות'],HILO:['t','52-week High / Low','','#breadth','רוחב שוק'],OFFHI:['t','Off High','שיא ‎$100, מחיר ‎$80 = ‎-20% מהשיא'],
+  RS:['t','RS Rating','RS 90 = חזקה מ-90% ממניות S&P 500','#themes','טבלת תעשיות'],STAGE:['t','Stage Analysis','שלב 2 = מחיר מעל ממוצע 30 שבועות עולה','#stocksHub','סורק המניות'],ROTMAP:['t','Rotation map','','#rotation','מפת רוטציה'],MA:['t','Moving Average','','#themes','טבלת תעשיות'],HILO:['t','52-week High / Low','','#breadth','רוחב שוק'],OFFHI:['t','Off High','שיא ‎$100, מחיר ‎$80 = ‎-20% מהשיא'],
   BREADTH:['t','Market Breadth','','#breadth','רוחב שוק'],ADV:['t','Advancers / Decliners','','#breadth','רוחב שוק'],MOVE10:['t','10% Movers','','#breadth','רוחב שוק'],CANDLE:['t','Candlestick'],SUPRES:['t','Support / Resistance'],GAP:['t','Gap'],
   SECTOR:['s','Sector / Industry','','#sectors','סקטורים'],ETF:['s','ETF'],SPDR:['s','Sector SPDR','','#sectors','טבלת סקטורים'],CEF:['s','Closed-end Fund'],REIT:['s','REIT'],BDC:['s','BDC'],
   MACRO:['m','Macro','','#macro','מאקרו'],RATE:['m','Fed Funds Rate','','#macro','מאקרו'],FED:['m','FedWatch','','#macro','מאקרו'],CPI:['m','CPI','','#macro','מאקרו'],PPI:['m','PPI'],PCE:['m','PCE'],NFP:['m','Nonfarm Payrolls'],UNEMP:['m','Unemployment Rate'],GDP:['m','GDP'],TNX:['m','10-Year Treasury Yield'],VIX:['m','VIX','','#','עמוד ראשי'],

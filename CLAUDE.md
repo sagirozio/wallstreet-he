@@ -27,6 +27,7 @@ Hebrew research site on US stocks, live at https://wallstreeter.co.il (GitHub Pa
 - Home shows index figures in one place only (`renderIdx`), one change per asset; its sections are ordered by `body[data-mk]` (pre / open / closed).
 - Everything shares one global scope: a name declared twice stops the build. New CSS goes before `main.wrap{min-height:100vh}` in `src/app.css`.
 - `data.json` is the single source of data (written with `indent=1`); `scripts/build.py` derives `index.html`, `assets/`, `core.json`, `s/`, `stock/` and more. Never edit derived files by hand.
+- `scripts/stage.py` (called by `mktx.py` nightly, from the `history` branch): each stock's Stage Analysis stage (`stg` in its figures; a screener filter chip) and the rotation map points (`themes.x.rmap`; page `#rotation`, `src/rotmap.js`). The map counts sessions (21 / 63); the sector table counts calendar months.
 - Data branches: `ohlc` (daily candles, `h/` hourly), `intra` and `live` (quotes during the day), `px`, `history`, `backup`, `lab-data`.
 - Hand-typed numbers, when the site has any, live in `manual.json` as `{what, value, updated, every_days}`; the health check reports overdue ones. (The Israel housing page that used it was removed on 18.12.2026.)
 

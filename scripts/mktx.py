@@ -4,6 +4,7 @@
   sec[<sector>]   = {sp: same sparkline for the sector, a50: % of its stocks above their 50-day average, c50: how many, n: stocks counted}
   (ind[...] has the same n / c50 / a50)
   top5            = {in: industries that entered the top 5 (1-month ranking) in the last 5 sessions, out: those that left}
+  rmap            = rotation map points of the sector ETFs and the industries; every stock's figures also get "stg" (see stage.py)
 Only groups with 3+ stocks are ranked (like the table). Runs after themes.py in the nightly update."""
 import json, pathlib, sys
 import pandas as pd
@@ -170,6 +171,13 @@ try:
     print("leaders: RS-line highs", len(lead.get("rsl", [])), "new RS 90+", len(lead.get("newl", [])))
 except Exception as e:
     print("leaders failed", type(e).__name__, e)
+# Stage Analysis of every stock (-> "stg" in its figures, for the screener) and the rotation map of sectors and industries (-> X["rmap"])
+try:
+    import stage
+    _n = stage.apply(T, X, df, [r_["t"] for r_ in (data.get("sectors") or {}).get("rows", []) if r_.get("t")])
+    print("stages:", _n, "stocks; rotation map:", len(X["rmap"]["sec"]), "sectors,", len(X["rmap"]["ind"]), "industries")
+except Exception as e:
+    print("stage / rotation failed", type(e).__name__, e)
 T["x"] = X; data["themes"] = T
 p.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 print("mktx", X["asOf"], "industries", len(X["ind"]), "ranked", len(rn), "sectors", len(X["sec"]), "top5", X["top5"])

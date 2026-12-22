@@ -48,6 +48,7 @@ const CFD={
   adr:{l:'ADR (טווח יומי ממוצע)',s:'ADR',g:'טכני',u:'%',v:r=>r.adr,pre:[3,4,5,7],q:'adr טווח תנודתיות'},
   ma:{l:'מחיר מול ממוצע נע',s:'ממוצע',g:'טכני',t:'ma',q:'ma sma ממוצע נע ממוצעים'},
   mx:{l:'ממוצע נע מעל ממוצע נע',s:'ממוצע מעל ממוצע',g:'טכני',t:'mx',q:'ma sma ממוצע מעל ממוצע חיתוך ממוצעים cross סדר ממוצעים'},
+  stg:{l:'שלב (Stage Analysis)',s:'שלב',g:'טכני',t:'stg',q:'stage שלב שלבים מגמה בסיס פסגה weinstein ממוצע 30 שבועות'},
   hi:{l:'מרחק מהשיא השנתי',s:'משיא שנתי',g:'טכני',u:'%',v:r=>r.hi,pre:[-3,-5,-10,-25],q:'שיא 52 high'},
   ath:{l:'מרחק משיא כל הזמנים (ATH)',s:'מ-ATH',g:'טכני',u:'%',v:r=>r.ath,pre:[-1,-5,-10,-25],q:'ath שיא כל הזמנים'},
   d:{l:'שינוי יומי',s:'יומי',g:'ביצועים',u:'%',v:r=>r.d,pre:[3,5,10],q:'יומי היום 1d'},
@@ -72,17 +73,19 @@ const CF_PF=['d','w','m','q','h','y','ytd'], CF_PFL=[['d','יום'],['w','שבו
 const CF_GRP=[{keys:CF_PFL,l:'ביצועים (%)',s:'ביצועים',def:'h'},{keys:[['dv10','10 ימים'],['dv','3 חודשים']],l:'מחיר × ווליום ממוצע (מיליון $)',s:'מחיר×ווליום',def:'dv10'},{keys:[['av10','10 ימים'],['av','3 חודשים']],l:'ווליום ממוצע (מיליון מניות)',s:'ווליום ממוצע',def:'av10'}];
 const cfGrp=k=>CF_GRP.find(g=>g.keys.some(x=>x[0]===k));
 const cfHas=k=>Object.values(stockIndex()).some(s=>s.r&&s.r[k]!=null);   /* a period appears once the nightly data has it */   /* performance is one parameter: the period is chosen in its editor */
+const CF_STG=['בסיס אחרי ירידה','מגמת עלייה','פסגה אחרי עלייה','מגמת ירידה'];   /* stages 1-4 (scripts/stage.py) */
 let CF=[];
 let _cfMa=null; const cfMaOk=()=>_cfMa&&_cfMa.length>2?_cfMa:(_cfMa=CF_MA.filter(n=>Object.values(stockIndex()).some(s=>s.r&&s.r['a'+n]!=null)));   /* 20 / 150 appear once the nightly data has them */   /* [{k, op:'gt'|'lt'|'bt', a, b}] or {k:'ma', op:'above'|'below', n} */
 const cfNum=v=>{ const n=parseFloat(String(v).replace(',','.')); return isFinite(n)?n:null; };
 function cfPass(r){ for(const f of CF){ if(f.k==='mx'){ const va=r.rr['a'+f.a], vb=r.rr['a'+f.b]; if(va==null||vb==null||!(va<vb)) return false; continue; }   /* the data holds the price's distance from each average: the average the price is less far above is the higher one */
+    if(f.k==='stg'){ if(r.rr.stg!==f.n) return false; continue; }
     if(f.k==='ma'){ const v=r.rr['a'+f.n]; if(v==null) return false; if(f.op==='above'?v<=0:v>=0) return false; continue; }
     const D=CFD[f.k]; if(!D) continue; const v=D.v(r); if(v==null) return false;
     if(f.op==='gt'&&v<f.a) return false; if(f.op==='lt'&&v>f.a) return false; if(f.op==='bt'&&(v<Math.min(f.a,f.b)||v>Math.max(f.a,f.b))) return false; } return true; }
-function cfTxt(f){ if(f.k==='mx') return ['ממוצעים',`SMA ${f.a} > SMA ${f.b}`]; if(f.k==='ma') return [f.op==='above'?'מחיר מעל':'מחיר מתחת',`SMA ${f.n}`]; const G=cfGrp(f.k), D=G?{...CFD[f.k],s:G.s+' '+((G.keys.find(x=>x[0]===f.k)||[])[1]||'')}:CFD[f.k], u=D.u==='%'?'%':D.u==='$'?'':D.u==='MS'?'M':D.u?D.u:'', p=D.u==='$'?'$':D.u==='B'||D.u==='M'?'$':'', n=x=>p+x+u;
+function cfTxt(f){ if(f.k==='stg') return ['שלב '+f.n,CF_STG[f.n-1]]; if(f.k==='mx') return ['ממוצעים',`SMA ${f.a} > SMA ${f.b}`]; if(f.k==='ma') return [f.op==='above'?'מחיר מעל':'מחיר מתחת',`SMA ${f.n}`]; const G=cfGrp(f.k), D=G?{...CFD[f.k],s:G.s+' '+((G.keys.find(x=>x[0]===f.k)||[])[1]||'')}:CFD[f.k], u=D.u==='%'?'%':D.u==='$'?'':D.u==='MS'?'M':D.u?D.u:'', p=D.u==='$'?'$':D.u==='B'||D.u==='M'?'$':'', n=x=>p+x+u;
   return [D.s, f.op==='gt'?'> '+n(f.a):f.op==='lt'?'< '+n(f.a):n(f.a)+'–'+n(f.b)]; }
-function cfSer(){ return CF.map(f=>f.k==='mx'?`mx.${f.a}.${f.b}`:f.k==='ma'?`ma.${f.op}.${f.n}`:[f.k,f.op,f.a,f.op==='bt'?f.b:''].filter(x=>x!=='').join('.')).join(','); }
-function cfParse(t){ CF=[]; String(t||'').split(',').slice(0,12).forEach(x=>{ const p=x.split('.'); if(p[0]==='mx'){ if(CF_MA.includes(+p[1])&&CF_MA.includes(+p[2])&&+p[1]!==+p[2]) CF.push({k:'mx',a:+p[1],b:+p[2]}); return; } if(p[0]==='ma'){ if((p[1]==='above'||p[1]==='below')&&CF_MA.includes(+p[2])) CF.push({k:'ma',op:p[1],n:+p[2]}); return; }
+function cfSer(){ return CF.map(f=>f.k==='stg'?`stg.${f.n}`:f.k==='mx'?`mx.${f.a}.${f.b}`:f.k==='ma'?`ma.${f.op}.${f.n}`:[f.k,f.op,f.a,f.op==='bt'?f.b:''].filter(x=>x!=='').join('.')).join(','); }
+function cfParse(t){ CF=[]; String(t||'').split(',').slice(0,12).forEach(x=>{ const p=x.split('.'); if(p[0]==='stg'){ if([1,2,3,4].includes(+p[1])) CF.push({k:'stg',n:+p[1]}); return; } if(p[0]==='mx'){ if(CF_MA.includes(+p[1])&&CF_MA.includes(+p[2])&&+p[1]!==+p[2]) CF.push({k:'mx',a:+p[1],b:+p[2]}); return; } if(p[0]==='ma'){ if((p[1]==='above'||p[1]==='below')&&CF_MA.includes(+p[2])) CF.push({k:'ma',op:p[1],n:+p[2]}); return; }
   if(!CFD[p[0]]||!['gt','lt','bt'].includes(p[1])) return; const a=cfNum(p[2]), b=cfNum(p[3]); if(a==null||(p[1]==='bt'&&b==null)) return; CF.push({k:p[0],op:p[1],a,b:p[1]==='bt'?b:undefined}); }); }
 function renderCfRow(){ const R=$('cfRow'); if(!R) return;
   R.innerHTML=CF.map((f,i)=>{ const [k,v]=cfTxt(f); return `<span class="cfc"><button type="button" class="cfe" data-cfe="${i}" aria-label="עריכת מסנן ${esc(k)} ${esc(v)}"><span class="k">${esc(k)}</span> <bdi class="v">${esc(v)}</bdi></button><button type="button" class="cfx" data-cfx="${i}" aria-label="הסרת מסנן ${esc(k)}">×</button></span>`; }).join('')
@@ -103,12 +106,14 @@ function cfOpenList(anchor){ const p=cfPop(); p.onclick=null; p.onkeydown=null; 
     L.innerHTML=h||'<div class="cfg">לא נמצא פרמטר</div>'; };
   I.addEventListener('input',draw); I.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const b=L.querySelector('[data-cfn]'); if(b){ e.preventDefault(); e.stopPropagation(); b.click(); } } });   /* stop here: the same Enter must not also press "apply" in the editor that opens */
   draw(); cfPlace(p,anchor); if(matchMedia('(pointer:fine)').matches) I.focus(); }
-function cfOpenEdit(i,k,anchor){ const p=cfPop(), G=cfGrp(k), isPf=!!G, D0=CFD[k], f=i>=0?CF[i]:k==='mx'?(M=>({k,a:M.includes(10)?10:M[0],b:M.includes(10)&&M.includes(20)?20:M[1]}))(cfMaOk()):(k==='ma'?{k,op:'above',n:50}:{k,op:'gt',a:D0.pre[Math.floor(D0.pre.length/2)]});
+function cfOpenEdit(i,k,anchor){ const p=cfPop(), G=cfGrp(k), isPf=!!G, D0=CFD[k], f=i>=0?CF[i]:k==='mx'?(M=>({k,a:M.includes(10)?10:M[0],b:M.includes(10)&&M.includes(20)?20:M[1]}))(cfMaOk()):k==='stg'?{k,n:2}:(k==='ma'?{k,op:'above',n:50}:{k,op:'gt',a:D0.pre[Math.floor(D0.pre.length/2)]});
   const st={...f}; p.setAttribute('aria-label','הגדרת מסנן '+(G?G.l:D0.l));
   const draw=()=>{ const seg=(name,opts,cur)=>`<div class="cfo" role="group">${opts.map(([v,l])=>`<button type="button" data-${name}="${v}" aria-pressed="${String(cur)===String(v)}" class="${String(cur)===String(v)?'on':''}">${l}</button>`).join('')}</div>`;
     const D=CFD[st.k]||D0;
     p.innerHTML=`<div class="cfh">${esc(G?G.l:D.l)}</div>`+(G?`<div class="cfpl2">טווח זמן</div>`+seg('cfpf',G.keys.filter(x=>CF_PF.includes(x[0])||x[0]===st.k||cfHas(x[0])),st.k):'')+(k==='mx'
       ? `<div class="cfpl2">הממוצע</div>`+seg('cfxa',cfMaOk().map(n=>[n,'SMA '+n]),st.a)+`<div class="cfpl2">נמצא מעל הממוצע</div>`+seg('cfxb',cfMaOk().map(n=>[n,'SMA '+n]),st.b)+(st.a===st.b?`<div class="cfpl2" style="color:var(--red)">צריך לבחור שני ממוצעים שונים</div>`:'')
+      : k==='stg'
+      ? seg('cfsg',CF_STG.map((l,j)=>[j+1,(j+1)+' · '+l]),st.n)+`<div class="cfpl2">לפי ממוצע 30 שבועות והכיוון שלו. שלב 2 = מחיר מעל ממוצע עולה. <a href="#glossary/STAGE">ההסבר המלא</a></div>`
       : k==='ma'
       ? seg('cfop',[['above','מעל'],['below','מתחת']],st.op)+seg('cfma',cfMaOk().map(n=>[n,'SMA '+n]),st.n)
       : seg('cfop',[['gt','מעל'],['lt','מתחת'],['bt','בין']],st.op)
@@ -119,12 +124,12 @@ function cfOpenEdit(i,k,anchor){ const p=cfPop(), G=cfGrp(k), isPf=!!G, D0=CFD[k
   p.onclick=e=>{ const b=e.target.closest('button'); if(!b) return; e.stopPropagation();
     const rd=()=>{ const A=p.querySelector('[data-cfa]'), B=p.querySelector('[data-cfb]'); if(A) st.a=cfNum(A.value); if(B) st.b=cfNum(B.value); };
     if(b.dataset.cfop){ rd(); st.op=b.dataset.cfop; if(st.op==='bt'&&st.b==null) st.b=st.a; draw(); return; }
-    if(b.dataset.cfma){ st.n=+b.dataset.cfma; draw(); return; }
+    if(b.dataset.cfma){ st.n=+b.dataset.cfma; draw(); return; } if(b.dataset.cfsg){ st.n=+b.dataset.cfsg; draw(); return; }
     if(b.dataset.cfxa){ st.a=+b.dataset.cfxa; draw(); return; } if(b.dataset.cfxb){ st.b=+b.dataset.cfxb; draw(); return; }
     if(b.dataset.cfpf){ rd(); st.k=b.dataset.cfpf; draw(); return; }
     if(b.dataset.cfv){ const A=p.querySelector('[data-cfa]'); if(A) A.value=b.dataset.cfv; return; }
     if(b.hasAttribute('data-cfdel')){ CF.splice(i,1); cfClose(); cfApply(); return; }
-    if(b.hasAttribute('data-cfok')){ if(k==='mx'){ if(st.a===st.b) return; const nf={k,a:st.a,b:st.b}; if(i>=0) CF[i]=nf; else CF.push(nf); cfClose(); cfApply(); return; }
+    if(b.hasAttribute('data-cfok')){ if(k==='stg'){ const nf={k,n:st.n}; if(i>=0) CF[i]=nf; else CF.push(nf); cfClose(); cfApply(); return; } if(k==='mx'){ if(st.a===st.b) return; const nf={k,a:st.a,b:st.b}; if(i>=0) CF[i]=nf; else CF.push(nf); cfClose(); cfApply(); return; }
       rd(); if(k!=='ma'&&(st.a==null||(st.op==='bt'&&st.b==null))){ const A=p.querySelector('[data-cfa]'); if(A){ A.setAttribute('aria-invalid','true'); A.focus(); } return; }
       const nf=k==='ma'?{k,op:st.op,n:st.n}:{k:st.k,op:st.op,a:st.a,b:st.op==='bt'?st.b:undefined}; if(i>=0) CF[i]=nf; else CF.push(nf); cfClose(); cfApply(); } };
   p.onkeydown=e=>{ if(e.key==='Enter'&&e.target.matches('input')){ e.preventDefault(); const ok=p.querySelector('[data-cfok]'); if(ok) ok.click(); } };
