@@ -133535,6 +133535,21 @@
  },
  "news": [
   {
+   "id": "2026-12-21-iff-icahn",
+   "date": "2026-12-21",
+   "k": "stock",
+   "t": [
+    "IFF"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "IFF ו-Icahn ביטלו את הסכם שיתוף הפעולה; שני דירקטורים עוזבים",
+   "body": "International Flavors & Fragrances ו-Icahn Capital הסכימו לבטל את הסכם שיתוף הפעולה מפברואר 2023, בתוקף מ-18 בדצמבר. ברט אייקן וריצ׳רד מאליגן פורשים מהדירקטוריון, ולפי הדיווח לרשות ניירות הערך הפרישה אינה נובעת ממחלוקת עם החברה.",
+   "src": "IFF / Investing.com",
+   "url": "https://ir.iff.com/news-releases/news-release-details/iff-announces-mutual-termination-cooperation-agreement-icahn",
+   "time": "00:36"
+  },
+  {
    "id": "2026-12-21-asia-open-chip-curb",
    "date": "2026-12-21",
    "t": [
