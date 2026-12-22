@@ -133563,6 +133563,18 @@
  },
  "news": [
   {
+   "id": "2026-12-22-asia-close-kospi-chips",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אסיה נסגרה בירידות: הקוספי ירד 2.21% ו-SK Hynix איבדה כ-5%",
+   "body": "הקוספי בסיאול נסגר בירידה של 2.21% ל-5,173.41 נקודות, מתחת לרף ה-5,200, והניקיי ירד 0.69% ל-61,013.60. SK Hynix ירדה 5.21% ו-Samsung Electronics ‏3.61%; ביפן Kioxia ירדה 1.57% ו-SoftBank Group ‏2.01%. לפי TradingKey, הלחץ על מניות השבבים נבע מקידום חוק הגבלות הייצוא של שבבים לסין בארה״ב, והמשקיעים בוחנים אם המפעלים של Samsung ו-SK Hynix בסין יקבלו פטור.",
+   "src": "TradingKey (HK MoneyClub)",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/22/japan-south-korea-stocks-close-lower-as-kospi-falls-2-21-sk-hynix-drops-over-5/",
+   "time": "09:00"
+  },
+  {
    "id": "2026-12-22-china-mofcom-chip-bill-countermeasures",
    "date": "2026-12-22",
    "t": [
