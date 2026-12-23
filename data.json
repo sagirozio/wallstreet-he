@@ -138684,6 +138684,48 @@
  },
  "news": [
   {
+   "id": "2026-12-23-hormuz-gas-carrier-mine",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "חיל הים האיראני: ספינה שנשאה גז טבעי עלתה על מוקש בקצה המזרחי של מצר הורמוז ועלתה באש",
+   "body": "לפי הודעת חיל הים האיראני שפורסמה ב-Tasnim, הספינה, שהוגדרה ״לא צייתנית״, נפגעה ב-12:57 (שעון ישראל) ליד הכניסה למפרץ עומאן; שמה, דגלה ונפגעים לא נמסרו. לפי הצבא האיראני, מאז ליל שלישי היו שש תקריות כאלה ממזרח למצר.",
+   "src": "Anadolu / aNews",
+   "url": "https://www.anews.com.tr/middle-east/2026/12/23/iran-says-natural-gas-carrier-catches-fire-after-hitting-sea-mine-in-hormuz",
+   "time": "17:50"
+  },
+  {
+   "id": "2026-12-23-san-brasil-exchange-offer",
+   "date": "2026-12-23",
+   "k": "stock",
+   "t": [
+    "SAN"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "Banco Santander פותחת הצעת החלפה ליתרת מניות Santander Brasil, בתמורה של עד €1.7 מיליארד",
+   "body": "Santander מציעה 0.4246 מניות חדשות שלה על כל יחידה או ADS של Santander Brasil, עבור כ-10% מהון המניות שאינם בידיה; התמורה – כ-166 מיליון מניות חדשות, בשווי של עד €1.7 מיליארד. ההצעה וולונטרית, ללא תנאי היענות מינימלי, ותקופת ההיענות הראשונה צפויה להסתיים ב-28.1.2027.",
+   "src": "Banco Santander",
+   "url": "https://www.santander.com/en/press-room/press-releases/2026/12/santander-launches-the-exchange-offer-for-the-outstanding-shares-of-santander-brasil",
+   "time": "16:39"
+  },
+  {
+   "id": "2026-12-23-tm-nissan-talks",
+   "date": "2026-12-23",
+   "k": "stock",
+   "t": [
+    "TM"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "Nikkei: Toyota ו-Nissan בשיחות על אספקת מנועים ושיתוף הוני; Toyota: לא שוקלת ברית הונית",
+   "body": "לפי Nikkei, החברות דנות בשיתוף ברכש מנועים ובאספקת מערכות היברידיות של Toyota ל-Nissan, ו-Toyota עשויה לרכוש מניות ב-Nissan. לפי Reuters דובר Toyota אמר שהחברה אינה שוקלת ברית הונית עם Nissan, ובהודעה מאוחרת יותר מסרה Toyota שלא התקבלו החלטות; Nissan מסרה שהיא בוחנת אפשרויות שונות לחיזוק התחרותיות.",
+   "src": "Reuters / Nikkei",
+   "url": "https://kelo.com/2026/12/23/toyota-nissan-in-talks-on-engine-supply-capital-tie-up-nikkei-says/",
+   "time": "18:45"
+  },
+  {
    "id": "2026-12-23-alm-critical-minerals",
    "date": "2026-12-23",
    "k": "stock",
