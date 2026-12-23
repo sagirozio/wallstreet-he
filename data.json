@@ -138682,6 +138682,195 @@
  },
  "news": [
   {
+   "id": "2026-12-23-bessent-iran-banks",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "בסנט: ״איראן איבדה שליטה על האוצר שלה״; ארה״ב ממשיכה לפעול נגד רשת הכספים של הרג׳ים",
+   "body": "שר האוצר סקוט בסנט כתב ב-X שמבצע הלחץ הפיננסי על איראן מצליח, וציטט דיווח של Reuters שלפיו Persia International Bank ביקש מבית משפט בריטי להעביר אותו לניהול מנהל. לדבריו ארה״ב עובדת עם הרשויות בבריטניה ותמשיך לפעול נגד מוסדות וחברות קש שהמשטר משתמש בהן. לא הוכרזו סנקציות חדשות.",
+   "src": "Benzinga",
+   "url": "https://www.newsbreak.com/benzinga-520061/5086674838564-iran-has-lost-control-of-its-treasury-scott-bessent-delivers-stark-warning-as-us-targets-tehran-s-financial-network",
+   "time": "09:11"
+  },
+  {
+   "id": "2026-12-23-mortgage-727",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "משכנתאות",
+   "tone": "neg",
+   "title": "ריבית המשכנתא ל-30 שנה עלתה ל-7.27%",
+   "body": "לפי Yahoo Finance, הריבית הממוצעת על משכנתא קבועה ל-30 שנה עומדת היום על 7.27%, עלייה של 15 נקודות בסיס מאתמול ו-17 נקודות בסיס משבוע שעבר. הריבית ל-15 שנה ב-6.58%.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=02e49f28946926b222cb2bdbe5d40f03a72f490e96336413b465274e8b941c91",
+   "time": "13:00"
+  },
+  {
+   "id": "2026-12-23-erste-2027-outlook",
+   "date": "2026-12-23",
+   "t": [
+    "AVGO",
+    "EBAY"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Erste: 2027 צפויה להיות שנה חיובית למניות; העלתה את Broadcom ו-SpaceX ל-Buy",
+   "body": "Erste Group מעדיפה ל-2027 את מגזרי הטכנולוגיה, הבריאות, הפיננסים והתעשייה. לפי הסקירה, הצפי לעונת הדוחות של הרבעון הרביעי, שתתחיל ב-14 בינואר, הוא לצמיחה של 15% בהכנסות ו-30% ברווחים בשוק האמריקאי. הבנק העלה את Broadcom,‏ SpaceX ו-Inditex ל-Buy והוריד את eBay ל-Hold.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
+   "time": "13:37"
+  },
+  {
+   "id": "2026-12-23-chdn-casinos-940m",
+   "date": "2026-12-23",
+   "t": [
+    "CHDN"
+   ],
+   "tag": "מכירת נכסים",
+   "tone": "neu",
+   "title": "Churchill Downs מוכרת שני בתי קזינו ב-$940 מיליון",
+   "body": "Churchill Downs הודיעה שקרנות בניהול Clairvest יקנו את del Lago בניו יורק ב-$500 מיליון ואת Terre Haute באינדיאנה ב-$440 מיליון, במזומן. ההשלמה צפויה ב-2027, והחברה אמרה שהתמורה עשויה לשמש להחזר חוב, לרכישה עצמית ולהשקעה במסלול Churchill Downs.",
+   "src": "GlobeNewswire / Quiver",
+   "url": "https://www.quiverquant.com/news/Churchill+Downs+Incorporated+Announces+Agreements+to+Sell+del+Lago+and+Terre+Haute+Casino+Resorts+for+$940+Million+Combined",
+   "time": "14:42",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-avgo-erste-buy",
+   "date": "2026-12-23",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Erste העלתה את ההמלצה על Broadcom ל-Buy מ-Hold",
+   "body": "ההעלאה היא חלק מסקירת 2027 של Erste Group, שמעדיפה את מניות הטכנולוגיה. Broadcom ירדה בימים האחרונים עם מניות השבבים בעקבות חוק ייצוא השבבים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
+   "time": "13:37",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-ebay-erste-hold",
+   "date": "2026-12-23",
+   "t": [
+    "EBAY"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Erste הורידה את ההמלצה על eBay ל-Hold מ-Buy",
+   "body": "Erste Group הורידה את ההמלצה על eBay במסגרת סקירת 2027 שלה, שבה העלתה את Broadcom,‏ SpaceX ו-Inditex.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
+   "time": "13:37",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-baba-intel-chips-hk",
+   "date": "2026-12-23",
+   "t": [
+    "BABA"
+   ],
+   "tag": "סין",
+   "tone": "pos",
+   "title": "Alibaba עלתה כ-2.9% בהונג קונג על דיווח על התחייבות לקנות שבבי AI של Intel",
+   "body": "לפי Reuters, Alibaba היא בין חברות הטכנולוגיה הסיניות שהתחייבו לקנות יותר מ-2 מיליון מאיצי AI מסוג Crescent Island של Intel, בעסקה אפשרית של $16–22 מיליארד; הזמנות סופיות עוד לא הוגשו. המניה נסחרה ב-HK$83.85, ו-Tencent עלתה כ-4.9%.",
+   "src": "PrimeXBT / SquawkNews",
+   "url": "https://primexbt.com/news/alibaba-stock-rises-2-9-after-report-of-intel-ai-chip-commitment/",
+   "time": "10:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-vg-ptt-lng",
+   "date": "2026-12-23",
+   "t": [
+    "VG"
+   ],
+   "tag": "גז טבעי",
+   "tone": "pos",
+   "title": "Venture Global חתמה עם PTT התאילנדית על אספקת LNG ל-20 שנה",
+   "body": "לפי ההסכם תספק Venture Global לחברת המסחר של PTT מיליון טון LNG בשנה למשך 20 שנה, החל מ-2030. זה מגיע שבוע אחרי הסכם דומה בהיקף זהה עם PetroChina.",
+   "src": "Business Wire",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-23-venture-global-and-ptt-announce-20-year-lng-sales-and-purchase-agreement",
+   "time": "04:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-q-taiwan-campus",
+   "date": "2026-12-23",
+   "t": [
+    "Q"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Qnity תקנה קמפוס בטייוואן בהשקעה של $38 מיליון",
+   "body": "Qnity Electronics הודיעה על השקעה של $38 מיליון לרכישת קמפוס בטייוואן, להרחבת הייצור והמו״פ בשבבים מתקדמים ובמארזים מתקדמים, על רקע הביקוש מתחום ה-AI.",
+   "src": "Business Wire",
+   "url": "https://finnhub.io/api/news?id=b9f3e31439b1465459adecf6cd084d70aea4cc2acd42ac647e63ab7d7c390af6",
+   "time": "13:45",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-dell-premarket-chips",
+   "date": "2026-12-23",
+   "t": [
+    "DELL"
+   ],
+   "tag": "חומרה",
+   "tone": "neg",
+   "title": "Dell יורדת כ-1% במסחר המקדים, אחרי ירידה גם אתמול",
+   "body": "לפי Benzinga, המניה ב-$345.15 במסחר המקדים, וההמשך לירידה מיוחס לחוק הגבלות ייצוא השבבים לסין שאישר הקונגרס. המניה עדיין גבוהה בכ-173% לעומת לפני שנה.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64399008/whats-going-on-with-dell-stock-on-wednesday",
+   "time": "15:18",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-hln-advil-12hr",
+   "date": "2026-12-22",
+   "t": [
+    "HLN"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר שני מוצרי Advil חדשים של Haleon ללא מרשם",
+   "body": "Haleon הודיעה שה-FDA אישר את Advil 12hr Extended Release, לדבריה האיבופרופן הראשון ללא מרשם שפועל 12 שעות בכדור אחד, ואת Advil Liquid.",
+   "src": "Business Wire",
+   "url": "https://finnhub.io/api/news?id=a1edc97614cd4054348fe564393bd619346f5246781c9355b004e578de2a60ef",
+   "time": "22:37",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-mrp-dividend",
+   "date": "2026-12-22",
+   "t": [
+    "MRP"
+   ],
+   "tag": "דיבידנד",
+   "tone": "neu",
+   "title": "Millrose Properties הכריזה על דיבידנד רבעוני של $0.80 למניה",
+   "body": "הדיבידנד ישולם ב-15 בינואר 2027. החברה פרסמה באותה הודעה גם מסגרת להקצאת הון.",
+   "src": "Business Wire",
+   "url": "https://finnhub.io/api/news?id=d64198f1792e5e68344bdc02c603882a256d6d47f8ae9bfbbef8a61702488691",
+   "time": "23:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-wrb-paquet",
+   "date": "2026-12-22",
+   "t": [
+    "WRB"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "W. R. Berkley מינתה את סטייסי פאקה לנשיאת Berkley Program Specialists",
+   "body": "המינוי בתוקף מיידי; היא מחליפה את גרגורי דאגלס, שיפרוש.",
+   "src": "Business Wire",
+   "url": "https://finnhub.io/api/news?id=b6fe02a1be3d35f134cc361f3ccc643513a638041389c9c8777cfc076e6603c8",
+   "time": "23:15",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-23-sa-ksm-substantially-started",
    "date": "2026-12-23",
    "k": "stock",
