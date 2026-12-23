@@ -72,6 +72,8 @@ for t in todo:
         if qi is not None and not qi.empty and "Total Revenue" in qi.index:
             rr = qi.loc["Total Revenue"].dropna()
             rr = rr[rr.index <= when.tz_localize(None)]
+            # Yahoo's statement can lag a day or more: a period that ended before the previous report is last quarter's (PAYX 22.12.2026 got Q1's revenue)
+            if len(ed) > 1: rr = rr[rr.index > ed.index[1].tz_localize(None)]
             if len(rr):
                 pe = rr.index[0]
                 if (when.tz_localize(None) - pe).days <= 120:
