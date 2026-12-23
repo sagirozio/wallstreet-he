@@ -959,6 +959,9 @@ html.black #myFab,html.black #toast,html.black #clipFab{background:#161616;borde
 html.black .thbtn{color:var(--text);background:#000000}
 .cfo:has([data-cfsg]){flex-wrap:wrap}.cfo [data-cfsg]{flex:1 0 45%;font-size:12.5px}
 /* rotation map page */
+.rmsec{display:flex;gap:6px;overflow-x:auto;margin:0 0 10px;padding-bottom:2px;scrollbar-width:none}
+.rmsec button{flex:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--muted);font:inherit;font-size:13px;padding:5px 11px;cursor:pointer}
+.rmsec button.on{color:var(--text);border-color:var(--text);font-weight:600}
 .rmbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
 .rmbl{color:var(--muted);font-size:13px}
 .rmseg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
