@@ -65,6 +65,30 @@ def load():
         print("no history yet", type(e).__name__, flush=True)
         return pd.DataFrame()
 
+def fill_sessions(close, bench="SPY", hist=None):
+    """Yahoo dropped a whole session once: on 23.12.2026 every symbol went from 21.12 straight to 23.12, so the "day" change
+    of SPY and the sector ETFs was a two-day change (+0.40% shown, +0.8% true). A session our own history holds inside the
+    frame's dates and the frame lacks is put back: each column's previous value moved by our history's change that day
+    (so the frame's own scale - adjusted or not - is kept). A column the history does not hold (an index such as ^GSPC)
+    moves by the benchmark's change. Any failure returns the frame untouched. Returns (frame, [sessions added])."""
+    try:
+        h = load() if hist is None else hist
+        have = close.dropna(how="all").index
+        if not len(h) or len(have) < 2: return close, []
+        miss = [d for d in h.index if have[0] < d < have[-1] and d not in have and h.loc[d].notna().mean() >= 0.5]
+        out, added = close, []
+        for d in miss:
+            prev = out.index[out.index < d][-1]
+            if prev not in h.index: continue
+            chg = (h.loc[d] / h.loc[prev]).reindex(out.columns)
+            if bench in h.columns: chg = chg.fillna(h.loc[d, bench] / h.loc[prev, bench])   # shortcut: an index follows its ETF for that one day (off by a few hundredths of a percent); upgrade when the history holds the indexes
+            out = out.reindex(out.index.union([d])); out.loc[d] = out.loc[prev] * chg; added.append(d)
+        if added: print("sessions missing at Yahoo, put back from our history:", [str(d.date()) for d in added], flush=True)
+        return out, added
+    except Exception as e:
+        print("fill_sessions failed", type(e).__name__, flush=True)
+        return close, []
+
 def update(df, keep, start=None):
     """Append every session after the last stored one (up to yesterday, New York) and apply splits."""
     rep = {"added": [], "splits": 0}

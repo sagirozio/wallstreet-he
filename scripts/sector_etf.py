@@ -12,6 +12,8 @@ def returns():
     import yfinance as yf
     import pandas as pd
     px = yf.download(ETFS + ["SPY", "^GSPC"], period="2y", interval="1d", progress=False, auto_adjust=False, threads=True)["Close"]
+    import hist as H
+    px, _ = H.fill_sessions(px)   # a session Yahoo dropped would turn every "day" figure into a two-day change
     out = {}
     for e in ETFS + ["SPY"]:   # SPY = the S&P 500 line for the compare tool
         if e not in px.columns: continue

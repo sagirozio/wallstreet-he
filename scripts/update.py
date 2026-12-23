@@ -36,6 +36,22 @@ def fill_last_session(px, tickers, get=None):
         print("Massive fill failed:", type(e).__name__)      # the address holds the key: never print the error text
     return px
 px = fill_last_session(px, tickers)
+def fill_dropped_sessions(px, hist=None):
+    """A whole session missing at Yahoo (see hist.fill_sessions) is put back in every price field; its high, low and open are that day's close."""
+    try:
+        import hist as H
+        c, added = H.fill_sessions(px["Close"], hist=hist)
+        if not added: return px
+        a = H.fill_sessions(px["Adj Close"], hist=hist)[0] if "Adj Close" in px.columns.get_level_values(0) else c
+        px = px.reindex(c.index)
+        for d in added:
+            for f in set(px.columns.get_level_values(0)) - {"Volume"}:
+                src = a if f == "Adj Close" else c
+                px.loc[d, [(f, t) for t in src.columns]] = src.loc[d].values
+    except Exception as e:
+        print("fill_dropped_sessions failed", type(e).__name__)
+    return px
+px = fill_dropped_sessions(px)
 # dividend-adjusted series (same as auto_adjust=True) + raw highs/lows for the intraday 52-week reference
 _f = px["Adj Close"] / px["Close"]
 close, high, low = px["Adj Close"], px["High"] * _f, px["Low"] * _f

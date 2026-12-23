@@ -11,6 +11,9 @@ for sym, n in (("^GSPC", "S&P 500"), ("^IXIC", "נאסד״ק"), ("BTC-USD", "ב�
     try:
         c = yf.download(sym, period="5d", interval="1d", progress=False, auto_adjust=False)["Close"].dropna()
         c = c.iloc[:, 0] if hasattr(c, "columns") else c
+        if sym != "BTC-USD":   # a session Yahoo dropped: the day's change would span two days
+            import hist as H
+            c = H.fill_sessions(c.to_frame(sym), bench="QQQ" if sym == "^IXIC" else "SPY")[0][sym]
         ny = dt.datetime.now(ZoneInfo("America/New_York"))
         if sym != "BTC-USD" and c.index[-1].date() == ny.date() and ny.hour * 60 + ny.minute < 16 * 60 + 5: c = c.iloc[:-1]   # session still open: last complete day
         ix.append({"n": n, "v": round(float(c.iloc[-1]), 2), "c": round(float((c.iloc[-1] / c.iloc[-2] - 1) * 100), 2)})
