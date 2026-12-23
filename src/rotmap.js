@@ -5,35 +5,48 @@
 const RM_Q=[['מובילים','חזקים מהמדד ב-3 חודשים וגם בחודש האחרון','var(--green)','var(--green-bg)'],['נחלשים','חזקים מהמדד ב-3 חודשים, חלשים ממנו בחודש האחרון','var(--amber)','var(--amber-bg)'],
   ['חלשים','חלשים מהמדד ב-3 חודשים וגם בחודש האחרון','var(--red)','var(--red-bg)'],['משתפרים','חלשים מהמדד ב-3 חודשים, חזקים ממנו בחודש האחרון','var(--accent)','var(--blue-bg)']];
 const rmQuad=(x,y)=>x>=0?(y>=0?0:1):(y>=0?3:2), rmSg=v=>(v>0?'+':'')+v.toFixed(1), rmCl=v=>v>0?'up':v<0?'down':'';
-let RMV='sec', RMW=4, RMS=null, RMF=-1, RMSO=['x',-1], RMP=0, RMSC='';   /* RMSC: industries of one sector only ('' = all) */   /* view (sec / ind), tail weeks, last draw (for the hover layer), corner shown in the table (-1 = all), table sort, player timer */
+let RMV='sec', RMW=4, RMS=null, RMF=-1, RMSO=['x',-1], RMP=0, RMSC='', RMIN='', RMST={};   /* three levels: sectors, the industries of sector RMSC, the stocks of industry RMIN (RMST = their points, computed here from the candles) */   /* view (sec / ind), tail weeks, last draw (for the hover layer), corner shown in the table (-1 = all), table sort, player timer */
 function rmItems(){ const M=((THEMES||{}).x||{}).rmap||{}, sec=RMV==='sec', he={}, en={}, cnt={}; (THEMES.rows||[]).forEach(r=>{ he[r.en]=r.n; cnt[r.en]=r.cnt||3; }); Object.entries(SEC_TK).forEach(([k,v])=>en[v]=k);
   return Object.entries((sec?M.sec:M.ind)||{}).filter(([,p])=>Array.isArray(p)&&p.length>=4).map(([k,p])=>{ const n=p.length, x=p[n-2], y=p[n-1];
     return {k,p,x,y,dx:+(x-p[n-4]).toFixed(1),q:rmQuad(x,y),pq:rmQuad(p[n-4],p[n-3]),cnt:cnt[k]||1,sc:sec?'':(THEMES.indSector||{})[k]||'',nm:sec?(en[k]||k):k,tk:sec?k:'',he:sec?(((SECTORS||{}).rows||[]).find(r=>r.t===k)||{}).name||'':he[k]||'',href:sec?'#sector/'+encodeURIComponent(en[k]||''):'#ind/'+encodeURIComponent(k)}; }); }
+const RM_MAX=40;   /* stocks drawn for one industry: the largest by market cap (every stock is a candle file to load) */
+function rmStocks(ind){ const all=((THEMES.stocks||{})[ind]||[]), st=all.slice(0,RM_MAX), N=13, need=5*(N-1)+63+5;
+  return Promise.all([ocEnsure('SPY'),...st.map(s=>ocEnsure(s[0]))]).then(([spy,...cs])=>{ if(!spy||!spy.d||spy.d.length<need) return {ind,items:[],total:all.length};
+    const D=spy.d.slice(-need), sm=(a,i)=>(a[i]+a[i-1]+a[i-2]+a[i-3]+a[i-4])/5, ret=(a,i,n)=>sm(a,i)/sm(a,i-n)-1, B=spy.c.slice(-need), items=[];
+    cs.forEach((j,x)=>{ if(!j||!j.d) return; const m=new Map(); for(let i=Math.max(0,j.d.length-need-10);i<j.d.length;i++) m.set(j.d[i],j.c[i]);
+      const a=[]; let miss=0; for(const d of D){ let v=m.get(d); if(v==null){ miss++; v=a[a.length-1]; } a.push(v); } if(miss>3||a.some(v=>!(v>0))) return;   /* a stock without the full span is left out, like in the nightly figures */
+      const p=[]; for(let k=N-1;k>=0;k--){ const i=need-1-5*k; for(const n of [63,21]) p.push(+((ret(a,i,n)-ret(B,i,n))*100).toFixed(1)); }
+      const n=p.length, t=st[x][0]; items.push({k:t,p,x:p[n-2],y:p[n-1],dx:+(p[n-2]-p[n-4]).toFixed(1),q:rmQuad(p[n-2],p[n-1]),pq:rmQuad(p[n-4],p[n-3]),cnt:1,sc:'',nm:t,tk:'',he:st[x][1]||'',href:'#stock/'+encodeURIComponent(t)}); });
+    return {ind,items,total:all.length,asOf:D[D.length-1]}; }); }
 function rmTicks(a,b){ const st=[1,2,5,10,20,50,100].find(s=>(b-a)/s<=7)||200, o=[]; for(let v=Math.ceil(a/st)*st;v<=b;v+=st) o.push(v); return o; }
 function rmStop(){ clearInterval(RMP); RMP=0; const b=document.querySelector('[data-rmplay]'); if(b){ b.textContent='▶ נגן'; b.setAttribute('aria-pressed','false'); } }
 /* the page's frame: controls, corner counts, chart beside the table, folded method note */
 function renderRotMap(){ const B=$('rmBody'); if(!B) return; rmStop();
     const M=((THEMES||{}).x||{}).rmap; let A=M?rmItems():[]; const scs=RMV==='sec'?[]:[...new Set(A.map(o=>o.sc).filter(Boolean))].sort();
   if(RMV!=='sec'&&!scs.includes(RMSC)){ RMV='sec'; A=M?rmItems():[]; }   /* industries are shown one sector at a time: without a sector, back to the sectors */
-  const sec=RMV==='sec', L=sec?A:A.filter(o=>o.sc===RMSC); RMS=null;
+  const stk=RMV==='stk'; RMS=null;
+  if(stk&&RMST.ind!==RMIN){ const ind=RMIN; B.innerHTML='<div class="empty">טוען את מניות התעשייה…</div>'; const go=()=>rmStocks(ind).then(r=>{ RMST=r; if(RMV==='stk'&&RMIN===ind&&CURPG==='market'&&MSUB==='rotation') renderRotMap(); });
+    if((THEMES.stocks||{})[ind]) go(); else loadStocks().then(go); return; }
+  const sec=RMV==='sec', L=stk?RMST.items:sec?A:A.filter(o=>o.sc===RMSC), unit=stk?'מניה':sec?'סקטור':'תעשייה';
+  if(stk&&!L.length){ B.innerHTML=`<div class="rmsec"><button type="button" class="rmbk" data-rmsc="${esc(RMSC)}">${esc(SEC_HE[RMSC]||RMSC)} ›</button></div><div class="empty">אין מספיק היסטוריה למניות התעשייה הזו.</div>`; return; }
   if(!L.length){ B.innerHTML='<div class="empty">המפה תתמלא אחרי העדכון הלילי הבא.</div>'; return; }
   const N=L[0].p.length/2, wk=[4,8,12].filter(w=>w<N); if(!wk.includes(RMW)) RMW=wk[0]||N-1;
-  const d=String(M.asOf||'').split('-'), asOf=d.length===3?`סגירת ${+d[2]}.${+d[1]}.${d[0]}`:'', inn=L.filter(o=>o.q===0&&o.pq!==0).length, out=L.filter(o=>o.q!==0&&o.pq===0).length;
-  B.innerHTML=(!sec&&scs.length?`<div class="rmsec" role="group" aria-label="סינון לפי סקטור"><button type="button" class="rmbk" data-rmv="sec">כל הסקטורים ›</button>${scs.map(c=>`<button type="button" data-rmsc="${esc(c)}" class="${RMSC===c?'on':''}" aria-pressed="${RMSC===c}">${esc(SEC_HE[c]||c)}</button>`).join('')}</div>`:'')+`<div class="rmbar"><span class="rmbl">זנב</span><div class="rmseg" role="group" aria-label="אורך הזנב">${wk.map(w=>`<button type="button" data-rmw="${w}" class="${w===RMW?'on':''}" aria-pressed="${w===RMW}">${w} שבועות</button>`).join('')}</div>
+  const d=String((stk?RMST.asOf:M.asOf)||'').split('-'), asOf=d.length===3?`סגירת ${+d[2]}.${+d[1]}.${d[0]}`:'', inn=L.filter(o=>o.q===0&&o.pq!==0).length, out=L.filter(o=>o.q!==0&&o.pq===0).length;
+  B.innerHTML=(stk?`<div class="rmsec" role="group" aria-label="חזרה"><button type="button" class="rmbk" data-rmv="sec">כל הסקטורים ›</button><button type="button" class="rmbk" data-rmsc="${esc(RMSC)}">${esc(SEC_HE[RMSC]||RMSC)} ›</button><span class="rmcr"><bdi>${esc(RMIN)}</bdi>${RMST.total>L.length?` · ${L.length} מתוך ${RMST.total} מניות`:''}</span></div>`:!sec&&scs.length?`<div class="rmsec" role="group" aria-label="סינון לפי סקטור"><button type="button" class="rmbk" data-rmv="sec">כל הסקטורים ›</button>${scs.map(c=>`<button type="button" data-rmsc="${esc(c)}" class="${RMSC===c?'on':''}" aria-pressed="${RMSC===c}">${esc(SEC_HE[c]||c)}</button>`).join('')}</div>`:'')+`<div class="rmbar"><span class="rmbl">זנב</span><div class="rmseg" role="group" aria-label="אורך הזנב">${wk.map(w=>`<button type="button" data-rmw="${w}" class="${w===RMW?'on':''}" aria-pressed="${w===RMW}">${w} שבועות</button>`).join('')}</div>
       <button type="button" class="rmplay" data-rmplay aria-pressed="false">▶ נגן</button><span class="rmas" id="rmAs">${asOf}</span></div>
     <div class="rmsum" role="group" aria-label="סינון הטבלה לפי רבע">${RM_Q.map((Q,i)=>`<button type="button" data-rmf="${i}" class="${RMF===i?'on':''}" aria-pressed="${RMF===i}" title="${Q[1]}"><i style="background:${Q[2]}"></i>${Q[0]} <b>${L.filter(o=>o.q===i).length}</b></button>`).join('')}
       <span class="rmio">ב-5 ימי המסחר האחרונים: ${inn} נכנסו למובילים, ${out} יצאו</span></div>
     <div class="rmgrid"><div class="rmL"><div id="rmInfo" class="rminfo" aria-live="polite"></div>
         <div id="rmChart"></div>
         <div class="rmax"><span>ימינה = חזק מהמדד ב-3 חודשים · למעלה = חזק בחודש האחרון</span><span>נקודות אחוז מול S&P 500</span></div></div>
-      <div class="rmR"><input type="search" id="rmQ" class="rmsr" placeholder="${sec?'חיפוש סקטור':'חיפוש תעשייה'}" aria-label="${sec?'חיפוש סקטור':'חיפוש תעשייה'}" autocomplete="off"><div id="rmTbl"></div></div></div>
-    <details class="rmhow"><summary>איך זה מחושב</summary><p class="legend">הציר האופקי = תשואת 3 חודשים (63 ימי מסחר) פחות תשואת S&P 500 (קרן הסל SPY) באותם ימים, בנקודות אחוז. הציר האנכי = אותו חישוב לחודש האחרון (21 ימי מסחר). כל מחיר בחישוב הוא ממוצע של 5 סגירות (היום ו-4 הימים שלפניו), כדי שיום חריג אחד לא יקפיץ את הנקודה. לכן המספרים קרובים לטבלאות הסקטורים והתעשיות אבל לא זהים להן. סקטור = שינוי המחיר של קרן הסל שלו, בלי דיבידנדים. תעשייה = חציון המניות שלה באתר (3 מניות ומעלה, רק מניות עם היסטוריה מלאה לתקופה). הזנב = אותה נקודה כל 5 ימי מסחר. "שבוע" בטבלה = השינוי בציר האופקי ב-5 ימי המסחר האחרונים. המפה מתארת את העבר ואינה חוזה את ההמשך. מידע בלבד, לא ייעוץ השקעות.</p></details>`;
-  RMS={L,N,sec,e:N-1,as:asOf,hint:sec?'לחיצה על עיגול פותחת את מפת התעשיות של הסקטור. עמידה עליו מציגה כאן את המספרים שלו.':'התעשיות של '+(SEC_HE[RMSC]||RMSC)+'. הקו = המסלול בשבועות האחרונים. עמידה על נקודה מציגה כאן את המספרים שלה.'}; rmChart(); rmTable(); }
+      <div class="rmR"><input type="search" id="rmQ" class="rmsr" placeholder="חיפוש ${unit}" aria-label="חיפוש ${unit}" autocomplete="off"><div id="rmTbl"></div></div></div>
+    <details class="rmhow"><summary>איך זה מחושב</summary><p class="legend">הציר האופקי = תשואת 3 חודשים (63 ימי מסחר) פחות תשואת S&P 500 (קרן הסל SPY) באותם ימים, בנקודות אחוז. הציר האנכי = אותו חישוב לחודש האחרון (21 ימי מסחר). כל מחיר בחישוב הוא ממוצע של 5 סגירות (היום ו-4 הימים שלפניו), כדי שיום חריג אחד לא יקפיץ את הנקודה. לכן המספרים קרובים לטבלאות הסקטורים והתעשיות אבל לא זהים להן. סקטור = שינוי המחיר של קרן הסל שלו, בלי דיבידנדים. תעשייה = חציון המניות שלה באתר (3 מניות ומעלה, רק מניות עם היסטוריה מלאה לתקופה). הזנב = אותה נקודה כל 5 ימי מסחר. "שבוע" בטבלה = השינוי בציר האופקי ב-5 ימי המסחר האחרונים. במפת המניות של תעשייה כל נקודה היא המניה עצמה, עד 40 המניות הגדולות בתעשייה, לפי הנרות היומיים של האתר (התאריך שלהם יכול להיות יום אחד אחרי או לפני שאר המפה). המפה מתארת את העבר ואינה חוזה את ההמשך. מידע בלבד, לא ייעוץ השקעות.</p></details>`;
+  RMS={L,N,sec,stk,unit,e:N-1,as:asOf,hint:stk?'לחיצה על עיגול פותחת את הגרף של המניה. עמידה עליו מציגה כאן את המספרים שלה.':sec?'לחיצה על עיגול פותחת את מפת התעשיות של הסקטור. עמידה עליו מציגה כאן את המספרים שלו.':'התעשיות של '+(SEC_HE[RMSC]||RMSC)+'. לחיצה על עיגול פותחת את מפת המניות של התעשייה.'}; rmChart(); rmTable(); }
 /* the chart at tail point e (the latest unless the player is running) */
-function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L,N,sec}=S, e=S.e, s=Math.max(0,N-1-RMW);
+function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L,N,sec,stk}=S, e=S.e, s=Math.max(0,N-1-RMW);
   const W=Math.max(300,box.clientWidth||700), H=W<560?Math.round(W*.95):Math.min(560,Math.round(W*.6)), ml=36, mr=10, mt=10, mb=24;
   const xs=[], ys=[]; L.forEach(o=>{ for(let i=s;i<N;i++){ xs.push(o.p[2*i]); ys.push(o.p[2*i+1]); } });   /* one scale for the whole tail span: the axes stay still while the player runs */
-  const many=L.length>40, few=!sec&&!many, pc=(a,q)=>{ const b=a.slice().sort((u,v)=>u-v); return b[Math.round(q*(b.length-1))]; };   /* a crowd: the axes cover the middle 92% of the points, the few far ones sit on the edge as rings */
+  const many=L.length>40, few=!sec&&L.length<=(stk?14:40), pc=(a,q)=>{ const b=a.slice().sort((u,v)=>u-v); return b[Math.round(q*(b.length-1))]; };   /* a crowd: the axes cover the middle 92% of the points, the few far ones sit on the edge as rings */
   let x0=Math.min(0,many?pc(xs,.04):Math.min(...xs)), x1=Math.max(0,many?pc(xs,.96):Math.max(...xs)), y0=Math.min(0,many?pc(ys,.04):Math.min(...ys)), y1=Math.max(0,many?pc(ys,.96):Math.max(...ys)); const px=(x1-x0)*.07||1, py=(y1-y0)*.07||1; x0-=px; x1+=px; y0-=py; y1+=py;
   const cl=(v,a,b)=>Math.max(a,Math.min(b,v)), sx=v=>ml+(cl(v,x0,x1)-x0)/(x1-x0)*(W-ml-mr), sy=v=>mt+(1-(cl(v,y0,y1)-y0)/(y1-y0))*(H-mt-mb), off=o=>o.p[2*e]<x0||o.p[2*e]>x1||o.p[2*e+1]<y0||o.p[2*e+1]>y1, f=v=>v.toFixed(1), X0=sx(0), Y0=sy(0), R=W-mr, Bt=H-mb;
   const tint=[[X0,mt,R-X0,Y0-mt],[X0,Y0,R-X0,Bt-Y0],[ml,Y0,X0-ml,Bt-Y0],[ml,mt,X0-ml,Y0-mt]].map((r,i)=>`<rect x="${f(r[0])}" y="${f(r[1])}" width="${f(r[2])}" height="${f(r[3])}" fill="${RM_Q[i][3]}"/>`).join('');
@@ -53,18 +66,18 @@ function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L
     const ok=opts.find(([x,y])=>{ const b=[x,y,x+w,y+14]; return x>=ml&&x+w<=R&&y>=mt&&y+14<=Bt&&!taken.some(t=>hit(b,t))&&!heads.some((h,j)=>j!==i&&hit(b,[h[0]-5,h[1]-5,h[0]+5,h[1]+5])); })||(must?opts[0]:null);
     if(!ok) return ''; taken.push([ok[0],ok[1],ok[0]+w,ok[1]+14]); return `<text x="${f(ok[0]+2)}" y="${f(ok[1]+11)}" font-size="${fs}" font-weight="600" fill="var(--text)" stroke="var(--panel)" stroke-width="3" paint-order="stroke">${esc(txt)}</text>`; };
   const marks=L.map((o,i)=>(sec||few?tail(o,pts(o),1.7,.1):'')+(off(o)?`<circle cx="${f(heads[i][0])}" cy="${f(heads[i][1])}" r="${f(rad(o))}" fill="var(--panel)" stroke="${RM_Q[qAt(o)][2]}" stroke-width="1.5"/>`:`<circle cx="${f(heads[i][0])}" cy="${f(heads[i][1])}" r="${f(rad(o))}" fill="${RM_Q[qAt(o)][2]}" fill-opacity="${many?.8:1}" stroke="var(--panel)" stroke-width="${many?1:2}"/>`)).join('');
-  const far=new Set(); if(!sec) [0,1,2,3].forEach(q=>L.map((o,i)=>[i,o]).filter(([,o])=>qAt(o)===q).sort((a,b)=>Math.abs(b[1].p[2*e])+Math.abs(b[1].p[2*e+1])-Math.abs(a[1].p[2*e])-Math.abs(a[1].p[2*e+1])).slice(0,few?99:2).forEach(([i])=>far.add(i)));
-  const cut=t=>t.length>24?t.slice(0,23)+'…':t, labels=L.map((o,i)=>sec?label(o,i,o.k,7.2,11.5,1):far.has(i)?label(o,i,cut(o.nm),5.7,10.5,0):'').join('');
+  const far=new Set(); if(!sec) [0,1,2,3].forEach(q=>L.map((o,i)=>[i,o]).filter(([,o])=>qAt(o)===q).sort((a,b)=>Math.abs(b[1].p[2*e])+Math.abs(b[1].p[2*e+1])-Math.abs(a[1].p[2*e])-Math.abs(a[1].p[2*e+1])).slice(0,many?2:99).forEach(([i])=>far.add(i)));
+  const cut=t=>t.length>24?t.slice(0,23)+'…':t, labels=L.map((o,i)=>sec?label(o,i,o.k,7.2,11.5,1):far.has(i)?(stk?label(o,i,o.k,6.6,10.5,0):label(o,i,cut(o.nm),5.7,10.5,0)):'').join('');
   const hits=L.map((o,i)=>`<circle cx="${f(heads[i][0])}" cy="${f(heads[i][1])}" r="${sec?14:10}" fill="transparent" data-rmk="${esc(o.k)}" style="cursor:pointer"><title>${esc(o.nm)}</title></circle>`).join('');
   box.innerHTML=''; const inf=$('rmInfo'); if(inf) inf.textContent=S.hint;
-  box.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="מפת רוטציה: ${sec?'סקטורים':'תעשיות'} לפי חוזק ב-3 חודשים ומומנטום בחודש האחרון מול S&P 500. הטבלה שלצד הגרף מציגה את אותם נתונים.">${tint}${grid}${corner}<g class="rmm">${marks}${labels}</g><g id="rmHot"></g>${hits}</svg>`);
+  box.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="מפת רוטציה: ${stk?'מניות':sec?'סקטורים':'תעשיות'} לפי חוזק ב-3 חודשים ומומנטום בחודש האחרון מול S&P 500. הטבלה שלצד הגרף מציגה את אותם נתונים.">${tint}${grid}${corner}<g class="rmm">${marks}${labels}</g><g id="rmHot"></g>${hits}</svg>`);
   Object.assign(S,{pts,tail,heads,rad,qAt,W,H});
   const as=$('rmAs'); if(as) as.textContent=e<N-1?`לפני ${N-1-e} שבועות`:S.as; }
 /* one table for the same figures: search, sort by any column, one corner at a time */
 function rmTable(){ const S=RMS, T=$('rmTbl'); if(!S||!T) return; const q=(($('rmQ')||{}).value||'').trim().toLowerCase(), [k,dir]=RMSO;
   const l=S.L.filter(o=>(RMF<0||o.q===RMF)&&(!q||(o.nm+' '+o.tk+' '+o.he).toLowerCase().includes(q))).sort((a,b)=>k==='nm'?dir*a.nm.localeCompare(b.nm):dir*(a[k]-b[k])||b.x-a.x);
   const th=(key,lbl,ttl)=>`<button type="button" data-rmso="${key}" class="${k===key?'on':''}" title="${ttl}" aria-label="מיון לפי ${ttl}">${lbl}${k===key?(dir<0?' ▾':' ▴'):''}</button>`;
-  T.innerHTML=`<div class="rmr rmhd">${th('nm',S.sec?'סקטור':'תעשייה','שם')}${th('q','רבע','רבע במפה')}${th('x','3M','3 חודשים מול S&P 500')}${th('y','1M','חודש אחרון מול S&P 500')}${th('dx','שבוע','שינוי ב-3M ב-5 ימי המסחר האחרונים')}</div>`
+  T.innerHTML=`<div class="rmr rmhd">${th('nm',S.unit,'שם')}${th('q','רבע','רבע במפה')}${th('x','3M','3 חודשים מול S&P 500')}${th('y','1M','חודש אחרון מול S&P 500')}${th('dx','שבוע','שינוי ב-3M ב-5 ימי המסחר האחרונים')}</div>`
     +(l.map(o=>`<a class="rmr" href="${o.href}" data-rmk="${esc(o.k)}"><span><b><bdi>${esc(o.nm)}</bdi>${o.tk?` <span class="num">${esc(o.tk)}</span>`:''}</b><small>${esc(o.he)}</small></span><span class="rmqc"><i style="background:${RM_Q[o.q][2]}"></i>${RM_Q[o.q][0]}</span><span class="num ${rmCl(o.x)}">${rmSg(o.x)}</span><span class="num ${rmCl(o.y)}">${rmSg(o.y)}</span><span class="num ${rmCl(o.dx)}">${rmSg(o.dx)}</span></a>`).join('')||'<p class="rmno">אין תוצאות.</p>'); }
 /* hover layer: everything else dims, the chosen point shows its path, and the line above the chart gives its figures and a link (a floating card hid the chart) */
 function rmHot(k){ const S=RMS, g=$('rmHot'), inf=$('rmInfo'), svg=document.querySelector('#rmChart svg'); if(!S||!g||!inf||!svg||S.hot===k) return; S.hot=k; const i=S.L.findIndex(o=>o.k===k), o=S.L[i];
@@ -73,10 +86,16 @@ function rmHot(k){ const S=RMS, g=$('rmHot'), inf=$('rmInfo'), svg=document.quer
   const q=S.qAt(o), c=RM_Q[q][2], [hx,hy]=S.heads[i], f=v=>v.toFixed(1), e=S.e, x=o.p[2*e], y=o.p[2*e+1], s=Math.max(0,S.N-1-RMW);
   g.innerHTML=S.tail(o,S.pts(o),2.4,.25)+`<circle cx="${f(hx)}" cy="${f(hy)}" r="${f(S.rad(o)+1.5)}" fill="${c}" stroke="var(--text)" stroke-width="2"/>`;
   const a=[...document.querySelectorAll('#rmTbl a.rmr')].find(a=>a.dataset.rmk===k); if(a) a.classList.add('hot');
-  inf.innerHTML=`<i style="background:${c}"></i><b><bdi>${esc(o.nm)}</bdi>${o.tk?` <span class="num">${esc(o.tk)}</span>`:''}</b><span>${RM_Q[q][0]}</span><span>3M <span class="num ${rmCl(x)}">${rmSg(x)}</span></span><span>1M <span class="num ${rmCl(y)}">${rmSg(y)}</span></span><span title="3 חודשים / חודש">לפני ${S.N-1-s} שבועות <span class="num">${rmSg(o.p[2*s])} / ${rmSg(o.p[2*s+1])}</span></span><a href="${o.href}">${S.sec?'לעמוד הסקטור':'לעמוד התעשייה'} ←</a>`; }
+  inf.innerHTML=`<i style="background:${c}"></i><b><bdi>${esc(o.nm)}</bdi>${o.tk?` <span class="num">${esc(o.tk)}</span>`:''}</b><span>${RM_Q[q][0]}</span><span>3M <span class="num ${rmCl(x)}">${rmSg(x)}</span></span><span>1M <span class="num ${rmCl(y)}">${rmSg(y)}</span></span><span title="3 חודשים / חודש">לפני ${S.N-1-s} שבועות <span class="num">${rmSg(o.p[2*s])} / ${rmSg(o.p[2*s+1])}</span></span><a href="${o.href}">${S.stk?'לעמוד המניה':S.sec?'לעמוד הסקטור':'לעמוד התעשייה'} ←</a>`; }
+/* one step down: a sector opens its industries, an industry its stocks, a stock its chart window */
+function rmGo(k){ const S=RMS, o=S&&S.L.find(o=>o.k===k); if(!o) return false;
+  if(S.stk){ qvOpen(k,S.L.map(o=>o.k)); return true; }
+  if(S.sec){ if(!Object.values(THEMES.indSector||{}).includes(o.nm)) return false; RMV='ind'; RMSC=o.nm; } else { RMV='stk'; RMIN=k; }
+  RMF=-1; renderRotMap(); return true; }
 document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return; let b=t.closest('[data-rmv]'); if(b){ RMV=b.dataset.rmv; RMF=-1; renderRotMap(); return; }
   if(!RMS) return; const S=RMS;
-  if((b=t.closest('[data-rmsc]'))){ RMSC=b.dataset.rmsc; RMF=-1; renderRotMap(); return; }
+  if((b=t.closest('[data-rmsc]'))){ RMV='ind'; RMSC=b.dataset.rmsc; RMF=-1; renderRotMap(); return; }
+  if((b=t.closest('#rmTbl a.rmr'))){ if(rmGo(b.dataset.rmk)) e.preventDefault(); return; }
   if((b=t.closest('[data-rmw]'))){ RMW=+b.dataset.rmw; renderRotMap(); return; }
   if((b=t.closest('[data-rmf]'))){ RMF=RMF===+b.dataset.rmf?-1:+b.dataset.rmf; document.querySelectorAll('[data-rmf]').forEach(x=>{ const on=+x.dataset.rmf===RMF; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on); }); rmTable(); return; }
   if((b=t.closest('[data-rmso]'))){ const k=b.dataset.rmso; RMSO=[k,RMSO[0]===k?-RMSO[1]:k==='nm'?1:-1]; rmTable(); return; }
@@ -84,7 +103,7 @@ document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return; 
     S.e=Math.max(0,S.N-1-RMW); rmChart(); b.textContent='■ עצור'; b.setAttribute('aria-pressed','true');
     RMP=setInterval(()=>{ if(RMS!==S||!(CURPG==='market'&&MSUB==='rotation')){ rmStop(); return; } S.e++; rmChart(); if(S.e>=S.N-1) rmStop(); },750); return; }
   if(t.closest('#rmInfo')) return; const h=t.closest('#rmChart [data-rmk]');
-  if(h&&S.sec){ const o=S.L.find(o=>o.k===h.dataset.rmk); if(o&&Object.values(THEMES.indSector||{}).includes(o.nm)){ RMV='ind'; RMSC=o.nm; RMF=-1; renderRotMap(); return; } }   /* a sector's circle opens the map of its industries */
+  if(h&&rmGo(h.dataset.rmk)) return;
   rmHot(h?h.dataset.rmk:''); });
 document.addEventListener('mouseover',e=>{ const h=RMS&&!RMP&&e.target.closest&&e.target.closest('#rmBody [data-rmk]'); if(h) rmHot(h.dataset.rmk); });
 document.addEventListener('input',e=>{ if(e.target&&e.target.id==='rmQ') rmTable(); });
