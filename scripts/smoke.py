@@ -23,7 +23,7 @@ PAGES = [
     ("breadth", "#breadth", "document.querySelectorAll('#breadth table tr, #snapshot table tr').length>5?'':'no breadth rows'"),
     ("sectors", "#sectors", ""),
     ("macro", "#macro", ""),
-    ("rotation", "#rotation", "document.querySelectorAll('#rmChart circle[data-rmk]').length>=8&&document.querySelectorAll('#rmBody a.rmr').length>=8?'':'rotation map has no points'"),
+    ("rotation", "#rotation", "document.querySelectorAll('#rmChart circle[data-rmk]').length>=8&&document.querySelectorAll('#rmTbl a.rmr').length>=8&&document.querySelectorAll('[data-rmw]').length?'':'rotation map has no points, table or tail buttons'"),
     ("upcoming", "#upcoming", ""),
     ("news", "#page/news", ""),
     ("spxEarn", "#spxEarn", "document.querySelector('#sxeChart svg')?'':'no earnings chart'"),

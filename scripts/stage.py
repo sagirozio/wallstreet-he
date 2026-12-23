@@ -10,6 +10,8 @@ stages(df) -> {ticker: 1..4}: Stage Analysis on weekly closes (the last close of
 
 rotation(df, groups) -> {name: [x0, y0, x1, y1, ...]} oldest first, one point every 5 sessions, the last one = the latest close:
   x = the group's 63-session return minus the benchmark's (percentage points), y = the same over 21 sessions.
+  Every price in these returns is the average of 5 closes (the session and the 4 before it), so the latest point is close to
+  the tables' figures but not equal to them.
   A group's return is the median of its stocks (like the industries table); a one-symbol group (a sector ETF) is that symbol's return.
   Only stocks with a close at every session the tail needs are counted, so a stock new to the history joins later
   (until then the group's figure can differ from the industries table, which takes the newcomer from Yahoo).
@@ -22,7 +24,7 @@ import pandas as pd
 
 SLOPE = 0.01          # 1% in 4 weeks: below this the 30-week average counts as flat
 WEEKS, BACK = 30, 4
-POINTS, STEP = 6, 5   # rotation tail: 6 points, 5 sessions apart (the latest + 5 weeks back)
+POINTS, STEP, SMOOTH = 13, 5, 5   # rotation tail: 13 points, 5 sessions apart (the latest + 12 weeks back); every price is the average of 5 closes
 
 def stages(df):
     w = df.resample("W-FRI").last().dropna(how="all")
@@ -44,8 +46,9 @@ def stages(df):
 
 def rotation(df, groups, bench="SPY", min_share=0.6):
     at = [len(df) - 1 - k * STEP for k in range(POINTS - 1, -1, -1)]          # oldest first
-    if bench not in df.columns or at[0] - 63 < 0: return {}
-    full = df.iloc[sorted({i - n for i in at for n in (0, 21, 63)})].notna().all()   # a stock counts only with a close at every session the tail needs: the same stocks at every point
+    if bench not in df.columns or at[0] - 63 < SMOOTH - 1: return {}
+    sm = df.rolling(SMOOTH, min_periods=SMOOTH).mean()                        # point-to-point returns made the tail jump with single days
+    full = sm.iloc[sorted({i - n for i in at for n in (0, 21, 63)})].notna().all()   # the same stocks at every point of the tail
     if not full[bench]: return {}
     out = {}
     for name, cols in groups.items():
@@ -54,7 +57,7 @@ def rotation(df, groups, bench="SPY", min_share=0.6):
         pts = []
         for i in at:
             for n in (63, 21):
-                r = (df[use].iloc[i] / df[use].iloc[i - n] - 1).median() - (df[bench].iloc[i] / df[bench].iloc[i - n] - 1)
+                r = (sm[use].iloc[i] / sm[use].iloc[i - n] - 1).median() - (sm[bench].iloc[i] / sm[bench].iloc[i - n] - 1)
                 pts.append(round(float(r * 100), 1))
         out[name] = pts
     return out
