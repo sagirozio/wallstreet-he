@@ -137116,6 +137116,33 @@
  },
  "news": [
   {
+   "id": "2026-12-22-china-countermeasures-chip-bill",
+   "date": "2026-12-22",
+   "t": [],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "משרד המסחר של סין מאיים בצעדי נגד אם חוק ייצוא השבבים ייכנס לתוקף",
+   "body": "משרד המסחר הסיני אמר ביום שלישי שסין ״תנקוט בנחישות צעדים״ אם ארה״ב תמשיך עם החוק שמחמיר את מגבלות הייצוא על שבבים, בלי לפרט אילו. לפי StockAnalysis המשרד טען שהחוק יפגע בשרשראות האספקה העולמיות; הפוגת הסחר בין המדינות פוקעת ב-10 בינואר, והחוק ממתין לחתימת טראמפ.",
+   "src": "Quartz / StockAnalysis",
+   "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
+   "time": "15:28"
+  },
+  {
+   "id": "2026-12-22-nvda-huang-podcast-back",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "ג׳נסן הואנג בפודקאסט No Priors: ״חזרתי ב-100%״",
+   "body": "מנכ״ל Nvidia התנצל על ״טעויות אישיות עמוקות״ שלדבריו פגעו גם בחברה ובעובדיה, ואמר שהוא ״חזר ב-100%״. לפי The Daily Upside התחייב להוסיף מנהל ציות ראשי, לעבוד באופן הדוק יותר עם הממשל האמריקאי ולמכור שבבים מתקדמים רק ללקוחות ״מהימנים מאוד״.",
+   "src": "Mediaite (Yahoo) / The Daily Upside",
+   "url": "https://www.yahoo.com/news/politics/articles/m-100-back-jensen-huang-135830362.html",
+   "time": "15:58"
+  },
+  {
    "id": "2026-12-22-taiex-tsmc-slide",
    "date": "2026-12-22",
    "t": [
