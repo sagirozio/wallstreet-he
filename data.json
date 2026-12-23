@@ -138682,6 +138682,21 @@
  },
  "news": [
   {
+   "id": "2026-12-23-hubg-raymond-james",
+   "date": "2026-12-23",
+   "k": "stock",
+   "t": [
+    "HUBG"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Hub Group ירדה כ-10% במסחר המאוחר: Raymond James הורידה המלצה בגלל אי-ודאות חשבונאית",
+   "body": "לפי Investing.com הורידה Raymond James את ההמלצה ל-Market Perform מ-Outperform וביטלה את מחיר היעד של $40, אחרי ש-EY לא תעמוד למינוי מחדש כרואת החשבון. המניה ירדה כ-10% במסחר המאוחר מסגירה של $20.54; החברה ביקשה מהנאסד״ק ארכה עד 26 בפברואר 2027 להגשת הדוחות.",
+   "src": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
+   "time": "13:45"
+  },
+  {
    "id": "2026-12-23-pce-nov-3-8",
    "date": "2026-12-23",
    "t": [],
