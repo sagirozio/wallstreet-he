@@ -98,6 +98,37 @@ try:   # own candlestick chart: daily OHLC of every stock on the `ohlc` branch (
     if dt.date.fromisoformat(om["asOf"]) < exp: P.append(f"גרף הנרות (ohlc): עד {om['asOf']}, מצופה {exp:%d.%m}")
     if om.get("n", 0) < 1700: P.append(f"גרף הנרות (ohlc): רק {om.get('n')} מניות")
 except Exception as e: print("ohlc check failed", e)
+# a session missing at Yahoo: on 23.12.2026 its daily data went from 21.12 straight to 23.12, and the "day" change of SPY and the sector ETFs
+# was a two-day change. Our own close history (Massive, branch `history`) is the second source: every session it holds must be in the site's
+# series and in the chart's candles, and the day change the site shows must match the history's. "מצופה" makes the self-repair re-run the update.
+def sessions_check(d, H, candles=None):
+    """H = {date: {symbol: close}} from our history. Returns the list of problems (pure, so it can be tested)."""
+    out = []; sec = d.get("sectors") or {}; dates = sec.get("pyDates") or []; hd = sorted(H)
+    if len(dates) < 3 or not hd: return out
+    miss = [x for x in hd if dates[-15 if len(dates) >= 15 else 0] < x < dates[-1] and x not in dates]
+    if miss: out.append(f"יום מסחר חסר בנתוני Yahoo ({', '.join(miss)}): השינוי היומי של SPY והסקטורים חושב על יותר מיום אחד, מצופה יום מלא")
+    if dates[-1] in H and hd.index(dates[-1]) > 0:
+        prev = hd[hd.index(dates[-1]) - 1]
+        for r in [dict(sec.get("spy") or {}, t="SPY")] + (sec.get("rows") or []):
+            a, b = H[dates[-1]].get(r.get("t")), H[prev].get(r.get("t"))
+            if a and b and r.get("d") is not None and abs((a / b - 1) * 100 - r["d"]) > 0.25:
+                out.append(f"שינוי יומי שגוי ל-{r['t']}: באתר {r['d']}%, לפי מאגר המחירים {round((a / b - 1) * 100, 2)}%, מצופה התאמה")
+    if candles:
+        cm = [x for x in hd if candles[-15 if len(candles) >= 15 else 0] < x < candles[-1] and x not in candles]
+        if cm: out.append(f"גרף הנרות: חסר יום מסחר ({', '.join(cm)}), השינוי היומי בגרף חושב על יותר מיום אחד")
+    return out
+try:
+    import gzip, csv, io
+    _raw = gzip.decompress(urllib.request.urlopen(f"https://raw.githubusercontent.com/{REPO}/history/close.csv.gz?x={int(dt.datetime.now().timestamp())}", timeout=60).read()).decode()
+    _rd = csv.reader(io.StringIO(_raw)); _hdr = next(_rd); _want = {"SPY"} | {r.get("t") for r in (d.get("sectors") or {}).get("rows") or []}
+    _ix = {c: i for i, c in enumerate(_hdr) if c in _want}; _H = {}
+    for _row in list(_rd)[-30:]:
+        _v = {c: float(_row[i]) for c, i in _ix.items() if _row[i] not in ("", "nan")}
+        if "SPY" in _v: _H[_row[0][:10]] = _v
+    try: _cd = json.loads(urllib.request.urlopen(f"https://raw.githubusercontent.com/{REPO}/ohlc/SPY.json?x={int(dt.datetime.now().timestamp())}", timeout=30).read().decode())["d"]
+    except Exception: _cd = None
+    P += sessions_check(d, _H, _cd)
+except Exception as e: print("sessions check failed", e)
 # breadth rows counted on too few stocks (a session Yahoo had only partly filled: 0 up / 1 down on 15.12.2026). "מצופה" makes the self-repair below re-run the update
 for r in (d.get("breadth", {}).get("rows") or [])[:5]:
     if (r.get("up") or 0) + (r.get("dn") or 0) < 400: P.append(f"רוחב שוק {r.get('d')}: חושב על {(r.get('up') or 0) + (r.get('dn') or 0)} מניות בלבד, מצופה ~500")
