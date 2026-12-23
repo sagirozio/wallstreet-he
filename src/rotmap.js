@@ -13,13 +13,13 @@ function rmTicks(a,b){ const st=[1,2,5,10,20,50,100].find(s=>(b-a)/s<=7)||200, o
 function rmStop(){ clearInterval(RMP); RMP=0; const b=document.querySelector('[data-rmplay]'); if(b){ b.textContent='▶ נגן'; b.setAttribute('aria-pressed','false'); } }
 /* the page's frame: controls, corner counts, chart beside the table, folded method note */
 function renderRotMap(){ const B=$('rmBody'); if(!B) return; rmStop();
-  document.querySelectorAll('#rmTabs [data-rmv]').forEach(b=>{ const on=b.dataset.rmv===RMV; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
-  const M=((THEMES||{}).x||{}).rmap, A=M?rmItems():[], sec=RMV==='sec', scs=sec?[]:[...new Set(A.map(o=>o.sc).filter(Boolean))].sort(); if(!scs.includes(RMSC)) RMSC='';
-  const L=RMSC?A.filter(o=>o.sc===RMSC):A; RMS=null;
+    const M=((THEMES||{}).x||{}).rmap; let A=M?rmItems():[]; const scs=RMV==='sec'?[]:[...new Set(A.map(o=>o.sc).filter(Boolean))].sort();
+  if(RMV!=='sec'&&!scs.includes(RMSC)){ RMV='sec'; A=M?rmItems():[]; }   /* industries are shown one sector at a time: without a sector, back to the sectors */
+  const sec=RMV==='sec', L=sec?A:A.filter(o=>o.sc===RMSC); RMS=null;
   if(!L.length){ B.innerHTML='<div class="empty">המפה תתמלא אחרי העדכון הלילי הבא.</div>'; return; }
   const N=L[0].p.length/2, wk=[4,8,12].filter(w=>w<N); if(!wk.includes(RMW)) RMW=wk[0]||N-1;
   const d=String(M.asOf||'').split('-'), asOf=d.length===3?`סגירת ${+d[2]}.${+d[1]}.${d[0]}`:'', inn=L.filter(o=>o.q===0&&o.pq!==0).length, out=L.filter(o=>o.q!==0&&o.pq===0).length;
-  B.innerHTML=(scs.length?`<div class="rmsec" role="group" aria-label="סינון לפי סקטור"><button type="button" data-rmsc="" class="${RMSC?'':'on'}" aria-pressed="${!RMSC}">כל הסקטורים</button>${scs.map(c=>`<button type="button" data-rmsc="${esc(c)}" class="${RMSC===c?'on':''}" aria-pressed="${RMSC===c}">${esc(SEC_HE[c]||c)}</button>`).join('')}</div>`:'')+`<div class="rmbar"><span class="rmbl">זנב</span><div class="rmseg" role="group" aria-label="אורך הזנב">${wk.map(w=>`<button type="button" data-rmw="${w}" class="${w===RMW?'on':''}" aria-pressed="${w===RMW}">${w} שבועות</button>`).join('')}</div>
+  B.innerHTML=(!sec&&scs.length?`<div class="rmsec" role="group" aria-label="סינון לפי סקטור"><button type="button" class="rmbk" data-rmv="sec">כל הסקטורים ›</button>${scs.map(c=>`<button type="button" data-rmsc="${esc(c)}" class="${RMSC===c?'on':''}" aria-pressed="${RMSC===c}">${esc(SEC_HE[c]||c)}</button>`).join('')}</div>`:'')+`<div class="rmbar"><span class="rmbl">זנב</span><div class="rmseg" role="group" aria-label="אורך הזנב">${wk.map(w=>`<button type="button" data-rmw="${w}" class="${w===RMW?'on':''}" aria-pressed="${w===RMW}">${w} שבועות</button>`).join('')}</div>
       <button type="button" class="rmplay" data-rmplay aria-pressed="false">▶ נגן</button><span class="rmas" id="rmAs">${asOf}</span></div>
     <div class="rmsum" role="group" aria-label="סינון הטבלה לפי רבע">${RM_Q.map((Q,i)=>`<button type="button" data-rmf="${i}" class="${RMF===i?'on':''}" aria-pressed="${RMF===i}" title="${Q[1]}"><i style="background:${Q[2]}"></i>${Q[0]} <b>${L.filter(o=>o.q===i).length}</b></button>`).join('')}
       <span class="rmio">ב-5 ימי המסחר האחרונים: ${inn} נכנסו למובילים, ${out} יצאו</span></div>
@@ -28,7 +28,7 @@ function renderRotMap(){ const B=$('rmBody'); if(!B) return; rmStop();
         <div class="rmax"><span>ימינה = חזק מהמדד ב-3 חודשים · למעלה = חזק בחודש האחרון</span><span>נקודות אחוז מול S&P 500</span></div></div>
       <div class="rmR"><input type="search" id="rmQ" class="rmsr" placeholder="${sec?'חיפוש סקטור':'חיפוש תעשייה'}" aria-label="${sec?'חיפוש סקטור':'חיפוש תעשייה'}" autocomplete="off"><div id="rmTbl"></div></div></div>
     <details class="rmhow"><summary>איך זה מחושב</summary><p class="legend">הציר האופקי = תשואת 3 חודשים (63 ימי מסחר) פחות תשואת S&P 500 (קרן הסל SPY) באותם ימים, בנקודות אחוז. הציר האנכי = אותו חישוב לחודש האחרון (21 ימי מסחר). כל מחיר בחישוב הוא ממוצע של 5 סגירות (היום ו-4 הימים שלפניו), כדי שיום חריג אחד לא יקפיץ את הנקודה. לכן המספרים קרובים לטבלאות הסקטורים והתעשיות אבל לא זהים להן. סקטור = שינוי המחיר של קרן הסל שלו, בלי דיבידנדים. תעשייה = חציון המניות שלה באתר (3 מניות ומעלה, רק מניות עם היסטוריה מלאה לתקופה). הזנב = אותה נקודה כל 5 ימי מסחר. "שבוע" בטבלה = השינוי בציר האופקי ב-5 ימי המסחר האחרונים. המפה מתארת את העבר ואינה חוזה את ההמשך. מידע בלבד, לא ייעוץ השקעות.</p></details>`;
-  RMS={L,N,sec,e:N-1,as:asOf,hint:sec||RMSC?'הקו = המסלול בשבועות האחרונים. עמידה על נקודה מציגה כאן את המספרים שלה.':'טבעת ריקה = מחוץ לטווח הגרף. עמידה על נקודה מציגה כאן את המספרים שלה. בחירת סקטור מציגה שמות ומסלולים.'}; rmChart(); rmTable(); }
+  RMS={L,N,sec,e:N-1,as:asOf,hint:sec?'לחיצה על עיגול פותחת את מפת התעשיות של הסקטור. עמידה עליו מציגה כאן את המספרים שלו.':'התעשיות של '+(SEC_HE[RMSC]||RMSC)+'. הקו = המסלול בשבועות האחרונים. עמידה על נקודה מציגה כאן את המספרים שלה.'}; rmChart(); rmTable(); }
 /* the chart at tail point e (the latest unless the player is running) */
 function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L,N,sec}=S, e=S.e, s=Math.max(0,N-1-RMW);
   const W=Math.max(300,box.clientWidth||700), H=W<560?Math.round(W*.95):Math.min(560,Math.round(W*.6)), ml=36, mr=10, mt=10, mb=24;
@@ -83,7 +83,9 @@ document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return; 
   if((b=t.closest('[data-rmplay]'))){ if(RMP){ rmStop(); S.e=S.N-1; rmChart(); return; }
     S.e=Math.max(0,S.N-1-RMW); rmChart(); b.textContent='■ עצור'; b.setAttribute('aria-pressed','true');
     RMP=setInterval(()=>{ if(RMS!==S||!(CURPG==='market'&&MSUB==='rotation')){ rmStop(); return; } S.e++; rmChart(); if(S.e>=S.N-1) rmStop(); },750); return; }
-  if(t.closest('#rmInfo')) return; const h=t.closest('#rmChart [data-rmk]'); rmHot(h?h.dataset.rmk:''); });
+  if(t.closest('#rmInfo')) return; const h=t.closest('#rmChart [data-rmk]');
+  if(h&&S.sec){ const o=S.L.find(o=>o.k===h.dataset.rmk); if(o&&Object.values(THEMES.indSector||{}).includes(o.nm)){ RMV='ind'; RMSC=o.nm; RMF=-1; renderRotMap(); return; } }   /* a sector's circle opens the map of its industries */
+  rmHot(h?h.dataset.rmk:''); });
 document.addEventListener('mouseover',e=>{ const h=RMS&&!RMP&&e.target.closest&&e.target.closest('#rmBody [data-rmk]'); if(h) rmHot(h.dataset.rmk); });
 document.addEventListener('input',e=>{ if(e.target&&e.target.id==='rmQ') rmTable(); });
 addEventListener('resize',()=>{ clearTimeout(renderRotMap.t); renderRotMap.t=setTimeout(()=>{ if(CURPG==='market'&&MSUB==='rotation'&&!RMP) rmChart(); },150); });
