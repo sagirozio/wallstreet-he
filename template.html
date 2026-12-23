@@ -709,6 +709,7 @@ function pageOf(h){
   if(h==='#page/market'||h==='#leaders') return ['market',$('breadth')];   /* #leaders: the old tracking lists, removed; the link opens the market page */
   if(h==='#page/research') return ['research',$('mlead')];   /* the research area opens on its first page, the leaders */
   if(h==='#page/reports') return ['reports',$('earnings')];
+  if(h.startsWith('#rotation/')) return ['market',$('rotation')];   /* #rotation/<sector>/<industry>: the map's lower levels */
   if(h.startsWith('#page/')) return [h.slice(6)||'home',null];
   if(h==='#news-all') return ['news',null];
   if(h==='#reports') return ['reports',$('earnings')];
