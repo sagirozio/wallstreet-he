@@ -22,7 +22,7 @@ function renderRotMap(){ const B=$('rmBody'); if(!B) return; rmStop();
       <button type="button" class="rmplay" data-rmplay aria-pressed="false">▶ נגן</button><span class="rmas" id="rmAs">${asOf}</span></div>
     <div class="rmsum" role="group" aria-label="סינון הטבלה לפי רבע">${RM_Q.map((Q,i)=>`<button type="button" data-rmf="${i}" class="${RMF===i?'on':''}" aria-pressed="${RMF===i}" title="${Q[1]}"><i style="background:${Q[2]}"></i>${Q[0]} <b>${L.filter(o=>o.q===i).length}</b></button>`).join('')}
       <span class="rmio">ב-5 ימי המסחר האחרונים: ${inn} נכנסו למובילים, ${out} יצאו</span></div>
-    <div class="rmgrid"><div class="rmL"><div class="rmax"><span>למעלה = חזק מהמדד בחודש האחרון</span><span>${sec?'':'עמידה על נקודה מציגה את הזנב שלה'}</span></div>
+    <div class="rmgrid"><div class="rmL"><div class="rmax"><span>למעלה = חזק מהמדד בחודש האחרון</span><span>${sec?'הקו = מאיפה הגיע. עמידה על נקודה מציגה את המסלול המלא':'עמידה על נקודה מציגה את המסלול שלה'}</span></div>
         <div id="rmChart"><div id="rmTip" hidden></div></div>
         <div class="rmax"><span>ימינה = חזק מהמדד ב-3 חודשים</span><span>נקודות אחוז מול S&P 500</span><span>שמאלה = חלש מהמדד</span></div></div>
       <div class="rmR"><input type="search" id="rmQ" class="rmsr" placeholder="${sec?'חיפוש סקטור':'חיפוש תעשייה'}" aria-label="${sec?'חיפוש סקטור':'חיפוש תעשייה'}" autocomplete="off"><div id="rmTbl"></div></div></div>
@@ -41,7 +41,7 @@ function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L
   const pts=o=>{ const P=[]; for(let i=s;i<=e;i++) P.push([sx(o.p[2*i]),sy(o.p[2*i+1])]); return P; };
   const rad=o=>sec?5.5:Math.max(3,Math.min(8,2.2+Math.sqrt(o.cnt)*.85)), qAt=o=>rmQuad(o.p[2*e],o.p[2*e+1]);
   /* a tail that fades toward its old end, and a small arrow ahead of the head in the direction of the last step */
-  const tail=(o,P,w,a0)=>{ const c=RM_Q[qAt(o)][2], n=P.length-1; let h=''; for(let i=0;i<n;i++) h+=`<line x1="${f(P[i][0])}" y1="${f(P[i][1])}" x2="${f(P[i+1][0])}" y2="${f(P[i+1][1])}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-opacity="${(a0+(1-a0)*(i+1)/n).toFixed(2)}"/>`;
+  const tail=(o,P,w,a0)=>{ const c=RM_Q[qAt(o)][2], n=P.length-1; let h=''; for(let i=0;i<n;i++) h+=`<line x1="${f(P[i][0])}" y1="${f(P[i][1])}" x2="${f(P[i+1][0])}" y2="${f(P[i+1][1])}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-opacity="${(n===1?.5:a0+(1-a0)*(i+1)/n).toFixed(2)}"/>`;
     if(n>0){ const [ax,ay]=P[n-1], [bx,by]=P[n], dx=bx-ax, dy=by-ay, len=Math.hypot(dx,dy); if(len>3){ const ux=dx/len, uy=dy/len, r=rad(o)+2, t=[bx+ux*(r+6),by+uy*(r+6)], m=[bx+ux*r,by+uy*r];
       h+=`<path d="M${f(t[0])} ${f(t[1])}L${f(m[0]-uy*3.6)} ${f(m[1]+ux*3.6)}L${f(m[0]+uy*3.6)} ${f(m[1]-ux*3.6)}Z" fill="${c}"/>`; } } return h; };
   const heads=L.map(o=>[sx(o.p[2*e]),sy(o.p[2*e+1])]), taken=[], hit=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
@@ -49,7 +49,8 @@ function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L
   const label=(o,i,txt,cw,fs,must)=>{ const [hx,hy]=heads[i], w=txt.length*cw+4, g=rad(o)+4, opts=[[hx+g,hy-7],[hx-g-w,hy-7],[hx-w/2,hy-g-14],[hx-w/2,hy+g]];
     const ok=opts.find(([x,y])=>{ const b=[x,y,x+w,y+14]; return x>=ml&&x+w<=R&&y>=mt&&y+14<=Bt&&!taken.some(t=>hit(b,t))&&!heads.some((h,j)=>j!==i&&hit(b,[h[0]-5,h[1]-5,h[0]+5,h[1]+5])); })||(must?opts[0]:null);
     if(!ok) return ''; taken.push([ok[0],ok[1],ok[0]+w,ok[1]+14]); return `<text x="${f(ok[0]+2)}" y="${f(ok[1]+11)}" font-size="${fs}" font-weight="600" fill="var(--text)" stroke="var(--panel)" stroke-width="3" paint-order="stroke">${esc(txt)}</text>`; };
-  const marks=L.map((o,i)=>(sec?tail(o,pts(o),1.7,.12):'')+`<circle cx="${f(heads[i][0])}" cy="${f(heads[i][1])}" r="${f(rad(o))}" fill="${RM_Q[qAt(o)][2]}" stroke="var(--panel)" stroke-width="${sec?2:1.5}"/>`).join('');
+  const net=o=>{ const P=pts(o); return P.length>1?[P[0],P[P.length-1]]:P; };   /* in the map itself: one straight line from where the point was to where it is; the full path shows on hover, 11 full paths were a tangle */
+  const marks=L.map((o,i)=>(sec?tail(o,net(o),1.7,.3):'')+`<circle cx="${f(heads[i][0])}" cy="${f(heads[i][1])}" r="${f(rad(o))}" fill="${RM_Q[qAt(o)][2]}" stroke="var(--panel)" stroke-width="${sec?2:1.5}"/>`).join('');
   const far=new Set(); if(!sec) [0,1,2,3].forEach(q=>L.map((o,i)=>[i,o]).filter(([,o])=>qAt(o)===q).sort((a,b)=>Math.abs(b[1].p[2*e])+Math.abs(b[1].p[2*e+1])-Math.abs(a[1].p[2*e])-Math.abs(a[1].p[2*e+1])).slice(0,5).forEach(([i])=>far.add(i)));
   const cut=t=>t.length>24?t.slice(0,23)+'…':t, labels=L.map((o,i)=>sec?label(o,i,o.k,7.2,11.5,1):far.has(i)?label(o,i,cut(o.nm),5.7,10.5,0):'').join('');
   const hits=L.map((o,i)=>`<circle cx="${f(heads[i][0])}" cy="${f(heads[i][1])}" r="${sec?14:10}" fill="transparent" data-rmk="${esc(o.k)}" style="cursor:pointer"><title>${esc(o.nm)}</title></circle>`).join('');
