@@ -47408,7 +47408,7 @@
    "from": 17.39,
    "note": "המדד עלה ל-17.35 מ-17.0 בסגירת יום שני (נתוני המסחר באתר), וכמעט ללא שינוי מ-17.39 בסגירת יום שישי."
   },
-  "rev": 202612231000,
+  "rev": 202612231100,
   "market": {
    "note": "סגירה ביום שלישי, 22.12.2026: רצף של ארבעה ימי עליות נקטע. השבבים ירדו אחרי אישור חוק ייצוא השבבים בקונגרס (331–0) והורדת דירוג האשראי של Nvidia ל-AA-. Meta, Amazon ו-Gilead עלו. אמון הצרכנים ירד ל-92.2, הנפט האמריקאי עלה ל-$84.34 (+3.3%), תשואת ה-10 שנים סביב 5.01% והביטקוין עלה בכ-6%. לפי Reuters, TipRanks ונתוני המסחר באתר.",
    "idx": [
@@ -136777,6 +136777,340 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-23-futures-dip-before-pce",
+   "date": "2026-12-23",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "חוזים",
+   "tone": "neg",
+   "title": "החוזים בוול סטריט יורדים לפני נתוני ה-PCE; חוזי הנאסד״ק 100 בכ-0.5%",
+   "body": "נכון ל-08:06 (שעון ישראל) ירדו חוזי ה-S&P 500 בכ-0.2% וחוזי הנאסד״ק 100 בכ-0.5%, וחוזי הדאו עמדו ללא שינוי. זאת אחרי שבמסחר אתמול ירדו Nvidia בכ-4.6% ו-AMD בכ-5.8% על רקע חוק ייצוא השבבים.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+   "time": "08:06"
+  },
+  {
+   "id": "2026-12-23-trump-chip-bill-well-see",
+   "date": "2026-12-23",
+   "t": [
+    "NVDA",
+    "AMD"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ על חוק ייצוא השבבים: ״נראה. אנחנו בוחנים אותו עכשיו, הוא רק הגיע אליי״",
+   "body": "לפי AFP, טראמפ נשאל ביום שלישי אם יחתום על החוק שעבר בקונגרס והשיב ״נראה״, והוסיף שהחוק ״רק הגיע״ אליו. לפי Reuters הוא לא הביע תמיכה בחוק, שאוסר מכירת שבבי AI מתקדמים לסין ומחייב מעקב נגד הברחות.",
+   "src": "AFP / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html",
+   "time": "05:01"
+  },
+  {
+   "id": "2026-12-23-asia-mixed-nikkei-down-hang-seng-up",
+   "date": "2026-12-23",
+   "t": [
+    "TSM"
+   ],
+   "tag": "אסיה",
+   "tone": "neu",
+   "title": "אסיה מעורבת: הניקיי יורד כ-1.1%, טייוואן כ-2.8%; ההאנג סנג עולה כ-2.5%",
+   "body": "סביב 04:30 (שעון ישראל) ירד הניקיי ב-1.1% ל-60,341.97, הקוספי עלה ב-0.7% וההאנג סנג ב-2.5%, ושנגחאי עמדה ללא שינוי. מדד טייוואן ירד בכ-2.8%; TSMC ירדה בכ-3%, Tokyo Electron בכ-3% ו-Advantest בכ-4%, בעוד מניות הטכנולוגיה הסיניות בהונג קונג עלו.",
+   "src": "AFP / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html",
+   "time": "05:38"
+  },
+  {
+   "id": "2026-12-23-oil-dips-asia-trump-iran",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הנפט יורד קלות אחרי הזינוק של אתמול: ה-Brent ב-$93.42",
+   "body": "לפי Reuters ירד ה-Brent במסחר באסיה ב-0.5% ל-$93.42 והחוזה האמריקאי ב-0.2% ל-$84.17, אחרי עלייה של יותר מ-3% אתמול. טראמפ אמר שאין תוכנית מיידית לתקוף את איראן, והוסיף: ״נחליט אם הם לא ייכנעו, למעשה״.",
+   "src": "Reuters / Arab Times",
+   "url": "https://www.arabtimesonline.com/news/oil-prices-slip-after-trump-signals-no-immediate-us-attack-on-iran/",
+   "time": "05:19"
+  },
+  {
+   "id": "2026-12-23-europe-opens-higher-banks-defence",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה עולה בפתיחה בהובלת הבנקים והביטחון; ה-STOXX 600 עולה כ-0.6%",
+   "body": "ב-10:12 (שעון ישראל) עלה ה-STOXX 600 ב-0.57% ל-654.22 נקודות. מדד הבנקים עלה ב-1.2%, ו-BNP Paribas, Societe Generale, Commerzbank ו-Deutsche Bank עלו ביותר מ-1%; Safran עלתה ב-1.2% ומניות הטכנולוגיה התאוששו ב-0.5%.",
+   "src": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-strength-banks-082354299.html",
+   "time": "10:23"
+  },
+  {
+   "id": "2026-12-23-memory-ltas-seven-years",
+   "date": "2026-12-23",
+   "t": [
+    "MU"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Samsung ו-SK hynix מאריכות את חוזי אספקת הזיכרון ל-7 שנים",
+   "body": "לפי Seoul Economic Daily, בעקבות בקשות של לקוחות מחברות הטכנולוגיה הגדולות הוארכו חוזי האספקה ארוכי הטווח מחמש שנים לשבע, עד 2033. לפי הדיווח גם Micron עברה לחוזים של שבע שנים, ובדוח שהגישה ל-SEC ב-18 בדצמבר עלו התחייבויות הביצוע שלה ל-$172 מיליארד מ-$134 מיליארד ברבעון הקודם.",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/23/samsung-sk-hynix-extend-memory-supply-contracts-to-seven",
+   "time": "10:09"
+  },
+  {
+   "id": "2026-12-23-pce-gdp-today-expectations",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "היום ב-15:30: מדד ה-PCE לנובמבר; הצפי – אינפלציה של 3.7% ו-3.4% בליבה",
+   "body": "לפי סקר הכלכלנים של Reuters, מדד ה-PCE צפוי לרדת ל-3.7% במונחים שנתיים ומדד הליבה ל-3.4%. באותה שעה יתפרסם גם האומדן השלישי של ה-GDP לרבעון השלישי; מדד הדולר עומד על 106.16, סמוך לשיא של 21 חודשים.",
+   "src": "Reuters / Investing.com",
+   "url": "https://investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-22-pjm-auction-cap-shortfall-16313mw",
+   "date": "2026-12-22",
+   "t": [
+    "CEG",
+    "VST",
+    "TLN"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "מכרז הקיבולת של PJM נסגר במחיר התקרה וחסרים בו 16,313 מגוואט",
+   "body": "במכרז לשנת 2029/2030 נקבע מחיר של $337.83 למגוואט ליום, התקרה המאושרת, ונרכשו 131,466 מגוואט; ההיצע נמוך ב-16,313 מגוואט מדרישת האמינות, ומרווח הרזרבה 7.1% מול יעד של 20.4%. העלות הכוללת $16.2 מיליארד, מעט פחות מ-$16.4 מיליארד במכרז הקודם.",
+   "src": "PJM (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html",
+   "time": "23:38"
+  },
+  {
+   "id": "2026-12-23-ceg-midday",
+   "date": "2026-12-23",
+   "t": [
+    "CEG"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Constellation: ‏18,625 מגוואט נקלטו במכרז הקיבולת של PJM",
+   "body": "לפי StockTitan, Constellation קלטה 18,625 מגוואט במכרז לשנת 2029/2030, שנסגר במחיר התקרה של $337.83 למגוואט ליום; המניה עלתה בפחות מ-0.5% במסחר המאוחר.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "time": "01:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-vst-midday",
+   "date": "2026-12-23",
+   "t": [
+    "VST"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Vistra: כ-12,529 מגוואט נקלטו במכרז הקיבולת של PJM",
+   "body": "לפי StockTitan, Vistra קלטה כ-12,529 מגוואט במכרז לשנת 2029/2030 במחיר התקרה של $337.83 למגוואט ליום; המניה עלתה בפחות מ-0.5% במסחר המאוחר.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "time": "01:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-tln-midday",
+   "date": "2026-12-23",
+   "t": [
+    "TLN"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "Talen: ‏7,827 מגוואט נקלטו במכרז PJM, הכנסות של כ-$965 מיליון",
+   "body": "Talen דיווחה שקלטה 7,827 מגוואט במכרז לשנת 2029/2030 במחיר של $337.83 למגוואט ליום, כלומר הכנסות קיבולת של כ-$965 מיליון. הנתון אינו כולל הסכמי קיבולת של כ-2.9 ג׳יגוואט שהוכרזו קודם לאותה שנה.",
+   "src": "Talen Energy (GlobeNewswire)",
+   "url": "https://www.stocktitan.net/news/TLN/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-uij2r7uv3ziy.html",
+   "time": "01:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-mas-midday",
+   "date": "2026-12-22",
+   "t": [
+    "MAS"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Masco קנתה את Liquid Nails ושני מותגים נוספים בכ-$725 מיליון",
+   "body": "Masco רכשה את Liquid Nails, ‏Homax ו-Mulco מ-The Pittsburgh Paints Co. בכ-$725 מיליון במזומן ובאשראי; הפעילות צפויה להוסיף כמעט $200 מיליון למכירות השנתיות. במקביל מכרה את BrassCraft ל-Oatey בתנאים שלא פורסמו.",
+   "src": "Masco (Business Wire)",
+   "url": "https://www.stocktitan.net/news/MAS/masco-buys-liquid-nails-sells-brass-craft-manufacturing-company-to-xkenh0kuzn1d.html",
+   "time": "23:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-vtrs-midday",
+   "date": "2026-12-22",
+   "t": [
+    "VTRS"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר את משכך הכאבים הלא-אופיואידי Kladglo של Viatris",
+   "body": "התרופה, גרסה מהירת ספיגה של meloxicam, אושרה לכאב חריף בינוני עד חמור במבוגרים, וצפויה להגיע לשוק בתחילת 2027. לפי Reuters, אנליסט של Leerink צופה מכירות שיא של יותר מ-$500 מיליון; המניה עלתה כ-1.4% במסחר המאוחר.",
+   "src": "Reuters",
+   "url": "https://wncy.com/2026/12/22/us-fda-approves-viatris-non-opioid-pain-treatment/",
+   "time": "23:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-bac-midday",
+   "date": "2026-12-23",
+   "t": [
+    "BAC"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "מנכ״ל Bank of America: הוצאות אבטחת הסייבר גבוהות ב-$200 מיליון לרבעון",
+   "body": "בריאיון ל-Bloomberg TV אמר בריאן מויניהן שהבנק מוציא על הגנת סייבר $200 מיליון יותר ברבעון מאשר לפני שני רבעונים, בגלל איומים מבוססי AI. לדבריו לבנק כ-150 פרויקטי AI ויעד של $250 מיליארד באשראי לתשתיות AI בשישה רבעונים.",
+   "src": "Bloomberg / Unusual Whales",
+   "url": "https://unusualwhales.com/news/bank-of-america-cybersecurity-spending-ai-moynihan-bloomberg",
+   "time": "05:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-awk-midday",
+   "date": "2026-12-23",
+   "t": [
+    "AWK"
+   ],
+   "tag": "רגולציה",
+   "tone": "pos",
+   "title": "American Water קיבלה החלטות תעריף בקליפורניה ובקנטקי",
+   "body": "הרגולטור בקליפורניה אישר לחברת הבת Cal Am תוספת הכנסות של $24 מיליון ב-2027, ובקנטקי אושרה תוספת של $8 מיליון בשנה.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/american-water-works-california-regulator-cpuc-issues-final-decision-in-cal-am-rate-case-granting-ce7959dadb89ff26",
+   "time": "00:57",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-hubg-midday",
+   "date": "2026-12-22",
+   "t": [
+    "HUBG"
+   ],
+   "tag": "משפטי",
+   "tone": "neg",
+   "title": "Hub Group: רואה החשבון EY לא יתמנה מחדש; המניה ירדה כ-7% במסחר המאוחר",
+   "body": "לפי דיווח ל-SEC, ‏EY הודיעה שלא תעמוד למינוי מחדש לשנת 2026, בין השאר בגלל חששות ממשל תאגידי סביב חקירת החשבונאות. החברה בחרה ב-BDO וביקשה מהנאסד״ק ארכה עד 26 בפברואר להגשת הדוחות; אם לא תינתן, המניה עלולה להימחק מהמסחר.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000940942/000119312526506924/d191954d8k.htm",
+   "time": "23:34",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-rklb-midday",
+   "date": "2026-12-23",
+   "t": [
+    "RKLB"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "Rocket Lab שיגרה את משימת LOXSAT של Eta Space עבור NASA",
+   "body": "רקטת Electron שיגרה מניו זילנד את מטען LOXSAT על גבי לוויין Photon של Rocket Lab למסלול של כ-450 ק״מ. המשימה תבדוק ניהול חמצן נוזלי בחלל, כבסיס לתדלוק חלליות במסלול.",
+   "src": "Rocket Lab (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html",
+   "time": "08:35",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-coin-midday",
+   "date": "2026-12-22",
+   "t": [
+    "COIN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "KBW הורידה את ההמלצה על Coinbase ל-Market Perform ואת היעד ל-$104",
+   "body": "Keefe, Bruyette & Woods הורידה את ההמלצה מ-Outperform וחתכה את מחיר היעד מ-$221 ל-$104 (סגירה ביום שני: $96.83). אמש, עם עליית הביטקוין, עלתה המניה כ-4% במסחר המאוחר.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64370671/this-coinbase-analyst-is-no-longer-bullish-here-are-top-5-downgrades-for-tuesday-2",
+   "time": "15:33",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-22-cb-midday",
+   "date": "2026-12-22",
+   "t": [
+    "CB"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Raymond James הורידה את ההמלצה על Chubb ל-Outperform",
+   "body": "Raymond James הורידה את ההמלצה מ-Strong Buy ל-Outperform ואת מחיר היעד מ-$425 ל-$400 (סגירה ביום שני: $355.37).",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64370671/this-coinbase-analyst-is-no-longer-bullish-here-are-top-5-downgrades-for-tuesday-2",
+   "time": "15:33",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-hood-midday",
+   "date": "2026-12-23",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Robinhood עלתה כ-3.8% במסחר המאוחר עם עליית הביטקוין",
+   "body": "לפי StockTitan, Robinhood עלתה כ-3.77% אחרי הסגירה, כשהביטקוין עלה לכ-$48,700.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "time": "01:02",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-crcl-midday",
+   "date": "2026-12-23",
+   "t": [
+    "CRCL"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Circle עלתה כ-3.9% במסחר המאוחר עם עליית הביטקוין",
+   "body": "לפי StockTitan, Circle עלתה כ-3.86% אחרי הסגירה, יחד עם מניות קריפטו נוספות.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "time": "01:02",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-bep-midday",
+   "date": "2026-12-23",
+   "t": [
+    "BEP"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "Brookfield מוכרת 65% מתיק תחנות כוח הידרו בפנסילבניה לפי שווי של $3.4 מיליארד",
+   "body": "הקונה היא קרן ההשקעות של צפון קרוליינה, דרך גוף בניהול ArcLight. התיק כולל שלוש תחנות בהספק של 714 מגוואט באזור PJM, ו-670 מגוואט מהן מכוסים בהסכמי חשמל ל-20 שנה עם חברת ענן גדולה; Brookfield Renewable תשמור על 10%.",
+   "src": "Brookfield (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001937926/000117184326008231/exh_991.htm",
+   "time": "00:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-23-afl-midday",
+   "date": "2026-12-23",
+   "t": [
+    "AFL"
+   ],
+   "tag": "עדכון",
+   "tone": "neu",
+   "title": "Aflac מציגה את Aflac Re כמגזר דיווח נפרד",
+   "body": "מהרבעון הרביעי של 2026 יהיו לחברה שלושה מגזרים: Aflac Japan, ‏Aflac U.S. ו-Aflac Re. לפי הדיווח ל-SEC, לשינוי אין השפעה על התוצאות המאוחדות שדווחו.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000004977/000162828026080871/afl-20261222.htm",
+   "time": "00:48",
+   "k": "stock"
+  },
   {
    "id": "2026-12-22-iran-navy-two-tankers-mines-east-hormuz",
    "date": "2026-12-22",
