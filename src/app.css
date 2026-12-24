@@ -965,7 +965,7 @@ html.black .thbtn{color:var(--text);background:#000000}
 .spact svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8}
 .spact:hover{color:var(--text)}
 .sprq{display:inline-flex!important;align-items:center;gap:5px}
-.sprq i{width:8px;height:8px;border-radius:50%;flex:none}
+.sprq i:first-child{width:8px;height:8px;border-radius:50%;flex:none}   /* the dot only: the label is an <i> too */
 #spPerf .lvsw{display:none}
 #spPerf .spperf{display:flex;flex-wrap:wrap;gap:0;margin:12px 0 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 #spPerf .spperf div{flex:1 0 84px;display:flex;align-items:baseline;justify-content:center;gap:7px;background:none;border:0;border-inline-start:1px solid var(--line);border-radius:0;padding:8px 6px;margin-inline-start:-1px}
