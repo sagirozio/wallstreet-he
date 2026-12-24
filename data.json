@@ -47294,7 +47294,7 @@
   }
  ],
  "overview": {
-  "asOf": "24.12.2026 · 23:05",
+  "asOf": "25.12.2026 · 00:25",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47368,9 +47368,9 @@
     "t": "לפי Reuters טראמפ אמר שיחתום על החוק שמהדק את ייצוא שבבי ה-AI וציוד הייצור לסין; סין איימה ב״צעדי נגד נחרצים״ ולפי Reuters שוקלת הגבלות על מתכות נדירות."
    },
    {
-    "h": "הביטקוין עולה כ-5% לכ-$49,300",
+    "h": "הביטקוין עולה כ-3% לכ-$48,500",
     "tone": "pos",
-    "t": "לפי Yahoo Finance העלייה נתמכה בהערות מחקר של Anthropic על הגנות פוסט-קוונטיות; MicroStrategy עולה בכ-5.8% ו-Coinbase בכ-3.9%."
+    "t": "לפי נתוני המסחר באתר הביטקוין עולה בכ-3.2% לכ-$48,500; ‏Strategy נסגרה בעלייה של 7.3% ו-Coinbase ב-3.6%."
    },
    {
     "h": "WSJ: טראמפ שוקל צעדים צבאיים נגד קובה",
@@ -47441,35 +47441,35 @@
    ]
   },
   "vix": {
-   "v": 15.68,
-   "c": -9.63,
-   "week": -9.83,
+   "v": 14.82,
+   "c": -5.48,
+   "week": -14.78,
    "from": 17.39,
-   "note": "המדד ירד ל-15.68 מ-17.35 בסגירת יום שלישי (נתוני המסחר באתר), ונמוך ב-9.8% מ-17.39 בסגירת יום שישי."
+   "note": "המדד ירד ל-14.82 מ-15.68 בסגירת יום רביעי (נתוני המסחר באתר), ונמוך ב-14.8% מ-17.39 בסגירת יום שישי שעבר."
   },
-  "rev": 202612242305,
+  "rev": 202612250025,
   "market": {
-   "note": "סגירה ביום רביעי, 23.12.2026: המדדים מחקו את ירידות יום שלישי והדאו נסגר מעל 50,000 נקודות. Nvidia עלתה ב-4.4% ו-Anthropic ב-10.9%, למרות מדד PCE חם מהצפי (3.8%). דקות לפני הסגירה הודיעו ארה״ב וסין על הארכת הפסקת האש בסחר עד יולי 2027, ומניות המתכות הנדירות מחקו את רוב העליות. הנפט האמריקאי ירד ל-$81.29 (-3.6%) והביטקוין ירד בכ-2.3%. לפי Yahoo Finance, Stock Titan, Reuters ונתוני המסחר באתר.",
+   "note": "סגירה ביום חמישי, 24.12.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל): כל המדדים עלו אחרי הארכת הפסקת האש בסחר עם סין, והדאו נסגר מעל 50,500 נקודות. לפי Reuters בשבוע המקוצר עלה הדאו ב-1.95%, ה-S&P 500 ב-1.78% והנאסד״ק ב-1.2%, ומדד השבבים ירד ב-4.4%; המחזור היה נמוך, כ-10.4 מיליארד מניות. Generac עלתה 6.4% ו-Strategy ‏7.3%; טראמפ אמר שיחתום על חוק הגבלת ייצוא השבבים. מחר השוק סגור לחג המולד. לפי Reuters, investingLive ונתוני המסחר באתר.",
    "idx": [
     {
      "k": "S&P 500",
-     "v": "7,378.44",
-     "d": 0.82
+     "v": "7,430.93",
+     "d": 0.72
     },
     {
      "k": "נאסד״ק",
-     "v": "25,028.96",
-     "d": 1.14
+     "v": "25,187.15",
+     "d": 0.63
     },
     {
      "k": "דאו ג׳ונס",
-     "v": "50,106.46",
-     "d": 0.65
+     "v": "50,539.15",
+     "d": 0.88
     },
     {
      "k": "ראסל 2000",
-     "v": "2,688.78",
-     "d": 0.44
+     "v": "2,701.40",
+     "d": 0.47
     }
    ]
   }
@@ -138318,6 +138318,392 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-24-singapore-megaspeed-charges",
+   "date": "2026-12-24",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "סינגפור תאשים את Megaspeed, לקוחה לשעבר של Nvidia, בהלבנת רווחים מפשיעה",
+   "body": "לפי רישומי בית המשפט שראתה CNA, חברת הענן Megaspeed תואשם ביום שני (28.12) בשני אישומים לפי החוק בסינגפור על רווחים מפשיעה חמורה: העברה או המרה של טובות הנאה מפעילות פלילית והוצאתן מהמדינה, וטיפול ברכוש שידעה או היה לה יסוד להאמין שמקורו בפשיעה. החברה נמצאת במרכז החשדות להסטת שבבי AI של Nvidia לסין; לפי Bloomberg היא ייבאה לדרום-מזרח אסיה חומרה של Nvidia בכ-$2 מיליארד עד פברואר 2025. העונש המרבי הוא קנס של עד מיליון דולר סינגפורי או פי שניים משווי הרווחים.",
+   "src": "Reuters via StockAnalysis; CBS News",
+   "url": "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/",
+   "time": "07:43"
+  },
+  {
+   "id": "2026-12-23-trump-snap-improper-payments-order",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ חתם על צו שמחייב את המדינות להחזיר תשלומי SNAP שניתנו בטעות",
+   "body": "לפי NOTUS, דקות לפני חתימת חוק החקלאות במאר-א-לאגו חתם טראמפ על צו נשיאותי שמורה למשרד החקלאות לאסור ״הצהרה עצמית״ כבסיס לזכאות לתלושי המזון (SNAP) ולגבות מהמדינות את מלוא שווי התשלומים שניתנו בטעות. טראמפ אמר שהממשל ״יעקוב מקרוב מאוד אחר הונאות״; מנהיג הדמוקרטים בסנאט Chuck Schumer מתח ביקורת על הצו.",
+   "src": "NOTUS via Around Prague",
+   "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-24-2026-farm-bill-and-snap-order-china-trade-truce",
+   "time": "23:00"
+  },
+  {
+   "id": "2026-12-24-irt-802502",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "IRT"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "Independence Realty Trust: המיזוג עם Centerspace צפוי להיסגר ב-4 בינואר",
+   "body": "לפי הודעת החברה, המיזוג שהוכרז בעבר עם Centerspace (CSR) צפוי להיסגר בערך ב-4 בינואר 2027, אחרי סגירת המסחר. המניה עלתה היום ב-1.65% ל-$16.04 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=5bc80e9d19332254719260e66dea2c38d56c65cf115b8778a8a92be8db19c818",
+   "time": "20:10"
+  },
+  {
+   "id": "2026-12-24-mrk-756888",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "MRK"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Jefferies העלתה את מחיר היעד ל-Merck ל-$181 מ-$178",
+   "body": "Jefferies חזרה על המלצת Buy; לפי Yahoo Finance היעד החדש גבוה בכ-31% ממחיר הסגירה הקודם. המניה עלתה היום ב-0.71% ל-$138.86 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=c9212f6a83554caae72009ed150f63af62dcf61a3d925bccd9c5df33693b43c4",
+   "time": "18:22"
+  },
+  {
+   "id": "2026-12-24-wulf-577927",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "WULF"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Jefferies הורידה את מחיר היעד ל-TeraWulf ל-$12 מ-$14",
+   "body": "Jefferies השאירה את המלצת Buy. לפי Yahoo Finance המניה נמוכה בכ-64% משיא הסגירה של יוני; היום עלתה ב-1.91% ל-$10.68 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=b75f1abc4a9fed68c84bbe0f1eb10766460deb4fa12c7f59f9c08fef94dadda3",
+   "time": "19:17"
+  },
+  {
+   "id": "2026-12-24-unh-563774",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "UNH"
+   ],
+   "tag": "ביטוח בריאות",
+   "tone": "pos",
+   "title": "UnitedHealthcare ו-Jefferson Health חידשו את ההסכם ביניהן לכמה שנים",
+   "body": "לפי הודעת החברות, ההסכם שומר על גישת המבוטחים לבתי החולים ולרופאים של Jefferson Health בפנסילבניה, ו-Lehigh Valley Health Network חוזרת לרשת של UnitedHealthcare ב-1 בינואר 2027. ההסכם מרחיב גם את הגישה למבוטחי Medicaid ותוכניות Dual Special Needs. UnitedHealth עלתה היום ב-1.17% ל-$350.35 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=308f4480f0b54ac14b5c88cd19b918497ec8c57f79ace5200023aa3312fd34a7",
+   "time": "19:28"
+  },
+  {
+   "id": "2026-12-24-sn-250335",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "SN"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Jefferies חזרה על המלצת Buy ל-SharkNinja אחרי בירור של ה-FDA על מסכות הפנים",
+   "body": "ה-FDA פרסם הודעת בטיחות על מסכות הפנים CryoGlow של החברה; לפי Jefferies, תגובת השוק לבירור הייתה מוגזמת. המניה עלתה היום ב-0.52% ל-$245.93 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=98038d89f3d335e7f7a3c50af799a0d186d3999b9e1a08476ef19d8818d8b440",
+   "time": "18:30"
+  },
+  {
+   "id": "2026-12-24-chtr-153930",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "CHTR"
+   ],
+   "tag": "משפט",
+   "tone": "neu",
+   "title": "Charter מבקשת מבית משפט פדרלי לאשר את סיום הסכם שידורי הלייקרס",
+   "body": "לפי Market Chatter, ‏Charter Communications ו-Spectrum SportsNet ביקשו משופט פדרלי לפסוק בעניין סיום הסכם השידורים עם Los Angeles Lakers. המניה עלתה היום ב-2.95% ל-$184.47 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=020905a2cee38994070d999900f5f9e71b6a29fdef013cfd519e6022c037804f",
+   "time": "18:34"
+  },
+  {
+   "id": "2026-12-24-mstr-479718",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "Strategy עלתה 7.3% עם התאוששות הביטקוין",
+   "body": "לפי Yahoo Finance העלייה באה אחרי עלייה של כ-3.5% בביטקוין בלילה, בלי חדשות מהחברה; לפי הכתבה המניה עלתה כ-23% בשבוע, והחברה המשיכה לקנות ביטקוין השבוע. המניה נסגרה ב-$65.90 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=c93e75b59fa6b87df20fc477e47a55160bf4dfc433ff6287ebd405bd51b23cb8",
+   "time": "18:51"
+  },
+  {
+   "id": "2026-12-24-iren-47368",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "IREN"
+   ],
+   "tag": "מרכזי נתונים",
+   "tone": "pos",
+   "title": "IREN עלתה 8.6%, אבל עדיין יורדת כ-64% מתחילת השנה",
+   "body": "המניה נסגרה ב-$13.74 (נתוני המסחר באתר). לפי Yahoo Finance, החברה מציבה יעד הכנסות של $4 מיליארד, אך לוח הזמנים של ספק מתעכב וחלק גדול מההשקעות המתוכננות עדיין לא ממומן; בכתבה לא צוינה סיבה ספציפית לעלייה היום.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=d58a2b9c2b1cfdb43ee75db16303c5744469ace5099a1a2dc7a3142bbc134106",
+   "time": "19:53"
+  },
+  {
+   "id": "2026-12-24-avgo-878076",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "משקיעים",
+   "tone": "neu",
+   "title": "Michael Burry חשף החזקה ב-Broadcom וכינה אותה ״מנצחת טבעית״ ב-AI",
+   "body": "לפי Yahoo Finance, ‏Burry חשף ביום רביעי החזקה במניות Broadcom ובאופציות Call ארוכות טווח. לפי Stocktwits הוא מכר באותו שבוע את כל אופציות ה-Call שלו על Nvidia. Broadcom נסגרה היום ב-$398.38, ירידה של 0.32% (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=f104035cf7ca80999962f2dfd0c3cb768dcce9030cdfc4a5848ef0fd3212a59b",
+   "time": "19:37"
+  },
+  {
+   "id": "2026-12-24-tsla-757342",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "Gary Black: שיחות המיזוג בין Tesla ל-SpaceX עשויות להתחדש אחרי השנה החדשה",
+   "body": "לפי Yahoo Finance, ספקולציות על חידוש השיחות עם SpaceX תמכו במניה, שעלתה כ-9% בשבוע האחרון. היום נסגרה Tesla בירידה של 0.13% ל-$393.52 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401",
+   "time": "19:55"
+  },
+  {
+   "id": "2026-12-24-orcl-500998",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "ORCL"
+   ],
+   "tag": "ענן",
+   "tone": "pos",
+   "title": "Oracle עלתה 1.9%, מעל מחיר הנפקת המניות האחרונה",
+   "body": "המניה נסגרה ב-$120.04 (נתוני המסחר באתר), מעל מחיר של $116 בהנפקת המניות האחרונה של החברה. לפי Yahoo Finance, צבר החוזים של Oracle עומד על $638 מיליארד.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=eeb4bd9aa68de17d319768064184d7e4522901a480935d169e885190807d0755",
+   "time": "21:17"
+  },
+  {
+   "id": "2026-12-24-aapl-984481",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "שווי שוק",
+   "tone": "pos",
+   "title": "Apple חזרה להיות החברה היקרה בעולם; שוויה קרוב ל-$5 טריליון",
+   "body": "לפי Yahoo Finance, ‏Apple עקפה שוב את כל החברות בשווי השוק. המניה עלתה היום ב-0.95% ל-$345.67 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=4d8afd60259c01dcfbea01e570c3666f90857ac6a6a081535dffc6801e3c554c",
+   "time": "20:24"
+  },
+  {
+   "id": "2026-12-24-tmo-882784",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "TMO"
+   ],
+   "tag": "מדדים",
+   "tone": "neu",
+   "title": "Thermo Fisher צורפה למדד Russell Top 50",
+   "body": "לפי Simply Wall St, הצירוף מגיע לצד עלייה במכירות ברבעון השלישי, בעיקר בתחום הייצור הביולוגי. המניה עלתה היום ב-1.18% ל-$728.27 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=c0eb8a61775fd80b2b70a8d444256906b81fb7d63eaf38d29bc143a300e5daf7",
+   "time": "21:11"
+  },
+  {
+   "id": "2026-12-24-nflx-772180",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "NFLX"
+   ],
+   "tag": "רגולציה",
+   "tone": "neu",
+   "title": "עסקת המונדיאל של Netflix מעוררת ביקורת בוושינגטון על ״חומת תשלום״",
+   "body": "לפי Yahoo Finance, מחוקקים מבקרים את העברת משחקי המונדיאל לשירות מנויים; ל-Netflix יש תוכנית לצופים שאינם מנויים, אך המחוקקים דורשים יותר. המניה עלתה היום ב-1.3% ל-$65.59 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=ddf412c137ab0a14037a063f0bc3575b806ac5c9167a6aff9c024a566370c486",
+   "time": "19:33"
+  },
+  {
+   "id": "2026-12-24-dell-973276",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "DELL"
+   ],
+   "tag": "חומרה",
+   "tone": "pos",
+   "title": "Dell עלתה 2.5% עם הארכת הפסקת האש בסחר",
+   "body": "לפי Yahoo Finance, ‏Dell עלתה יחד עם Super Micro ו-Hewlett Packard Enterprise אחרי הארכת הפסקת האש בסחר בין ארה״ב לסין בשישה חודשים. Dell נסגרה ב-$369.71 ו-HPE עלתה ב-1.94% (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=3e6a688f8b767d17d6fce7ee920644f3b429c97be8636cfd3e28d34b00ea2b73",
+   "time": "18:50"
+  },
+  {
+   "id": "2026-12-24-ant-823904",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Jefferies: יעד של $165 ל-Anthropic אחרי הזינוק של כ-11%",
+   "body": "לפי Yahoo Finance, ‏Jefferies מציבה יעד של $165 למניה אחרי העלייה של כ-11% ביום רביעי. היום עלתה המניה ב-2.71% ל-$157.05 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=aab8827422281879c6222977dfb2da71dc11cf80f249a094684d690d62ae57d0",
+   "time": "19:46"
+  },
+  {
+   "id": "2026-12-24-nke-400456",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "NKE"
+   ],
+   "tag": "ספורט",
+   "tone": "neu",
+   "title": "LeBron James נשאר עם Nike אחרי עזיבת Kevin Durant",
+   "body": "לפי Yahoo Finance, ‏James חזר על מחויבותו לחוזה החסות לכל החיים עם Nike. המניה עלתה היום ב-0.85% ל-$33.29 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=80f48722a99fb88368c53421f852afe85f1f04932dd8c6e6941a1a1d57a1fd27",
+   "time": "19:37"
+  },
+  {
+   "id": "2026-12-24-crm-968160",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "CRM"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Phil Blancato מ-Osaic ביטל את בחירתו ב-Salesforce בגלל חשש מהשפעת AI על התוכנה",
+   "body": "לפי Yahoo Finance, ‏Blancato צופה מקום לעליות במניות ב-2027, אך אומר שהעלאות ריבית נוספות עלולות לשנות את התחזית. Salesforce עלתה היום ב-1.87% ל-$156.67 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=68a0a1f8ac1f322165c7d517720b38e32b237cdc3ca4aa6cb66ea18d2ca9f379",
+   "time": "20:38"
+  },
+  {
+   "id": "2026-12-24-mrvl-55832",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "MRVL"
+   ],
+   "tag": "אבטחה",
+   "tone": "neu",
+   "title": "Marvell: מודול האבטחה LiquidSecurity 2 הוסמך לשני אלגוריתמים פוסט-קוונטיים",
+   "body": "לפי Simply Wall St, המודול, שקיבל בעבר אישור FIPS 140-3 Level 3, הוסמך עכשיו על ידי NIST לאלגוריתמים ML-KEM ו-ML-DSA. המניה ירדה היום ב-2.41% ל-$160.61 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=db1643054fc15efe786a38655ed78de6c199a77f2cd7445be51683611b5ee572",
+   "time": "20:10"
+  },
+  {
+   "id": "2026-12-24-crdo-507910",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "CRDO"
+   ],
+   "tag": "הנהלה",
+   "tone": "neu",
+   "title": "Credo מינתה את Jeff Richardson לדירקטור בלתי תלוי",
+   "body": "לפי Simply Wall St, ‏Richardson כיהן בעבר בתפקידי ניהול ב-LSI וב-Intel. המניה ירדה היום ב-2.93% ל-$94.15 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=8f83b364597c90052927d171b7642a239f94ac084aabbc428959da9dd0c39bc5",
+   "time": "18:07"
+  },
+  {
+   "id": "2026-12-24-vtrs-669189",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "VTRS"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA אישר משכך כאבים לא-אופיואידי של Viatris",
+   "body": "לפי Yahoo Finance המניה עלתה כ-57% מתחילת 2026; היום עלתה ב-0.31% ל-$19.58 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=3b26693005e725c71abb74a49a6dc3c069ccabe7e5ccef2f63ec0999535c577d",
+   "time": "20:02"
+  },
+  {
+   "id": "2026-12-24-intc-884372",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "INTC"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Intel: התחייבויות של עד $22 מיליארד לשבבי AI",
+   "body": "לפי Yahoo Finance, ההיצע של שבב Crescent Island החדש הוא המגבלה העיקרית על המימוש. המניה ירדה היום ב-1.6% ל-$57.07 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=0dc4fe53179034e7f2cdead80fd423a75a461a1930612b037d0640714bd05c9c",
+   "time": "21:17"
+  },
+  {
+   "id": "2026-12-24-gnrc-389723",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "GNRC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Piper Sandler: טיוטת כללי רשת החשמל מתונה מהחשש",
+   "body": "לפי Yahoo Finance, ההצעה של משרד האנרגיה בוחנת ציוד זר לרשת לפי כל מקרה ואינה כוללת איסור גורף; Jefferies כתבה ש״הלחץ סביב פעילות ה-Bulk Power הסתיים״. Generac נסגרה בעלייה של 6.41% ל-$239.55 (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=765b05708fa5796479351a08f16fe4d73da6437285bcb44791e3f576d1183bee",
+   "time": "19:26"
+  },
+  {
+   "id": "2026-12-22-pltr-burry-short",
+   "date": "2026-12-22",
+   "k": "stock",
+   "t": [
+    "PLTR"
+   ],
+   "tag": "משקיעים",
+   "tone": "neg",
+   "title": "Michael Burry חזר לשורט ב-Palantir וכינה את שוויה ״מגוחך״",
+   "body": "לפי Stocktwits, ‏Burry חזר לפוזיציית שורט סביב $208 למניה וכתב ששווי של כחצי טריליון דולר ״מגוחך״; באותו זמן מכר את כל אופציות ה-Call שלו על Nvidia. ‏Palantir נסגרה היום, 24.12, ב-$208.16 (נתוני המסחר באתר).",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl",
+   "time": "01:26"
+  },
   {
    "id": "2026-12-24-wall-street-week-gains-low-volume",
    "date": "2026-12-24",
