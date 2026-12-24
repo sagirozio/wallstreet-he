@@ -75,14 +75,16 @@ def fill_sessions(close, bench="SPY", hist=None):
         h = load() if hist is None else hist
         have = close.dropna(how="all").index
         if not len(h) or len(have) < 2: return close, []
-        miss = [d for d in h.index if have[0] < d < have[-1] and d not in have and h.loc[d].notna().mean() >= 0.5]
+        # missing = the row is absent, or nearly empty: in the 500-stock download of 23.12.2026 the row of 22.12 was there with one stock in it
+        cover = close.notna().mean(axis=1); usual = cover.median()
+        miss = [d for d in h.index if have[0] < d < have[-1] and (d not in have or cover[d] < 0.5 * usual) and h.loc[d].notna().mean() >= 0.5]
         out, added = close, []
         for d in miss:
             prev = out.index[out.index < d][-1]
             if prev not in h.index: continue
             chg = (h.loc[d] / h.loc[prev]).reindex(out.columns)
             if bench in h.columns: chg = chg.fillna(h.loc[d, bench] / h.loc[prev, bench])   # shortcut: an index follows its ETF for that one day (off by a few hundredths of a percent); upgrade when the history holds the indexes
-            out = out.reindex(out.index.union([d])); out.loc[d] = out.loc[prev] * chg; added.append(d)
+            out = out.reindex(out.index.union([d])); out.loc[d] = out.loc[d].fillna(out.loc[prev] * chg); added.append(d)   # a value Yahoo does have stays
         if added: print("sessions missing at Yahoo, put back from our history:", [str(d.date()) for d in added], flush=True)
         return out, added
     except Exception as e:

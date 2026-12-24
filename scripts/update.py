@@ -47,7 +47,7 @@ def fill_dropped_sessions(px, hist=None):
         for d in added:
             for f in set(px.columns.get_level_values(0)) - {"Volume"}:
                 src = a if f == "Adj Close" else c
-                px.loc[d, [(f, t) for t in src.columns]] = src.loc[d].values
+                px.loc[d, [(f, t) for t in src.columns]] = px[f].loc[d].reindex(src.columns).fillna(src.loc[d]).values
     except Exception as e:
         print("fill_dropped_sessions failed", type(e).__name__)
     return px
