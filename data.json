@@ -138498,6 +138498,18 @@
  },
  "news": [
   {
+   "id": "2026-12-23-asia-opens-higher-truce",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה נפתחת בעליות אחרי הארכת הפסקת האש בסחר בין ארה״ב לסין",
+   "body": "ה-KOSPI בסיאול עלה בפתיחה ב-0.79% ל-5,264.74 נקודות, ו-Hyundai Motor עלתה ב-3.79%; לפי Korea Times העליות נשענות על הארכת הפסקת האש בסחר ועל הסגירה החיובית בוול סטריט. בטוקיו הניקיי נפתח ב-60,687 נקודות ועלה כ-0.9% בדקות הראשונות.",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261224/seoul-stocks-open-higher-on-eased-us-china-trade-tensions",
+   "time": "02:18"
+  },
+  {
    "id": "2026-12-23-wall-street-close-dow-50k",
    "date": "2026-12-23",
    "t": [
