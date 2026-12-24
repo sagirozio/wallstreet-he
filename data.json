@@ -138798,6 +138798,33 @@
  },
  "news": [
   {
+   "id": "2026-12-24-ttf-gas-4m-low",
+   "date": "2026-12-24",
+   "t": [],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "מחיר הגז באירופה בשפל של ארבעה חודשים אחרי דברי טראמפ על איראן",
+   "body": "חוזה ה-TTF ההולנדי לחודש הקרוב ירד בבוקר ב-1.15% ל-65.70 אירו למגה-ואט-שעה. זאת אחרי שטראמפ אמר לכתבים, לאחר פגישה עם ראש ממשלת ישראל גדי איזנקוט במאר-א-לאגו: ״אין תוכנית מיידית, אנחנו לא מחפשים שום דבר מיידי״.",
+   "src": "Investing.com",
+   "url": "https://investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
+   "time": "11:38"
+  },
+  {
+   "id": "2026-12-24-vg-marubeni-lng",
+   "k": "stock",
+   "date": "2026-12-24",
+   "t": [
+    "VG"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Venture Global חתמה על עסקת LNG ל-20 שנה עם Marubeni היפנית",
+   "body": "לפי ההסכם תספק Venture Global ל-Marubeni מיליון טון LNG בשנה החל מ-2031. המניה עלתה כ-0.35% ל-$11.41 במסחר המקדים.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/64426862/venture-global-locks-in-20-year-lng-deal-with-japans-marubeni",
+   "time": "13:02"
+  },
+  {
    "id": "2026-12-24-trump-iran-no-rush",
    "date": "2026-12-24",
    "t": [],
