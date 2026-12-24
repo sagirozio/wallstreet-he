@@ -138498,6 +138498,33 @@
  },
  "news": [
   {
+   "id": "2026-12-23-trump-fed-biggest-problem",
+   "date": "2026-12-23",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neg",
+   "title": "טראמפ: ״הבעיה הגדולה ביותר שלנו היא לא סין, זה הפד״",
+   "body": "בפוסט ב-Truth Social כתב טראמפ שהפד צריך להוריד את הריבית במקום להעלות אותה, ושלארה״ב צריכה להיות הריבית הנמוכה בעולם כדי לצמצם את החוב והעלויות. לפי Yahoo Finance, ב-CME FedWatch הסיכוי להעלאת ריבית של 0.25% בהחלטה של 27 בינואר עמד על 86.1%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-america-biggest-013142791.html",
+   "time": "03:31"
+  },
+  {
+   "id": "2026-12-23-skhy-ai-fund-10b",
+   "date": "2026-12-23",
+   "k": "stock",
+   "t": [
+    "SKHY"
+   ],
+   "tag": "השקעות",
+   "tone": "neu",
+   "title": "SK Hynix תשקיע כ-$10 מיליארד בקרן AI ושבבים",
+   "body": "SK Hynix תתחייב ל-13.4 טריליון וון (כ-$10 מיליארד) לקרן השקעות בתחומי ה-AI והשבבים, לפי Bloomberg. ההשקעה מתוכננת ל-2027.",
+   "src": "Bloomberg (SWI swissinfo.ch)",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-advance-on-tech-rebound,-trade-truce:-markets-wrap/92591270",
+   "time": "03:30"
+  },
+  {
    "id": "2026-12-23-asia-xmas-eve-midday",
    "date": "2026-12-23",
    "t": [
