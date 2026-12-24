@@ -996,6 +996,7 @@ html.black .thbtn{color:var(--text);background:#000000}
 .rmseg button+button{border-inline-start:1px solid var(--line)}
 .rmseg button.on{background:var(--panel2);color:var(--text);font-weight:600}
 .rmplay{background:none;border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit;font-size:13px;padding:6px 12px;cursor:pointer}
+.rmshot{display:inline-flex;align-items:center;gap:5px}.rmshot svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8}
 .rmplay[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
 .rmas{color:var(--muted);font-size:13px;margin-inline-start:auto}
 .rmsum{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px}

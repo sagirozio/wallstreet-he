@@ -39,7 +39,7 @@ function renderRotMap(){ const B=$('rmBody'); if(!B) return; rmStop();
   const N=L[0].p.length/2, wk=[4,8,12].filter(w=>w<N); if(!wk.includes(RMW)) RMW=wk[0]||N-1;
   const d=String((stk?RMST.asOf:M.asOf)||'').split('-'), asOf=d.length===3?`סגירת ${+d[2]}.${+d[1]}.${d[0]}`:'', inn=L.filter(o=>o.q===0&&o.pq!==0).length, out=L.filter(o=>o.q!==0&&o.pq===0).length;
   B.innerHTML=(stk?`<div class="rmsec" role="group" aria-label="חזרה"><button type="button" class="rmbk" data-rmv="sec">כל הסקטורים ›</button><button type="button" class="rmbk" data-rmsc="${esc(RMSC)}">${esc(SEC_HE[RMSC]||RMSC)} ›</button><span class="rmcr">${RMST.total>L.length?`${L.length} מתוך ${RMST.total} מניות`:`${L.length} מניות`}</span></div><div class="rmsec" role="group" aria-label="תעשיות הסקטור">${sibs.map(o=>`<button type="button" data-rmin="${esc(o.k)}" class="${o.k===RMIN?'on':''}" aria-pressed="${o.k===RMIN}"><bdi>${esc(o.k)}</bdi></button>`).join('')}</div>`:!sec&&scs.length?`<div class="rmsec" role="group" aria-label="סינון לפי סקטור"><button type="button" class="rmbk" data-rmv="sec">כל הסקטורים ›</button>${scs.map(c=>`<button type="button" data-rmsc="${esc(c)}" class="${RMSC===c?'on':''}" aria-pressed="${RMSC===c}">${esc(SEC_HE[c]||c)}</button>`).join('')}</div>`:'')+`<div class="rmbar"><span class="rmbl">זנב</span><div class="rmseg" role="group" aria-label="אורך הזנב">${wk.map(w=>`<button type="button" data-rmw="${w}" class="${w===RMW?'on':''}" aria-pressed="${w===RMW}">${w} שבועות</button>`).join('')}</div>
-      <button type="button" class="rmplay" data-rmplay aria-pressed="false">▶ נגן</button>${sec?'':`<span class="rmbl">מול</span><div class="rmseg" role="group" aria-label="מדד הייחוס"><button type="button" data-rmb="grp" class="${RMB==='grp'?'on':''}" aria-pressed="${RMB==='grp'}">${stk?'התעשייה':'הסקטור'}</button><button type="button" data-rmb="spx" class="${RMB==='spx'?'on':''}" aria-pressed="${RMB==='spx'}">S&P 500</button></div>`}<span class="rmas" id="rmAs">${asOf}</span></div>
+      <button type="button" class="rmplay" data-rmplay aria-pressed="false">▶ נגן</button><button type="button" class="rmplay rmshot" data-rmshot title="צילום המפה: מועתק, ואפשר לשתף או להוריד" aria-label="צילום המפה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.7l1.3-2h5l1.3 2h1.7A2.5 2.5 0 0 1 20 8.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><circle cx="12" cy="12.5" r="3.4"/></svg> צילום</button>${sec?'':`<span class="rmbl">מול</span><div class="rmseg" role="group" aria-label="מדד הייחוס"><button type="button" data-rmb="grp" class="${RMB==='grp'?'on':''}" aria-pressed="${RMB==='grp'}">${stk?'התעשייה':'הסקטור'}</button><button type="button" data-rmb="spx" class="${RMB==='spx'?'on':''}" aria-pressed="${RMB==='spx'}">S&P 500</button></div>`}<span class="rmas" id="rmAs">${asOf}</span></div>
     <div class="rmsum" role="group" aria-label="סינון הטבלה לפי רבע">${RM_Q.map((Q,i)=>`<button type="button" data-rmf="${i}" class="${RMF===i?'on':''}" aria-pressed="${RMF===i}" title="${Q[1]}"><i style="background:${Q[2]}"></i>${Q[0]} <b>${L.filter(o=>o.q===i).length}</b></button>`).join('')}
       <span class="rmio">ב-5 ימי המסחר האחרונים: ${inn} נכנסו למובילים, ${out} יצאו</span></div>
     <div class="rmgrid"><div class="rmL"><div id="rmInfo" class="rminfo" aria-live="polite"></div>
@@ -47,7 +47,7 @@ function renderRotMap(){ const B=$('rmBody'); if(!B) return; rmStop();
         <div class="rmax"><span>ימינה = חזק מ${bn==='S&P 500'?'המדד':bn} ב-3 חודשים · למעלה = חזק בחודש האחרון</span><span>נקודות אחוז מול ${bn}</span></div></div>
       <div class="rmR"><input type="search" id="rmQ" class="rmsr" placeholder="חיפוש ${unit}" aria-label="חיפוש ${unit}" autocomplete="off"><div id="rmTbl"></div></div></div>
     <details class="rmhow"><summary>איך זה מחושב</summary><p class="legend">הציר האופקי = תשואת 3 חודשים (63 ימי מסחר) פחות תשואת S&P 500 (קרן הסל SPY) באותם ימים, בנקודות אחוז. הציר האנכי = אותו חישוב לחודש האחרון (21 ימי מסחר). כל מחיר בחישוב הוא ממוצע של 5 סגירות (היום ו-4 הימים שלפניו), כדי שיום חריג אחד לא יקפיץ את הנקודה. לכן המספרים קרובים לטבלאות הסקטורים והתעשיות אבל לא זהים להן. סקטור = שינוי המחיר של קרן הסל שלו, בלי דיבידנדים. תעשייה = חציון המניות שלה באתר (3 מניות ומעלה, רק מניות עם היסטוריה מלאה לתקופה). הזנב = אותה נקודה כל 5 ימי מסחר. "שבוע" בטבלה = השינוי בציר האופקי ב-5 ימי המסחר האחרונים. מתחת לרמת הסקטורים אפשר למדוד מול הקבוצה במקום מול S&P 500: תעשייה מול קרן הסל של הסקטור שלה, ומניה מול חציון המניות המוצגות של התעשייה. במפת המניות של תעשייה כל נקודה היא המניה עצמה, עד 40 המניות הגדולות בתעשייה, לפי הנרות היומיים של האתר (התאריך שלהם יכול להיות יום אחד אחרי או לפני שאר המפה). המפה מתארת את העבר ואינה חוזה את ההמשך. מידע בלבד, לא ייעוץ השקעות.</p></details>`;
-  RMS={L,N,sec,stk,unit,bn,e:N-1,as:asOf,hint:stk?'לחיצה על עיגול פותחת את הגרף של המניה. עמידה עליו מציגה כאן את המספרים שלה.':sec?'לחיצה על עיגול פותחת את מפת התעשיות של הסקטור. עמידה עליו מציגה כאן את המספרים שלו.':'התעשיות של '+(SEC_HE[RMSC]||RMSC)+'. לחיצה על עיגול פותחת את מפת המניות של התעשייה.'}; rmChart(); rmTable(); }
+  RMS={L,N,sec,stk,unit,bn,ttl:stk?RMIN:sec?'סקטורים':'התעשיות של '+(SEC_HE[RMSC]||RMSC),e:N-1,as:asOf,hint:stk?'לחיצה על עיגול פותחת את הגרף של המניה. עמידה עליו מציגה כאן את המספרים שלה.':sec?'לחיצה על עיגול פותחת את מפת התעשיות של הסקטור. עמידה עליו מציגה כאן את המספרים שלו.':'התעשיות של '+(SEC_HE[RMSC]||RMSC)+'. לחיצה על עיגול פותחת את מפת המניות של התעשייה.'}; rmChart(); rmTable(); }
 /* the chart at tail point e (the latest unless the player is running) */
 function rmChart(){ const S=RMS, box=$('rmChart'); if(!S||!box) return; const {L,N,sec,stk}=S, e=S.e, s=Math.max(0,N-1-RMW);
   const W=Math.max(300,box.clientWidth||700), H=W<560?Math.round(W*.95):Math.min(560,Math.round(W*.6)), ml=36, mr=10, mt=10, mb=24;
@@ -102,6 +102,7 @@ document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return; 
   if((b=t.closest('[data-rmsc]'))){ RMF=-1; rmNav(b.dataset.rmsc); return; }
   if((b=t.closest('[data-rmin]'))){ RMF=-1; rmNav(RMSC,b.dataset.rmin); return; }
   if((b=t.closest('[data-rmb]'))){ RMB=b.dataset.rmb; renderRotMap(); return; }
+  if(t.closest('[data-rmshot]')){ rmShot(); return; }
   if(!RMS) return; const S=RMS;
   if((b=t.closest('#rmTbl a.rmr'))){ if(rmGo(b.dataset.rmk)) e.preventDefault(); return; }
   if((b=t.closest('[data-rmw]'))){ RMW=+b.dataset.rmw; renderRotMap(); return; }
@@ -113,6 +114,22 @@ document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return; 
   if(t.closest('#rmInfo')) return; const h=t.closest('#rmChart [data-rmk]');
   if(h&&rmGo(h.dataset.rmk)) return;
   rmHot(h?h.dataset.rmk:''); });
+/* a picture of the map as it is on screen (level, tail, benchmark, the chosen point's path): the chart's SVG with the theme's colours written in, under a title line */
+function rmShotBlob(){ return new Promise((res,rej)=>{ const S=RMS, svg=document.querySelector('#rmChart svg'); if(!S||!svg) return rej(new Error('no map'));
+  const cs=getComputedStyle(document.documentElement), v=n=>cs.getPropertyValue(n).trim(), font=getComputedStyle(document.body).fontFamily, W=S.W, H=S.H, top=58, bot=52, k=2;
+  const c=svg.cloneNode(true); c.setAttribute('xmlns','http://www.w3.org/2000/svg'); c.setAttribute('width',W); c.setAttribute('height',H); c.setAttribute('font-family',font);
+  c.querySelectorAll('title').forEach(t=>t.remove());
+  const src=new XMLSerializer().serializeToString(c).replace(/var\((--[a-z0-9-]+)\)/gi,(m,n)=>v(n)||'#888'), img=new Image();
+  img.onerror=()=>rej(new Error('svg')); img.onload=()=>{ const cv=document.createElement('canvas'); cv.width=W*k; cv.height=(H+top+bot)*k; const x=cv.getContext('2d'); x.scale(k,k);
+    x.fillStyle=v('--bg')||'#0c0d10'; x.fillRect(0,0,W,H+top+bot); x.fillStyle=v('--panel')||'#15171c'; x.fillRect(0,top,W,H); x.drawImage(img,0,top,W,H);
+    const tx=(t,px,py,f,col,al)=>{ x.font=f; x.fillStyle=col; x.textAlign=al; x.direction='rtl'; x.fillText(t,px,py); }, T=v('--text')||'#fff', M=v('--muted')||'#999';
+    tx('מפת רוטציה · '+S.ttl,W-12,24,'700 17px '+font,T,'right'); tx('מול '+S.bn+' · זנב '+RMW+' שבועות'+(S.as?' · '+S.as:''),W-12,45,'13px '+font,M,'right');
+    tx('ימינה = חזק ב-3 חודשים · למעלה = חזק בחודש האחרון · נקודות אחוז',W-12,top+H+20,'12px '+font,M,'right'); tx('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,top+H+41,'11px '+font,M,'center');
+    cv.toBlob(b=>b?res(b):rej(new Error('blob')),'image/png'); };
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(src); }); }
+function rmShot(){ const pb=rmShotBlob(); let cp=null;
+  try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }   /* started inside the click, so Safari allows it */
+  pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'rotation'},blob,!!ok,{name:'rotation',alt:'צילום של מפת הרוטציה',label:'צילום מפת הרוטציה',title:'מפת רוטציה'}))).catch(()=>ocToast('לא הצלחתי ליצור את הצילום.')); }
 document.addEventListener('mouseover',e=>{ const h=RMS&&!RMP&&e.target.closest&&e.target.closest('#rmBody [data-rmk]'); if(h) rmHot(h.dataset.rmk); });
 document.addEventListener('input',e=>{ if(e.target&&e.target.id==='rmQ') rmTable(); });
 addEventListener('resize',()=>{ clearTimeout(renderRotMap.t); renderRotMap.t=setTimeout(()=>{ if(CURPG==='market'&&MSUB==='rotation'&&!RMP) rmChart(); },150); });
