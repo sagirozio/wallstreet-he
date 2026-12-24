@@ -138798,6 +138798,22 @@
  },
  "news": [
   {
+   "id": "2026-12-24-us-close-xmas-eve",
+   "date": "2026-12-24",
+   "t": [
+    "MSFT",
+    "GOOGL",
+    "TSLA"
+   ],
+   "tag": "סגירה",
+   "tone": "pos",
+   "title": "וול סטריט נסגרה בעליות ביום המקוצר; הדאו ב-50,544 נקודות",
+   "body": "לפי investingLive הדאו עלה 433 נקודות (0.86%) ל-50,544, ה-S&P 500 עלה 0.71% ל-7,431 והנאסד״ק 0.66% ל-25,194. Microsoft עלתה 1.4% ו-Alphabet 1.2%, ו-Tesla הייתה היחידה מבין שבע הגדולות שירדה (0.13%). מחר השוק סגור לחג המולד.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start",
+   "time": "20:10"
+  },
+  {
    "id": "2026-12-24-sp500-within-5pct-record",
    "date": "2026-12-24",
    "t": [
