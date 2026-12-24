@@ -138798,6 +138798,51 @@
  },
  "news": [
   {
+   "id": "2026-12-24-aglt-jump",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "AGLT"
+   ],
+   "tag": "רובוטיקה",
+   "tone": "pos",
+   "title": "Agility Robotics קופצת כ-23% ומגיעה לכ-$18",
+   "body": "לפי Investing.com אין חדשה חדשה מהחברה היום; האתר מייחס את העלייה, אחרי ירידה של 8.1% אתמול, לעדכון העסקי מ-16 בדצמבר (הזמנות מותנות של יותר מ-$300 מיליון לרובוט Digit 5) ולהכללת החברה ברשימת Humanoid 100 של Morgan Stanley. המניה נסחרת מעל יעד המחיר הממוצע של האנליסטים, כ-$12.50.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
+   "time": "17:14"
+  },
+  {
+   "id": "2026-12-24-xe-jump",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "XE"
+   ],
+   "tag": "אנרגיה גרעינית",
+   "tone": "pos",
+   "title": "X-Energy עולה כ-11% ומגיעה לכ-$11",
+   "body": "לפי Investing.com העלייה ממשיכה את התגובה להסכם הפיתוח עם Amazon ו-Vistra מ-21 בדצמבר, לבחינת הקמת 12 כורים מסוג Xe-100 (עד 960 מגה-וואט) באתר Beaver Valley בפנסילבניה, ולצירוף החברה ו-Centrica לתוכנית הכורים המתקדמים של בריטניה. לא פורסמה היום חדשה חדשה מהחברה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-rallying-today-93CH-5103919",
+   "time": "17:10"
+  },
+  {
+   "id": "2026-12-24-hood-ceo-award",
+   "date": "2026-12-24",
+   "k": "stock",
+   "t": [
+    "HOOD"
+   ],
+   "tag": "שכר בכירים",
+   "tone": "neu",
+   "title": "Robinhood העניקה למנכ״ל Vlad Tenev מענק שעשוי להגיע לכ-$17.3 מיליארד",
+   "body": "לפי דיווח לרשויות, המענק כולל 20.75 מיליון מניות בחמש מנות, המותנות במחיר מניה ממוצע של $278 עד $834 (לעומת $75.76 בסגירה אתמול) ובשניים משלושה יעדים פיננסיים בכל מנה; יעדי המנה הראשונה: רווח למניה של $6, הכנסות של $12 מיליארד ו-$1.15 טריליון בנכסים בפלטפורמה.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/robinhood-ceo-vlad-tenev-could-earn-17-billion-in-muskstyle-pay-deal-5103888",
+   "time": "13:00"
+  },
+  {
    "id": "2026-12-24-all-sectors-vix-low",
    "date": "2026-12-24",
    "t": [
