@@ -1619,7 +1619,7 @@ async function renderEtfPage(t,E,tok){
   else if(E.mem&&E.mem.length){ const M=[...new Set(E.mem)].map(x=>ix[x]).filter(Boolean).sort((a,b)=>capNum(b.cap)-capNum(a.cap)); hn=M.length; hold=M.slice(0,25).map(x=>hRow(x.t,x.co,'$'+x.cap)).join(''); hnote=`${Math.min(25,hn)} הגדולות מתוך ${hn} מניות ${E.kind==='sec'?'הסקטור':'המדד'} שבאתר, לפי שווי שוק (לא לפי המשקל בקרן) · שינוי יומי.`; }
   const facts=[]; const fc=(l,v)=>facts.push(`<div><small>${l}</small><b>${v}</b></div>`);
   if(I.f) fc('מנפיק','<bdi>'+esc(I.f)+'</bdi>'); if(I.er!=null) fc('דמי ניהול שנתיים','<span class="num">'+I.er.toFixed(2)+'%</span>'); if(I.aum!=null) fc('היקף נכסים','<span class="num">$'+(I.aum>=1?I.aum.toFixed(1)+'B':Math.round(I.aum*1000)+'M')+'</span>'); if(I.inc) fc('הוקמה','<span class="num">'+esc(String(I.inc).slice(0,4))+'</span>'); if(E.g&&!isIx) fc('קבוצה','<bdi>'+esc(E.g)+'</bdi>'); if(hn&&E.h) fc(hn+' האחזקות הגדולות','<span class="num">'+wsum.toFixed(0)+'%</span>');
-  const tabs=[['ov','סקירה'],['ch','גרף'],...(hold?[['hd',(E.h?'אחזקות':'מניות')+`<b>${E.h?hn:Math.min(25,hn)}</b>`]]:[])];
+  const tabs=[['ov','סקירה'],...(hold?[['hd',(E.h?'אחזקות':'מניות')+`<b>${E.h?hn:Math.min(25,hn)}</b>`]]:[])];
   const back=PC?'<a href="#breadth">לרוחב שוק ←</a>':(t==='DXY'||t==='USOIL'||t==='XAU')&&isIx?'<a href="#macro">למאקרו וריבית ←</a>':E.kind==='sec'?`<a href="#sector/${encodeURIComponent((Object.entries(SEC_HE).find(([e,h])=>h===E.n)||[E.n])[0])}">לסקטור ${esc(E.n)} ←</a>`:E.kind==='th'?'<a href="#etfs">לכל תעודות הסל ←</a>':'<a href="#sectors">לסקטורים ←</a>';
   SPT='ov';
   body.innerHTML=`<div class="spstick">
@@ -1631,18 +1631,17 @@ async function renderEtfPage(t,E,tok){
     </div>
     <div class="sptab on" data-st="ov">
       <div id="spPerf">${PC?(E.x?`<div class="etff s5x"><div><small>היום</small><b class="num">${E.p.toFixed(1)}%</b></div><div><small>ממוצע 10 ימים</small><b class="num">${E.x.a.toFixed(1)}%</b></div><div><small>ממוצע 20 ימים</small><b class="num">${E.x.b.toFixed(1)}%</b></div><div><small>ממוצע 10 מול ממוצע 20</small><b>${E.x.same?'שווים':E.x.up?'מעל':'מתחת'}${E.x.since?` <span class="s5s">מאז <bdi>${dm(E.x.since)}</bdi> · ${E.x.days} ימי מסחר</span>`:''}</b></div></div>`:''):perfTiles({t,r:{w:E.w,m:E.m,q:E.q,h:E.h6,ytd:E.ytd,y:E.y,rs:E.rs}})}</div>
-      <div id="spPx">${PXE[t]?pxChart(t):'<div class="empty">נתוני הגרף יתווספו בעדכון הלילי הקרוב.</div>'}</div>
+      <div id="ownCd" class="spmini"></div>
       ${facts.length?`<h3 class="sph3">פרטי הקרן</h3><div class="etff">${facts.join('')}</div>`:''}
       ${hold?`<h3 class="sph3">${E.h?'האחזקות הגדולות':'המניות הגדולות'}</h3><div class="stks etfh">${(E.h?E.h.slice(0,5).map(([tk,nm,w])=>hRow(tk,nm,w+'%')):[...new Set(E.mem)].map(x=>ix[x]).filter(Boolean).sort((a,b)=>capNum(b.cap)-capNum(a.cap)).slice(0,5).map(x=>hRow(x.t,x.co,'$'+x.cap))).join('')}</div><a href="#" data-goto="hd">לכל ${E.h?hn+' האחזקות':Math.min(25,hn)+' המניות'} ←</a>`:''}
       <p class="legend keep">${PC?'חישוב של האתר ממחירי הסגירה (Yahoo Finance), מתעדכן כל ערב. בגרף מוצגים ממוצע 10 וממוצע 20 ימים של הסדרה עצמה. המספרים יכולים להיות שונים מעט מ-S5FI של ספקי נתונים אחרים':isIx?'נתוני המדד':'מחירים ונתוני קרן'}${PC?'.':': Yahoo Finance.'} מידע בלבד, לא ייעוץ השקעות.</p>
     </div>
-    <div class="sptab" data-st="ch"><div id="ownCd"></div></div>
     ${hold?`<div class="sptab" data-st="hd"><div class="stks etfh">${hold}</div><p class="legend keep">${hnote}</p></div>`:''}`;
-  body.dataset.t=t; body.dataset.etf='1'; body.dataset.loaded=''; setNavH(); }
+  body.dataset.t=t; body.dataset.etf='1'; body.dataset.loaded=''; spChart(t); setNavH(); }
 function spRot(sec,ind){ try{ const M=((THEMES||{}).x||{}).rmap||{}, p=ind?(M.ind||{})[ind]:(M.sec||{})[SEC_TK[sec]]; if(!p||p.length<2) return '';
     const Q=RM_Q[rmQuad(p[p.length-2],p[p.length-1])]; return `<a class="sprq" href="${rmHash(sec,ind)}" title="מפת רוטציה מול S&P 500: ${Q[0]} (${Q[1]})"><i style="background:${Q[2]}"></i><i class="lbl">רוטציה: </i>${Q[0]}</a>`; }catch(e){ return ''; } }
-/* 12: on the stock page the left / right arrows step through the reader's current watchlist (not while typing, in the chart tab, in full screen or with the quick window open) */
-document.addEventListener('keydown',e=>{ if((e.key!=='ArrowLeft'&&e.key!=='ArrowRight')||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||CURPG!=='stock'||SPT==='ch') return;
+/* 12: on the stock page the left / right arrows step through the reader's current watchlist (not while typing, with the pointer on the chart, in full screen or with the quick window open) */
+document.addEventListener('keydown',e=>{ if((e.key!=='ArrowLeft'&&e.key!=='ArrowRight')||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||CURPG!=='stock') return;
   const a=document.activeElement; if(a&&(/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)||a.isContentEditable)) return;
   if(document.querySelector('.ocbox.full')||($('qv')&&$('qv').classList.contains('on'))||document.querySelector('.ocbox:hover')) return;
   const t=($('spBody')||{dataset:{}}).dataset.t, L=(wlCur()||{}).L||[], i=L.indexOf(t); if(i<0||L.length<2) return;
@@ -1668,10 +1667,9 @@ async function renderStock(t){
   const peers=s.ind?(((THEMES||FALLBACK.themes).stocks||{})[s.ind]||[]).filter(x=>x[0]!==t).sort((a,b)=>capNum(b[2])-capNum(a[2])).slice(0,8):[];
   const news=stockNews(t,s), d=s.r&&s.r.d!=null?s.r.d:null;
   SPT='ov';
-  /* the overview's chart is the site's own candle chart, small; a visitor behind the sign-in gate keeps the plain price line (the candle chart is part of what the account opens) */
-  const mini=!(gateOn()&&!accOn()), sideNews=news.filter(n=>n!==WHY_USED), indRs=((THEMES.rows||[]).find(r=>r.en===s.ind)||{}).rs;
+  const sideNews=news.filter(n=>n!==WHY_USED), indRs=((THEMES.rows||[]).find(r=>r.en===s.ind)||{}).rs;
   const nE=(SDET[t]||{}).e, nToday=new Date().toISOString().slice(0,10), nextRep=nE&&nE.d>=nToday&&!(rep&&rep.date>=nE.d)?`<p class="spnx">הדוח הבא: <span class="num">${nE.d.split('-').reverse().join('.')}</span>${nE.est?' (הערכה)':''} · בעוד ${Math.max(0,Math.round((new Date(nE.d+'T12:00:00')-Date.now())/864e5))} ימים</p>`:'';
-  const tabs=[['ov','סקירה'],['ch','גרף'],['rp','פיננסים'],...(news.length?[['nw',`חדשות<b>${news.length}</b>`]]:[])];
+  const tabs=[['ov','סקירה'],['rp','פיננסים'],...(news.length?[['nw',`חדשות<b>${news.length}</b>`]]:[])];
   const desc = prof.desc ? esc(prof.desc) : (s.indHe||secHe) ? `<bdi>${esc(s.co)}</bdi> היא חברה ${s.indHe?`בתחום ${esc(s.indHe)}`:''}${secHe?` בסקטור ${esc(secHe)}`:''}.` : '<span class="flat">תיאור החברה בעברית יתווסף בקרוב.</span>';
   $('spBody').innerHTML=`<div class="spstick">
       <div class="sphead">${mono(s.t)}<div class="sphn"><h2 dir="auto" style="text-align:right">${esc(s.co)}</h2><div class="meta"><span class="tick" style="margin:0">${esc(s.t)}</span>${s.cap?' · <span style="white-space:nowrap">שווי <span class="num">$'+esc(s.cap)+'</span></span>':''}${he?' · '+esc(he):''}${s.ex?' · '+esc(s.ex):''}</div></div>
@@ -1683,7 +1681,7 @@ async function renderStock(t){
       <div id="spPerf">${perfTiles(s)}</div>
       <div class="spgrid"><div class="spmain">
       ${whyBlock(t,s,news)}
-      ${mini?`<div id="spCd" class="spmini"></div><a href="#" class="spbig" data-goto="ch">לגרף המלא ←</a>`:'<div id="spPx"></div>'}
+      <div id="ownCd" class="spmini"></div>
       <div id="spMv"></div>
       <div class="spclamp" id="spAbout">${prof.about?aboutBlock(t,s,prof):`<p class="spdesc">${desc}</p>${aboutFacts(t)}`}</div><button class="spmore hidden" id="spAboutMore">קרא עוד ▾</button>
       <div id="spIns"></div>
@@ -1693,7 +1691,6 @@ async function renderStock(t){
       ${sideNews.length?`<h3 class="sph3">חדשות אחרונות</h3><div class="spnews spnc">${sideNews.slice(0,5).map(spNewsItem).join('')}</div>${news.length>5?`<a href="#" data-goto="nw">לכל ${news.length} הידיעות ←</a>`:''}`:''}
       </aside></div>
     </div>
-    <div class="sptab" data-st="ch"><div id="ownCd"></div></div>
     <div class="sptab" data-st="rp">
       ${repCard(t,SDET[t],rep,reps)}
       <div id="spSnap"></div>
@@ -1708,7 +1705,7 @@ async function renderStock(t){
     ${news.length?`<div class="sptab" data-st="nw"><div class="spnews">${news.map(spNewsItem).join('')}</div></div>`:''}`;
   renderSpIns(t);
   { const a=$('spAbout'), b=$('spAboutMore'); if(a&&b&&a.scrollHeight>a.clientHeight+8){ b.classList.remove('hidden'); b.onclick=()=>{ a.classList.toggle('open'); b.textContent=a.classList.contains('open')?'הצג פחות ▴':'קרא עוד ▾'; }; } }
-  $('spBody').dataset.t=t; $('spBody').dataset.loaded=''; renderPx(t); if($('spCd')) ocMount($('spCd'),t,{n:126}); try{ rpTidy(); }catch(e){}
+  $('spBody').dataset.t=t; $('spBody').dataset.loaded=''; spChart(t); try{ rpTidy(); }catch(e){}
   setNavH();
 }
 /* ---------- live quotes (live.json on the `live` branch, refreshed every 5 min in US trading hours) ---------- */
@@ -2433,14 +2430,18 @@ document.addEventListener('click',e=>{ const c=e.target.closest&&e.target.closes
   ocMaAll(); if(!p.hidden) ocMaPanel(box); });
 function spNewsItem(n){ return `<a class="spn" href="${esc(n.url||'#page/news')}" target="_blank" rel="noopener"><span class="d">${esc((n.date||'').split('-').reverse().join('.'))}</span><b>${esc(n.title)}</b><small>${esc(n.body||'')}</small><span class="src">${esc(n.src||'')}</span></a>`; }
 /* TradingView chart: only on the crypto pages (24/7 market, live; our own chart has daily bars from the nightly run) */
+/* the page's one chart: the site's own candle chart inside the overview (there was a separate chart tab until 24.12.2026) */
+function spChart(t){ const body=$('spBody'), cd=$('ownCd'); if(!cd||(body.dataset.loaded||'').includes('ch')) return; body.dataset.loaded=(body.dataset.loaded||'')+'ch';
+  cd._ma=(IDX_PG[t]||{}).pc&&!stockIndex()[t]?S5_MA:null; ocMount(cd,t); }
 function spTab(k){
+  if(k==='ch') k='ov';   /* old links to the chart tab */
   const body=$('spBody'), t=body.dataset.t, s=stockIndex()[t]; if(!s&&!body.dataset.etf) return;
   SPT=k;
   body.querySelectorAll('.sptabs button[data-st]').forEach(b=>{ const on=b.dataset.st===k; b.classList.toggle('on',on); b.setAttribute('aria-selected',on); });
   body.querySelectorAll('.sptab').forEach(p=>p.classList.toggle('on',p.dataset.st===k));
   if(k!=='ov'&&k!=='hd'&&gateOn()&&!accOn()){ const pn=body.querySelector('.sptab.on'); if(pn) gateBox(pn,{ch:'הגרף המלא',rp:'הדוחות של המניה',nw:'כל החדשות של המניה'}[k]||'הלשונית הזו'); return; }
   const done=body.dataset.loaded||'';
-  if(k==='ch' && !done.includes('ch')){ body.dataset.loaded=done+'ch'; const cd=$('ownCd'); if(cd) cd._ma=(IDX_PG[t]||{}).pc&&!stockIndex()[t]?S5_MA:null; ocMount(cd,t); }
+  if(k==='ov') spChart(t);
   if(k==='rp' && !done.includes('rp')){ body.dataset.loaded=(body.dataset.loaded||'')+'rp'; loadFund(t); try{ renderStkSnap(t); }catch(e){} }
   const st=body.querySelector('.spstick'), pn=body.querySelector('.sptab.on');
   if(st&&pn){ const navh=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--navh'))||0, y=pn.getBoundingClientRect().top+window.scrollY-navh-st.offsetHeight-14; if(window.scrollY>y) window.scrollTo(0,Math.max(0,y)); }
