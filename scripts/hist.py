@@ -85,7 +85,19 @@ def fill_sessions(close, bench="SPY", hist=None):
             chg = (h.loc[d] / h.loc[prev]).reindex(out.columns)
             if bench in h.columns: chg = chg.fillna(h.loc[d, bench] / h.loc[prev, bench])   # shortcut: an index follows its ETF for that one day (off by a few hundredths of a percent); upgrade when the history holds the indexes
             out = out.reindex(out.index.union([d])); out.loc[d] = out.loc[d].fillna(out.loc[prev] * chg); added.append(d)   # a value Yahoo does have stays
+        # single symbols Yahoo has no value for on a recent session (24.12.2026: XLC and XLRE ended a day early, so their
+        # last close was shown under the next day's date): the same repair, cell by cell, where our history has that session
+        cells = 0
+        for d in out.index[-10:]:
+            before = out.index[out.index < d]
+            if d not in h.index or not len(before) or before[-1] not in h.index: continue
+            prev = before[-1]; hole = out.loc[d].isna() & out.loc[prev].notna()
+            cols = [c for c in out.columns[hole.values] if c in h.columns and h.loc[d, c] > 0 and h.loc[prev, c] > 0]
+            if cols:
+                if out is close: out = close.copy()
+                out.loc[d, cols] = out.loc[prev, cols] * (h.loc[d, cols] / h.loc[prev, cols]); cells += len(cols)
         if added: print("sessions missing at Yahoo, put back from our history:", [str(d.date()) for d in added], flush=True)
+        if cells: print("single closes missing at Yahoo, put back from our history:", cells, flush=True)
         return out, added
     except Exception as e:
         print("fill_sessions failed", type(e).__name__, flush=True)

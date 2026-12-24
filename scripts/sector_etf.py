@@ -19,6 +19,8 @@ def returns():
         if e not in px.columns: continue
         c = px[e].dropna()
         if len(c) < 260: continue
+        if c.index[-1] != px[["SPY"]].dropna().index[-1]:   # this symbol has no close for the last session: its older figures stay, they must not be relabelled with the new date
+            print("sector ETF", e, "ends", c.index[-1].date(), "- left as it was"); continue
         last_day, last = c.index[-1], float(c.iloc[-1])
         def base(d):
             h = c[c.index <= pd.Timestamp(d)]

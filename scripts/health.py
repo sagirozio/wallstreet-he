@@ -111,7 +111,7 @@ def sessions_check(d, H, candles=None):
         prev = hd[hd.index(dates[-1]) - 1]
         for r in [dict(sec.get("spy") or {}, t="SPY")] + (sec.get("rows") or []):
             a, b = H[dates[-1]].get(r.get("t")), H[prev].get(r.get("t"))
-            if a and b and r.get("d") is not None and abs((a / b - 1) * 100 - r["d"]) > 0.25:
+            if a and b and r.get("d") is not None and abs((a / b - 1) * 100 - r["d"]) > 0.1:
                 out.append(f"שינוי יומי שגוי ל-{r['t']}: באתר {r['d']}%, לפי מאגר המחירים {round((a / b - 1) * 100, 2)}%, מצופה התאמה")
     if candles:
         cm = [x for x in hd if candles[-15 if len(candles) >= 15 else 0] < x < candles[-1] and x not in candles]
