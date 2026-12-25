@@ -47294,7 +47294,7 @@
   }
  ],
  "overview": {
-  "asOf": "25.12.2026 · 15:00",
+  "asOf": "25.12.2026 · 15:30",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47447,7 +47447,7 @@
    "from": 17.39,
    "note": "המדד ירד ל-14.82 מ-15.68 בסגירת יום רביעי (נתוני המסחר באתר), ונמוך ב-14.8% מ-17.39 בסגירת יום שישי שעבר."
   },
-  "rev": 202612251500,
+  "rev": 202612251530,
   "market": {
    "note": "סגירה ביום חמישי, 24.12.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל): כל המדדים עלו אחרי הארכת הפסקת האש בסחר עם סין, והדאו נסגר מעל 50,500 נקודות. לפי Reuters בשבוע המקוצר עלה הדאו ב-1.95%, ה-S&P 500 ב-1.78% והנאסד״ק ב-1.2%, ומדד השבבים ירד ב-4.4%; המחזור היה נמוך, כ-10.4 מיליארד מניות. Generac עלתה 6.4% ו-Strategy ‏7.3%; טראמפ אמר שיחתום על חוק הגבלת ייצוא השבבים. ביום שישי, 25.12, השוק סגור לחג המולד. לפי Reuters, investingLive ונתוני המסחר באתר.",
    "idx": [
@@ -138306,6 +138306,271 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-25-ukraine-truce-mostly-holding",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neu",
+   "title": "הפסקת האש לחג המולד בין רוסיה לאוקראינה מחזיקה ברובה; טראמפ: ״דבר נהדר״",
+   "body": "לפי RFE/RL, ביום הראשון של הפסקת האש בתיווך ארה״ב שני הצדדים האשימו זה את זה בהפרות, אבל לא נרשמו תקיפות טילים או מתקפות רחפנים גדולות. פוטין אמר שההפרות ״חסרות משמעות״, טראמפ כינה את הפסקת האש ״דבר נהדר״, ואוקראינה ביקשה להאריך אותה בשבועיים, בקשה שנתמכה על ידי מדינות אירופה; מוסקבה לא השיבה.",
+   "src": "RFE/RL",
+   "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+   "time": "12:04"
+  },
+  {
+   "id": "2026-12-25-us-christmas-storm-flights",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "תעופה",
+   "tone": "neg",
+   "title": "סופת חורף שיבשה את הטיסות בארה״ב בערב חג המולד: 749 ביטולים ויותר מ-7,400 עיכובים",
+   "body": "לפי Euronews בהסתמך על FlightAware, ביום חמישי בוטלו 749 טיסות ונדחו יותר מ-7,400 בגלל סופה במערב התיכון, באגמים הגדולים ובצפון-מזרח. שר התחבורה Duffy אמר שבין 21 ל-27 בדצמבר מתוכננות יותר מ-305 אלף טיסות, עונת החגים העמוסה ביותר מזה 20 שנה, וחברות התעופה מוותרות על דמי שינוי.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+   "time": "11:10"
+  },
+  {
+   "id": "2026-12-25-canada-auto-tariff-deadline-jan1",
+   "date": "2026-12-25",
+   "t": [
+    "GM",
+    "F"
+   ],
+   "tag": "מכסים",
+   "tone": "neu",
+   "title": "שישה ימים למועד מכסי ה-50% על רכב מקנדה; קרני: ״כמעט שם, אבל עדיין לא״",
+   "body": "טראמפ הודיע באוגוסט שהמכס על מכוניות, משאיות וחלקי רכב מקנדה יעלה ל-50% ב-1 בינואר; לפי Money.ca, נכון ל-21.12 טרם נחתם צו נשיאותי. ראש ממשלת קנדה Mark Carney אמר שהשיחות יימשכו בחגים ושייתכן שההסכם ייחתם רק בשנה החדשה, והשגריר האמריקאי Hoekstra אמר שהמועד עשוי להידחות אם תהיה התקדמות. GM, Ford ו-Stellantis קראו לשני הצדדים להגיע להסכם.",
+   "src": "Money.ca",
+   "url": "https://money.ca/news/economy/carney-trump-auto-tariff-trade-deal-canada",
+   "time": "15:25"
+  },
+  {
+   "id": "2026-12-25-medicaid-work-requirements-jan1",
+   "date": "2026-12-25",
+   "t": [
+    "CNC",
+    "MOH",
+    "ELV"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "דרישת העבודה ב-Medicaid נכנסת לתוקף ב-1 בינואר; לפחות 26 מדינות ביקשו דחייה",
+   "body": "לפי FactCheck.org, החוק מחייב את המדינות להפעיל עד 1 בינואר 2027 דרישה ל-80 שעות עבודה, התנדבות או הכשרה בחודש למבוטחי הרחבת Medicaid בגילי 19–64. לפחות 26 מדינות הודיעו שישתמשו בתקופת מעבר של עד שישה חודשים בלי הוצאה מהביטוח, ו-19 מדינות ו-DC ביקשו לדחות את המועד. לפי CBO, מספר חסרי הביטוח יגדל בכ-2 מיליון ב-2027 ובכ-5 מיליון עד 2030.",
+   "src": "FactCheck.org",
+   "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+   "time": "15:25"
+  },
+  {
+   "id": "2026-12-25-ms-robotaxi-fleet-2035",
+   "date": "2026-12-25",
+   "t": [
+    "TSLA",
+    "UBER"
+   ],
+   "tag": "רובוטקסי",
+   "tone": "neu",
+   "title": "Morgan Stanley: צי הרובוטקסי העולמי עשוי להגיע לכ-2.4 מיליון רכבים ב-2035",
+   "body": "לפי GuruFocus, צוות המחקר של Morgan Stanley מעריך שצי הרובוטקסי העולמי יגדל מכ-7,000 רכבים ב-2025 לכ-2.4 מיליון ב-2035, ושמרווח התפעול לרכב ישתפר מכ-16%- לכ-40% באותה תקופה.",
+   "src": "GuruFocus",
+   "url": "https://gurufocus.com/news/9271244/tsla-morgan-stanley-sees-robotaxi-fleet-at-24m-by-2035",
+   "time": "08:50"
+  },
+  {
+   "id": "2026-12-25-jpm-kinexys-japan-banks",
+   "date": "2026-12-25",
+   "t": [
+    "JPM"
+   ],
+   "tag": "בלוקצ׳יין",
+   "tone": "pos",
+   "title": "JPMorgan פותחת את פלטפורמת הבלוקצ׳יין Kinexys לבנקים ביפן",
+   "body": "לפי Cointelegraph בהסתמך על Nikkei, לפחות בנק יפני אחד הסכים לאמץ את Kinexys, כך שלקוחות עסקיים יוכלו להעביר ין ודולר בין חשבונות בחו״ל כמעט מיד, 24/7. לפי JPMorgan, הפלטפורמה עיבדה יותר מ-$4 טריליון במצטבר עד אוקטובר, בממוצע $7 מיליארד ביום.",
+   "src": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
+   "time": "13:06",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-cb-assa-seguros-1-2b",
+   "date": "2026-12-25",
+   "t": [
+    "CB"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "Chubb תרכוש את ASSA Seguros, המבטחת הפרטית הגדולה במרכז אמריקה, בכ-$1.2 מיליארד",
+   "body": "לפי Insurance Business, Chubb תשלם כ-$1.2 מיליארד במזומן ל-Grupo ASSA מפנמה עבור פעילות הביטוח שלה בשש מדינות במרכז אמריקה, עם כ-$1 מיליארד פרמיות ברוטו. העסקה צפויה להיסגר ב-2027, בכפוף לאישורי רגולציה.",
+   "src": "Insurance Business",
+   "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/chubb-acquires-central-americas-top-private-insurer-for-1-2-billion-601889.aspx",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-etr-lawsuits-landowners-meta-line",
+   "date": "2026-12-25",
+   "t": [
+    "ETR"
+   ],
+   "tag": "משפט",
+   "tone": "neg",
+   "title": "Entergy תבעה בעלי 14 חלקות בלואיזיאנה כדי להעביר קו מתח ל-Meta",
+   "body": "לפי AP, Entergy הגישה תביעות לקבלת זכות מעבר נגד בעלי 14 חלקות במחוז לינקולן, עבור קו של 500 קילו-וולט באורך של כמעט 60 מייל שישרת את מרכז הנתונים Hyperion של Meta. החברה אומרת שהקו ״חיוני״ ויועיל לכל לקוחותיה, ושחשבונות החשמל של Meta יממנו את רוב ההשקעה ב-15–20 השנים הראשונות.",
+   "src": "AP / Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/southcentral/2026/12/23/897014.htm",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-cvx-precaspian-consortium",
+   "date": "2026-12-25",
+   "t": [
+    "CVX"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "Chevron הצטרפה לקונסורציום לחיפוש נפט וגז עמוק בקזחסטן עם Shell ו-2 חברות סיניות",
+   "body": "לפי Report.az, KazMunayGas חתמה באסטנה על הסכם עקרונות עם Chevron,‏ Shell,‏ CNOOC ו-Sinopec לחקר מרבצים עמוקים באגן הפרה-כספי; ל-KMG יהיו 50% ולכל אחת מהשותפות 12.5%. התוכנית כוללת 60 אלף ק״מ של סקרים סייסמיים.",
+   "src": "Report.az",
+   "url": "https://report.az/en/amp/region/kmg-chevron-shell-cnooc-sinopec-sign-agreement-on-precaspian-paleozoic-consortium",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-spot-italy-vat-93m",
+   "date": "2026-12-25",
+   "t": [
+    "SPOT"
+   ],
+   "tag": "מס",
+   "tone": "neg",
+   "title": "איטליה דורשת מ-Spotify כ-€93 מיליון מע״מ על השנים 2021–2023",
+   "body": "לפי Reuters, רשות המסים האיטלקית הוציאה ל-Spotify שומה של כ-€93 מיליון ($99 מיליון) בטענה שהרשמה לפלטפורמה בתמורה לנתוני משתמשים היא עסקה חייבת במע״מ. Spotify ערערה, והדיון נקבע לפברואר 2027; החברה אמרה שהיא עומדת בכל החוקים.",
+   "src": "Reuters / Global Banking & Finance",
+   "url": "https://www.globalbankingandfinance.com/exclusive-italy-widens-vat-crackdown-spotify-tiktok-google/",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-googl-italy-vat-267m",
+   "date": "2026-12-25",
+   "t": [
+    "GOOGL"
+   ],
+   "tag": "מס",
+   "tone": "neg",
+   "title": "המשטרה הפיננסית באיטליה: Google לא שילמה €267 מיליון מע״מ על 2019",
+   "body": "לפי Reuters, ה-Guardia di Finanza השלימה בדיקה שלפיה Google לא שילמה כ-€267 מיליון מע״מ על 2019, באותה טענה שהועלתה נגד Spotify ו-TikTok. Google אמרה שהיא חולקת על העיקרון ששירותים חינמיים חייבים במע״מ.",
+   "src": "Reuters / Global Banking & Finance",
+   "url": "https://www.globalbankingandfinance.com/exclusive-italy-widens-vat-crackdown-spotify-tiktok-google/",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-tsm-ark-stake-up-20pct",
+   "date": "2026-12-25",
+   "t": [
+    "TSM"
+   ],
+   "tag": "משקיעים",
+   "tone": "pos",
+   "title": "ARK הגדילה את אחזקתה ב-TSMC בכ-20% בתוך כשבוע וקיצצה את Nvidia בכמעט חצי",
+   "body": "לפי 24/7 Wall St., בקרן ARK Innovation עלה מספר מניות TSMC מ-151,584 ב-15.12 ל-182,063 ב-23.12, ומספר מניות Nvidia ירד מ-841,123 ל-452,853. רוב האחזקות האחרות, ובהן Tesla,‏ SpaceX ו-Anthropic, קוצצו בכ-1.8%.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-nearly-halving-nvidia-tsm-has-climbed-8-over-that-stretch/",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-nflx-nfl-christmas-games",
+   "date": "2026-12-25",
+   "t": [
+    "NFLX"
+   ],
+   "tag": "סטרימינג",
+   "tone": "neu",
+   "title": "Netflix משדרת היום שני משחקי NFL של חג המולד",
+   "body": "לפי Sports Illustrated, Netflix תשדר את Packers מול Bears ב-20:00 (שעון ישראל) ואת Bills מול Broncos ב-23:30; המשחק השלישי, Rams מול Seahawks, ישודר ב-Fox.",
+   "src": "Sports Illustrated",
+   "url": "https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-ful-completes-ams",
+   "date": "2026-12-25",
+   "t": [
+    "FUL"
+   ],
+   "tag": "רכישה",
+   "tone": "neu",
+   "title": "H.B. Fuller השלימה את רכישת Advanced Medical Solutions",
+   "body": "לפי הודעת החברה, AMS תהווה כ-10% מההכנסות ומה-EBITDA של החברה המאוחדת. H.B. Fuller צופה סינרגיות של כ-$55 מיליון בשנה עד 2031 ומתכננת להוריד את המינוף נטו ל-2.5–3.0 בתוך שנתיים; מחיר העסקה לא צוין בהודעה.",
+   "src": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20261222412776/en/H.B.-Fuller-Completes-Acquisition-of-Advanced-Medical-Solutions-to-Create-Worlds-Second-Largest-Tissue-Bonding-Adhesives-Company",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-cmps-fda-accepts-comp360",
+   "date": "2026-12-25",
+   "t": [
+    "CMPS"
+   ],
+   "tag": "FDA",
+   "tone": "pos",
+   "title": "ה-FDA קיבל את הבקשה של Compass Pathways לתרופת הפסילוסיבין לדיכאון",
+   "body": "לפי הודעת החברה, ה-FDA העניק ל-COMP360 בדיקה מועדפת עם מועד יעד ב-4 ביולי 2027, וכתב שהוא מתכנן לפעול מוקדם במסגרת בדיקה מזורזת. ה-FDA לא זיהה בעיות בבקשה ולא מתכנן כרגע ועדה מייעצת.",
+   "src": "Business Wire / Morningstar",
+   "url": "https://www.morningstar.com/news/business-wire/20261223456848/compass-pathways-announces-fda-acceptance-of-comp360-new-drug-application-for-treatment-resistant-depression",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-stt-four-active-etfs",
+   "date": "2026-12-25",
+   "t": [
+    "STT"
+   ],
+   "tag": "קרנות סל",
+   "tone": "neu",
+   "title": "State Street השיקה ארבע קרנות סל אקטיביות חדשות",
+   "body": "לפי הודעת החברה, State Street Investment Management השיקה שתי קרנות Buffer על ה-S&P 500 והנאסד״ק 100 (SPYB,‏ QNDB) ושתי קרנות תשואת פרמיה (SPYP,‏ QNDP). זרוע ההשקעות מנהלת יותר מ-$6 טריליון, מתוכם כ-$2.29 טריליון בקרנות סל.",
+   "src": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20261223422742/en/State-Street-Investment-Management-Expands-Active-ETF-Lineup-with-Two-Buffer-ETFs-and-Two-Premium-Yield-ETFs",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-tsla-q4-deliveries-consensus",
+   "date": "2026-12-25",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "הצפי ל-Tesla: כ-479,600 מסירות ברבעון הרביעי, מעט מתחת לשיא השנתי",
+   "body": "לפי Visible Alpha, הקונצנזוס צופה כ-479,600 מסירות ברבעון הרביעי. ב-9 החודשים הראשונים מסרה Tesla 1,324,681 רכבים, ולהשוואת שיא 2023 (1,808,581) היא צריכה 483,900 מסירות ברבעון.",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+   "time": "15:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-orcl-burry-could-fail",
+   "date": "2026-12-25",
+   "t": [
+    "ORCL"
+   ],
+   "tag": "משקיעים",
+   "tone": "neg",
+   "title": "Michael Burry: Oracle ״עלולה להיכשל״ אם OpenAI תיפול",
+   "body": "לפי 24/7 Wall St., Burry כתב למנויי ה-Substack שלו ש-Oracle ״עשתה משהו שעלול להיות טיפשי בצורה הרסנית״; הוא לא חשף פוזיציה במניה. יתרת ההתחייבויות לביצוע של Oracle ירדה ל-$638 מיליארד בסוף נובמבר מ-$664 מיליארד ברבעון הקודם, והמניה ירדה כ-39% מתחילת השנה.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/23/oracle-could-fail-yes-says-michael-burry-oracle-stock-is-down-39-this-year-and-he-says-it-did-something-catastrophically-stupid/",
+   "time": "15:25",
+   "k": "stock"
+  },
   {
    "id": "2026-12-25-irgc-two-more-tankers-mines",
    "date": "2026-12-25",
