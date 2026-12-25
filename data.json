@@ -138307,6 +138307,320 @@
  },
  "news": [
   {
+   "id": "2026-12-25-asia-close-shenzhen-chinext",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אסיה נסגרה בירידות בחג המולד: שנג׳ן 1.6%-, צ׳ינקסט 2.2%-, הניקיי 0.6%-",
+   "body": "לפי MLQ.ai, מדד שנג׳ן ננעל בירידה של 1.60% ל-10,310.05 נקודות, מדד צ׳ינקסט ירד ב-2.18% ומדד שנגחאי ב-0.73% ל-3,557.74. בטוקיו ירד הניקיי ב-0.61% ל-60,245.04, בהובלת מניות הטכנולוגיה: Advantest ירדה ב-2.20%, Tokyo Electron ב-1.75% ו-SoftBank Group ב-1.73%. לפי הדיווח, לא נמצא טריגר ספציפי לירידה בשנג׳ן; רוב הבורסות האחרות באסיה, ארה״ב ואירופה סגורות לחג.",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/shenzhen-falls-15-and-nikkei-06-as-china-and-japan-trade-on-christmas/",
+   "time": "09:12"
+  },
+  {
+   "id": "2026-12-25-trump-patriot-ukraine-nato-pays",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: ארה״ב תספק לאוקראינה טילי Patriot, ״נאט״ו משלמת עליהם״",
+   "body": "בשיחת חג המולד עם חיילים, שהועברה בשידור הבית הלבן, אמר טראמפ כי ארה״ב ״תעזור להם להשיג טילי Patriot״ – כמה טילי יירוט ולא מערכות הגנה אוויריות שלמות – והוסיף: ״נאט״ו משלמת עליהם״ ו״הם זקוקים להם מאוד״. על הפסקת האש לחג אמר: ״נראה. אני מקווה שלא תופר״. לפי LIGA.net.",
+   "src": "LIGA.net",
+   "url": "https://news.liga.net/en/politics/news/the-usa-will-provide-ukraine-with-patriot-missiles-but-nato-will-pay-trump",
+   "time": "07:52"
+  },
+  {
+   "id": "2026-12-25-trump-oil-80-venezuela-chevron-exxon",
+   "date": "2026-12-25",
+   "t": [
+    "CVX",
+    "XOM"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ על הנפט: ״$80 זה הרבה יותר טוב מ-$121״; Chevron ו-Exxon ״נכנסות לוונצואלה״",
+   "body": "בדברים שנשא במאר-א-לאגו בערב חג המולד, כשנשאל על נפט WTI במחיר של $80, אמר טראמפ: ״$80 זה הרבה יותר טוב מ-$121״, והוסיף כי ״מחירי הנפט ירדו מאוד והם ממשיכים לרדת״. לפי Political.org, טראמפ אמר גם שחברות נפט גדולות, ביניהן Chevron ו-ExxonMobil, נכנסות לוונצואלה, וטען שארה״ב מרוויחה ״מיליארדים כל שבוע״ – בלי לפרט נתונים.",
+   "src": "Political.org; The Singju Post",
+   "url": "https://political.org/2026/12/24/trump-calls-cuba-a-failed-nation-and-warns-iran-it-had-better-behave-in-christmas-eve-remarks",
+   "time": "01:59"
+  },
+  {
+   "id": "2026-12-25-trump-apple-650b-market-records",
+   "date": "2026-12-25",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: Apple מוציאה $650 מיליארד על מפעלים בארה״ב; ״השוק שבר שיא 91 פעמים השנה״",
+   "body": "בשיחת ערב חג המולד עם חיילים ובמסיבת העיתונאים שאחריה אמר טראמפ כי ״Apple מוציאה $650 מיליארד על בניית מפעלים בארצות הברית״ וכי ״שוק המניות שלנו הגיע לשיא כל הזמנים 91 פעמים השנה״. כשנשאל על האישומים נגד Megaspeed בסינגפור השיב: ״נראה. זה נושא מעניין מאוד״. על תקציב הביטחון אמר שהוא ״הגבוה ביותר אי פעם״. לפי התמליל ב-The Singju Post.",
+   "src": "The Singju Post",
+   "url": "https://singjupost.com/trumps-christmas-eve-call-to-troops-iran-venezuela-space-force-and-press-qa-full-transcript/",
+   "time": "10:58"
+  },
+  {
+   "id": "2026-12-25-trump-cuba-failed-nation",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: קובה ״מדינה כושלת״; רוביו משוחח עם הוואנה ״הרבה״",
+   "body": "בדברים בערב חג המולד כינה טראמפ את קובה ״מדינה כושלת״ ״במצב מוחלש מאוד״, ועל שאלת חילופי שלטון השיב ״נראה מה יקרה״. הוא אמר שמזכיר המדינה רוביו מדבר עם הוואנה ״הרבה״ ושארה״ב לא רוצה שבידי קובה יהיה נשק שמהווה ״אפילו איום קטן״. לפי Political.org, טראמפ לא הודיע על צעד צבאי, מצור או צעד בתחום הנפט.",
+   "src": "Political.org",
+   "url": "https://political.org/2026/12/24/trump-calls-cuba-a-failed-nation-and-warns-iran-it-had-better-behave-in-christmas-eve-remarks",
+   "time": "01:59"
+  },
+  {
+   "id": "2026-12-25-bitcoin-christmas-options-expiry",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "פקיעת אופציות ביטקוין של כ-$9.6 מיליארד ב-Deribit בבוקר חג המולד; המטבע סביב $49,200",
+   "body": "לפי TokenPost, אופציות ביטקוין בשווי נומינלי של כ-$9.6 מיליארד, כ-195 אלף BTC וכ-39% מהאופציות הפתוחות ב-Deribit, פקעו היום ב-10:00 (שעון ישראל), ביחס פוט/קול של כ-0.58. לפני הפקיעה נסחר הביטקוין סביב $49,230 ב-Binance, עלייה של כ-4.5% ב-24 שעות; השיא של אתמול היה $49,964. לפי FinanceFeeds, בכל הבורסות יחד הסתכמה הפקיעה בכ-$12.1 מיליארד.",
+   "src": "TokenPost; FinanceFeeds",
+   "url": "https://www.tokenpost.com/news/investing/82152",
+   "time": "05:16"
+  },
+  {
+   "id": "2026-12-25-gulf-irgc-drone-khasab-tanker",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "משמרות המהפכה טוענים שהפילו מל״ט אמריקאי; UKMTO: מכלית הותקפה ליד ח׳סב",
+   "body": "לפי Gulf News, משמרות המהפכה טענו שהפילו מל״ט MQ-9 Reaper אמריקאי מדרום לג׳אסק, וצבא איראן טען שהשמיד מל״ט נוסף מדרום לקשם; צבא ארה״ב לא אישר. סוכנות UKMTO דיווחה על תקיפת מכלית 19 מייל ימי צפון-מזרחית לח׳סב, והצוות בשלום. שר הספנות של הודו מסר ששני מלחים הודים נעדרים ושלושה נפצעו בפגיעת קליע במכלית Al Tarf מול שינאס שבעומאן.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+   "time": "05:36"
+  },
+  {
+   "id": "2026-12-25-dis-doomsday-500m-7-days",
+   "date": "2026-12-25",
+   "t": [
+    "DIS"
+   ],
+   "tag": "בידור",
+   "tone": "pos",
+   "title": "Avengers: Doomsday של Disney עברה $500 מיליון בארה״ב בתוך 7 ימים",
+   "body": "לפי The Disney Scoop, הסרט הכניס כ-$38.8 מיליון בארה״ב בערב חג המולד, ובכך עבר את רף ה-$500 מיליון המקומי בתוך 7 ימים – שוויון לשיא של Spider-Man: Brand New Day. ההכנסות העולמיות הגיעו לכ-$1.25 מיליארד.",
+   "src": "The Disney Scoop",
+   "url": "https://thedisneyscoop.com/avengers-doomsday-ties-brand-new-day-fastest-500-million-domestic",
+   "time": "01:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-sony-jumanji-open-world-christmas",
+   "date": "2026-12-25",
+   "t": [
+    "SONY"
+   ],
+   "tag": "בידור",
+   "tone": "neu",
+   "title": "Jumanji: Open World של Sony עולה היום לאקרנים ב-3,292 בתי קולנוע",
+   "body": "לפי GSM Global News, בהסתמך על Deadline, ההערכות לסוף השבוע הראשון הן $45–55 מיליון בארה״ב ו-$95–105 מיליון בעולם; תקציב הסרט כ-$150 מיליון. Boxoffice Pro מעריכה $60–70 מיליון בארה״ב לסוף השבוע של 25–27.12.",
+   "src": "GSM Global News; Boxoffice Pro",
+   "url": "https://gsmglobalnews.com/article/d20261224-bfre15.html",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-tsla-emag-germany-approval",
+   "date": "2026-12-25",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "רשות התחרות בגרמניה אישרה ל-Tesla לרכוש נכסים של יצרנית המכונות EMAG",
+   "body": "לפי Star Market Daily, ה-Bundeskartellamt אישר ב-23.12 את רכישת מערכות ייצור, מכונות דיוק וציוד לייזר של EMAG הגרמנית, כולל קניין רוחני ועובדים. לפי הדיווח, Tesla מתכננת להשתמש בהם לייצור רכיבים, גם לרובוטים דמויי אדם. המחיר לא פורסם.",
+   "src": "Longbridge (Star Market Daily)",
+   "url": "https://longbridge.com/en/news/309735147",
+   "time": "10:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-xpev-x9-quality-complaints",
+   "date": "2026-12-25",
+   "t": [
+    "XPEV"
+   ],
+   "tag": "רכב",
+   "tone": "neg",
+   "title": "XPeng: תלונות חדשות של בעלי ה-X9 על דליפות מים ובעיות גימור",
+   "body": "לפי CarNewsChina, בעלי רכבי ה-MPV מסוג X9 מדווחים על דליפות מים ואטמים שהתנתקו, כחמישה חודשים אחרי ריקול של 33,473 רכבים ביולי בגלל המתלים האוויריים. המכירות הסיטונאיות של הדגם ירדו בנובמבר ל-858 יחידות, כ-48% פחות מאוקטובר. XPeng לא הגיבה.",
+   "src": "CarNewsChina",
+   "url": "https://carnewschina.com/2026/12/25/xpengs-x9-mpv-faces-new-quality-complaints-as-owners-report-leaks-lifting-roof-trim",
+   "time": "08:19",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-snps-ives-chip-selloff-overdone",
+   "date": "2026-12-25",
+   "t": [
+    "SNPS"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Dan Ives: ייתכן שהתגובה במניות תוכנות תכנון השבבים, Synopsys ו-Cadence, ״מוגזמת״",
+   "body": "לפי Stocktwits, Ives אמר ל-CNBC שמניות השבבים ״במכירת יתר״ ביחס לבניית תשתיות ה-AI, ועל Synopsys ו-Cadence אמר ש״אולי חלק מהתגובות מוגזמות מעט״. הוא מצפה שתחזיות ההשקעות של ענקיות הענן בסוף ינואר יהיו הזרז הבא.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM",
+   "time": "01:27",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-bmo-moneris-breach-cfib",
+   "date": "2026-12-25",
+   "t": [
+    "BMO"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "פריצה ל-Moneris: ארגון העסקים הקטנים בקנדה קיבל פניות מ״כמה עשרות״ עסקים",
+   "body": "Moneris, חברת הסליקה שבבעלות משותפת של BMO ו-RBC, מסרה שנחשף מידע של סוחרים וכמות ״מוגבלת מאוד״ של פרטי כרטיסי אשראי, ושמערכת התשלומים המרכזית לא נפגעה. לפי Financial Post, ה-CFIB קיבל בתוך שבועיים כמה עשרות פניות. החברה, שמשרתת כ-325 אלף עסקים, דיווחה לראשונה על החדירה ב-14.12.",
+   "src": "Financial Post via Head Topics; Cybersixt",
+   "url": "https://ca.headtopics.com/news/dozens-of-businesses-affected-by-moneris-data-breach-cfib-91023653",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-lmt-f35-retrofit-192m",
+   "date": "2026-12-25",
+   "t": [
+    "LMT"
+   ],
+   "tag": "ביטחון",
+   "tone": "pos",
+   "title": "Lockheed Martin קיבלה $192.8 מיליון לשדרוגי F-35; יותר ממחציתם במימון זר",
+   "body": "לפי The Defense Post, תוספת החוזה מ-22.12 כוללת שינויים הנדסיים בחלקים בעלי חיים מוגבלים ושדרוגי Block 4. מדינות שותפות מממנות $80.9 מיליון ולקוחות מכירות צבאיות $27.5 מיליון. העבודה בפורט וורת׳ תסתיים ביוני 2033.",
+   "src": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/23/us-f-35-retrofit-work/",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-abbv-trenibote-bla-resubmission",
+   "date": "2026-12-25",
+   "t": [
+    "ABBV"
+   ],
+   "tag": "FDA",
+   "tone": "neu",
+   "title": "AbbVie הגישה מחדש ל-FDA את הבקשה לאישור trenibotE לקמטי מצח",
+   "body": "לפי הודעת החברה מ-22.12, ההגשה עונה למכתב הדחייה של ה-FDA מ-22.4.2026, שעסק רק בייצור, בלי שאלות על בטיחות או יעילות. מועד ההחלטה לא נקבע. הטיפול מאושר ב-33 מדינות בשם Boey ופועל כבר אחרי 8 שעות.",
+   "src": "PR Newswire via Morningstar",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261222cg24298/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-fslr-goldman-solar-2027",
+   "date": "2026-12-25",
+   "t": [
+    "FSLR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Goldman Sachs מזהה הזדמנות במניות הסולאר ב-2027, ובהן First Solar",
+   "body": "לפי Benzinga, Brian Lee מ-Goldman Sachs מצביע על First Solar, Nextpower ו-Enphase ומציין מדיניות תומכת ותמחור נמוך. JPMorgan ו-Deutsche Bank הביעו עמדה דומה בזהירות. First Solar ירדה השנה בכ-41%, וצבר ההזמנות שלה ירד ל-44 GW בספטמבר.",
+   "src": "Benzinga via Longbridge",
+   "url": "https://longbridge.com/en/news/309518372",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-glng-ceo-troim-insider-buys",
+   "date": "2026-12-25",
+   "t": [
+    "GLNG"
+   ],
+   "tag": "בעלי עניין",
+   "tone": "pos",
+   "title": "מנכ״ל Golar LNG והדירקטור טור אולב טרוים קנו מניות בכ-$5.2 מיליון",
+   "body": "לפי דיווחי Form 4 מ-23.12, המנכ״ל קרל פרדריק סטאובו קנה 15,000 מניות במחיר ממוצע של $45.00 (כ-$675 אלף), והדירקטור טור אולב טרוים קנה 100,000 מניות ב-$45.22 (כ-$4.5 מיליון). הקניות בוצעו ב-22.12.",
+   "src": "TheStockObserver; SECForm4",
+   "url": "https://www.thestockobserver.com/2026/12/23/golar-lng-nasdaqglng-ceo-karl-fredrik-staubo-acquires-15000-shares-of-company-stock.html",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-djt-500-btc-bybit",
+   "date": "2026-12-25",
+   "t": [
+    "DJT"
+   ],
+   "tag": "קריפטו",
+   "tone": "neu",
+   "title": "Trump Media העבירה 500 ביטקוין לבורסת Bybit",
+   "body": "לפי AirdropAlert, ההעברה ב-23.12 הייתה שווה כ-$24.2 מיליון, וזו ההפקדה השישית של החברה לבורסות בתוך כמה שבועות. לפי הדיווח, נותרו כ-1,487 ביטקוין בכתובות המוכרות; בסוף ספטמבר החזיקה החברה 15,649 ביטקוין.",
+   "src": "AirdropAlert",
+   "url": "https://airdropalert.com/blogs/trump-media-bybit/",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-ba-eva-air-16-787",
+   "date": "2026-12-25",
+   "t": [
+    "BA"
+   ],
+   "tag": "תעופה",
+   "tone": "pos",
+   "title": "EVA Air אישרה רכישה של 16 מטוסי Boeing 787-9 בשווי של עד $6.76 מיליארד",
+   "body": "לפי 24/7 Wall St., דירקטוריון חברת התעופה הטייוואנית אישר ב-23.12 גם מנועי GEnx חלופיים בשווי של עד $239 מיליון. סך התחייבויות ה-787 של EVA מגיע ל-50. מניית Boeing נסגרה אתמול ב-$161.19 ויורדת כ-25.8% מתחילת השנה.",
+   "src": "24/7 Wall St.; AviationA2Z",
+   "url": "https://247wallst.com/investing/2026/12/24/boeing-stock-is-down-26-in-2026-despite-another-dreamliner-win/",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-hig-raymond-james-buy",
+   "date": "2026-12-25",
+   "t": [
+    "HIG"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Raymond James העלתה את The Hartford להמלצת Buy עם יעד של $150",
+   "body": "לפי סיכום שבועי של Unusual Whales, האנליסט C. Gregory Peters מ-Raymond James העלה את ההמלצה על חברת הביטוח The Hartford להמלצת Buy עם מחיר יעד של $150, בתחילת השבוע (22.12).",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-nebius-coinbase-dollar-general-2026-12-24",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-cube-mizuho-upgrade-buy",
+   "date": "2026-12-25",
+   "t": [
+    "CUBE"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Mizuho העלתה את CubeSmart להמלצת Buy; היעד עלה ל-$47 מ-$41",
+   "body": "לפי סיכום שבועי של Unusual Whales, האנליסט Ravi Vaidya מ-Mizuho העלה את קרן הנדל״ן של מחסני האחסון CubeSmart מ-Hold ל-Buy, ומחיר היעד עלה ל-$47 מ-$41.",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-nebius-coinbase-dollar-general-2026-12-24",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-25-celh-citi-top-beverage-pick-2027",
+   "date": "2026-12-25",
+   "t": [
+    "CELH"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Citi בחרה ב-Celsius כמניית המשקאות המועדפת שלה ל-2027, יעד $48",
+   "body": "לפי Aktiencheck, האנליסט Filippo Falorni מ-Citi קבע יעד של $48, כ-41% מעל מחיר הסגירה של $34.06. Citi העלתה את היעד מ-$40 ב-17.12. לפי הדיווח, המותג Celsius עצמו איבד 5% מהכנסותיו ב-9 החודשים הראשונים, והצמיחה הגיעה מ-Alani Nu.",
+   "src": "Aktiencheck; Finviz",
+   "url": "https://aktiencheck.de/en/artikel/beste-getraenke-aktientipps-2027",
+   "time": "10:58",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-24-asia-christmas-nikkei-shanghai",
    "date": "2026-12-24",
    "t": [],
