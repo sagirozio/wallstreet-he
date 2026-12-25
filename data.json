@@ -47294,7 +47294,7 @@
   }
  ],
  "overview": {
-  "asOf": "25.12.2026 · 16:55",
+  "asOf": "25.12.2026 · 18:00",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47447,7 +47447,7 @@
    "from": 17.39,
    "note": "המדד ירד ל-14.82 מ-15.68 בסגירת יום רביעי (נתוני המסחר באתר), ונמוך ב-14.8% מ-17.39 בסגירת יום שישי שעבר."
   },
-  "rev": 202612251655,
+  "rev": 202612251800,
   "market": {
    "note": "סגירה ביום חמישי, 24.12.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל): כל המדדים עלו אחרי הארכת הפסקת האש בסחר עם סין, והדאו נסגר מעל 50,500 נקודות. לפי Reuters בשבוע המקוצר עלה הדאו ב-1.95%, ה-S&P 500 ב-1.78% והנאסד״ק ב-1.2%, ומדד השבבים ירד ב-4.4%; המחזור היה נמוך, כ-10.4 מיליארד מניות. Generac עלתה 6.4% ו-Strategy ‏7.3%; טראמפ אמר שיחתום על חוק הגבלת ייצוא השבבים. ביום שישי, 25.12, השוק סגור לחג המולד. לפי Reuters, investingLive ונתוני המסחר באתר.",
    "idx": [
@@ -138306,6 +138306,35 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-25-softbank-sb-energy-ipo-pause",
+   "date": "2026-12-25",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "AI",
+   "tone": "neg",
+   "title": "SoftBank השהתה את ההנפקה של SB Energy, בונת קמפוס ה-AI של OpenAI באוהיו",
+   "body": "לפי Bloomberg, SoftBank עצרה את תוכנית ההנפקה של SB Energy, שקיוותה לגייס בה $5–$7 מיליארד; לפי הדיווח הערבות של Nvidia לפרויקט, עד $105 מיליארד, מוטלת בספק. מניית SoftBank ירדה ב-3.7% בבוקר בטוקיו, ו-SB Energy אמרה שהשלב הראשון באוהיו עדיין מתוכנן ל-2028.",
+   "src": "The Next Web (לפי Bloomberg)",
+   "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+   "time": "14:12"
+  },
+  {
+   "id": "2026-12-25-amzn-ai-agents-meta-openai",
+   "date": "2026-12-25",
+   "k": "stock",
+   "t": [
+    "AMZN"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "FT: Amazon מנהלת מגעים עם Meta ו-OpenAI על חיבור סוכני ה-AI שלהן לאתר",
+   "body": "לפי Financial Times, Amazon בוחנת שיתופי פעולה עם סוכני הקנייה של Meta ו-OpenAI, אחרי שהודיעה על שילוב ראשון של סוכן חיצוני עם הסטארט-אפ Instinct. החברות לא הגיבו.",
+   "src": "The News (לפי Financial Times)",
+   "url": "https://www.thenews.com.pk/latest/1429025-amazon-reportedly-in-talks-with-meta-and-openai-over-ai-agent-partnerships",
+   "time": "15:13"
+  },
   {
    "id": "2026-12-25-irgc-oil-gas-halt-warning",
    "date": "2026-12-25",
