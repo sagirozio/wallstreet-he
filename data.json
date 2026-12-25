@@ -150905,12 +150905,13 @@
    "t": [
     "MU",
     "NKE",
-    "ACN"
+    "ACN",
+    "GIS"
    ],
    "tag": "מחר",
    "tone": "neu",
-   "title": "מחר: Micron ו-Nike אחרי הסגירה; Accenture לפני הפתיחה; החלטות ריבית באירופה ובבריטניה",
-   "body": "ביום חמישי ידווחו לפני הפתיחה Accenture,‏ Cintas,‏ FactSet ו-CarMax, ואחרי הסגירה Micron,‏ Nike,‏ Paychex,‏ General Mills ו-Conagra. ב-15:30 שעון ישראל יתפרסמו תביעות האבטלה השבועיות ומדד הפד של פילדלפיה, ב-17:00 התחלות הבנייה, ובמהלך היום יפרסמו ה-ECB ובנק אנגליה את החלטות הריבית. לפי Yahoo Finance, שר המסחר לוטניק יעיד מחר בסנאט על בקרות היצוא.",
+   "title": "מחר: Micron ו-Nike אחרי הסגירה; Accenture ו-General Mills לפני הפתיחה; החלטות ריבית באירופה ובבריטניה",
+   "body": "ביום חמישי ידווחו לפני הפתיחה Accenture,‏ Cintas,‏ FactSet,‏ CarMax ו-General Mills, ואחרי הסגירה Micron ו-Nike. ב-15:30 שעון ישראל יתפרסמו תביעות האבטלה השבועיות ומדד הפד של פילדלפיה, ב-17:00 התחלות הבנייה, ובמהלך היום יפרסמו ה-ECB ובנק אנגליה את החלטות הריבית. לפי Yahoo Finance, שר המסחר לוטניק יעיד מחר בסנאט על בקרות היצוא.",
    "src": "לוח הדוחות (Finnhub); Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
    "time": "23:45"
