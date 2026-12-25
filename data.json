@@ -138307,6 +138307,21 @@
  },
  "news": [
   {
+   "id": "2026-12-25-coin-christmas-exploit",
+   "date": "2026-12-25",
+   "k": "stock",
+   "t": [
+    "COIN"
+   ],
+   "tag": "אבטחה",
+   "tone": "neg",
+   "title": "Coinbase: באג בהפקדות נוצל לגניבת כסף של החברה; לפי מנתחי בלוקצ׳יין כ-$80 מיליון",
+   "body": "Coinbase הודיעה ב-X ש״סכום קטן״ מהמזומנים של החברה נלקח דרך באג בפלטפורמה, שהבאג תוקן ושלא הייתה גישה למערכות או לחשבונות; לדבריה כספי הלקוחות והפעילות לא נפגעו. החברה לא מסרה סכום; לפי CoinDesk, מנתחי בלוקצ׳יין מעריכים כ-$80 מיליון (Lookonchain: כ-$86 מיליון).",
+   "src": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash/",
+   "time": "15:30"
+  },
+  {
    "id": "2026-12-25-china-mofcom-chip-bill-countermeasures",
    "date": "2026-12-25",
    "t": [],
