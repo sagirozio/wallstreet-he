@@ -138307,6 +138307,30 @@
  },
  "news": [
   {
+   "id": "2026-12-25-oil-2027-forecasts",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "בנקי וול סטריט צופים ירידה של הנפט ל-$75–$88 ב-2027 עם פתיחת הורמוז",
+   "body": "לפי Seoul Economic Daily, Goldman Sachs צופה ברנט של $70–$80 לחבית בסוף 2027, Morgan Stanley ‏$75 ברבעון הרביעי, ING ‏$77 ו-Barclays ממוצע של $88. התחזיות מניחות שהמלחמה עם איראן תסתיים והמשלוחים במצר הורמוז יחזרו לשגרה ברבעון הראשון; לפי הכתבה מחירי הדלק, הסולר ודלק המטוסים עלולים לעלות בגלל מגבלות בכושר הזיקוק.",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/25/wall-street-sees-oil-falling-to-75-88-as-hormuz-reopens-in",
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-25-trump-xmas-eve-iran",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ בערב חג המולד על איראן: ״אם לא יתנהגו, לא יחזיקו מעמד זמן רב״",
+   "body": "לפי AP, טראמפ אמר לאנשי צבא בשיחות ערב החג ש״אנחנו בתהליך של ניצחון אדיר באיראן״, ולכתבים אמר על איראן ״אם לא יתנהגו, הם לא יחזיקו מעמד זמן רב״. עוד אמר שהורה לייצר משחתות חדשות, וביום רביעי חתם במאר-א-לאגו על חוק חקלאות חדש.",
+   "src": "AP (via ClickOrlando)",
+   "url": "https://www.clickorlando.com/news/politics/2026/12/25/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve/",
+   "time": "03:23"
+  },
+  {
    "id": "2026-12-25-bitcoin-50k",
    "date": "2026-12-25",
    "t": [],
