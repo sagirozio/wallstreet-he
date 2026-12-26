@@ -138178,6 +138178,30 @@
  },
  "news": [
   {
+   "id": "2026-12-26-kataib-hezbollah-kuwait",
+   "date": "2026-12-26",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "כתאאב חיזבאללה העיראקית לקחה אחריות על תקיפת מל״טים על בסיס אמריקאי בכווית",
+   "body": "לפי Anadolu, הארגון טען שהתקיפה ביום חמישי \"השיגה את מטרותיה\" בלי לציין את הבסיס או נזק. צבא כווית אמר שההגנה האווירית יירטה את המל״טים, ומשרד החוץ הכווייתי גינה תקיפות ששוגרו משטח עיראק.",
+   "src": "Anadolu / The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647486/iraqs-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait",
+   "time": "07:29"
+  },
+  {
+   "id": "2026-12-25-tanker-jubail",
+   "date": "2026-12-25",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "UKMTO: מכלית נפגעה מקליע 66 מייל ימי צפון-מזרחית לג׳ובייל שבסעודיה",
+   "body": "לפי UKMTO הפגיעה אירעה ב-15:30 שעון סעודיה וגרמה לשריפה שכובתה; כל אנשי הצוות בשלום ולא דווח על נזק סביבתי.",
+   "src": "Sabq / UKMTO",
+   "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and",
+   "time": "21:05"
+  },
+  {
    "id": "2026-12-25-irgc-two-tankers-west-hormuz",
    "date": "2026-12-25",
    "t": [],
