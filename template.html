@@ -458,8 +458,14 @@ function briefItem(b){
   b=String(b||''); const c=b.indexOf(':'); if(c>8 && c<70) return {h:b.slice(0,c),t:b.slice(c+1).trim(),tone:''};
   const d=b.search(/\.\s/); return d>8 && d<110 ? {h:b.slice(0,d),t:b.slice(d+1).trim(),tone:''} : {h:b,t:'',tone:''};
 }
-function briefText(){ const o=OVERVIEW||{};
-  return `⚡ השוק ב-30 שניות${o.asOf?` (${o.asOf})`:''}\n\n`+(o.brief||[]).map(b=>{ const x=briefItem(b); return '• '+x.h+(x.t?' – '+x.t:''); }).join('\n')+`\n\nוולסטריטר – השוק האמריקאי, בגובה העיניים:\n${SITE_URL}`; }
+/* which session the brief's numbers belong to and when they were last updated (Israel time), for the shared picture and text */
+function mktStamp(){ try{ const c=(($('mktStatus')||{}).className||'').split(' ')[1]||'closed', il=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}), pm=FALLBACK.premarket||{};
+    const tm=a=>{ const x=String(a||'').split('·'); if(x.length<2) return ''; const d=x[0].trim().split('.'); return d.length===3&&`${d[2]}-${d[1].padStart(2,'0')}-${d[0].padStart(2,'0')}`===il?x[1].trim():''; };
+    const t=c==='pre'&&pm.date===il&&tm(pm.asOf)?tm(pm.asOf):tm((LIVE||{}).asOf), up=t?` · עודכן ${t} שעון ישראל`:'';
+    if(c==='pre') return 'מסחר מקדים'+up; if(c==='open') return 'מסחר רגיל'+up; if(c==='post') return 'מסחר מאוחר'+up;
+    const dd=String((LIVE||{}).date||'').split('-'); return 'הבורסה סגורה'+(dd.length===3?` · נתוני סגירת ${+dd[2]}.${+dd[1]}`:''); }catch(e){ return ''; } }
+function briefText(){ const o=OVERVIEW||{}, st=mktStamp();
+  return `⚡ השוק ב-30 שניות${o.asOf?` (${o.asOf})`:''}\n${st?st+'\n':''}\n`+(o.brief||[]).map(b=>{ const x=briefItem(b); return '• '+x.h+(x.t?' – '+x.t:''); }).join('\n')+`\n\nוולסטריטר – השוק האמריקאי, בגובה העיניים:\n${SITE_URL}`; }
 
 /* ---------- earnings ---------- */
 const surp = (a,e) => (typeof a==='number' && typeof e==='number' && e!==0) ? (a-e)/Math.abs(e)*100 : null;
@@ -2143,7 +2149,8 @@ function briefShotBlob(){ return new Promise((res,rej)=>{ try{
     const fH='700 16px '+F, fT='14px '+F, tw=W-2*P-22, L=items.map(x=>({h:wrap(x.h,fH,tw), t:x.t?wrap(x.t,fT,tw):[], tone:x.tone}));
     /* the "latest news" list beside the brief, as the page shows it: tone dot, headline, date and time */
     const fN='700 14.5px '+F, NW=[...document.querySelectorAll('#bnList li')].map(li=>{ const b=li.querySelector('b'), sm=li.querySelector('small'), i=li.querySelector('i'); return b?{h:wrap(b.textContent.trim(),fN,tw), s:sm?sm.textContent.trim():'', tone:i&&i.classList.contains('pos')?'pos':i&&i.classList.contains('neg')?'neg':''}:null; }).filter(Boolean);
-    let H=58+40+(sum.length?30:0)+10; L.forEach(x=>{ H+=x.h.length*22+x.t.length*20+18; }); if(NW.length){ H+=52; NW.forEach(n=>{ H+=n.h.length*21+(n.s?17:0)+13; }); } H+=34;
+    const stamp=mktStamp();
+    let H=58+40+(stamp?22:0)+(sum.length?30:0)+10; L.forEach(x=>{ H+=x.h.length*22+x.t.length*20+18; }); if(NW.length){ H+=52; NW.forEach(n=>{ H+=n.h.length*21+(n.s?17:0)+13; }); } H+=34;
     let S=Math.max(2,Math.min(8,Math.ceil(2700/W))); while(S>2&&W*S*H*S>15.5e6) S--;
     const cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
     /* header */
@@ -2152,6 +2159,7 @@ function briefShotBlob(){ return new Promise((res,rej)=>{ try{
     x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(0,56.5); x.lineTo(W,56.5); x.stroke();
     /* title + index line */
     let y=56+36; x.direction='rtl'; x.textAlign='right'; x.fillStyle=INK; x.font='800 24px '+F; x.fillText('השוק ב-30 שניות',W-P,y);
+    if(stamp){ y+=22; x.fillStyle=MUT; x.font='600 12.5px '+F; x.fillText(stamp,W-P,y); }
     if(sum.length){ y+=28; let xr=W-P; x.font='13.5px '+F; sum.forEach(z=>{ const raw=z.t.replace(/\s+/g,' '), num=/^[\s·]*[-+−]?[\d.,]+%?[\s·]*$/.test(raw), t=num?raw.trim():raw; if(!t) return;   /* numbers left to right, so -3.72% keeps its minus in front */
       x.direction=num?'ltr':'rtl'; x.fillStyle=z.c; x.fillText(t,xr,y); xr-=x.measureText(t).width+(num?4:0); }); x.direction='rtl'; }
     y+=14;
