@@ -47290,7 +47290,7 @@
   }
  ],
  "overview": {
-  "asOf": "28.12.2026 · 18:05",
+  "asOf": "28.12.2026 · 18:58",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47351,7 +47351,7 @@
    {
     "h": "הנאסד״ק מוביל את הירידות",
     "tone": "neg",
-    "t": "השבבים והטכנולוגיה מכבידים על רקע חוק ייצוא השבבים לסין: Dell יורדת כ-4.6%, Tesla כ-2.8% ו-Moderna כ-8%, בעוד Dollar Tree עולה כ-5% ומניות המתכות הנדירות עולות; ה-VIX סביב 16. השוק סגור ביום שישי, 1 בינואר."
+    "t": "השבבים, ספקי האופטיקה ומניות סין בניו יורק יורדים על רקע חוק ייצוא השבבים, Tesla יורדת כ-3% והקרוזים יורדים אחרי התקיפה בקובה; Kohl's, Boot Barn והמתכות הנדירות עולים, וה-WTI ירד אל מתחת ל-$80. השוק סגור ביום שישי, 1 בינואר."
    },
    {
     "h": "קובה מנתקת יחסים עם ארה״ב",
@@ -47443,7 +47443,7 @@
    "from": 17.39,
    "note": "המדד ירד ל-14.82 מ-15.68 בסגירת יום רביעי (נתוני המסחר באתר), ונמוך ב-14.8% מ-17.39 בסגירת יום שישי שעבר."
   },
-  "rev": 202612281805,
+  "rev": 202612281858,
   "market": {
    "note": "סגירה ביום חמישי, 24.12.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל): כל המדדים עלו אחרי הארכת הפסקת האש בסחר עם סין, והדאו נסגר מעל 50,500 נקודות. לפי Reuters בשבוע המקוצר עלה הדאו ב-1.95%, ה-S&P 500 ב-1.78% והנאסד״ק ב-1.2%, ומדד השבבים ירד ב-4.4%; המחזור היה נמוך, כ-10.4 מיליארד מניות. Generac עלתה 6.4% ו-Strategy ‏7.3%; טראמפ אמר שיחתום על חוק הגבלת ייצוא השבבים. ביום שישי, 25.12, השוק סגור לחג המולד. לפי Reuters, investingLive ונתוני המסחר באתר.",
    "idx": [
@@ -138314,6 +138314,109 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-28-drone-stocks-cuba",
+   "date": "2026-12-28",
+   "t": [
+    "KTOS",
+    "AVAV"
+   ],
+   "tag": "ביטחון",
+   "tone": "pos",
+   "title": "מניות הרחפנים ונגד-הרחפנים עולות אחרי התקיפה בקובה",
+   "body": "לפי TheStreet, בבוקר המסחר Kratos עלתה 2.4% ו-AeroVironment עלתה 1.7%, אחרי התקיפה האמריקאית על מתקני הרחפנים והטילים בקובה.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28#chips-down-minerals-up-upside-downside-movers-in-morning-1798466962",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-28-china-adrs-chip-law",
+   "date": "2026-12-28",
+   "t": [
+    "BILI",
+    "XPEV",
+    "KC"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "מניות סין בניו יורק יורדות על רקע חוק ייצוא השבבים",
+   "body": "לפי TheStreet, Kingsoft Cloud ירדה 7.2%, Bilibili ב-6% ו-XPeng ב-4.7% בבוקר המסחר, כשהחמרת מגבלות ייצוא השבבים לסין החזירה את המתיחות המסחרית.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28#chips-down-minerals-up-upside-downside-movers-in-morning-1798466962",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-28-europe-midday",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "neu",
+   "title": "אירופה: הדאקס והקאק עולים 0.1% באמצע היום; לונדון סגורה",
+   "body": "לפי The Straits Times, הדאקס הגרמני עלה 0.1% ל-26,330 נקודות וה-CAC 40 הצרפתי עלה 0.1% ל-8,392, ובריטניה סגורה לחג. באסיה הקוספי ירד 2.1% וההאנג סנג 1.4%.",
+   "src": "The Straits Times",
+   "url": "https://sg.headtopics.com/news/s-p-500-slips-0-4-on-dec-28-as-travel-and-chip-stocks-fall-91095975",
+   "time": "17:12"
+  },
+  {
+   "id": "2026-12-28-tsla-slides",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "רכב",
+   "tone": "neg",
+   "title": "Tesla יורדת כ-3% אל מתחת ל-$400",
+   "body": "לפי Investing.com המניה ירדה 3.1% ל-$381.28 בבוקר המסחר. האתר מציין את השעיית שירות ה-Cybercab בטקסס מאז התאונה ב-15.12, את קריסת שיחות המיזוג עם SpaceX ב-7.12 והורדות מחיר יעד; הקונצנזוס למסירות ברבעון הרביעי כ-494–495 אלף.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-5104790",
+   "time": "17:07"
+  },
+  {
+   "id": "2026-12-28-cohr-china",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "COHR"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Coherent יורדת 3.8% על רקע מגבלות השבבים לסין",
+   "body": "לפי TheStreet, ספקי האופטיקה והחומרים ירדו בבוקר המסחר עם החמרת מגבלות הייצוא לסין: Coherent ב-3.8% ו-AXT ב-5%.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28#chips-down-minerals-up-upside-downside-movers-in-morning-1798466962",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-28-lite-china",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "LITE"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Lumentum יורדת 3.5% עם ספקי האופטיקה",
+   "body": "לפי TheStreet, Lumentum ירדה 3.5% בבוקר המסחר, יחד עם ספקי האופטיקה והחומרים, על רקע החמרת מגבלות ייצוא השבבים לסין.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28#chips-down-minerals-up-upside-downside-movers-in-morning-1798466962",
+   "time": "16:56"
+  },
+  {
+   "id": "2026-12-28-ionq-quantum",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "IONQ"
+   ],
+   "tag": "קוונטים",
+   "tone": "neg",
+   "title": "IonQ יורדת 3.6% עם מניות הקוונטים",
+   "body": "לפי TheStreet, מניות הקוונטים ירדו עם מכירות הטכנולוגיה בהובלת השבבים: IonQ ירדה 3.6% ו-D-Wave ב-3.5%.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28#chips-down-minerals-up-upside-downside-movers-in-morning-1798466962",
+   "time": "16:56"
+  },
   {
    "id": "2026-12-28-trump-cuba-presser",
    "date": "2026-12-28",
