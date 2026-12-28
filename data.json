@@ -138315,6 +138315,21 @@
  },
  "news": [
   {
+   "id": "2026-12-28-nlst-midday",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "NLST"
+   ],
+   "tag": "זיכרון",
+   "tone": "pos",
+   "title": "Netlist עולה כ-13% במסחר, לפי ה-OCBJ על רקע ניתוח חיובי ב-Seeking Alpha",
+   "body": "המניה עלתה באמצע היום ב-13% ל-$6.05 (שווי שוק של כ-$2.3 מיליארד), במחזור גבוה בכ-85% מהממוצע. לפי ה-Orange County Business Journal, העלייה באה אחרי ניתוח ב-Seeking Alpha מיום ראשון שהצביע על סיכויים ארוכי טווח טובים יותר, בזכות הסכמי הרישוי האחרונים עם Samsung ו-Micron.",
+   "src": "Orange County Business Journal",
+   "url": "https://www.ocbj.com/newsletter-feed/midday-stock-roundup-ttm-technologies/",
+   "time": "21:24"
+  },
+  {
    "id": "2026-12-28-trump-macron-cuba",
    "date": "2026-12-28",
    "t": [],
