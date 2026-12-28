@@ -464,6 +464,10 @@ function mktStamp(){ try{ const c=(($('mktStatus')||{}).className||'').split(' '
     const t=c==='pre'&&pm.date===il&&tm(pm.asOf)?tm(pm.asOf):tm((LIVE||{}).asOf), up=t?` · עודכן ${t} שעון ישראל`:'';
     if(c==='pre') return 'מסחר מקדים'+up; if(c==='open') return 'מסחר רגיל'+up; if(c==='post') return 'מסחר מאוחר'+up;
     const dd=String((LIVE||{}).date||'').split('-'); return 'הבורסה סגורה'+(dd.length===3?` · נתוני סגירת ${+dd[2]}.${+dd[1]}`:''); }catch(e){ return ''; } }
+/* the caption sent with the shared picture: weekday, date, Israel time and the session (the owner's choice instead of the picture's title) */
+function briefCap(){ const d=new Date(), f=o=>d.toLocaleString('en-GB',{timeZone:'Asia/Jerusalem',...o}), wd=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'][new Date(f({year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('-')+'T12:00:00').getDay()];
+  const dm=f({year:'numeric',month:'numeric',day:'numeric'}).split('/').map(Number).join('.'), ses=(mktStamp()||'').split(' · ')[0];
+  return `יום ${wd}, ${dm} · ${f({hour:'2-digit',minute:'2-digit',hour12:false})}${ses?' · '+ses:''}`; }
 function briefText(){ const o=OVERVIEW||{}, st=mktStamp();
   return `⚡ השוק ב-30 שניות${o.asOf?` (${o.asOf})`:''}\n${st?st+'\n':''}\n`+(o.brief||[]).map(b=>{ const x=briefItem(b); return '• '+x.h+(x.t?' – '+x.t:''); }).join('\n')+`\n\nוולסטריטר – השוק האמריקאי, בגובה העיניים:\n${SITE_URL}`; }
 
@@ -2268,7 +2272,7 @@ function spShot(t){ const pb=spShotBlob(t); let cp=null;
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-spshot]'); if(b){ e.preventDefault(); spShot(b.dataset.spshot); } });
 function briefShot(){ const pb=briefShotBlob(); let cp=null;
   try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
-  pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'market'},blob,!!ok,{name:'market-30s',alt:'צילום של השוק ב-30 שניות',label:'צילום השוק ב-30 שניות',title:'השוק ב-30 שניות'}))).catch(()=>ocToast('לא הצלחתי ליצור את הצילום.')); }
+  pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'market'},blob,!!ok,{name:'market-30s',alt:'צילום של השוק ב-30 שניות',label:'צילום השוק ב-30 שניות',title:briefCap(),text:briefCap()}))).catch(()=>ocToast('לא הצלחתי ליצור את הצילום.')); }
 document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('#briefShot')){ e.preventDefault(); briefShot(); } });
 function ocShot(box){ const pb=ocShotBlob(box); let cp=null;
   try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }   /* started inside the click, so Safari allows it */
@@ -2280,7 +2284,7 @@ function ocShotUI(box,blob,copied,o){ o=o||{}; const old=document.querySelector(
   const st=el.querySelector('.st'), close=()=>{ el.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000); };
   el.addEventListener('click',e=>{ const k=e.target.dataset&&e.target.dataset.k; if(e.target===el||k==='x') return close();
     if(k==='c') navigator.clipboard.write([new ClipboardItem({'image/png':blob})]).then(()=>{ st.textContent='הצילום הועתק. אפשר להדביק אותו בכל מקום.'; },()=>{ st.textContent='הדפדפן לא אפשר להעתיק. אפשר לשתף או להוריד.'; });
-    else if(k==='s') navigator.share({files:[file],title:o.title||box._t}).catch(()=>{}); });
+    else if(k==='s') navigator.share({files:[file],title:o.title||box._t,...(o.text?{text:o.text}:{})}).catch(()=>{}); });
   document.body.appendChild(el); }
 /* the floating toolbar of the selected line, like a trading terminal: grip (drag it anywhere, the place is remembered), exact price (horizontal line), colour, width, style, extend to the right, alert, delete */
 function ocSelBar(box){ const el=box.querySelector('.ocsel'); if(!el) return; const d=box._sel&&(OCDR[box._t]||[]).find(x=>x.id===box._sel), g=box._g;
