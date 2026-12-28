@@ -47303,7 +47303,7 @@
   }
  ],
  "overview": {
-  "asOf": "28.12.2026 · 23:00",
+  "asOf": "29.12.2026 · 00:45",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47362,29 +47362,29 @@
   ],
   "brief": [
    {
-    "h": "השבבים והטכנולוגיה מכבידים לקראת הסגירה",
-    "tone": "neg",
-    "t": "לקראת הסגירה הנאסד״ק מוביל את הירידות ומדד הפחד VIX סביב 15.5; הצריכה הבסיסית מובילה (Hershey ו-Campbell's מעל 3% לפי Benzinga), Netlist ו-USA Rare Earth עולות יותר מ-10%, Agility Robotics יורדת כ-11% והביטקוין סביב $48,600. השוק סגור ביום שישי, 1 בינואר."
+    "h": "ירידה קלה בסגירה; השבבים התאוששו",
+    "tone": "neu",
+    "t": "וול סטריט נסגרה בירידות קלות אחרי פתיחה חלשה, והנאסד״ק הוביל את הירידה; מדד השבבים התהפך לעלייה של 0.84%, ASML עלתה 4.3% ו-Lam Research ‏3.8%. המחזור היה נמוך ב-30% מהממוצע, ומדד הפחד VIX עלה ל-15.4. השוק סגור ביום שישי, 1 בינואר."
    },
    {
-    "h": "קובה: ניתוק יחסים, עימות עם מקרון",
+    "h": "קובה: טראמפ אומר ״לא סיימנו״",
     "tone": "neg",
-    "t": "אחרי התקיפה בהוואנה קובה ניתקה את היחסים הדיפלומטיים; טראמפ אמר שהתקיפה היא ״השלב הראשון״ ושארה״ב מנהלת שיחות עם קובה, ובפוסט ב-Truth Social תקף את מקרון, שגינה את התקיפה כהפרה של החוק הבינלאומי."
+    "t": "טראמפ לא שלל החלפת משטר והזהיר מתגובה; רוביו ישוחח עם בכירים קובנים ביום שני ושלישי, וקובה ניתקה את היחסים. Royal Caribbean נסגרה בירידה של 2.3% ו-Carnival ‏1.9%."
    },
    {
-    "h": "חוק השבבים בתוקף ב-1.1; CXMT יצאה מהרשימה",
-    "tone": "neg",
-    "t": "החוק ייכנס לתוקף בלי חתימת טראמפ ובייג׳ינג מאיימת ב״צעדי נגד נחושים״; במקביל הפנטגון הוציא את יצרנית הזיכרון הסינית CXMT מרשימת 1260H, ו-Micron ו-SanDisk ירדו כ-4% במסחר המקדים."
+    "h": "חוק השבבים בתוקף ב-1.1; המתכות הנדירות קופצות",
+    "tone": "neu",
+    "t": "החוק נותן למשרד המסחר עד מאי 2027 לכללי ציוד השבבים; USA Rare Earth עלתה 13.1% ו-TMC ‏18.4% על החשש שסין תגביל את ייצוא המתכות, ו-Micron ירדה 1.8%."
    },
    {
-    "h": "מכרזי אג״ח חלשים; 85% להעלאת ריבית",
+    "h": "אג״ח יציבות; 85% להעלאת ריבית",
     "tone": "neg",
-    "t": "מכרזי האג״ח ל-2 ול-5 שנים נסגרו בתשואות של 4.864% ו-4.888%, מעל הצפוי (TheStreet); מדד הייצור של הפד של דאלאס ירד ל-1.9-, ולפי CME FedWatch הסיכוי להעלאה של 0.25% ב-27 בינואר הוא 85%. פרוטוקול הפד יפורסם ביום רביעי."
+    "t": "תשואת ה-10 שנים נשארה על 5.04% אחרי מכרזים חלשים ל-2 ול-5 שנים; לפי CME FedWatch הסיכוי להעלאה של 0.25% ב-27 בינואר הוא 85%. פרוטוקול הפד יפורסם ביום רביעי."
    },
    {
-    "h": "OpenAI והפריצה ב-Coinbase מכבידות",
+    "h": "הביטקוין בדרך לשנה הגרועה",
     "tone": "neg",
-    "t": "לפי ה-Financial Times, OpenAI החמיצה את יעדי הרבעון הרביעי; CoreWeave ו-Nebius יורדות יותר מ-5% במסחר המקדים ו-Oracle כ-3.6%, ו-Coinbase ו-Circle יורדות יותר מ-5% עם ירידת הביטקוין."
+    "t": "הביטקוין נסחר סביב $48,700, כ-45% מתחת לתחילת השנה; Coinbase ירדה 3.6% ו-Robinhood ‏3.7%."
    }
   ],
   "macro": {
@@ -47450,35 +47450,35 @@
    ]
   },
   "vix": {
-   "v": 14.82,
-   "c": -5.48,
-   "week": -14.78,
-   "from": 17.39,
-   "note": "המדד ירד ל-14.82 מ-15.68 בסגירת יום רביעי (נתוני המסחר באתר), ונמוך ב-14.8% מ-17.39 בסגירת יום שישי שעבר."
+   "v": 15.43,
+   "c": 4.12,
+   "week": 4.12,
+   "from": 14.82,
+   "note": "המדד עלה ל-15.43 מ-14.82 בסגירת יום חמישי, 24.12 (נתוני המסחר באתר); בבוקר קפץ עד 17.29 אחרי התקיפה בקובה."
   },
-  "rev": 202612282300,
+  "rev": 202612290045,
   "market": {
-   "note": "סגירה ביום חמישי, 24.12.2026, במסחר מקוצר שהסתיים ב-20:00 (שעון ישראל): כל המדדים עלו אחרי הארכת הפסקת האש בסחר עם סין, והדאו נסגר מעל 50,500 נקודות. לפי Reuters בשבוע המקוצר עלה הדאו ב-1.95%, ה-S&P 500 ב-1.78% והנאסד״ק ב-1.2%, ומדד השבבים ירד ב-4.4%; המחזור היה נמוך, כ-10.4 מיליארד מניות. Generac עלתה 6.4% ו-Strategy ‏7.3%; טראמפ אמר שיחתום על חוק הגבלת ייצוא השבבים. ביום שישי, 25.12, השוק סגור לחג המולד. לפי Reuters, investingLive ונתוני המסחר באתר.",
+   "note": "סגירה ביום שני, 28.12.2026: ירידות קלות אחרי הפתיחה הגרועה ביותר שנרשמה ל-SPY ול-QQQ במסחר הראשון אחרי חג המולד, על רקע התקיפה בקובה וחוק ייצוא השבבים. מדד השבבים התהפך ונסגר בעלייה של 0.84%, בהובלת יצרניות הציוד; מניות השייט והקריפטו ירדו. תשואת ה-10 שנים 5.04%, הנפט (WTI) ‏$79.89. המחזור בבורסת ניו יורק נמוך ב-30% מהממוצע החודשי. לפי Yahoo Finance, The Company Chronicle, TheStreet ונתוני המסחר באתר.",
    "idx": [
     {
      "k": "S&P 500",
-     "v": "7,430.93",
-     "d": 0.72
+     "v": "7,418.97",
+     "d": -0.16
     },
     {
      "k": "נאסד״ק",
-     "v": "25,187.15",
-     "d": 0.63
+     "v": "25,090.63",
+     "d": -0.38
     },
     {
      "k": "דאו ג׳ונס",
-     "v": "50,539.15",
-     "d": 0.88
+     "v": "50,481.92",
+     "d": -0.11
     },
     {
      "k": "ראסל 2000",
-     "v": "2,701.40",
-     "d": 0.47
+     "v": "2,692.19",
+     "d": -0.34
     }
    ]
   }
@@ -137973,6 +137973,392 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-28-close-chips-reverse",
+   "date": "2026-12-28",
+   "t": [
+    "SPY",
+    "QQQ"
+   ],
+   "tag": "שוק",
+   "tone": "neu",
+   "title": "וול סטריט נסגרה בירידה קלה; מדד השבבים התהפך ועלה 0.84%",
+   "body": "ה-S&P 500 נסגר בירידה של 0.16% ל-7,418.97 נקודות, הנאסד״ק ירד 0.38% והדאו ג׳ונס 0.11%, אחרי פתיחה חלשה על רקע התקיפה בקובה וחוק ייצוא השבבים. מדד השבבים של פילדלפיה, שירד 0.71% בצהריים, נסגר בעלייה של 0.84%; Apple ו-Microsoft ירדו כ-0.6%. לפי TheStreet, המחזור בבורסת ניו יורק היה נמוך ב-30% מהממוצע החודשי.",
+   "src": "Yahoo Finance / The Company Chronicle / TheStreet",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "time": "23:20"
+  },
+  {
+   "id": "2026-12-28-toolmakers-reverse",
+   "date": "2026-12-28",
+   "t": [
+    "ASML",
+    "LRCX",
+    "AMAT",
+    "KLAC"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "יצרניות ציוד השבבים התהפכו מירידות לעליות למרות חוק הייצוא",
+   "body": "ASML עלתה בניו יורק 4.3%, Lam Research ‏3.8%, KLA ‏2.3% ו-Applied Materials ‏2.2% (נתוני המסחר באתר), אחרי שלפני הפתיחה סומנו בירידות של יותר מ-2%. FinancialMarkets.com לא מצא הודעה של החברות שמסבירה את המהפך. לפי ניתוח שפרסם The Express Gazette, החוק נותן למשרד המסחר עד מאי 2027 לפרסם את הכללים החדשים על ציוד לייצור שבבים.",
+   "src": "FinancialMarkets.com / נתוני האתר",
+   "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte",
+   "time": "22:40"
+  },
+  {
+   "id": "2026-12-28-cuba-not-finished",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ על קובה: ״לא סיימנו״; רוביו ישוחח עם בכירים קובנים היום ומחר",
+   "body": "לפי The Hill, טראמפ הזהיר את הוואנה מפני תגובה, שתיענה ב״כוח שלא ראו כמותו״, אמר ״לא סיימנו״ ולא שלל החלפת משטר. מזכיר המדינה רוביו קבע שיחות טלפון עם בכירים בקובה ביום שני ושלישי. לפי הרמטכ״ל דן קיין, ארבעה מטוסי F-35 תקפו בסביבות 01:57 שעון ניו יורק; ראשי הדמוקרטים שומר וג׳פריס מתחו ביקורת על כך שהקונגרס לא עודכן, והסנטור קיין קרא להצבעה על סמכויות המלחמה.",
+   "src": "The Hill (דרך Yahoo)",
+   "url": "https://www.yahoo.com/news/politics/articles/5-takeaways-cuba-strikes-trump-173205151.html",
+   "time": "19:32"
+  },
+  {
+   "id": "2026-12-28-yields-gold-close",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neu",
+   "title": "תשואת ה-10 שנים ללא שינוי ב-5.04%; הזהב והכסף יורדים",
+   "body": "בסגירה עמדה תשואת האג״ח ל-10 שנים על 5.04% ותשואת השנתיים על 4.85%, ללא שינוי מיום חמישי, לפי The Company Chronicle. חוזה הזהב לפברואר נסגר בירידה של 1.2% ל-$3,603.10 לאונקיה וחוזה הכסף ירד 2% ל-$41.89, לפי Investrade.",
+   "src": "The Company Chronicle / Investrade",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:25"
+  },
+  {
+   "id": "2026-12-28-bitcoin-year",
+   "date": "2026-12-28",
+   "t": [
+    "COIN",
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין בדרך לירידה של כ-45% ב-2026; שווי הקריפטו ירד ביותר מ-$820 מיליארד",
+   "body": "לפי Yahoo Finance הביטקוין נסחר סביב $48,700, ירידה של כ-1.8% היום ושל כ-45% מתחילת השנה, ושווי שוק הקריפטו כולו ירד השנה ביותר מ-$820 מיליארד. Coinbase נסגרה בירידה של 3.6%, Strategy ‏3.5% ו-Robinhood ‏3.7%.",
+   "src": "Yahoo Finance / The Company Chronicle",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "time": "18:53"
+  },
+  {
+   "id": "2026-12-28-asml-close",
+   "date": "2026-12-28",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "ASML נסגרה בעלייה של 4.3% בניו יורק, אחרי ירידה באמסטרדם",
+   "body": "המניה, שירדה בבוקר 1.7% באמסטרדם בעקבות חוק ייצוא השבבים, עלתה בניו יורק 4.3% (נתוני המסחר באתר). לפי FinancialMarkets.com עלתה ב-3% כבר אחר הצהריים, יחד עם יצרניות הציוד האמריקאיות.",
+   "src": "FinancialMarkets.com",
+   "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte",
+   "time": "22:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-lrcx-close",
+   "date": "2026-12-28",
+   "t": [
+    "LRCX"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Lam Research עלתה 3.8% אחרי שסומנה בירידה לפני הפתיחה",
+   "body": "לפני הפתיחה ירדה המניה 2.2% בעקבות חוק ייצוא השבבים; היא נסגרה בעלייה של 3.8% (נתוני המסחר באתר). לפי FinancialMarkets.com המניה נסחרת כ-58%-59% מתחת לשיא של השנה האחרונה.",
+   "src": "FinancialMarkets.com",
+   "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte",
+   "time": "22:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-amat-close",
+   "date": "2026-12-28",
+   "t": [
+    "AMAT"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Applied Materials נסגרה בעלייה של 2.2%",
+   "body": "אחרי ירידה של 1.9% במסחר המקדים, המניה עלתה בסגירה 2.2% (נתוני המסחר באתר). FinancialMarkets.com לא מצא הודעה של החברה שמסבירה את השינוי.",
+   "src": "FinancialMarkets.com",
+   "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte",
+   "time": "22:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-klac-close",
+   "date": "2026-12-28",
+   "t": [
+    "KLAC"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "KLA התהפכה ונסגרה בעלייה של 2.3%",
+   "body": "המניה ירדה 2.2% במסחר המקדים, ונסגרה בעלייה של 2.3% (נתוני המסחר באתר), יחד עם שאר יצרניות ציוד השבבים.",
+   "src": "FinancialMarkets.com",
+   "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte",
+   "time": "22:40",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-avgo-close",
+   "date": "2026-12-28",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Broadcom עלתה 1.4% ובלטה בעליית מדד השבבים",
+   "body": "לפי The Company Chronicle, Broadcom עלתה 1.4% ביום שבו מדד השבבים התהפך מירידה של 0.71% לעלייה של 0.84%. הכתבה אינה מציינת סיבה למהפך.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-amd-close",
+   "date": "2026-12-28",
+   "t": [
+    "AMD"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "AMD נסגרה בעלייה של 0.6% אחרי ירידה של 2% בבוקר",
+   "body": "לפי TheStreet ירדה המניה כ-2% בתחילת המסחר עם מניות השבבים, אחרי שטראמפ אמר שיאפשר לחוק הייצוא להיכנס לתוקף; לפי The Company Chronicle היא נסגרה בעלייה של 0.6%.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-nvda-close",
+   "date": "2026-12-28",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "Nvidia נסגרה ללא שינוי אחרי שאיבדה כ-$75 מיליארד בפתיחה",
+   "body": "לפי Yahoo Finance, בפתיחה ירדה Nvidia כ-2% ושוויה ירד בכ-$75 מיליארד. בסגירה המניה כמעט ללא שינוי (0.01%+, נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "time": "23:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-tmc-rare",
+   "date": "2026-12-28",
+   "t": [
+    "TMC"
+   ],
+   "tag": "מתכות נדירות",
+   "tone": "pos",
+   "title": "TMC קפצה 18.4% עם גל העליות במניות המתכות הנדירות",
+   "body": "לפי Benzinga, מניות המתכות הנדירות והמינרלים הקריטיים עלו אחרי שחוק ייצוא השבבים נכנס לדרך, על רקע החשש שסין תגביל את ייצוא המתכות בתגובה; TMC עלתה כ-9% בצהריים ונסגרה בעלייה של 18.4% (נתוני המסחר באתר).",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64459157/why-is-critical-metals-stock-surging-today",
+   "time": "19:43",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-rcl-close",
+   "date": "2026-12-28",
+   "t": [
+    "RCL"
+   ],
+   "tag": "שייט",
+   "tone": "neg",
+   "title": "Royal Caribbean נסגרה בירידה של 2.3% אחרי התקיפה בקובה",
+   "body": "לפי TheStreet, מניות השייט ירדו בבוקר כ-4% אחרי התקיפה בקובה וההגבלות של ה-FAA על המרחב האווירי של האי; Royal Caribbean צמצמה את הירידה ונסגרה ב-2.3%-, לפי The Company Chronicle.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-ccl-close",
+   "date": "2026-12-28",
+   "t": [
+    "CCL"
+   ],
+   "tag": "שייט",
+   "tone": "neg",
+   "title": "Carnival ירדה 1.9% אחרי ירידה של 4.2% בבוקר",
+   "body": "לפי TheStreet, Carnival ירדה בתחילת המסחר 4.2% עם מניות השייט והתעופה אחרי התקיפה בקובה; לפי The Company Chronicle נסגרה בירידה של 1.9%.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-plab-buyback",
+   "date": "2026-12-28",
+   "t": [
+    "PLAB"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "Photronics אישרה רכישה עצמית נוספת של $50 מיליון; המניה עלתה 4.4%",
+   "body": "לפי דיווח ל-SEC, הדירקטוריון אישר רכישה חוזרת של מניות בהיקף של עד $50 מיליון, אחרי שהחברה ניצלה את $28 המיליון האחרונים בתוכנית הקודמת; המנכ״ל ג׳ורג׳ מקריקוסטס אמר שהחברה רואה ״ערך משכנע״ במניה. המניה עלתה 4.4% (נתוני המסחר באתר).",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000810136/000081013626000013/plabpr_dec2026repurchincr.htm",
+   "time": "16:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-avav-close",
+   "date": "2026-12-28",
+   "t": [
+    "AVAV"
+   ],
+   "tag": "ביטחון",
+   "tone": "neg",
+   "title": "AeroVironment מחקה עלייה של הבוקר ונסגרה בירידה של 3.5%",
+   "body": "לפי TheStreet, מניות הרחפנים ונגד-הרחפנים עלו בתחילת המסחר אחרי התקיפה בקובה, ו-AeroVironment עלתה 1.7%. המניה נסגרה בירידה של 3.5% (נתוני המסחר באתר).",
+   "src": "TheStreet",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28",
+   "time": "16:56",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-ktos-close",
+   "date": "2026-12-28",
+   "t": [
+    "KTOS"
+   ],
+   "tag": "ביטחון",
+   "tone": "neg",
+   "title": "Kratos נסגרה בירידה של 2.2% אחרי עלייה של 2.4% בבוקר",
+   "body": "לפי TheStreet, Kratos עלתה 2.4% בתחילת המסחר עם מניות הרחפנים אחרי התקיפה בקובה; בסגירה ירדה 2.2% (נתוני המסחר באתר).",
+   "src": "TheStreet",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28",
+   "time": "16:56",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-xpev-close",
+   "date": "2026-12-28",
+   "t": [
+    "XPEV"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "XPeng ירדה 5.8% עם מניות סין, למרות שיתוף פעולה בנהיגה אוטונומית",
+   "body": "לפי TheStreet, XPeng ירדה בבוקר 4.7% יחד עם מניות סין בניו יורק, על רקע חוק הגבלת ייצוא השבבים, למרות הודעה על שותפות בתחום הנהיגה האוטונומית. המניה נסגרה בירידה של 5.8% (נתוני המסחר באתר).",
+   "src": "TheStreet",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28",
+   "time": "16:56",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-de-farm",
+   "date": "2026-12-28",
+   "t": [
+    "DE"
+   ],
+   "tag": "חקלאות",
+   "tone": "neg",
+   "title": "Deere ירדה 0.3% במסחר הראשון אחרי הפוסט של טראמפ על הזמנת החקלאות של סין",
+   "body": "לפי 24/7 Wall St., טראמפ כתב ב-Truth Social ביום ראשון שסין התכוונה להכפיל את רכישות החקלאות מארה״ב, ״ועכשיו כל זה מת״, בגלל חוק ייצוא השבבים. Deere, שעלתה כ-38.8% השנה, ירדה היום 0.3%; פולי הסויה ירדו ביום ראשון בערב 1.8% לכ-$12.55 לבושל.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/28/deere-stock-is-up-38-in-2026-trump-just-said-chinas-record-farm-order-is-off/",
+   "time": "19:13",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-cha-clsa",
+   "date": "2026-12-28",
+   "t": [
+    "CHA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "CLSA העלתה את Chagee ל-Outperform ומחיר היעד ל-$16",
+   "body": "CLSA העלתה את ההמלצה על רשת משקאות התה הסינית מ-Hold ל-Outperform, והעלתה את מחיר היעד ל-$16 מ-$11, בנימוק שהמכירות בחנויות הקיימות בסין ממשיכות להשתפר מאז שחזרו לצמיחה ברבעון השלישי. המניה עלתה 2.1% (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-downgraded-chagee-upgraded-143858725.html",
+   "time": "16:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-xifr-rbc",
+   "date": "2026-12-28",
+   "t": [
+    "XIFR"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "RBC הורידה את XPLR Infrastructure ל-Sector Perform אחרי עסקת Ares",
+   "body": "RBC Capital הורידה את ההמלצה מ-Outperform ל-Sector Perform והורידה את מחיר היעד ל-$11 מ-$12, אחרי ש-Ares הסכימה לרכוש את כל היחידות הציבוריות ב-$11 במזומן ליחידה. היחידה נסגרה ביום חמישי ב-$10.78, לפי Benzinga.",
+   "src": "Yahoo Finance / Benzinga",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-downgraded-chagee-upgraded-143858725.html",
+   "time": "16:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-irt-rj",
+   "date": "2026-12-28",
+   "t": [
+    "IRT"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neu",
+   "title": "Raymond James החלה לסקר את Independence Realty Trust בהמלצת Outperform",
+   "body": "Raymond James החלה לסקר את קרן הדיור בהמלצת Outperform ומחיר יעד של $17, בנימוק שהפיזור הגיאוגרפי של הנכסים יוביל לצמיחה בתזרים המזומנים, מהמהירות ביותר בקרב המתחרות, עד 2028. המניה ירדה 1.4% (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-downgraded-chagee-upgraded-143858725.html",
+   "time": "16:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-vc-freedom",
+   "date": "2026-12-28",
+   "t": [
+    "VC"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Freedom Broker החלה לסקר את Visteon בהמלצת Buy ויעד של $124",
+   "body": "לפי Freedom Broker, השוק מייחס משקל יתר לחולשה בייצור הרכב ולעליית מחירי השבבים, ומעריך בחסר את המעבר לבקרי תא נהג; היעד גבוה ב-47% מהמחיר. המניה ירדה 0.6% (נתוני המסחר באתר).",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-downgraded-chagee-upgraded-143858725.html",
+   "time": "16:38",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-aapl-close",
+   "date": "2026-12-28",
+   "t": [
+    "AAPL"
+   ],
+   "tag": "טכנולוגיה",
+   "tone": "neg",
+   "title": "Apple ירדה 0.6% ביום של ירידות בטכנולוגיה",
+   "body": "לפי The Company Chronicle, Apple ו-Microsoft ירדו כ-0.6% כל אחת, וקרן הטכנולוגיה XLK ירדה 0.1%. הכתבה אינה מציינת סיבה ספציפית לירידה.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:20",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-msft-close",
+   "date": "2026-12-28",
+   "t": [
+    "MSFT"
+   ],
+   "tag": "טכנולוגיה",
+   "tone": "neg",
+   "title": "Microsoft נסגרה בירידה של 0.6%",
+   "body": "לפי The Company Chronicle, Microsoft ירדה כ-0.6% (0.62%- לפי נתוני המסחר באתר) ביום שבו הנאסד״ק ירד 0.38%. לא צוינה סיבה ספציפית.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "time": "23:20",
+   "k": "stock"
+  },
   {
    "id": "2026-12-28-5y-auction-tail",
    "date": "2026-12-28",
