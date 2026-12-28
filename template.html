@@ -464,10 +464,10 @@ function mktStamp(){ try{ const c=(($('mktStatus')||{}).className||'').split(' '
     const t=c==='pre'&&pm.date===il&&tm(pm.asOf)?tm(pm.asOf):tm((LIVE||{}).asOf), up=t?` · עודכן ${t} שעון ישראל`:'';
     if(c==='pre') return 'מסחר מקדים'+up; if(c==='open') return 'מסחר רגיל'+up; if(c==='post') return 'מסחר מאוחר'+up;
     const dd=String((LIVE||{}).date||'').split('-'); return 'הבורסה סגורה'+(dd.length===3?` · נתוני סגירת ${+dd[2]}.${+dd[1]}`:''); }catch(e){ return ''; } }
-/* the caption sent with the shared picture: weekday, date, Israel time and the session (the owner's choice instead of the picture's title) */
+/* the caption sent with the shared picture: weekday, date, the session and the time its figures were last updated (Israel time) (the owner's choice instead of the picture's title) */
 function briefCap(){ const d=new Date(), f=o=>d.toLocaleString('en-GB',{timeZone:'Asia/Jerusalem',...o}), wd=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'][new Date(f({year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('-')+'T12:00:00').getDay()];
-  const dm=f({year:'numeric',month:'numeric',day:'numeric'}).split('/').map(Number).join('.'), ses=(mktStamp()||'').split(' · ')[0];
-  return `יום ${wd}, ${dm} · ${f({hour:'2-digit',minute:'2-digit',hour12:false})}${ses?' · '+ses:''}`; }
+  const dm=f({year:'numeric',month:'numeric',day:'numeric'}).split('/').map(Number).join('.'), st=(mktStamp()||'').replace(' שעון ישראל','');   /* the time is when the figures were last updated, not when the picture is sent */
+  return `יום ${wd}, ${dm}${st?' · '+st:''}`; }
 function briefText(){ const o=OVERVIEW||{}, st=mktStamp();
   return `⚡ השוק ב-30 שניות${o.asOf?` (${o.asOf})`:''}\n${st?st+'\n':''}\n`+(o.brief||[]).map(b=>{ const x=briefItem(b); return '• '+x.h+(x.t?' – '+x.t:''); }).join('\n')+`\n\nוולסטריטר – השוק האמריקאי, בגובה העיניים:\n${SITE_URL}`; }
 
