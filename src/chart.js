@@ -907,6 +907,7 @@ function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; c
     row('ווליום חריג',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="vx"${P.vx!==0?' checked':''}> הדגשה (פי 2 מהממוצע)</label>`)+
     row('פוזיציה פתוחה',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="pm"${P.pm!==0?' checked':''}> סימון כניסה וסטופ</label>`)+
     row('ציורים',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="dh"${P.dh!==0?' checked':''}> קווים מהגרף היומי גם בשעתי</label>`)+
+    row('',`<button type="button" class="tx s2del" data-ocdall>מחיקת כל הציורים בכל הגרפים</button>`)+
     row('חדשות',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="nm"${P.nm!==0?' checked':''}> נקודה מתחת לנר ביום עם ידיעה</label>`)+
     row('דוחות',`<label class="s2t" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" data-ocst="eg"${P.eg!==0?' checked':''}> תגובת המניה ליד סימון הדוח</label>`)+
     `<div class="s2g">סימן מים</div>`+
@@ -1012,3 +1013,13 @@ document.addEventListener('click',e=>{ const c=e.target.closest&&e.target.closes
   if(c.dataset.ocmop!=null){ const k=c.dataset.ocmop; OCPREF.tb={...(OCPREF.tb||{}),[k]:ocTbOn(k)?0:1}; ocPrefSave(); document.querySelectorAll('.ocbox').forEach(b=>{ if(b._t) ocTbApply(b); }); return; }
   if(c.dataset.ocmorst!=null){ delete OCPREF.tb; ocPrefSave(); document.querySelectorAll('.ocbox').forEach(b=>{ if(b._t) ocTbApply(b); }); return; }
   p.hidden=!p.hidden; box.querySelectorAll('[data-ocmo]:not(.s2x)').forEach(b=>b.setAttribute('aria-expanded',!p.hidden)); if(!p.hidden){ ocPanels(box,'.ocMoP'); ocMoPanel(box); try{ ocFloat(box,p); }catch(x){} } });
+
+/* settings: delete every drawing on every chart (the account's 8KB fills up with old ones). Two clicks: the first shows what will go, the second deletes.
+   The deleted set stays in this browser under 'ocDrBak' until the next mass delete, as a way back. */
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-ocdall]'); if(!b) return; e.preventDefault(); e.stopPropagation();
+  const ts=Object.keys(OCDR).filter(t=>(OCDR[t]||[]).length), n=ts.reduce((a,t)=>a+OCDR[t].length,0), al=ts.reduce((a,t)=>a+OCDR[t].filter(d=>d.al).length,0);
+  if(!n){ ocToast('אין ציורים למחוק.'); return; }
+  if(!b.dataset.arm){ b.dataset.arm='1'; b.classList.add('arm'); b.textContent=`למחוק ${n} ציורים ב-${ts.length} מניות${al?`, כולל ${al} התראות מחיר`:''}? לחיצה נוספת מוחקת`; clearTimeout(b._t); b._t=setTimeout(()=>{ if(b.isConnected){ delete b.dataset.arm; b.classList.remove('arm'); b.textContent='מחיקת כל הציורים בכל הגרפים'; } },6000); return; }
+  clearTimeout(b._t); try{ localStorage.setItem('ocDrBak',JSON.stringify(OCDR)); }catch(x){}
+  ts.forEach(t=>{ OCDR[t]=[]; }); ocDrSave(); ocEach(x=>{ x._sel=null; x._pop=''; ocDraw(x); });
+  delete b.dataset.arm; b.classList.remove('arm'); b.textContent='מחיקת כל הציורים בכל הגרפים'; ocToast(`נמחקו ${n} ציורים ב-${ts.length} מניות.`); });
