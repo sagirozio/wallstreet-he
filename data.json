@@ -138315,6 +138315,48 @@
  },
  "news": [
   {
+   "id": "2026-12-28-2y-auction",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neg",
+   "title": "מכרז האג״ח לשנתיים: תשואה של 4.864%, ביקוש נמוך מהממוצע",
+   "body": "משרד האוצר מכר אג״ח לשנתיים ב-$69 מיליארד בתשואה של 4.864%, לעומת 4.700% במכרז של נובמבר. יחס הכיסוי היה 2.47, לעומת 2.65 בחודש הקודם וממוצע של 2.63; משקיעים זרים ומוסדיים (indirect) לקחו כ-56%.",
+   "src": "JBizNews / Helious",
+   "url": "https://jbiznews.com/treasury-two-year-note-auction-yield-4-86-percent/",
+   "time": "18:33"
+  },
+  {
+   "id": "2026-12-28-bitcoin-below-49k",
+   "date": "2026-12-28",
+   "t": [
+    "COIN",
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין ירד אל מתחת ל-$49,000, כ-4% מתחת לשיא של חג המולד",
+   "body": "לפי Digital Today, הביטקוין נסחר סביב $48,500, כ-4% מתחת לשיא של $50,681 ביום חג המולד, ומתחת ל״מחיר הממומש״ (מחיר הקנייה הממוצע המוערך בשוק) של כ-$49,490. לפי Yahoo Finance, הביטקוין ירד 45% מתחילת השנה.",
+   "src": "Digital Today / Yahoo Finance",
+   "url": "https://www.digitaltoday.co.kr/en/view/144610/bitcoin-slips-to-around-48500-dollars-down-4-percent-from-christmas-high",
+   "time": "20:15"
+  },
+  {
+   "id": "2026-12-28-nvo-glemway-ww",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "NVO"
+   ],
+   "tag": "תרופות",
+   "tone": "pos",
+   "title": "Novo Nordisk עולה; Weight Watchers תציע את Glemway ללקוחותיה מינואר",
+   "body": "Weight Watchers הודיעה שחברי תוכנית Med+ יוכלו לקבל מתחילת ינואר את Glemway, הזריקה השבועית של Novo Nordisk שמשלבת semaglutide ו-cagrilintide ואושרה לאחרונה על ידי ה-FDA להשמנה. לפי TheFly, מניית Novo Nordisk עלתה בעקבות ההודעה.",
+   "src": "Weight Watchers (הודעה לעיתונות) / TheFly",
+   "url": "https://finance.yahoo.com/healthcare/articles/weight-watchers-expands-clinical-offerings-130000508.html",
+   "time": "15:00"
+  },
+  {
    "id": "2026-12-28-pentagon-cxmt-1260h",
    "date": "2026-12-28",
    "t": [
