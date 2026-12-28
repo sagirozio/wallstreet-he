@@ -138178,6 +138178,45 @@
  },
  "news": [
   {
+   "id": "2026-12-27-brent-below-90",
+   "date": "2026-12-27",
+   "t": [],
+   "tag": "נפט",
+   "tone": "neu",
+   "title": "הברנט ירד מתחת ל-$90 בפתיחת המסחר בשבוע",
+   "body": "לפי Investing.com, חוזה הברנט לפברואר ירד ב-0.9% ל-$89.98 לחבית, וה-WTI ירד ב-0.4% ל-$80.93, נכון ל-02:47 (שעון ישראל). זאת אחרי ששר החוץ האיראני עראקצ׳י אמר, לפי סוכנות Nour News, שאין כרגע משא ומתן רציני עם וושינגטון, ושמצר הורמוז לא ייפתח בלי שדרישות טהרן ייענו.",
+   "src": "Investing.com",
+   "url": "https://ng.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-2876418",
+   "time": "03:12"
+  },
+  {
+   "id": "2026-12-27-jmic-hormuz-severe",
+   "date": "2026-12-27",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "JMIC: רמת האיום בהורמוז ״חמורה״; 16 כלי שיט נפגעו במצר מתחילת דצמבר",
+   "body": "מרכז המידע הימי JMIC מעריך שתקיפות נוספות על מכליות סבירות מאוד. לפי הדיווח, נרשמו שש תקיפות ב-79 השעות שלפני העדכון מ-27.12: שתיים במצר הורמוז, שתיים במפרץ עומאן ושתיים במפרץ הפרסי, ומאז 1 במרץ נרשמו באזור 251 אירועים ימיים.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+   "time": "01:00"
+  },
+  {
+   "id": "2026-12-27-smfg-yes-bank",
+   "date": "2026-12-27",
+   "k": "stock",
+   "t": [
+    "SMFG"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Nikkei: Sumitomo Mitsui מתכננת להשתלט על Yes Bank ההודי בעסקה של כ-$8.1 מיליארד",
+   "body": "לפי Nikkei, החברה הבת SMBC תשקיע כ-800 מיליארד ין בהגדלת הון, תצא בהצעת רכש על כ-200 מיליארד ין נוספים ותעלה את אחזקתה מ-24.9% לכ-60%; היקף העסקה כולל ההשקעה הקיימת הוא יותר מ-1.3 טריליון ין. החברות לא אישרו רשמית, והעסקה טעונה אישורי רגולציה בהודו.",
+   "src": "Investing.com / Nikkei",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/japan-smfg-acquire-india-yes-004816382.html",
+   "time": "02:48"
+  },
+  {
    "id": "2026-12-27-asia-open-kospi-chips",
    "date": "2026-12-27",
    "t": [],
