@@ -137839,6 +137839,21 @@
  },
  "news": [
   {
+   "id": "2026-12-29-avah-smallcap600-premarket",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "AVAH"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "Aveanna Healthcare עולה כ-6% לפני הפתיחה לקראת הצטרפות ל-S&P SmallCap 600",
+   "body": "המניה עולה כ-6%–7% במסחר המקדים אחרי ההודעה של S&P Dow Jones Indices על הוספתה למדד S&P SmallCap 600, בתוקף מ-5 בינואר. לפי Seeking Alpha ו-Freedom Capital Markets.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687074-biggest-stock-movers-tuesday-ionq-aveanna-healthcare-climb-ahead-of-sp-index-inclusions",
+   "time": "11:48"
+  },
+  {
    "id": "2026-12-29-trump-hormuz-total-control",
    "date": "2026-12-29",
    "t": [],
