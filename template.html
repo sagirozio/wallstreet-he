@@ -3848,9 +3848,8 @@ function renderBreadth(){ if(!MMON) mmLoad();
   const ud2=(a,b)=>a==null&&b==null?'<td class="flat">—</td>':`<td class="ud"><span class="up${a>b?' b':''}">${a??'—'}</span> / <span class="down${b>a?' b':''}">${b??'—'}</span></td>`;
   /* the numbers open the window of the stocks behind them, by industry, where we hold the names (src/movers.js). Spans, not buttons: the table's phone layout styles the two spans of a cell (a button there came out empty) */
   const udB=(a,b,col,d,ok)=>ok!==false&&a!=null&&b!=null&&d&&mv4Has(col,d)?`<td class="ud"><span role="button" tabindex="0" class="mv4c up${a>b?' b':''}" data-mv4c="${col}" data-mv4o="u" data-mv4d="${esc(d)}" title="${MV4_T[col][0]}: המניות לפי תעשייה">${a}</span> / <span role="button" tabindex="0" class="mv4c down${b>a?' b':''}" data-mv4c="${col}" data-mv4o="d" data-mv4d="${esc(d)}" title="${MV4_T[col][1]}: המניות לפי תעשייה">${b}</span></td>`:ud2(a,b);
-  /* up / down and the averages: clickable only while the saved names still equal the row's numbers (the row is recounted during the session, the names are from the last close) */
-  const spOk=(col,r)=>{ try{ if(!r||!mv4Has(col,r.d)) return false; const u=mv4List(col,r.d,'u').length, dn=mv4List(col,r.d,'d').length; return col==='ud'?u===r.up&&dn===r.dn:u+dn>0&&Math.abs(100*u/(u+dn)-r[col==='a50'?'ma50':'ma200'])<0.6; }catch(e){ return false; } };
-  const pcB=(col,r)=>spOk(col,r)?`<span role="button" tabindex="0" class="mv4c" data-mv4c="${col}" data-mv4o="u" data-mv4d="${esc(r.d)}" title="המניות מעל ומתחת לממוצע, לפי תעשייה">${pc2(r[col==='a50'?'ma50':'ma200'])}</span>`:pc2(r[col==='a50'?'ma50':'ma200']);
+  /* up / down on the day: clickable only while the saved names still equal the row's numbers (the row is recounted during the session, the names are from the last close) */
+  const spOk=(col,r)=>{ try{ return !!r&&mv4Has(col,r.d)&&mv4List(col,r.d,'u').length===r.up&&mv4List(col,r.d,'d').length===r.dn; }catch(e){ return false; } };
   const rt=v=>v==null?'<td class="flat">—</td>':`<td class="num ${v>=1?'up':'down'}">${(+v).toFixed(2)}</td>`;
   const td=h=>`<td>${h}</td>`, ncol=13, shown=keys.slice(0,brAll?keys.length:5);
   const nSP=new Set([].concat(...Object.values((FALLBACK.sectors||{}).mem||{}))).size, nAll=MR[0]?MR[0].n:null;
@@ -3859,7 +3858,7 @@ function renderBreadth(){ if(!MMON) mmLoad();
     shown.map((k,n)=>{ const i=BB[k], m=MB[k], r=i==null?(m&&m.s?{d:k,...m.s}:null):rows[i], H=i!=null&&has(r), o=H&&brOpen.has(r.d);   /* older days: the S&P 500 part from the candles (MMON s), without the lists of names */
       const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'—';
       return `<tr class="${H?'has':''}${o?' open':''}${n?'':' today'}" data-d="${esc(k)}"><td class="dt">${esc(k)}${H?' <span class="car">▾</span>':''}</td><td class="spx">${S}</td>`+
-        (r?udB(r.up,r.dn,'ud',r.d,spOk('ud',r))+td(r.ma50==null&&!n?'<span class="flat">בסגירה</span>':pcB('a50',r))+td(r.ma200==null&&!n?'<span class="flat">בסגירה</span>':pcB('a200',r))+udB(r.hi,r.lo,'hl',r.d,H)+udB(r.up10,r.dn10,'10',r.d,H):'<td class="flat">—</td>'.repeat(5))+
+        (r?udB(r.up,r.dn,'ud',r.d,spOk('ud',r))+td(r.ma50==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma50))+td(r.ma200==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma200))+udB(r.hi,r.lo,'hl',r.d,H)+udB(r.up10,r.dn10,'10',r.d,H):'<td class="flat">—</td>'.repeat(5))+
         (m?(m.lv?udB(m.u4,m.d4,'4',LIVE.date).replace('<td class="ud"','<td class="ud lv" title="חי: בלי תנאי הווליום עד הסגירה"'):udB(m.u4,m.d4,'4',m.d))+rt(m.r5)+rt(m.r10)+udB(m.uq,m.dq,'q',m.lv?LIVE.date:m.d)+udB(m.um,m.dm,'m',m.lv?LIVE.date:m.d)+udB(m.um50,m.dm50,'m50',m.lv?LIVE.date:m.d):'<td class="flat">—</td>'.repeat(6))+`</tr>`+
         (o?`<tr class="brxr"><td colspan="${ncol}"><div class="brx"><div class="bg4">${LK.map(([kk,h,c])=>grp(i,kk,h,c)).join('')}</div></div></td></tr>`:''); }).join('')+`</tbody></table></div>`+
     (keys.length>5?`<button type="button" class="brall" data-brall>${brAll?'הצג פחות ↑':`עוד ${keys.length-5} ימים ↓`}</button>`:'')+

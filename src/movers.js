@@ -7,7 +7,7 @@ const MV4_T={'4':['עלו 4% ומעלה','ירדו 4% ומעלה','שינוי ש
   q:['25%+ מעל השפל של הרבעון','25%+ מתחת לשיא של הרבעון','המרחק מהסגירה הנמוכה / הגבוהה ביותר של 65 ימי המסחר האחרונים.',0],
   m:['25%+ מעל השפל של החודש','25%+ מתחת לשיא של החודש','המרחק מהסגירה הנמוכה / הגבוהה ביותר של 20 ימי המסחר האחרונים.',0],
   m50:['50%+ מעל השפל של החודש','50%+ מתחת לשיא של החודש','המרחק מהסגירה הנמוכה / הגבוהה ביותר של 20 ימי המסחר האחרונים.',0],
-  ud:['עלו היום','ירדו היום','השינוי היומי של כל מניה.',1],a50:['מעל ממוצע 50','מתחת לממוצע 50','המרחק של המחיר מממוצע 50 יום.',1],a200:['מעל ממוצע 200','מתחת לממוצע 200','המרחק של המחיר מממוצע 200 יום.',1],
+  ud:['עלו היום','ירדו היום','השינוי היומי של כל מניה.',1],
   hl:['שיא 52 שבועות','שפל 52 שבועות','מניות שנגעו ביום הזה בשיא / בשפל של 52 שבועות.',1],'10':['עלו 10%+ בחודש','ירדו 10%+ בחודש','שינוי של 10% ומעלה ב-21 ימי מסחר.',1]};
 const MV4_K={'4':['u','d'],q:['uq','dq'],m:['um','dm'],m50:['um50','dm50']};
 function mv4Live(d){ return !!(MMON&&LIVE&&LIVE.q&&LIVE.date===d&&d>MMON.refD); }
@@ -18,8 +18,8 @@ function mv4List(col,d,side){ const up=side==='u', srt=o=>o.sort((a,b)=>up?b[1]-
         else { const v=up?p/Math.min(f[w],p)-1:p/Math.max(f[w+1],p)-1; if(up?v>=th:v<=-th) o.push([t,+(v*100).toFixed(1)]); } }
       return srt(o); }
     return (((MMON||{}).mv||{})[d]||{})[MV4_K[col][up?0:1]]||null; }
-  /* the S&P 500 columns: the names the nightly update saved with the row (breadth.json); up / down and the averages only for the newest day */
-  const L=(typeof brL!=='undefined'&&brL||{})[d], K={hl:['hi','lo'],'10':['u','n'],ud:['ad','de'],a50:['a50','b50'],a200:['a200','b200']}[col]; return L&&L[K[0]]?(L[K[up?0:1]]||[]):null; }
+  /* the S&P 500 columns: the names the nightly update saved with the row (breadth.json); up / down only for the newest day */
+  const L=(typeof brL!=='undefined'&&brL||{})[d], K={hl:['hi','lo'],'10':['u','n'],ud:['ad','de']}[col]; return L&&L[K[0]]?(L[K[up?0:1]]||[]):null; }
 function mv4Has(col,d){ return mv4List(col,d,'u')!=null; }
 function mv4Close(){ const e=$('mv4'); if(e) e.remove(); MV4=null; }
 function mv4Draw(){ if(!MV4) return; const {col,d,side,open}=MV4, T=MV4_T[col], lv=!!MV4_K[col]&&mv4Live(d), L=mv4List(col,d,side)||[], ix=stockIndex(), cnt={}, G={}; (THEMES.rows||[]).forEach(r=>{ cnt[r.en]=r.cnt; });
@@ -28,7 +28,7 @@ function mv4Draw(){ if(!MV4) return; const {col,d,side,open}=MV4, T=MV4_T[col], 
   let e=$('mv4'); if(!e){ e=document.createElement('div'); e.id='mv4'; e.className='mv4'; document.body.appendChild(e); }
   e.innerHTML=`<div class="mv4k" data-mv4x></div><div class="mv4w" role="dialog" aria-modal="true" aria-label="${T[side==='u'?0:1]}, לפי תעשייה">
     <div class="mv4h"><div class="mv4tt"><b>${T[side==='u'?0:1]}</b><span>${day} · ${L.length} מניות ב-${gs.length} תעשיות${lv?' · חי':''} · ${T[3]?'מניות S&P 500':'כל מניות האתר'}</span></div>
-      <div class="rmseg" role="group" aria-label="כיוון"><button type="button" data-mv4s="u" class="${side==='u'?'on':''}" aria-pressed="${side==='u'}">${col==='hl'?'שיא':col==='a50'||col==='a200'||col==='q'||col==='m'||col==='m50'?'מעל':'עלו'}</button><button type="button" data-mv4s="d" class="${side==='d'?'on':''}" aria-pressed="${side==='d'}">${col==='hl'?'שפל':col==='a50'||col==='a200'||col==='q'||col==='m'||col==='m50'?'מתחת':'ירדו'}</button></div>
+      <div class="rmseg" role="group" aria-label="כיוון"><button type="button" data-mv4s="u" class="${side==='u'?'on':''}" aria-pressed="${side==='u'}">${col==='hl'?'שיא':col==='q'||col==='m'||col==='m50'?'מעל':'עלו'}</button><button type="button" data-mv4s="d" class="${side==='d'?'on':''}" aria-pressed="${side==='d'}">${col==='hl'?'שפל':col==='q'||col==='m'||col==='m50'?'מתחת':'ירדו'}</button></div>
       <button type="button" class="mv4x" data-mv4x aria-label="סגירה">✕</button></div>
     <div class="mv4l">${gs.length?gs.map(([g,l])=>{ const o=open.has(g);
       return `<button type="button" class="mv4g${o?' on':''}" data-mv4g="${esc(g)}" aria-expanded="${o}"><span class="car">${o?'▾':'▸'}</span><span class="nm"><bdi>${esc(g)}</bdi>${he[g]?`<small>${esc(he[g])}</small>`:''}</span><span class="ct"><b class="num">${l.length}</b>${cnt[g]?`<small>מתוך ${cnt[g]}</small>`:''}</span></button>`
