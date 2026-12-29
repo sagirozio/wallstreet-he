@@ -137839,6 +137839,37 @@
  },
  "news": [
   {
+   "id": "2026-12-28-spdji-axiom-sp500",
+   "date": "2026-12-28",
+   "t": [
+    "FLEX",
+    "APTV",
+    "IONQ"
+   ],
+   "tag": "מדדים",
+   "tone": "neu",
+   "title": "Axiom Solutions, הספין-אוף של Flex, תיכנס ל-S&P 500 במקום Aptiv",
+   "body": "לפי S&P Dow Jones Indices, Axiom Solutions International תצטרף ל-S&P 500 לפני הפתיחה ב-4 בינואר 2027, ו-Aptiv תעבור ל-S&P SmallCap 600 ב-5 בינואר במקום World Acceptance. IonQ תיכנס ל-S&P MidCap 400 במקום Equitable Holdings, שנרכשת בידי Corebridge Financial. ההודעה תוקנה: בכותרת הראשונה נכתב בטעות ש-Flex עצמה מצטרפת למדד.",
+   "src": "S&P Dow Jones Indices / Investing.com",
+   "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+   "time": "23:02"
+  },
+  {
+   "id": "2026-12-28-ionq-midcap400",
+   "date": "2026-12-28",
+   "k": "stock",
+   "t": [
+    "IONQ"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "IonQ תצטרף למדד S&P MidCap 400 ב-4 בינואר",
+   "body": "לפי S&P Dow Jones Indices, IonQ תיכנס למדד בסקטור הטכנולוגיה לפני הפתיחה ב-4 בינואר 2027, במקום Equitable Holdings. לפי Investing.com המניה עלתה 1.8% במסחר המאוחר אחרי ההודעה.",
+   "src": "S&P Dow Jones Indices / Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
+   "time": "23:02"
+  },
+  {
    "id": "2026-12-28-centcom-sea-drone-hormuz",
    "date": "2026-12-29",
    "t": [],
