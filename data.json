@@ -12106,11 +12106,10 @@
    "revYoy": 19.0,
    "guide": "none",
    "guideText": "",
-   "note": "",
+   "note": "הרווח המדווח $1.61 למניה לעומת $1.91 מתואם, בעיקר בגלל הפסדי נגזרים. התפוקה הגיעה ל-1,427 אלף חביות שווה ערך ביום, מעל אמצע התחזית, ותזרים המזומנים מפעילות לפני הון חוזר $4.1 מיליארד. החוב ירד ב-$1.8 מיליארד ל-$10 מיליארד.",
    "react": "המניה עלתה ב-2.0% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/OXY",
-   "hook": "",
-   "auto": true
+   "ir": "https://www.sec.gov/Archives/edgar/data/0000797468/000162828026072193/oxyex9919-30x26earningsrel.htm",
+   "hook": "החוב ירד ל-$10 מיליארד"
   },
   {
    "id": "FERG-2026-11",
@@ -12126,13 +12125,12 @@
    "revAct": 9.026,
    "revEst": 8.9105,
    "revYoy": 10.5,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "raised",
+   "guideText": "תחזית צמיחת המכירות ל-2026 הועלתה לכ-7% (קודם צמיחה חד-ספרתית בינונית); המרווח התפעולי המתואם צפוי ב-9.6%–9.8%.",
+   "note": "המכירות עלו ב-9.5% ל-$9.03 מיליארד, מתוכן 7% צמיחה אורגנית. בארה״ב המכירות לבנייה שאינה למגורים עלו ב-15% ולמגורים ב-6%. המרווח הגולמי ירד ב-0.4 נקודות אחוז ל-30.9%, והרכישה העצמית הושהתה אחרי רכישת FloWorks.",
    "react": "המניה עלתה ב-11.2% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/FERG",
-   "hook": "",
-   "auto": true,
+   "ir": "https://www.financialcontent.com/article/bizwire-2026-11-9-ferguson-reports-third-quarter-ended-september-30-2026",
+   "hook": "בנייה שאינה למגורים מזנקת 15%",
    "epsYoyG": -4.9
   },
   {
@@ -12149,13 +12147,12 @@
    "revAct": 6.347,
    "revEst": 6.0843,
    "revYoy": 27.7,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "raised",
+   "guideText": "טווח ה-EBITDA המתואם ל-2026 צומצם ל-$7.1–$7.5 מיליארד עם אמצע גבוה יותר; תחזית ראשונה ל-2027: EBITDA מתואם של $7.7–$8.5 מיליארד.",
+   "note": "ה-EBITDA המתואם מפעילות נמשכת עלה ל-$2.378 מיליארד מ-$1.581 מיליארד ברבעון המקביל. הרווח הנקי $1.14 מיליארד, כולל רווח גידור לא ממומש של $559 מיליון. רכישת Cogentrix (כ-5,500 מגה-וואט) הושלמה באוקטובר ואושרה רכישה עצמית נוספת של $1.5 מיליארד.",
    "react": "המניה עלתה ב-7.3% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/VST",
-   "hook": "",
-   "auto": true
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
+   "hook": "EBITDA קפץ ביותר מ-50%"
   },
   {
    "id": "JBS-2026-11",
@@ -15790,13 +15787,12 @@
    "revAct": 3.191,
    "revEst": 3.3461,
    "revYoy": 1.3,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "inline",
+   "guideText": "ה-EPS המתואם ל-2026 צפוי בקצה העליון של הטווח $4.80–$5.30; תחזית 2027 ($5.10–$5.70) ויעד צמיחה שנתי של 7%–9% אושרו.",
+   "note": "הרווח של Sempra Texas (Oncor) עלה ל-$460 מיליון מ-$306 מיליון, והרווח של Sempra California ירד ל-$223 מיליון, כולל הפרשה רגולטורית של $149 מיליון. מכירת 45% מ-Sempra Infrastructure Partners ל-KKR צפויה להניב רווח של $2.0–$2.4 מיליארד.",
    "react": "המניה ירדה ב-3.7% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/SRE",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/416854/sempra-reports-strong-third-quarter-2026-results",
+   "hook": "Texas מזנקת, California נחלשת"
   },
   {
    "id": "DVN-2026-11",
@@ -20577,11 +20573,10 @@
    "revYoy": 17.8,
    "guide": "none",
    "guideText": "",
-   "note": "",
+   "note": "ה-EPS המתואם עלה ב-17% ל-$2.78, ובנטרול פריטים מיוחדים ל-$2.85 (+22%). ב-Asia הרווח המתואם עלה ל-$602 מיליון וב-Group Benefits ל-$523 מיליון. התשואה המתואמת להון 19.2%, וכ-$1 מיליארד הוחזרו לבעלי המניות.",
    "react": "המניה ירדה ב-3.1% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/MET",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/416037/metlife-announces-3q-2026-results",
+   "hook": "הרווח המתואם עלה 17%"
   },
   {
    "id": "AFL-2026-11",
@@ -25520,13 +25515,12 @@
    "revAct": 2.2203,
    "revEst": 2.1467,
    "revYoy": 17.3,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "raised",
+   "guideText": "תחזית ה-EPS המתואם ל-2026 הועלתה ל-$8.53–$8.57 (קודם $8.20–$8.30). לרבעון הרביעי: EPS מתואם של $2.26–$2.30 וצמיחה במכירות של כ-20% ומעלה.",
+   "note": "המכירות עלו ב-17% לשיא רבעוני של $2.22 מיליארד, והמרווח התפעולי המתואם עלה ב-0.6 נקודות אחוז ל-26.8%. EIG מכרה ב-$1.44 מיליארד (+16%) ו-EMG ב-$778 מיליון (+20%). ברבעון הושלמה רכישת Indicor Instrumentation.",
    "react": "המניה עלתה ב-2.8% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/AME",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/414025/ametek-announces-record-third-quarter-2026-results-and-raises-full-year-guidance",
+   "hook": "שיא מכירות ותחזית מועלית"
   },
   {
    "id": "XYZ-2026-11",
@@ -25564,13 +25558,12 @@
    "revAct": 4.394,
    "revEst": 4.3768,
    "revYoy": -1.9,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "raised",
+   "guideText": "תחזית ההכנסות ל-2026 הועלתה ל-$16.7–$17.0 מיליארד (קודם $16.5–$16.85 מיליארד); תחזית ה-EPS הלא-GAAP ‏$1.92–$2.11.",
+   "note": "ההכנסות ירדו ב-2% ל-$4.4 מיליארד, בעיקר בגלל ירידה של 16% בגנריקה. Austedo, Ajovy ו-Uzedy צמחו יחד ב-33% לכ-$1.1 מיליארד (Austedo לבדה $751 מיליון), והמרווח הגולמי הלא-GAAP עלה ל-58.7%.",
    "react": "המניה עלתה ב-3.0% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/TEVA",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/414071/tevas-pivot-to-growth-strategy-delivers-33-growth-across-key-innovative-brands-raises-2026-outlook-for-austedo-ajovy-and-uzedy-delivers-substantial-gross-margin-expansion",
+   "hook": "המותגים החדשניים צומחים ב-33%"
   },
   {
    "id": "KDP-2026-11",
@@ -25586,13 +25579,12 @@
    "revAct": 7.344,
    "revEst": 7.4038,
    "revYoy": 70.6,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "inline",
+   "guideText": "תחזית 2026 אושרה: מכירות של $25.9–$26.4 מיליארד וצמיחה דו-ספרתית נמוכה ב-EPS המתואם במטבע קבוע; תחזית הצמיחה של KDP הוותיקה הופחתה ל-3%–5% בגלל הקפה בארה״ב.",
+   "note": "המכירות זינקו ב-70.6% ל-$7.34 מיליארד עם צירוף JDE Peet's ‏($2.65 מיליארד). בלעדיה צמחה KDP ב-8.6%, והמשקאות הקלים בארה״ב ב-10.9%. ב-US Coffee המחיר נטו ירד ב-4.2%.",
    "react": "המניה ירדה ב-5.6% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/KDP",
-   "hook": "",
-   "auto": true
+   "ir": "https://www.sec.gov/Archives/edgar/data/0001418135/000141813526000064/ex991-keurigdrpepperreport.htm",
+   "hook": "JDE Peet's מכפילה את המכירות"
   },
   {
    "id": "TRI-2026-11",
@@ -28054,13 +28046,12 @@
    "revAct": 4.3652,
    "revEst": 4.1572,
    "revYoy": 14.5,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "guide": "inline",
+   "guideText": "טווח ה-EPS המתואם ל-2026 צומצם ל-$4.35–$4.45, והתחזיות לטווח הארוך אושרו.",
+   "note": "מכירות החשמל הקמעונאיות עלו ב-7.4% (4.5% בנטרול מזג האוויר), והמכירות לתעשייה ב-4.9% בזכות מרכזי נתונים ומתכות. הדיבידנד הרבעוני הועלה ב-6% ל-$0.68, ו-Entergy Arkansas הרחיבה את הסכם השירות עם Google.",
    "react": "המניה ירדה ב-0.2% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/ETR",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/412965/entergy-reports-third-quarter-2026-financial-results",
+   "hook": "מרכזי הנתונים מגדילים את הביקוש"
   },
   {
    "id": "FANG-2026-11",
@@ -28073,16 +28064,15 @@
    "epsEst": 5.6,
    "epsYoy": 90,
    "epsBasis": "מתואם",
-   "revAct": 5.39,
+   "revAct": 5.431,
    "revEst": 4.7366,
-   "revYoy": 38.0,
-   "guide": "none",
-   "guideText": "",
-   "note": "",
+   "revYoy": 39.0,
+   "guide": "raised",
+   "guideText": "תחזית תפוקת הנפט ל-2026 עודכנה לכ-524 אלף חביות ביום והתפוקה הכוללת לכ-1,015 אלף חביות שווה ערך ביום; ההשקעות הצפויות ב-2026 עלו ל-$3.95–$4.0 מיליארד.",
+   "note": "תפוקת הנפט 525 אלף חביות ביום והתפוקה הכוללת 1,034 אלף חביות שווה ערך ביום. תזרים המזומנים החופשי $2.15 מיליארד. הדיבידנד הבסיסי הועלה ב-7.3% ל-$1.18 למניה, ונרכשו מניות בכ-$251 מיליון.",
    "react": "המניה ירדה ב-3.7% במסחר שאחרי הדוח.",
-   "ir": "https://www.earningswhispers.com/epsdetails/FANG",
-   "hook": "",
-   "auto": true
+   "ir": "https://finviz.com/news/413466/diamondback-energy-inc-announces-third-quarter-2026-financial-and-operating-results-increases-base-dividend",
+   "hook": "תפוקה מעל התחזית, דיבידנד מועלה"
   },
   {
    "id": "LITE-2026-11",
@@ -47303,7 +47293,7 @@
   }
  ],
  "overview": {
-  "asOf": "29.12.2026 · 14:56",
+  "asOf": "29.12.2026 · 15:33",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47362,29 +47352,29 @@
   ],
   "brief": [
    {
-    "h": "החוזים בירידה קלה; הקוונטים עולים",
+    "h": "החוזים בירידה קלה בהובלת הנאסד״ק",
     "tone": "neg",
-    "t": "החוזים על המדדים בארה״ב נסחרים בירידות קלות בהובלת הנאסד״ק, ולפי Reuters החשש מהמשך מסחר ה-AI ותשואה מעל 5% מכבידים; מניות הקוונטים עולות לפני הפתיחה, עם IonQ (כ-5%–7%) לקראת הצטרפות ל-MidCap 400. השוק סגור ביום שישי, 1 בינואר."
+    "t": "החוזים על המדדים בארה״ב נסחרים בירידות קלות, עם הנאסד״ק בראש, על רקע החשש מהמשך מסחר ה-AI ותשואה מעל 5%; מניות הקוונטים עולות, עם IonQ (כ-7%) לקראת הצטרפות ל-MidCap 400. השוק סגור ביום שישי, 1 בינואר."
    },
    {
-    "h": "הורמוז: איראן מציבה תנאים לשיחות",
+    "h": "הורמוז: הנפט נשאר סביב $90",
     "tone": "neg",
-    "t": "איראן דורשת הסרת סנקציות וסיום המצור הימי לפני משא ומתן, וטראמפ אמר שלארה״ב ״שליטה מלאה״ במצר; הברנט עולה לכ-$91 לחבית לפי Reuters ו-Investing.com."
+    "t": "איראן דורשת הסרת סנקציות וסיום המצור הימי לפני משא ומתן, והגסת׳ אמר שטראמפ ״יסיים את מה שהתחלנו״ אם המגעים ייכשלו; הברנט סביב $91 וה-WTI עולה כ-1.5% לכ-$81 לפי Reuters."
    },
    {
-    "h": "קובה: סין ורוסיה מגנות; מועבי״ט היום",
+    "h": "קובה: מועבי״ט מתכנסת היום",
     "tone": "neg",
     "t": "קובה ניתקה את היחסים אחרי התקיפה, סין ורוסיה גינו אותה ומועצת הביטחון של האו״ם תתכנס היום ב-17:00 (שעון ישראל); American Airlines עצרה את הטיסות לקובה עד סוף השנה."
    },
    {
-    "h": "אג״ח: ה-10 שנים בכ-5.1%; פרוטוקול הפד מחר",
+    "h": "אג״ח: ה-10 שנים ב-5.1%; מכרז 7 שנים היום",
     "tone": "neg",
-    "t": "תשואת ה-10 שנים עלתה בכ-6 נקודות בסיס ל-5.096% לפני מכרז 7 שנים של $44 מיליארד היום; לפי Investing.com השוק מתמחר 81.5% להעלאה של 0.25% בינואר."
+    "t": "תשואת ה-10 שנים עלתה לכ-5.1% לפני מכרז 7 שנים של $44 מיליארד ב-20:00; מחירי הבתים FHFA ו-Case-Shiller ב-16:00, ופרוטוקול הפד מחר ב-21:00, כשהשוק מתמחר כ-82% להעלאה בינואר."
    },
    {
-    "h": "Evercore: ראלי השבבים בחלקו השני",
-    "tone": "neu",
-    "t": "Evercore ISI צופה האטה בצמיחת השקעות הענן ל-46% ב-2027 מ-113% השנה; החוק שמגביל ייצוא שבבים לסין נכנס לתוקף ב-1.1, ו-Nvidia יורדת 0.1% לפני הפתיחה."
+    "h": "Tesla: חקירת הדלתות מורחבת",
+    "tone": "neg",
+    "t": "NHTSA הרחיבה את חקירת ידיות הדלתות של Tesla לכ-3.7 מיליון רכבים אחרי 34 תלונות, 29 מהן על נוסעים שנלכדו; המניה סביב $385 לפני הפתיחה."
    }
   ],
   "macro": {
@@ -47456,7 +47446,7 @@
    "from": 14.82,
    "note": "המדד עלה ל-15.43 מ-14.82 בסגירת יום חמישי, 24.12 (נתוני המסחר באתר); בבוקר קפץ עד 17.29 אחרי התקיפה בקובה."
   },
-  "rev": 202612291456,
+  "rev": 202612291533,
   "market": {
    "note": "סגירה ביום שני, 28.12.2026: ירידות קלות אחרי הפתיחה הגרועה ביותר שנרשמה ל-SPY ול-QQQ במסחר הראשון אחרי חג המולד, על רקע התקיפה בקובה וחוק ייצוא השבבים. מדד השבבים התהפך ונסגר בעלייה של 0.84%, בהובלת יצרניות הציוד; מניות השייט והקריפטו ירדו. תשואת ה-10 שנים 5.04%, הנפט (WTI) ‏$79.89. המחזור בבורסת ניו יורק נמוך ב-30% מהממוצע החודשי. לפי Yahoo Finance, The Company Chronicle, TheStreet ונתוני המסחר באתר.",
    "idx": [
@@ -137838,6 +137828,237 @@
   "minVol": 0.8
  },
  "news": [
+  {
+   "id": "2026-12-29-hegseth-cuba-iran-finish",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "הגסת׳: טראמפ ״יסיים את מה שהתחלנו״ אם המגעים עם קובה ואיראן ייכשלו",
+   "body": "לפי CiberCuba, שציטט את מאגר העיתונאים של הבית הלבן, שר ההגנה פיט הגסת׳ אמר במסיבת העיתונאים במאר-א-לאגו ביום שני בערב שטראמפ ייתן לכל מדינה הזדמנות לשיחות ו״יש פתרון על שולחן המשא ומתן״, ואם לא – ״יסיים את מה שהתחלנו; קובה ואיראן צריכות לדעת זאת״. לא נמסרו מועד או יעד צבאי חדש.",
+   "src": "CiberCuba",
+   "url": "https://en.cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349444-hegseth-advierte-cuba-iran-trump-terminara-empezamos",
+   "time": "06:26"
+  },
+  {
+   "id": "2026-12-29-nhtsa-tesla-door-probe",
+   "date": "2026-12-29",
+   "t": [
+    "TSLA"
+   ],
+   "tag": "ממשל",
+   "tone": "neg",
+   "title": "הרגולטור האמריקאי מרחיב את חקירת ידיות הדלתות של Tesla ל-3.7 מיליון רכבים",
+   "body": "לפי Quartz, הרשות לבטיחות בדרכים (NHTSA) העבירה ביום שני את הבדיקה לשלב של ניתוח הנדסי והרחיבה אותה לכ-3.7 מיליון רכבים, מעבר ל-Model Y של 2021 שבו התחילה, אחרי 34 תלונות – 29 מהן על נוסעים שנלכדו ברכב. המניה נסחרת ב-$385 במסחר המקדים, אחרי ירידה של 2% אתמול.",
+   "src": "Quartz",
+   "url": "https://qz.com/tesla-door-handle-probe-nhtsa-widens-3-7-million-vehicles-122926",
+   "time": "14:37"
+  },
+  {
+   "id": "2026-12-29-kingdom-holding-sells-2b",
+   "date": "2026-12-29",
+   "t": [
+    "C",
+    "META",
+    "UBER"
+   ],
+   "tag": "בעלי עניין",
+   "tone": "neu",
+   "title": "Kingdom Holding של הנסיך אל-ווליד מכרה מניות ב-$2.07 מיליארד, בהן Citi, Meta ו-Uber",
+   "body": "לפי The National, Kingdom Holding הודיעה לבורסה בריאד שמכרה בין 18.11 ל-28.12 חלק מאחזקותיה ביותר מ-10 חברות תמורת 7.77 מיליארד ריאל (כ-$2.07 מיליארד), בעיקר בשוק הפתוח: בין השאר Citigroup, Meta, Uber, Lyft ו-DiDi, וקיצוץ ב-Alibaba, JD.com, Tencent, Baidu, BHP ו-Rio Tinto. החברה תיארה את המהלך כ״מחזור הון״; לא פורטו סכומים לפי חברה.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
+   "time": "12:37"
+  },
+  {
+   "id": "2026-12-29-china-us-soybeans-25mt",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "סחר",
+   "tone": "pos",
+   "title": "Reuters: סין קנתה עוד 700 אלף טון סויה אמריקאית ומתקרבת ליעד של 25 מיליון טון",
+   "body": "לפי דיווח בלעדי של Reuters (דרך BNN Bloomberg), סין רכשה בלילה יותר מ-700 אלף טון של פולי סויה מארה״ב – הרכישה הגדולה הראשונה מאז שיחות המנהיגים מוקדם יותר החודש – ומתקרבת ליעד הרכישה של 25 מיליון טון.",
+   "src": "Reuters / BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/latest/",
+   "time": "13:01"
+  },
+  {
+   "id": "2026-12-29-us-today-dec29",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "היום בארה״ב: מחירי הבתים, מכרז 7 שנים ומלאי הנפט; מחר פרוטוקול הפד",
+   "body": "16:00 (שעון ישראל) מחירי הבתים FHFA לאוקטובר (צפי ‎+0.1%, קודם 0%) ו-Case-Shiller; 17:30 מדד השירותים של הפד של דאלאס (קודם 2.1-); 20:00 מכרז אג״ח ל-7 שנים של $44 מיליארד; הערב נתוני המלאי של API. מחר: נתוני EIA ב-17:30 ופרוטוקול הפד ב-21:00, וחוזה הברנט לפברואר פוקע. אין דוחות של חברות גדולות היום.",
+   "src": "Yahoo Finance / Invezz",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "time": "15:35"
+  },
+  {
+   "id": "2026-12-29-block-150m-settlement-approval",
+   "date": "2026-12-29",
+   "t": [
+    "XYZ"
+   ],
+   "tag": "משפטי",
+   "tone": "pos",
+   "title": "Block: אישור מקדמי להסדר של $150 מיליון בתביעה הנגזרת על Cash App",
+   "body": "לפי דיווח ל-SEC, בית המשפט הפדרלי בצפון קליפורניה נתן אישור מקדמי להסדר שבו המבטחים של הנתבעים ישלמו $150 מיליון ל-Block עצמה (בניכוי שכר טרחה של עד 25%), והדירקטוריון יאמץ צעדי ממשל תאגידי לשלוש שנים לפחות. הדיון על אישור סופי נקבע ל-24 בפברואר 2027.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001512673/000162828026081268/exhibit992blockinc.htm",
+   "time": "04:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-erste-upgrades-broadcom",
+   "date": "2026-12-29",
+   "t": [
+    "AVGO"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Erste Group העלתה את Broadcom להמלצת Buy",
+   "body": "לפי Kalkine, Erste Group העלתה ביום שני את ההמלצה על Broadcom ל-Buy מ-Hold, בלי מחיר יעד מדווח. המניה ירדה לפני הפתיחה אתמול ונסגרה בעלייה של 1.4%; היום היא יורדת 0.6% במסחר המקדים לפי Reuters.",
+   "src": "Kalkine / Reuters",
+   "url": "https://kalkine.com/news/technology/how-erste-groups-split-verdict-on-broadcom-nasdaqavgo-and-ebay-framed-the-sp-500s-analyst-chatter",
+   "time": "13:27",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-erste-downgrades-ebay",
+   "date": "2026-12-29",
+   "t": [
+    "EBAY"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Erste Group הורידה את eBay להמלצת Hold",
+   "body": "לפי Kalkine, Erste Group הורידה ביום שני את ההמלצה על eBay ל-Hold מ-Buy; לא פורסם מחיר יעד.",
+   "src": "Kalkine",
+   "url": "https://kalkine.com/news/technology/how-erste-groups-split-verdict-on-broadcom-nasdaqavgo-and-ebay-framed-the-sp-500s-analyst-chatter",
+   "time": "13:27",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-argus-ulta-target-715",
+   "date": "2026-12-28",
+   "t": [
+    "ULTA"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Argus העלתה את מחיר היעד ל-Ulta Beauty ל-$715",
+   "body": "לפי Everhint, Argus העלתה ביום שני את מחיר היעד ל-Ulta Beauty ל-$715 מ-$600, בהמלצת Buy.",
+   "src": "Everhint",
+   "url": "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/",
+   "time": "21:48",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-texas-capital-uti-target-31",
+   "date": "2026-12-28",
+   "t": [
+    "UTI"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Texas Capital העלתה את מחיר היעד ל-Universal Technical Institute ל-$31",
+   "body": "לפי Everhint, Texas Capital Securities העלתה ביום שני את מחיר היעד ל-Universal Technical Institute ל-$31 מ-$25.",
+   "src": "Everhint",
+   "url": "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/",
+   "time": "21:48",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-28-argus-edwards-target-125",
+   "date": "2026-12-28",
+   "t": [
+    "EW"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Argus העלתה את מחיר היעד ל-Edwards Lifesciences ל-$125",
+   "body": "לפי Everhint, Argus העלתה ביום שני את מחיר היעד ל-Edwards Lifesciences ל-$125 ושמרה על ההמלצה.",
+   "src": "Everhint",
+   "url": "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/",
+   "time": "21:48",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-amd-premarket-chips",
+   "date": "2026-12-29",
+   "t": [
+    "AMD"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "AMD יורדת 0.6% לפני הפתיחה עם מניות השבבים",
+   "body": "לפי Reuters, AMD ירדה 0.6% במסחר המקדים, לצד Broadcom (0.6%-) ו-Intel (1.1%-), כשהמשקיעים חוששים מהמשך מסחר ה-AI ותשואת ה-10 שנים מעל 5%.",
+   "src": "Reuters / WTVB",
+   "url": "https://wtvbam.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/",
+   "time": "13:25",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-micron-premarket-export",
+   "date": "2026-12-29",
+   "t": [
+    "MU"
+   ],
+   "tag": "זיכרון",
+   "tone": "neg",
+   "title": "Micron יורדת כ-1% לפני הפתיחה על רקע אי-הוודאות סביב פיקוח הייצוא",
+   "body": "לפי TradingKey, Micron נסחרה בירידה של כ-1% במסחר המקדים, לצד SanDisk, Intel ו-AMD, על רקע אי-הוודאות סביב חוק פיקוח הייצוא של שבבים לסין שנכנס לתוקף ב-1 בינואר.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262364118-us-equity-futures-slip-quantum-computing-cohort-bucks-weakness-tradingkey",
+   "time": "13:41",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-sandisk-premarket-export",
+   "date": "2026-12-29",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "זיכרון",
+   "tone": "neg",
+   "title": "SanDisk יורדת כ-1% במסחר המקדים",
+   "body": "לפי TradingKey, SanDisk ירדה בכ-1% לפני הפתיחה עם מניות השבבים והזיכרון, על רקע הלחץ הרגולטורי ואי-הוודאות סביב פיקוח הייצוא.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262364118-us-equity-futures-slip-quantum-computing-cohort-bucks-weakness-tradingkey",
+   "time": "13:41",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-crowdstrike-premarket-up",
+   "date": "2026-12-29",
+   "t": [
+    "CRWD"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "CrowdStrike עולה 2.2% במסחר המקדים, בניגוד לחוזים",
+   "body": "לפי נתוני המסחר המקדים ב-15:21 (שעון ישראל), CrowdStrike עלתה 2.2% ל-$264.93, ומניות סייבר נוספות עלו גם הן: Cloudflare ‏1.3%, Palo Alto Networks ‏1.1% ו-Fortinet ‏1.1%. לא נמצא דיווח על סיבה לעלייה.",
+   "src": "נתוני המסחר המקדים באתר",
+   "url": "",
+   "time": "15:21",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-rigetti-premarket-up",
+   "date": "2026-12-29",
+   "t": [
+    "RGTI"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "Rigetti Computing עולה כ-4% לפני הפתיחה",
+   "body": "לפי TradingKey, Rigetti עלתה ביותר מ-4% במסחר המקדים עם מניות הקוונטים, ובנתוני 15:21 (שעון ישראל) עמדה על עלייה של 4.3% ל-$10.67. לא צוינה סיבה מלבד חוזקת הענף.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262364118-us-equity-futures-slip-quantum-computing-cohort-bucks-weakness-tradingkey",
+   "time": "15:21",
+   "k": "stock"
+  },
   {
    "id": "2026-12-29-europe-midday-energy-airlines",
    "date": "2026-12-29",
