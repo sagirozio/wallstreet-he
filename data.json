@@ -137974,6 +137974,30 @@
  },
  "news": [
   {
+   "id": "2026-12-28-centcom-sea-drone-hormuz",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neg",
+   "title": "פיקוד המרכז: כוחות ארה״ב השמידו כלי שיט בלתי מאויש איראני שנחשד בהנחת מוקשים בהורמוז",
+   "body": "לפי הודעת פיקוד המרכז של צבא ארה״ב (CENTCOM) ב-X, מטוס אמריקאי פגע ביום שני בתחמושת מונחית בכלי שיט בלתי מאויש ששיגרו משמרות המהפכה, שנחשד בניסיון להניח מוקשים במצר הורמוז. CENTCOM לא מסר אם הונחו מוקשים לפני התקיפה.",
+   "src": "Fox News",
+   "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "time": "03:15"
+  },
+  {
+   "id": "2026-12-28-yields-506-asia",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "אג״ח",
+   "tone": "neg",
+   "title": "תשואת ה-10 שנים עולה ל-5.06% במסחר באסיה; הזהב עולה 0.5%",
+   "body": "לפי investingLive, תשואת האג״ח האמריקאית ל-10 שנים עלתה בכ-3 נקודות בסיס לכ-5.06%, ותשואת האג״ח היפנית ל-10 שנים עלתה בכ-5 נקודות בסיס לכ-2.77%. הזהב עלה 0.5% לכ-$3,610 לאונקיה, והביטקוין עלה 1.9% לכ-$49,200. לפי הדיווח, Goldman Sachs צופה עוד העלאת ריבית של הפד בינואר והורדה ראשונה בנובמבר.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes",
+   "time": "06:33"
+  },
+  {
    "id": "2026-12-28-oil-spr-record-low",
    "date": "2026-12-28",
    "t": [],
