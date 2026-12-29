@@ -137829,6 +137829,33 @@
  },
  "news": [
   {
+   "id": "2026-12-29-trump-pow-exchange-final",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: השלב האחרון בחילופי השבויים בין רוסיה לאוקראינה – 1,400 שבויים ביום רביעי וחמישי",
+   "body": "בפוסט ב-Truth Social הודיע טראמפ ש-700 שבויים מכל צד ישוחררו בבלארוס ביום רביעי וחמישי, בהשלמת ההסכם שהושג בשיחות בתיווך אמריקאי באבו דאבי; בסך הכול 1,702 שבויים מכל צד. הפסקת אש לשנה החדשה תחל ב-31 בדצמבר ותימשך עד 2 בינואר.",
+   "src": "The National News Desk",
+   "url": "https://wchstv.com/news/nation-world/president-donald-trump-announces-final-1400-russia-ukraine-pows-prisoners-of-warto-be-exchanged-belarus-ahead-of-new-year-2026-putin-zelenkyy-kushner-witkoff-negotiations-diplomatic-efforts-ceasefires",
+   "time": "17:13"
+  },
+  {
+   "id": "2026-12-29-usar-rare-earth-rally",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "USAR"
+   ],
+   "tag": "מתכות נדירות",
+   "tone": "pos",
+   "title": "USA Rare Earth עולה כ-10% עם מניות המתכות הנדירות, על רקע החשש מתגובה סינית לחוק השבבים",
+   "body": "לפי Business Upturn, מניות המתכות הנדירות עלו בפתיחה (Critical Metals כ-13%, USA Rare Earth כ-7%, MP Materials כ-2.8%) על רקע החשש שסין תגביל את ייצוא המתכות הנדירות בתגובה לחוק פיקוח הייצוא של שבבי AI. אתמול נסגרה המניה בעלייה של כ-13%.",
+   "src": "Business Upturn",
+   "url": "https://businessupturn.com/usa/money/us-markets/us-stock-market-today-december-29-chinese-ev-and-rare-earth-stocks-rally-with-xpeng-leading-gains/",
+   "time": "16:36"
+  },
+  {
    "id": "2026-12-29-chinese-ev-rally",
    "date": "2026-12-29",
    "t": [
