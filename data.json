@@ -137839,6 +137839,288 @@
  },
  "news": [
   {
+   "id": "2026-12-29-europe-open-chips-defense",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה נפתחה בעליות קלות; השבבים, הביטחון והנפט מובילים",
+   "body": "לפי MLQ, בסביבות 09:08 שעון מרכז אירופה ה-Stoxx 600 עלה 0.25%, הדאקס 0.28%, הקאק 0.15% והפוטסי 0.24%, ביום המסחר הראשון של לונדון מאז חג המולד. מניות השבבים הובילו אחרי ההתאוששות באסיה, לצד מניות הביטחון וחברות הנפט.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:08"
+  },
+  {
+   "id": "2026-12-29-asia-close-chip-rebound",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "אסיה ננעלה בעליות: הטאייקס +2.39%, הקוספי +1.93%, הניקיי +1.35%",
+   "body": "לפי MLQ, הקוספי מחק את רוב הירידה של 2.05% מיום שני. MediaTek עלתה כ-5.8%, Advantest עלתה 3.26% ו-SK hynix עלתה 2.03%. ההאנג סנג עלה 0.47% והשנגחאי 0.25%. לפי Reuters, המשקיעים התעלמו מהתקיפות בקובה, שלא נענו בתגובה צבאית.",
+   "src": "MLQ / Reuters / AP",
+   "url": "https://mlq.ai/news/taiex-jumps-24-and-nikkei-14-as-asian-chip-stocks-rebound/",
+   "time": "10:26"
+  },
+  {
+   "id": "2026-12-29-yen-162-near-intervention",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "מט״ח",
+   "tone": "neg",
+   "title": "הין נחלש לכ-162.7 לדולר, סמוך לרמות שבהן התערבו יפן וארה״ב ביולי",
+   "body": "לפי AP, הדולר נסחר בכ-162.71 ין בבוקר יום שלישי (Reuters: 162.65), סמוך לשיאים מיולי, אז התערבו יפן וארה״ב בשוק המט״ח.",
+   "src": "AP / Reuters דרך MLQ",
+   "url": "https://mlq.ai/news/taiex-jumps-24-and-nikkei-14-as-asian-chip-stocks-rebound/",
+   "time": "10:26"
+  },
+  {
+   "id": "2026-12-29-admin-congress-no-imminent-cuba-attack",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "הממשל לראשי הקונגרס: קובה לא תכננה מתקפה מיידית",
+   "body": "לפי ABC News, בכירי הממשל אמרו לראשי הקונגרס בתדרוך טלפוני ביום שני בערב שקובה לא תכננה מתקפה קרובה, וטענו שהרחפנים והיכולות ההתקפיות שלה ליד ארה״ב הצדיקו תקיפה מקדימה. טראמפ אישר במסיבת עיתונאים שהממשל לא העריך שתוכננה מתקפה. לפי הדיווח, רוביו אמר לחברי הקונגרס שאין צורך בראיה לאיום מיידי כדי לבצע תקיפה מקדימה.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "time": "03:49"
+  },
+  {
+   "id": "2026-12-29-state-dept-cuba-level3",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "מחלקת המדינה העלתה את אזהרת המסע לקובה לרמה 3",
+   "body": "לפי ABC News, מחלקת המדינה העלתה את האזהרה לרמה 3 (\"שקלו מחדש את הנסיעה\") והזהירה מאי-שקט אפשרי. לפי פקיד במחלקה, ממשלת קובה לא קבעה מועד לעזיבת הדיפלומטים האמריקאים, וטיסות מסחריות עשויות להתחדש כבר מחר.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "time": "07:16"
+  },
+  {
+   "id": "2026-12-28-unsc-emergency-cuba",
+   "date": "2026-12-28",
+   "t": [],
+   "tag": "גאופוליטיקה",
+   "tone": "neu",
+   "title": "מועצת הביטחון של האו״ם תתכנס היום לדיון חירום על התקיפה בקובה",
+   "body": "לפי הנציגות הרוסית באו״ם, כפי שדווח ב-Times of Israel, מועצת הביטחון תקיים ביום שלישי ישיבת חירום על התקיפה האמריקאית בקובה. שגריר קובה באו״ם הכחיש שהתקיימו מגעים עם ארה״ב לפני התקיפה, במהלכה או אחריה.",
+   "src": "Times of Israel",
+   "url": "https://timesofisrael.com/liveblog-december-28-2026",
+   "time": "22:47"
+  },
+  {
+   "id": "2026-12-29-aal-cuba-pause",
+   "date": "2026-12-29",
+   "t": [
+    "AAL"
+   ],
+   "tag": "תעופה",
+   "tone": "neg",
+   "title": "American Airlines עוצרת את הטיסות לקובה עד סוף השנה",
+   "body": "לפי ABC News, החברה הודיעה ביום שני בערב שהיא משעה את הטיסות לקובה עד סוף השנה ומצפה לחדש אותן ב-2 בינואר, בכפוף לפתיחת המרחב האווירי של קובה מחדש על ידי ה-FAA. החברה הרחיבה את פטור השינויים לנוסעים והגבילה את מחירי הכרטיסים. American מפעילה יותר מ-20 טיסות ביום בין מיאמי לקובה.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "time": "02:17",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-uaa-fairfax-buy",
+   "date": "2026-12-29",
+   "t": [
+    "UAA"
+   ],
+   "tag": "בעלי עניין",
+   "tone": "pos",
+   "title": "Under Armour עלתה 3.8% במסחר המאוחר אחרי רכישה של Fairfax ב-$23.3 מיליון",
+   "body": "לפי דיווח Form 4, Fairfax Financial של פרם וואטסה רכשה מניות Under Armour בכ-$23.3 מיליון. המניה עלתה 3.8% במסחר המאוחר ל-$4.40.",
+   "src": "EverHint (Form 4)",
+   "url": "https://www.everhint.com/stock-market-news-december-28-2026-evening-update-last-8-hours-pacific-time/",
+   "time": "03:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-nbis-cantor-downgrade",
+   "date": "2026-12-29",
+   "t": [
+    "NBIS"
+   ],
+   "tag": "אנליסטים",
+   "tone": "neg",
+   "title": "Cantor Fitzgerald הורידה את Nebius ל-Neutral",
+   "body": "לפי MarketBeat, Cantor Fitzgerald הורידה את ההמלצה על Nebius מ-Overweight ל-Neutral. לא פורסמה סיבה ולא מחיר יעד חדש.",
+   "src": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-nebius-group-nasdaq-nbis-stock-gets-downgrade-from-cantor-fitzgerald-2026-12-29/",
+   "time": "08:06",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-crwv-cantor-pt",
+   "date": "2026-12-29",
+   "t": [
+    "CRWV"
+   ],
+   "tag": "אנליסטים",
+   "tone": "pos",
+   "title": "Cantor Fitzgerald העלתה את מחיר היעד ל-CoreWeave ל-$104",
+   "body": "לפי Defense World, Cantor Fitzgerald העלתה את מחיר היעד מ-$96 ל-$104 והשאירה את ההמלצה Overweight. המניה נסגרה ביום שני בעלייה של 1.3%.",
+   "src": "Defense World",
+   "url": "https://www.defenseworld.net/2026/12/29/coreweave-nasdaqcrwv-stock-jumps-1-3-following-analyst-upgrade.html",
+   "time": "09:35",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-mpt-866m-facility",
+   "date": "2026-12-29",
+   "t": [
+    "MPT"
+   ],
+   "tag": "מימון",
+   "tone": "pos",
+   "title": "Medical Properties Trust מחזרה את חוב הבנקים במסגרת של $866 מיליון",
+   "body": "לפי הודעה ל-SEC, החברה קיבלה מסגרת אשראי לשלוש שנים: הלוואה של $430 מיליון ומסגרת מתחדשת של $436 מיליון, שאינה מנוצלת בשלב זה. מועד הפירעון נדחה לדצמבר 2029, וחוב הבנקים קטן בכ-$100 מיליון. הריבית: SOFR ועוד 5.5% על ההלוואה ו-5% על המסגרת.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001287865/000119312526510861/d175914dex991.htm",
+   "time": "00:28",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-vod-cyber-london",
+   "date": "2026-12-29",
+   "t": [
+    "VOD"
+   ],
+   "tag": "סייבר",
+   "tone": "neg",
+   "title": "Vodafone יורדת כ-0.4% בלונדון אחרי מתקפת הסייבר",
+   "body": "לפי MLQ, המניה ירדה 0.39% בפתיחת המסחר בלונדון. לפי Security Affairs, Vodafone אישרה שהאקרים קיבלו מידע מוגבל על פחות מ-25,000 לקוחות, מתוך כ-30 מיליון, ושירותי התקשורת לא נפגעו.",
+   "src": "MLQ / Security Affairs",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-asml-amsterdam-up",
+   "date": "2026-12-29",
+   "t": [
+    "ASML"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "ASML עולה 1.5% באמסטרדם ל-€1,317",
+   "body": "לפי MLQ, המניה עלתה 1.48% ל-€1,317.20 בפתיחת המסחר באמסטרדם, עם מניות השבבים האירופיות שהתאוששו בעקבות אסיה.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-stm-paris-up",
+   "date": "2026-12-29",
+   "t": [
+    "STM"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "STMicroelectronics עולה 1.3% בפריז",
+   "body": "לפי MLQ, המניה עלתה 1.30% בפתיחת המסחר בפריז, עם ההתאוששות של מניות השבבים.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-bp-london-up",
+   "date": "2026-12-29",
+   "t": [
+    "BP"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "BP עולה 1.8% בלונדון עם עליית הנפט",
+   "body": "לפי MLQ, המניה עלתה 1.78% בפתיחת המסחר בלונדון, כשחוזי הברנט עלו 0.53% ל-$88.46 לחבית.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-shel-london-up",
+   "date": "2026-12-29",
+   "t": [
+    "SHEL"
+   ],
+   "tag": "אנרגיה",
+   "tone": "pos",
+   "title": "Shell עולה 1% בלונדון",
+   "body": "לפי MLQ, המניה עלתה 1.02% בפתיחת המסחר בלונדון, עם חברות הנפט הגדולות.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-nvo-copenhagen-down",
+   "date": "2026-12-29",
+   "t": [
+    "NVO"
+   ],
+   "tag": "תרופות",
+   "tone": "neg",
+   "title": "Novo Nordisk יורדת 0.7% בקופנהגן",
+   "body": "לפי MLQ, המניה ירדה 0.72% בתחילת המסחר בקופנהגן. לא פורסמה סיבה.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/",
+   "time": "10:23",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-tsm-taiwan-up",
+   "date": "2026-12-29",
+   "t": [
+    "TSM"
+   ],
+   "tag": "שבבים",
+   "tone": "pos",
+   "title": "TSMC עלתה כ-0.9% בטאיוואן",
+   "body": "לפי MLQ, המניה ננעלה ב-NT$2,140, עלייה של כ-0.9%, ביום שבו מדד הטאייקס עלה 2.39%.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/taiex-jumps-24-and-nikkei-14-as-asian-chip-stocks-rebound/",
+   "time": "10:26",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-baba-hk-down",
+   "date": "2026-12-29",
+   "t": [
+    "BABA"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "Alibaba ירדה 0.3% בהונג קונג",
+   "body": "לפי MLQ, המניה ירדה 0.31% בהונג קונג, כשההאנג סנג עלה 0.47%. גם Tencent ירדה 1.02%.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/taiex-jumps-24-and-nikkei-14-as-asian-chip-stocks-rebound/",
+   "time": "10:26",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-29-nvda-jefferies-44b-risk",
+   "date": "2026-12-29",
+   "t": [
+    "NVDA"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "Jefferies: עד $44 מיליארד מהכנסות מרכזי הנתונים של Nvidia בסיכון ב-2027",
+   "body": "לפי Invezz, Jefferies מעריכה שעד $44 מיליארד מהכנסות מרכזי הנתונים עלולים להיפגע ב-2027 בגלל חוק הייצוא שנכנס לתוקף ב-1 בינואר, כ-6% מההכנסות הצפויות בשנת הכספים 2028. החוק אוסר מכירת מעבדי Blackwell לסין ומגביל את המשלוחים לסין ולמקאו למחצית מהכמות שמסופקת ללקוחות בארה״ב.",
+   "src": "Invezz",
+   "url": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision",
+   "time": "02:22",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-28-spdji-axiom-sp500",
    "date": "2026-12-28",
    "t": [
