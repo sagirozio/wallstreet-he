@@ -137824,6 +137824,38 @@
  },
  "news": [
   {
+   "id": "2026-12-29-ai-ceos-house-hearing",
+   "date": "2026-12-29",
+   "t": [
+    "META",
+    "GOOGL",
+    "SPCX",
+    "ANT"
+   ],
+   "tag": "קונגרס",
+   "tone": "neu",
+   "title": "מנכ״לי Anthropic, OpenAI, Meta, SpaceX ו-Google יעידו בקונגרס ב-9 בפברואר",
+   "body": "יו״ר ועדת האנרגיה והמסחר של בית הנבחרים הנכנס, הדמוקרט פרנק פאלון, הודיע על שימוע בנושא סיכוני הבינה המלאכותית והרגולציה שלה. יעידו דריו אמודיי, סם אלטמן, מארק צוקרברג, אילון מאסק וסונדאר פיצ׳אי.",
+   "src": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/amodei-altman-musk-zuckerberg-testify-155708141.html",
+   "time": "17:57"
+  },
+  {
+   "id": "2026-12-29-spcx-lunarlink",
+   "k": "stock",
+   "date": "2026-12-29",
+   "t": [
+    "SPCX"
+   ],
+   "tag": "חלל",
+   "tone": "pos",
+   "title": "SpaceX עולה כ-2.3% אחרי בקשה ל-FCC לרשת לוויינים סביב הירח",
+   "body": "SpaceX ביקשה מה-FCC אישור ל-Lunarlink, רשת של 605 לוויינים: עד 288 במסלול סביב הירח ו-317 בין כדור הארץ לירח, לתקשורת עם Starship וחלליות אחרות. לפי Investing.com המניה עלתה 2.3% אחרי ההגשה והפכה את ירידות הבוקר.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353",
+   "time": "20:00"
+  },
+  {
    "id": "2026-12-29-7y-auction-weak",
    "date": "2026-12-29",
    "t": [
