@@ -137829,6 +137829,36 @@
  },
  "news": [
   {
+   "id": "2026-12-29-rgti-cdac",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "RGTI"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "Rigetti עולה כ-7% אחרי שמכון C-DAC בהודו קיבל את מחשב הקוונטים שלה עם 108 קיוביטים",
+   "body": "Rigetti הודיעה שמכון C-DAC ההודי קיבל רשמית את מערכת Cepheus עם 108 קיוביטים שהותקנה בבנגלור, וההכנסה ממנה צפויה ברבעון הרביעי של 2026; החברה חזרה על צפי להכנסות של כ-$20 מיליון ב-2026. לפי 24/7 Wall St., המניה עלתה בבוקר בכ-7% ל-$10.97.",
+   "src": "GlobeNewswire, 24/7 Wall St.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html",
+   "time": "15:00"
+  },
+  {
+   "id": "2026-12-29-lbtya-wyre",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "LBTYA"
+   ],
+   "tag": "עסקאות",
+   "tone": "neu",
+   "title": "Liberty Global מוכרת ל-Ardian 56.8% מרשת Wyre בבלגיה ב-€711 מיליון",
+   "body": "Liberty Global תקבל €293 מיליון ברוטו ותשתמש בהם להחזר הלוואה של €300 מיליון, ו-Telenet תקבל €418 מיליון להפחתת חוב; ההשלמה צפויה באמצע 2027, ואחריה תחזיק Liberty Global בכ-10% מ-Wyre. לפי StockTitan, המניה ירדה בכ-2% בבוקר.",
+   "src": "Liberty Global (GlobeNewswire), StockTitan",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427977/34554/en/liberty-global-announces-sale-of-stake-in-wyre.html",
+   "time": "14:00"
+  },
+  {
    "id": "2026-12-29-market-midday-chips-googl",
    "date": "2026-12-29",
    "t": [
