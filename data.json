@@ -137824,6 +137824,21 @@
  },
  "news": [
   {
+   "id": "2026-12-29-anthropic-fraud-test",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "ANT"
+   ],
+   "tag": "פרטיות",
+   "tone": "neu",
+   "title": "Anthropic מפסיקה ניסוי לאיסוף נתונים ב-Claude Desktop אחרי ביקורת על פרטיות",
+   "body": "לפי Yahoo Finance, Anthropic מפסיקה ניסוי ״מניעת הונאות״ שהחל ב-15 בדצמבר ורץ על פחות מ-10% מחשבונות Free, Pro, Max ו-Ultra (לא על Enterprise ו-Team), ואסף נתוני חומרה, רשת, אזור והגדרות אבטחה. לדברי החברה הניסוי לא קרא שיחות, והיא תפעל לשקיפות רבה יותר בניסויים הבאים.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html",
+   "time": "19:59"
+  },
+  {
    "id": "2026-12-29-trump-shield-americas-maralago",
    "date": "2026-12-29",
    "t": [],
