@@ -2106,7 +2106,28 @@ async function newsDomBlob(){ const el=$('newsAll'); if(!el||!el.children.length
   tx(ttl,W-P,86,'800 22px '+F,INK,'right','rtl'); if(q) tx('חיפוש: '+q,P,86,'12.5px '+F,MUT,'left','rtl');
   x.drawImage(img,P,HD,img.width/S,img.height/S); tx('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H-15,'11px '+F,MUT,'center','rtl');
   return await new Promise((ok,no)=>cv.toBlob(b=>b?ok(b):no(new Error('blob')),'image/png')); }
-function newsShot(){ const pb=(NVIEW==='stock'||NVIEW==='watch'?newsDomBlob():Promise.reject(new Error('list'))).catch(()=>newsShotBlob());   /* general news: the drawn list (every item, readable on a phone); stock views: the page as it looks */ let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
+/* the general news as a card for a phone (the owner's choice, 29.12.2026): three prices on top (S&P 500, dollar-shekel, oil: price large, change small),
+   then four items, each a headline and two or three lines of its story, with one small line of topic, source and time. No dots, chips or frames. */
+function newsCardBlob(){ return new Promise((res,rej)=>{ (async()=>{
+  const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', TXT=light?'#374151':'#b6bec8', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444';
+  const F='Heebo, Arial, Helvetica, sans-serif', W=540, P=26, tw=W-2*P;
+  const q=($('nq')||{}).value?$('nq').value.trim().toLowerCase():'', hit=n=>!q||`${n.tag} ${n.title} ${n.body} ${(n.t||[]).join(' ')}`.toLowerCase().includes(q), tr=n=>/טראמפ|ממשל|הבית הלבן|Trump/i.test((n.tag||'')+' '+(n.title||'')), dk=n=>n.tday||n.date||'';
+  const L=NEWS.filter(hit).filter(n=>NVIEW==='trump'?tr(n):n.k!=='stock').sort((a,b)=>dk(b)<dk(a)?-1:dk(b)>dk(a)?1:0).slice(0,4); if(!L.length) throw new Error('empty');
+  const m=document.createElement('canvas').getContext('2d'), wrap=(t,font,w)=>{ m.font=font; const out=[]; let line=''; String(t||'').split(/\s+/).forEach(wd=>{ const t2=line?line+' '+wd:wd; if(m.measureText(t2).width>w&&line){ out.push(line); line=wd; } else line=t2; }); if(line) out.push(line); return out; };
+  const lede=n=>{ const t=String(n.body||'').trim(); if(t.length<=190) return t; const c=t.slice(0,190), k=Math.max(c.lastIndexOf('. '),c.lastIndexOf('; ')); return k>90?c.slice(0,k+1):c.replace(/\s*\S*$/,'')+'…'; };
+  const fH='800 22px '+F, fB='16.5px '+F, I=L.map(n=>({h:wrap(n.title,fH,tw).slice(0,4), b:wrap(lede(n),fB,tw).slice(0,4), s:[n.tag,String(n.src||'').split('/')[0].trim(),newsWhen(n).replace(/&[^;]+;/g,'')].filter(Boolean).join(' · ')}));
+  const X=LIVE&&LIVE.idx?[['^GSPC','S&P 500',v=>Math.round(v).toLocaleString('en-US')],['ILS=X','דולר-שקל',v=>v.toFixed(3)],['CL=F','נפט WTI',v=>'$'+v.toFixed(2)]].filter(([k])=>LIVE.idx[k]&&LIVE.idx[k][0]>0).map(([k,n,f])=>({n,v:f(LIVE.idx[k][0]),c:LIVE.idx[k][1]})):[];
+  const lg=document.querySelector('.logo .lgi'), lc=lg?lg.cloneNode(true):null; if(lc){ lc.setAttribute('width',64); lc.setAttribute('height',64); lc.removeAttribute('class'); }
+  const logo=await new Promise(r=>{ if(!lc) return r(null); const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(lc)); });
+  let H=84+(X.length?86:0); I.forEach(z=>{ H+=28+z.h.length*29+6+z.b.length*26+26+18; }); H+=44;
+  const S=4, cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
+  const tx=(t,xx,yy,f,c,al,dir)=>{ x.font=f; x.fillStyle=c; x.textAlign=al; x.direction=dir||'ltr'; x.fillText(t,xx,yy); }, hr=yy=>{ x.strokeStyle=LN; x.lineWidth=1; x.beginPath(); x.moveTo(P,Math.round(yy)+.5); x.lineTo(W-P,Math.round(yy)+.5); x.stroke(); };
+  let rx=W-P; if(logo){ x.drawImage(logo,rx-28,18,28,28); rx-=36; } tx('Wallstreeter',rx,39,'800 19px '+F,INK,'right'); tx(briefCap(),W-P,66,'12.5px '+F,MUT,'right','rtl');
+  let y=84; if(X.length){ hr(y); const cw=tw/X.length; X.forEach((z,i)=>{ const cx=W-P-cw*(i+.5); tx(z.n,cx,y+24,'13px '+F,MUT,'center','rtl'); tx(z.v,cx,y+50,'800 22px '+F,INK,'center'); tx((z.c>0?'+':'')+z.c.toFixed(2)+'%',cx,y+69,'700 13.5px '+F,z.c>0?GRN:z.c<0?RED:MUT,'center'); }); y+=86; hr(y); }
+  I.forEach((z,i)=>{ if(i||!X.length) hr(y); y+=28; z.h.forEach(l=>{ y+=29; tx(l,W-P,y-7,fH,INK,'right','rtl'); }); y+=6; z.b.forEach(l=>{ y+=26; tx(l,W-P,y-7,fB,TXT,'right','rtl'); }); y+=26; tx(z.s,W-P,y-7,'12.5px '+F,MUT,'right','rtl'); y+=18; });
+  tx('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H-18,'12px '+F,MUT,'center','rtl');
+  cv.toBlob(b=>b?res(b):rej(new Error('blob')),'image/png'); })().catch(rej); }); }
+function newsShot(){ const pb=(NVIEW==='stock'||NVIEW==='watch'?newsDomBlob():newsCardBlob()).catch(()=>newsShotBlob());   /* general news: the card above; stock views: the page as it looks; the drawn list is the fallback */ let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
   pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'news'},blob,!!ok,{name:'news',alt:'צילום דף החדשות',label:'צילום דף החדשות',title:'חדשות · '+briefCap(),text:'חדשות · '+briefCap()}))).catch(()=>toast('אין ידיעות לצילום.')); }
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-nshot]'); if(b){ e.preventDefault(); newsShot(); } });
 /* the whole week's earnings calendar as one picture: a column per day (the first day on the right), in each the reports before the open, after the close and
