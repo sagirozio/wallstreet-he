@@ -28,3 +28,4 @@ document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return; 
   if((b=t.closest('[data-mv4t]'))){ e.preventDefault(); const g=b.dataset.mv4i; qvOpen(b.dataset.mv4t,[...document.querySelectorAll('#mv4 [data-mv4t]')].filter(a=>a.dataset.mv4i===g).map(a=>a.dataset.mv4t)); } },true);
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&MV4&&!($('qv')&&$('qv').classList.contains('on'))) mv4Close(); },true);   /* capture: asked before the chart window closes itself, so one Esc closes one layer */
 addEventListener('hashchange',()=>{ if(MV4) mv4Close(); });
+document.addEventListener('keydown',e=>{ if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-mv4o]')){ e.preventDefault(); e.target.click(); } });

@@ -3846,8 +3846,8 @@ function renderBreadth(){ if(!MMON) mmLoad();
   const BB={}; rows.forEach((r,i)=>{ BB[r.d]=i; });
   const keys=[...rows.map(r=>r.d)]; MR.forEach(m=>{ const k=mk(m.d); if(!(k in BB)) keys.push(k); });
   const ud2=(a,b)=>a==null&&b==null?'<td class="flat">—</td>':`<td class="ud"><span class="up${a>b?' b':''}">${a??'—'}</span> / <span class="down${b>a?' b':''}">${b??'—'}</span></td>`;
-  /* the 4% numbers open the window of those stocks by industry, on the days whose names we hold (src/movers.js) */
-  const ud4=(m,d)=>d&&mv4Has(d)?`<td class="ud"><button type="button" class="mv4c up${m.u4>m.d4?' b':''}" data-mv4o="u" data-mv4d="${esc(d)}" title="המניות שעלו 4%+, לפי תעשייה">${m.u4}</button> / <button type="button" class="mv4c down${m.d4>m.u4?' b':''}" data-mv4o="d" data-mv4d="${esc(d)}" title="המניות שירדו 4%+, לפי תעשייה">${m.d4}</button></td>`:ud2(m.u4,m.d4);
+  /* the 4% numbers open the window of those stocks by industry, on the days whose names we hold (src/movers.js). Spans, not buttons: the table's phone layout styles the two spans of a cell (a button there came out empty) */
+  const ud4=(m,d)=>d&&mv4Has(d)?`<td class="ud"><span role="button" tabindex="0" class="mv4c up${m.u4>m.d4?' b':''}" data-mv4o="u" data-mv4d="${esc(d)}" title="המניות שעלו 4%+, לפי תעשייה">${m.u4}</span> / <span role="button" tabindex="0" class="mv4c down${m.d4>m.u4?' b':''}" data-mv4o="d" data-mv4d="${esc(d)}" title="המניות שירדו 4%+, לפי תעשייה">${m.d4}</span></td>`:ud2(m.u4,m.d4);
   const rt=v=>v==null?'<td class="flat">—</td>':`<td class="num ${v>=1?'up':'down'}">${(+v).toFixed(2)}</td>`;
   const td=h=>`<td>${h}</td>`, ncol=13, shown=keys.slice(0,brAll?keys.length:5);
   const nSP=new Set([].concat(...Object.values((FALLBACK.sectors||{}).mem||{}))).size, nAll=MR[0]?MR[0].n:null;

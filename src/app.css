@@ -985,8 +985,7 @@ html.black .thbtn{color:var(--text);background:#000000}
 @media(max-width:599px){.spact .lbl{display:none}.spact{padding:5px 9px}}
 .s2del{color:var(--red)!important;text-align:start;white-space:normal;line-height:1.4}.s2del.arm{font-weight:700}
 /* window of the 4% movers by industry */
-.mv4c{background:none;border:0;border-bottom:1px dashed currentColor;padding:0 1px;font:inherit;cursor:pointer}
-.mv4c.b{font-weight:700}
+.mv4c{cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
 .mv4{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center}
 .mv4k{position:absolute;inset:0;background:rgba(0,0,0,.55)}
 .mv4w{position:relative;width:min(560px,94vw);max-height:min(760px,88vh);display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden}

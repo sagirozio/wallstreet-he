@@ -1,6 +1,7 @@
 """Market monitor (the breadth page): for each of the last sessions, how many of the site's stocks made each kind of move.
 Counts, and for the last 10 sessions the names behind the 4% counts ("mv": {date: {"u": [[ticker, %], ...], "d": [...]}}, for the
-page's window of movers by industry). Built from the daily candles ohlc.py has just downloaded, so it costs no extra request; saved as
+page's window of movers by industry); the last 5 sessions also hold the names behind the quarter / month columns (uq, dq, um, dm,
+um50, dm50; the % is the distance from the window's lowest / highest close). Built from the daily candles ohlc.py has just downloaded, so it costs no extra request; saved as
 MMON.json on the ohlc branch next to the candles.
 
 Rules (the universe = the site's stocks: market cap above $1B, average volume 500k+):
@@ -18,6 +19,7 @@ import json, pathlib, sys
 
 KEEP = 45   # sessions in the table (back to early October)
 NAMES = 10  # sessions that keep the names of the 4% movers
+NAMES2 = 5  # sessions that keep the names behind the quarter / month columns (hundreds of names a day)
 
 def build(C, uni):
     ref = C.get("SPX") or C.get("SPY")
@@ -25,6 +27,9 @@ def build(C, uni):
     days = ref["d"][-(KEEP + 10):]; pos = {d: i for i, d in enumerate(days)}; n = len(days)
     K = ("u4", "d4", "uq", "dq", "um", "dm", "um50", "dm50"); cnt = {k: [0] * n for k in K}; tot = [0] * n
     mv = {d: {"u": [], "d": []} for d in days[-NAMES:]}
+    for d in days[-NAMES2:]: mv[d].update({x: [] for x in K[2:]})
+    def name(day, key, t, val):
+        if day in mv and key in mv[day]: mv[day][key].append([t, round(val * 100, 1)])
     for t in uni:
         j = C.get(t)
         if not j or len(j["c"]) < 70: continue
@@ -41,12 +46,12 @@ def build(C, uni):
                 if d[i] in mv: mv[d[i]]["d"].append([t, round(ch * 100, 1)])
             q, m = c[i - 64:i + 1], c[i - 19:i + 1]
             lq, hq, lm, hm = min(q), max(q), min(m), max(m)
-            if lq and c[i] / lq >= 1.25: cnt["uq"][k] += 1
-            if hq and c[i] / hq <= .75: cnt["dq"][k] += 1
-            if lm and c[i] / lm >= 1.25: cnt["um"][k] += 1
-            if hm and c[i] / hm <= .75: cnt["dm"][k] += 1
-            if lm and c[i] / lm >= 1.5: cnt["um50"][k] += 1
-            if hm and c[i] / hm <= .5: cnt["dm50"][k] += 1
+            if lq and c[i] / lq >= 1.25: cnt["uq"][k] += 1; name(d[i], "uq", t, c[i] / lq - 1)
+            if hq and c[i] / hq <= .75: cnt["dq"][k] += 1; name(d[i], "dq", t, c[i] / hq - 1)
+            if lm and c[i] / lm >= 1.25: cnt["um"][k] += 1; name(d[i], "um", t, c[i] / lm - 1)
+            if hm and c[i] / hm <= .75: cnt["dm"][k] += 1; name(d[i], "dm", t, c[i] / hm - 1)
+            if lm and c[i] / lm >= 1.5: cnt["um50"][k] += 1; name(d[i], "um50", t, c[i] / lm - 1)
+            if hm and c[i] / hm <= .5: cnt["dm50"][k] += 1; name(d[i], "dm50", t, c[i] / hm - 1)
     # the S&P 500 part, per day
     root = pathlib.Path(__file__).resolve().parent.parent
     mem = sorted({t for l in ((json.loads((root / "data.json").read_text(encoding="utf-8")).get("sectors") or {}).get("mem") or {}).values() for t in l})
@@ -93,7 +98,8 @@ def build(C, uni):
         if not j or len(j["c"]) < 70 or j["d"][-1] != days[-1]: continue
         c = j["c"]; q, m = c[-64:], c[-19:]
         ref[t] = [min(q), max(q), min(m), max(m)]
-    for x in mv.values(): x["u"].sort(key=lambda a: -a[1]); x["d"].sort(key=lambda a: a[1])
+    for x in mv.values():
+        for key, l in x.items(): l.sort(key=lambda a: a[1] if key.startswith("d") else -a[1])   # the biggest move first
     return {"rows": rows[::-1], "ref": ref, "refD": days[-1], "mv": mv} if rows else None   # newest first
 
 if __name__ == "__main__":
@@ -107,4 +113,6 @@ if __name__ == "__main__":
     print("ref", len(j["ref"]), j["refD"])
     for r in j["rows"][:NAMES]:   # self-check: the names are exactly the counts
         x = j["mv"][r["d"]]; assert len(x["u"]) == r["u4"] and len(x["d"]) == r["d4"], (r["d"], len(x["u"]), r["u4"], len(x["d"]), r["d4"])
+        for key in ("uq", "dq", "um", "dm", "um50", "dm50"): assert key not in x or len(x[key]) == r[key], (r["d"], key, len(x[key]), r[key])
+    assert sum("uq" in x for x in j["mv"].values()) == NAMES2
     print("names match the counts for", NAMES, "sessions; latest up:", j["mv"][j["rows"][0]["d"]]["u"][:5])
