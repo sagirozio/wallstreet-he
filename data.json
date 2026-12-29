@@ -137824,6 +137824,48 @@
  },
  "news": [
   {
+   "id": "2026-12-29-natgas-drop",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "סחורות",
+   "tone": "neg",
+   "title": "הגז הטבעי צונח כ-7% ל-$2.77; הביטקוין יורד ל-$48 אלף",
+   "body": "לפי Benzinga, חוזה הגז הטבעי יורד ב-7.2% ל-$2.77, הביטקוין יורד 1.8% לכ-$48,084 וה-WTI יורד 0.6% ל-$79.40. לפי Trading Economics, הלחץ על הגז נובע מתחזיות למזג אוויר חם, תפוקה סמוך לשיא ומלאים גבוהים ב-6.6% מהממוצע ל-5 שנים.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up",
+   "time": "19:50"
+  },
+  {
+   "id": "2026-12-29-bep-buyback",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "BEP"
+   ],
+   "tag": "רכישה עצמית",
+   "tone": "pos",
+   "title": "Brookfield Renewable עולה כ-5.3% אחרי אישור לרכישה עצמית",
+   "body": "לפי Benzinga, המניה עולה כ-5.3% אחרי שהבורסה של טורונטו אישרה לחברה לרכוש בחזרה עד 10% מהמניות שבידי הציבור.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up",
+   "time": "19:50"
+  },
+  {
+   "id": "2026-12-29-sitm-chips",
+   "date": "2026-12-29",
+   "k": "stock",
+   "t": [
+    "SITM"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "SiTime יורדת כ-5.2% עם מניות שבבי הקישוריות ל-AI",
+   "body": "לפי Benzinga, SiTime יורדת כ-5.2%, Astera Labs כ-5% ו-MACOM כ-4%, כשמניות השבבים נלחצות שלושה ימים לפני כניסת חוק פיקוח הייצוא החדש לתוקף.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up",
+   "time": "19:50"
+  },
+  {
    "id": "2026-12-29-midday-semis-death-cross",
    "date": "2026-12-29",
    "t": [
