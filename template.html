@@ -1026,6 +1026,7 @@ $('gq').addEventListener('blur',()=>setTimeout(()=>$('gqRes').classList.add('hid
 
 //#include src/hub.js
 //#include src/rotmap.js
+//#include src/movers.js
 /* ---------- thematic ETFs (מחקר → תעודות סל) ---------- */
 const ETF={g:'',sort:'m',dir:-1,open:new Set()};
 /* ---------- hover preview (mouse only): the pointer rests on a stock's symbol anywhere on the site -> a small card with the last 6 months as candles, the price and the day's change.
@@ -3845,6 +3846,8 @@ function renderBreadth(){ if(!MMON) mmLoad();
   const BB={}; rows.forEach((r,i)=>{ BB[r.d]=i; });
   const keys=[...rows.map(r=>r.d)]; MR.forEach(m=>{ const k=mk(m.d); if(!(k in BB)) keys.push(k); });
   const ud2=(a,b)=>a==null&&b==null?'<td class="flat">—</td>':`<td class="ud"><span class="up${a>b?' b':''}">${a??'—'}</span> / <span class="down${b>a?' b':''}">${b??'—'}</span></td>`;
+  /* the 4% numbers open the window of those stocks by industry, on the days whose names we hold (src/movers.js) */
+  const ud4=(m,d)=>d&&mv4Has(d)?`<td class="ud"><button type="button" class="mv4c up${m.u4>m.d4?' b':''}" data-mv4o="u" data-mv4d="${esc(d)}" title="המניות שעלו 4%+, לפי תעשייה">${m.u4}</button> / <button type="button" class="mv4c down${m.d4>m.u4?' b':''}" data-mv4o="d" data-mv4d="${esc(d)}" title="המניות שירדו 4%+, לפי תעשייה">${m.d4}</button></td>`:ud2(m.u4,m.d4);
   const rt=v=>v==null?'<td class="flat">—</td>':`<td class="num ${v>=1?'up':'down'}">${(+v).toFixed(2)}</td>`;
   const td=h=>`<td>${h}</td>`, ncol=13, shown=keys.slice(0,brAll?keys.length:5);
   const nSP=new Set([].concat(...Object.values((FALLBACK.sectors||{}).mem||{}))).size, nAll=MR[0]?MR[0].n:null;
@@ -3854,7 +3857,7 @@ function renderBreadth(){ if(!MMON) mmLoad();
       const S=r?(spc(r).replace(/^<span class="n spc( flat)?">/,'').replace(/<\/span>$/,'')):'—';
       return `<tr class="${H?'has':''}${o?' open':''}${n?'':' today'}" data-d="${esc(k)}"><td class="dt">${esc(k)}${H?' <span class="car">▾</span>':''}</td><td class="spx">${S}</td>`+
         (r?ud2(r.up,r.dn)+td(r.ma50==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma50))+td(r.ma200==null&&!n?'<span class="flat">בסגירה</span>':pc2(r.ma200))+ud2(r.hi,r.lo)+ud2(r.up10,r.dn10):'<td class="flat">—</td>'.repeat(5))+
-        (m?(m.lv?ud2(m.u4,m.d4).replace('<td class="ud"','<td class="ud lv" title="חי: בלי תנאי הווליום עד הסגירה"'):ud2(m.u4,m.d4))+rt(m.r5)+rt(m.r10)+ud2(m.uq,m.dq)+ud2(m.um,m.dm)+ud2(m.um50,m.dm50):'<td class="flat">—</td>'.repeat(6))+`</tr>`+
+        (m?(m.lv?ud4(m,LIVE.date).replace('<td class="ud"','<td class="ud lv" title="חי: בלי תנאי הווליום עד הסגירה"'):ud4(m,m.d))+rt(m.r5)+rt(m.r10)+ud2(m.uq,m.dq)+ud2(m.um,m.dm)+ud2(m.um50,m.dm50):'<td class="flat">—</td>'.repeat(6))+`</tr>`+
         (o?`<tr class="brxr"><td colspan="${ncol}"><div class="brx"><div class="bg4">${LK.map(([kk,h,c])=>grp(i,kk,h,c)).join('')}</div></div></td></tr>`:''); }).join('')+`</tbody></table></div>`+
     (keys.length>5?`<button type="button" class="brall" data-brall>${brAll?'הצג פחות ↑':`עוד ${keys.length-5} ימים ↓`}</button>`:'')+
     (Object.keys(BL).length?`<div class="blg"><span><i class="bnw"></i> חדש ברשימה באותו יום</span><span><span class="bst">5 ימים</span> = ימי מסחר ברציפות ברשימה</span><span>לחיצה על שורה עם ▾ פותחת את המניות</span></div>`:'')+

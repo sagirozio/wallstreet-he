@@ -984,6 +984,28 @@ html.black .thbtn{color:var(--text);background:#000000}
   #myFab{left:auto;right:16px;bottom:44px}#myPanel{left:auto;right:232px;bottom:18px}}
 @media(max-width:599px){.spact .lbl{display:none}.spact{padding:5px 9px}}
 .s2del{color:var(--red)!important;text-align:start;white-space:normal;line-height:1.4}.s2del.arm{font-weight:700}
+/* window of the 4% movers by industry */
+.mv4c{background:none;border:0;border-bottom:1px dashed currentColor;padding:0 1px;font:inherit;cursor:pointer}
+.mv4c.b{font-weight:700}
+.mv4{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center}
+.mv4k{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.mv4w{position:relative;width:min(560px,94vw);max-height:min(760px,88vh);display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden}
+.mv4h{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.mv4tt{flex:1;min-width:0}.mv4tt b{display:block;font-size:17px}.mv4tt span{color:var(--muted);font-size:12.5px}
+.mv4x{background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer;padding:6px 8px}
+.mv4l{overflow:auto;flex:1}
+.mv4g{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;border-top:1px solid var(--line);color:var(--text);font:inherit;padding:11px 16px;cursor:pointer;text-align:start}
+.mv4g:first-child{border-top:0}.mv4g:hover,.mv4g.on{background:var(--panel2)}
+.mv4g .car{color:var(--muted);width:12px;flex:none}
+.mv4g .nm{flex:1;min-width:0;font-weight:600;font-size:14.5px}.mv4g .nm small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.mv4g .ct{flex:none;text-align:end}.mv4g .ct b{font-size:16px}.mv4g .ct small{display:block;color:var(--muted);font-size:11.5px}
+.mv4t{background:var(--bg)}
+.mv4t a{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 16px 8px 38px;border-top:1px solid var(--line);color:inherit;text-decoration:none;font-size:13.5px}
+.mv4t a:hover{background:var(--panel2)}.mv4t .cn{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right}
+.mv4t .num{margin:0}
+.mv4e{color:var(--muted);padding:20px 16px;margin:0}
+.mv4 .legend{margin:0;padding:10px 16px;border-top:1px solid var(--line)}
+@media(max-width:600px){.mv4{align-items:flex-end}.mv4w{width:100vw;max-height:86vh;border-radius:14px 14px 0 0}}
 /* rotation map page */
 .rmsec{display:flex;gap:6px;overflow-x:auto;margin:0 0 10px;padding-bottom:2px;scrollbar-width:none}
 .rmsec button{flex:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--muted);font:inherit;font-size:13px;padding:5px 11px;cursor:pointer}

@@ -1,5 +1,6 @@
 """Market monitor (the breadth page): for each of the last sessions, how many of the site's stocks made each kind of move.
-Counts only, no names. Built from the daily candles ohlc.py has just downloaded, so it costs no extra request; saved as
+Counts, and for the last 10 sessions the names behind the 4% counts ("mv": {date: {"u": [[ticker, %], ...], "d": [...]}}, for the
+page's window of movers by industry). Built from the daily candles ohlc.py has just downloaded, so it costs no extra request; saved as
 MMON.json on the ohlc branch next to the candles.
 
 Rules (the universe = the site's stocks: market cap above $1B, average volume 500k+):
@@ -16,12 +17,14 @@ that data.json's 20-day breadth table no longer holds.
 import json, pathlib, sys
 
 KEEP = 45   # sessions in the table (back to early October)
+NAMES = 10  # sessions that keep the names of the 4% movers
 
 def build(C, uni):
     ref = C.get("SPX") or C.get("SPY")
     if not ref: return None
     days = ref["d"][-(KEEP + 10):]; pos = {d: i for i, d in enumerate(days)}; n = len(days)
     K = ("u4", "d4", "uq", "dq", "um", "dm", "um50", "dm50"); cnt = {k: [0] * n for k in K}; tot = [0] * n
+    mv = {d: {"u": [], "d": []} for d in days[-NAMES:]}
     for t in uni:
         j = C.get(t)
         if not j or len(j["c"]) < 70: continue
@@ -30,8 +33,12 @@ def build(C, uni):
             k = pos.get(d[i])
             if k is None or not c[i - 1]: continue
             tot[k] += 1; ch = c[i] / c[i - 1] - 1; vu = (v[i] or 0) > (v[i - 1] or 0)
-            if ch >= .04 and vu: cnt["u4"][k] += 1
-            if ch <= -.04 and vu: cnt["d4"][k] += 1
+            if ch >= .04 and vu:
+                cnt["u4"][k] += 1
+                if d[i] in mv: mv[d[i]]["u"].append([t, round(ch * 100, 1)])
+            if ch <= -.04 and vu:
+                cnt["d4"][k] += 1
+                if d[i] in mv: mv[d[i]]["d"].append([t, round(ch * 100, 1)])
             q, m = c[i - 64:i + 1], c[i - 19:i + 1]
             lq, hq, lm, hm = min(q), max(q), min(m), max(m)
             if lq and c[i] / lq >= 1.25: cnt["uq"][k] += 1
@@ -86,7 +93,8 @@ def build(C, uni):
         if not j or len(j["c"]) < 70 or j["d"][-1] != days[-1]: continue
         c = j["c"]; q, m = c[-64:], c[-19:]
         ref[t] = [min(q), max(q), min(m), max(m)]
-    return {"rows": rows[::-1], "ref": ref, "refD": days[-1]} if rows else None   # newest first
+    for x in mv.values(): x["u"].sort(key=lambda a: -a[1]); x["d"].sort(key=lambda a: a[1])
+    return {"rows": rows[::-1], "ref": ref, "refD": days[-1], "mv": mv} if rows else None   # newest first
 
 if __name__ == "__main__":
     d = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
@@ -97,3 +105,6 @@ if __name__ == "__main__":
     j = build(C, uni)
     for r in j["rows"][:12]: print(r)
     print("ref", len(j["ref"]), j["refD"])
+    for r in j["rows"][:NAMES]:   # self-check: the names are exactly the counts
+        x = j["mv"][r["d"]]; assert len(x["u"]) == r["u4"] and len(x["d"]) == r["d4"], (r["d"], len(x["u"]), r["u4"], len(x["d"]), r["d4"])
+    print("names match the counts for", NAMES, "sessions; latest up:", j["mv"][j["rows"][0]["d"]]["u"][:5])
