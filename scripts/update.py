@@ -103,12 +103,22 @@ row["L"] = {"hi": _lst(high.iloc[-1] >= hi52, r1), "lo": _lst(low.iloc[-1] <= lo
             "u": _lst(r21 >= 10, r21), "n": _lst(r21 <= -10, r21, True)}
 # counts = list lengths, so a stock with no return today (dropped from the list) is not counted either
 row.update(hi=len(row["L"]["hi"]), lo=len(row["L"]["lo"]), up10=len(row["L"]["u"]), dn10=len(row["L"]["n"]))
+# the names behind the day's other counts too (up / down on the day, above / below the 50 and 200-day average), for the page's
+# window of stocks by industry. About 500 names each, so only the newest day keeps them (BIG_L is stripped from older rows below)
+BIG_L = ("ad", "de", "a50", "b50", "a200", "b200")
+try:
+    _d50, _d200 = (c / ma50 - 1) * 100, (c / ma200 - 1) * 100
+    row["L"].update(ad=_lst(r1 > 0, r1), de=_lst(r1 < 0, r1, True), a50=_lst(c > ma50, _d50), b50=_lst(c <= ma50, _d50, True),
+                    a200=_lst(c > ma200, _d200), b200=_lst(c <= ma200, _d200, True))
+except Exception as e: print("breadth names failed", type(e).__name__)
 # 52-week high/low reference (last 251 sessions incl. today, from intraday highs/lows) for tomorrow's intraday breadth
 data["ts"] = int(__import__("time").time())   # newer than intra.json -> the site uses core.json
 data["hl52"] = {"d": last.strftime("%Y-%m-%d"),
                 "hi": {t: round(float(v), 4) for t, v in raw_high.reindex(close.index)[good].iloc[-251:].max().dropna().items()},
                 "lo": {t: round(float(v), 4) for t, v in raw_low.reindex(close.index)[good].iloc[-251:].min().dropna().items()}}
 b = data.get("breadth", {"rows": []})
+for _r in b.get("rows", []):
+    for _k in BIG_L: (_r.get("L") or {}).pop(_k, None)
 import re as _re, datetime as _dt
 _m = _re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", b.get("asOf", ""))
 _prev = _dt.date(int(_m.group(3)), int(_m.group(2)), int(_m.group(1))) if _m else None
