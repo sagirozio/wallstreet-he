@@ -2053,19 +2053,23 @@ document.addEventListener('pointerleave',ev=>{ if(ev.target&&ev.target.classList
 /* the news page as one picture, as it is filtered now (tab and search): main stories with their summary, then stock headlines with a ticker chip */
 function newsShotBlob(){ return new Promise((res,rej)=>{ (async()=>{
   const light=document.documentElement.classList.contains('light'), BG=light?'#ffffff':'#121418', INK=light?'#111827':'#e6edf3', MUT=light?'#5b6470':'#8b949e', LN=light?'#e3e6eb':'#24272e', GRN=light?'#12733a':'#2ea463', RED=light?'#c41d1d':'#ef4444', CHIP=light?'#f1f3f6':'#1c2027';
-  const F='Heebo, Arial, Helvetica, sans-serif', M='"JetBrains Mono", ui-monospace, Menlo, monospace', W=760, P=28;
+  const F='Heebo, Arial, Helvetica, sans-serif', M='"JetBrains Mono", ui-monospace, Menlo, monospace', W=640, P=24;   /* narrow, so the text stays large on a phone */
   const q=($('nq')||{}).value?$('nq').value.trim().toLowerCase():'', hit=n=>!q||`${n.tag} ${n.title} ${n.body} ${(n.t||[]).join(' ')}`.toLowerCase().includes(q);
   const all=NEWS.filter(hit), ws=new Set((()=>{ try{ return wlAll(); }catch(e){ return []; } })()), tr=n=>/טראמפ|ממשל|הבית הלבן|Trump/i.test((n.tag||'')+' '+(n.title||''));
   const MN=NVIEW==='trump'?all.filter(tr):NVIEW==='main'||NVIEW==='all'?all.filter(n=>n.k!=='stock'):[], ST=NVIEW==='stock'||NVIEW==='all'?all.filter(n=>n.k==='stock'):NVIEW==='watch'?all.filter(n=>(n.t||[]).some(t=>ws.has(t))):[];
-  const mn=MN.slice(0,NVIEW==='all'?8:14), st=ST.slice(0,NVIEW==='all'?16:30); if(!mn.length&&!st.length) throw new Error('empty');
+  /* general news: every item as one readable row (time, headline, topic and source), by day; "all" shows the general news only - stock headlines have their own tab and picture */
+  const gen=NVIEW==='all'||NVIEW==='main'||NVIEW==='trump', dk=n=>n.tday||n.date||''; if(gen) MN.sort((a,b)=>dk(b)<dk(a)?-1:dk(b)>dk(a)?1:0);   /* days together, newest day first; inside a day the site's own order (importance) stays */
+  const mn=MN.slice(0,gen?24:14), more=MN.length-mn.length, st=gen?[]:ST.slice(0,30); if(!mn.length&&!st.length) throw new Error('empty');
   const m=document.createElement('canvas').getContext('2d'), wrap=(t,font,w)=>{ m.font=font; const out=[]; let line=''; String(t||'').split(/\s+/).forEach(wd=>{ const tr2=line?line+' '+wd:wd; if(m.measureText(tr2).width>w&&line){ out.push(line); line=wd; } else line=tr2; }); if(line) out.push(line); return out; };
   const cut=(l,k)=>l.length>k?[...l.slice(0,k-1),l[k-1].replace(/\s*\S*$/,'')+' …']:l, when=n=>newsWhen(n).replace(/&[^;]+;/g,''), tw=W-2*P-20;
-  const M2=mn.map(n=>({h:cut(wrap(n.title,'700 16px '+F,tw),3), b:n.body?cut(wrap(n.body,'13.5px '+F,tw),3):[], s:[when(n),n.src,(n.t||[]).slice(0,3).join(' ')].filter(Boolean).join(' · '), tone:n.tone}));
+  const ilToday=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'}), dayOf=n=>{ const d=n.tday||n.date||'', p2=d.split('-'); return d===ilToday?'היום':p2.length===3?`${+p2[2]}.${+p2[1]}`:''; };
+  const M2=mn.map(n=>({h:cut(wrap(n.title,'700 16.5px '+F,tw-58),3), tag:n.tag||'', src:cut(wrap(n.src||'','11.5px '+F,tw-58-60),1)[0]||'', tm:n.time||'', day:dayOf(n), tone:n.tone}));
+  const cap=briefCap();
   const S2=st.map(n=>{ m.font='600 11.5px '+M; const tk=(n.t||[])[0]||'', cw=tk?m.measureText(tk).width+14:0; return {tk,cw,h:cut(wrap(n.title,'14px '+F,W-2*P-cw-70),2),w:when(n),tone:n.tone}; });
   const lg=document.querySelector('.logo .lgi'), lc=lg?lg.cloneNode(true):null; if(lc){ lc.setAttribute('width',64); lc.setAttribute('height',64); lc.removeAttribute('class'); }
   const logo=await new Promise(r=>{ if(!lc) return r(null); const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(lc)); });
   const title={all:'חדשות',main:'חדשות · שוק ומאקרו',trump:'חדשות · טראמפ וממשל',stock:'חדשות · מניות',watch:'חדשות · המניות שלי'}[NVIEW]||'חדשות';
-  let H=56+60+(M2.length?36:0)+(S2.length?(M2.length?20:0)+36:0)+40; M2.forEach(z=>{ H+=z.h.length*23+z.b.length*20+38; }); S2.forEach(z=>{ H+=z.h.length*20+18; });
+  let H=56+60+22+(M2.length?36:0)+(S2.length?(M2.length?20:0)+36:0)+70; M2.forEach((z,i)=>{ H+=z.h.length*24+46+(i&&z.day!==M2[i-1].day?40:0); }); S2.forEach(z=>{ H+=z.h.length*20+18; });
   let S=Math.max(2,Math.min(6,Math.ceil(2800/W))); while(S>2&&W*S*H*S>15.5e6) S--;
   const cv=document.createElement('canvas'); cv.width=W*S; cv.height=Math.round(H*S); const x=cv.getContext('2d'); x.scale(S,S); x.fillStyle=BG; x.fillRect(0,0,W,H); x.textBaseline='alphabetic';
   const tx=(str,xx,yy,font,col,al,dir)=>{ x.font=font; x.fillStyle=col; x.textAlign=al||'left'; x.direction=dir||'ltr'; x.fillText(str,xx,yy); return x.measureText(str).width; }, he=t=>/[֐-׿]/.test(t)?'rtl':'ltr';
@@ -2073,10 +2077,13 @@ function newsShotBlob(){ return new Promise((res,rej)=>{ (async()=>{
   let rx=W-16; if(logo){ x.drawImage(logo,rx-30,12,30,30); rx-=38; } tx('Wallstreeter',rx,28,'700 17px '+F,INK,'right'); tx('wallstreeter.co.il',rx,42,'11px '+F,MUT,'right');
   const dd=String(nyToday()).split('-'); tx(dd.length===3?`${+dd[2]}.${+dd[1]}.${dd[0]}`:'',16,28,'12px '+F,MUT); x.strokeStyle=LN; x.beginPath(); x.moveTo(0,56.5); x.lineTo(W,56.5); x.stroke();
   tx(title,W-P,56+36,'800 24px '+F,INK,'right','rtl'); if(q) tx('חיפוש: '+q,P,56+36,'12.5px '+F,MUT,'left','rtl');
-  let y=56+60; const dot=(yy,tone)=>{ x.fillStyle=tone==='pos'?GRN:tone==='neg'?RED:MUT; x.beginPath(); x.arc(W-P-4,yy,3.5,0,Math.PI*2); x.fill(); };
-  if(M2.length){ y+=26; tx(NVIEW==='all'?'ראשיות':'ידיעות',W-P,y,'700 13px '+F,MUT,'right','rtl'); y+=10;
-    M2.forEach((z,i)=>{ if(i) hr(y+6); y+=30; dot(y-6,z.tone); z.h.forEach((l,k)=>tx(l,W-P-16,y+k*23,'700 16px '+F,INK,'right',he(l))); y+=(z.h.length-1)*23;
-      z.b.forEach(l=>{ y+=20; tx(l,W-P-16,y,'13.5px '+F,MUT,'right',he(l)); }); y+=19; tx(z.s,W-P-16,y,'11.5px '+F,MUT,'right','rtl'); y+=2; }); }
+  tx(cap,W-P,56+58,'600 12.5px '+F,MUT,'right','rtl');
+  let y=56+60+22; const dot=(yy,tone)=>{ x.fillStyle=tone==='pos'?GRN:tone==='neg'?RED:MUT; x.beginPath(); x.arc(W-P-4,yy,3.5,0,Math.PI*2); x.fill(); }, ACC=light?'#1d4ed8':'#6ea8fe';
+  if(M2.length){ y+=6;
+    M2.forEach((z,i)=>{ if(!i||z.day!==M2[i-1].day){ y+=i?36:26; tx(z.day||'ידיעות',W-P,y,'800 14px '+F,INK,'right','rtl'); x.strokeStyle=INK; x.globalAlpha=.35; x.beginPath(); x.moveTo(P,y+9.5); x.lineTo(W-P,y+9.5); x.stroke(); x.globalAlpha=1; x.strokeStyle=LN; y+=6; } else hr(y+8);
+      y+=32; dot(y-6,z.tone); if(z.tm) tx(z.tm,P,y,'12px '+M,MUT,'left'); z.h.forEach((l,k)=>tx(l,W-P-16,y+k*24,'700 16.5px '+F,INK,'right',he(l))); y+=(z.h.length-1)*24+19;
+      let xr=W-P-16; if(z.tag){ tx(z.tag,xr,y,'600 11.5px '+F,ACC,'right','rtl'); x.font='600 11.5px '+F; xr-=x.measureText(z.tag).width+7; if(z.src){ tx('·',xr,y,'11.5px '+F,MUT,'right'); xr-=9; } } if(z.src) tx(z.src,xr,y,'11.5px '+F,MUT,'right',he(z.src)); y+=3; });
+    if(more>0){ y+=30; tx('שאר הידיעות באתר: wallstreeter.co.il',W-P,y,'12.5px '+F,MUT,'right','rtl');   /* no count: the list in memory also holds the archive */ } }
   if(S2.length){ if(M2.length){ y+=22; hr(y); } y+=30; tx(NVIEW==='all'?'מניות · כותרות אחרונות':'כותרות',W-P,y,'700 13px '+F,MUT,'right','rtl'); y+=6;
     S2.forEach(z=>{ y+=24; let xr=W-P; if(z.tk){ x.fillStyle=CHIP; x.beginPath(); (x.roundRect?x.roundRect(xr-z.cw,y-14,z.cw,19,4):x.rect(xr-z.cw,y-14,z.cw,19)); x.fill(); tx(z.tk,xr-z.cw/2,y,'600 11.5px '+M,z.tone==='pos'?GRN:z.tone==='neg'?RED:INK,'center'); xr-=z.cw+10; }
       z.h.forEach((l,k)=>tx(l,xr,y+k*20,'14px '+F,INK,'right',he(l))); tx(z.w,P,y,'11.5px '+M,MUT,'left'); y+=(z.h.length-1)*20; }); }
@@ -2099,8 +2106,8 @@ async function newsDomBlob(){ const el=$('newsAll'); if(!el||!el.children.length
   tx(ttl,W-P,86,'800 22px '+F,INK,'right','rtl'); if(q) tx('חיפוש: '+q,P,86,'12.5px '+F,MUT,'left','rtl');
   x.drawImage(img,P,HD,img.width/S,img.height/S); tx('מידע בלבד, לא ייעוץ השקעות · wallstreeter.co.il',W/2,H-15,'11px '+F,MUT,'center','rtl');
   return await new Promise((ok,no)=>cv.toBlob(b=>b?ok(b):no(new Error('blob')),'image/png')); }
-function newsShot(){ const pb=newsDomBlob().catch(()=>newsShotBlob()); let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
-  pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'news'},blob,!!ok,{name:'news',alt:'צילום דף החדשות',label:'צילום דף החדשות',title:'חדשות'}))).catch(()=>toast('אין ידיעות לצילום.')); }
+function newsShot(){ const pb=(NVIEW==='stock'||NVIEW==='watch'?newsDomBlob():Promise.reject(new Error('list'))).catch(()=>newsShotBlob());   /* general news: the drawn list (every item, readable on a phone); stock views: the page as it looks */ let cp=null; try{ if(navigator.clipboard&&window.ClipboardItem) cp=navigator.clipboard.write([new ClipboardItem({'image/png':pb})]).then(()=>true,()=>false); }catch(e){ cp=null; }
+  pb.then(blob=>Promise.resolve(cp).then(ok=>ocShotUI({_t:'news'},blob,!!ok,{name:'news',alt:'צילום דף החדשות',label:'צילום דף החדשות',title:'חדשות · '+briefCap(),text:'חדשות · '+briefCap()}))).catch(()=>toast('אין ידיעות לצילום.')); }
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-nshot]'); if(b){ e.preventDefault(); newsShot(); } });
 /* the whole week's earnings calendar as one picture: a column per day (the first day on the right), in each the reports before the open, after the close and
    without a set time, each with the analysts' EPS estimate; the day's macro event under them */
