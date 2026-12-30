@@ -139571,6 +139571,36 @@
  },
  "news": [
   {
+   "id": "2026-12-30-rbrk-cyber-rally",
+   "date": "2026-12-30",
+   "k": "stock",
+   "t": [
+    "RBRK"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Rubrik עולה כ-10% עם גל העליות במניות הסייבר",
+   "body": "לפי StockTitan, Rubrik עלתה כ-8.9% בשעה 17:03, אחרי עלייה של כ-4% אתמול, עם עלייה של כ-3.7% בקרן הסייבר CIBR; הגל מיוחס לחשיפת גניבת הקוד של מודלי ה-AI של גוגל. מתחילת 2026 המניה עלתה כ-95% עד סגירת אתמול.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "time": "17:04"
+  },
+  {
+   "id": "2026-12-30-bb-cyber-rally",
+   "date": "2026-12-30",
+   "k": "stock",
+   "t": [
+    "BB"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "BlackBerry עולה כ-10% לשיא של 52 שבועות עם גל הסייבר",
+   "body": "לפי Benzinga, BlackBerry עלתה כ-8.7% ל-$14.07 זמן קצר אחרי הפתיחה, מעל השיא הקודם של 52 שבועות ($13.62); העלייה נקשרת לגל במניות הסייבר אחרי שגוגל חשפה גניבת קוד של Gemini. המניה עלתה כ-43% בחודש האחרון.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64502155/why-is-blackberry-stock-trading-higher-wednesday",
+   "time": "16:41"
+  },
+  {
    "id": "2026-12-30-chicago-pmi-539",
    "date": "2026-12-30",
    "t": [
