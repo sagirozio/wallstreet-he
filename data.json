@@ -139604,6 +139604,47 @@
  },
  "news": [
   {
+   "id": "2026-12-29-asia-nikkei-turns-up-kospi-chips",
+   "date": "2026-12-29",
+   "t": [
+    "EWJ",
+    "EWY"
+   ],
+   "tag": "אסיה",
+   "tone": "neu",
+   "title": "אסיה מעורבת: הניקיי התהפך לעלייה של 0.5%, הקוספי יורד 1.5%",
+   "body": "לפי AFP, בצהרי המסחר עלה הניקיי ב-0.5% ל-61,049, ההאנג סנג עלה 0.3% והשנגחאי ללא שינוי, בעוד הקוספי ירד 1.5% על רקע החשש מחוק הגבלת ייצוא השבבים. לפי AP, Samsung Electronics ירדה 3% ו-SK hynix ירדה 3.9% בסיאול. ה-WTI ירד 0.6% ל-$78.45 והברנט 0.8% ל-$88.68.",
+   "src": "AFP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html",
+   "time": "04:27"
+  },
+  {
+   "id": "2026-12-29-trump-rubio-cuba-terms",
+   "date": "2026-12-29",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ: רוביו נשלח להעביר לקובה את תנאי ארה״ב; ״שיחות טובות מאוד״",
+   "body": "בארוחת הערב עם מנהיגי קואליציית ״מגן אמריקה״ במאר-א-לאגו אמר טראמפ, לפי AFP, ששר החוץ מרקו רוביו מנהל ״שיחות טובות מאוד״ עם גורמים בקובה, נשלח ״להעביר את התנאים שלנו״ ומדבר איתם על בסיס יומי. טראמפ לא פירט את התנאים.",
+   "src": "Times of Israel (AFP)",
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-rubio-having-extremely-good-talks-with-cuba/",
+   "time": "03:45"
+  },
+  {
+   "id": "2026-12-29-judge-truth-social-early-access",
+   "date": "2026-12-29",
+   "t": [
+    "DJT"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "שופט פדרלי: מכירת גישה מוקדמת לפוסטים של טראמפ ב-Truth Social כנראה מפרה את החוקה",
+   "body": "לפי AP, השופט ג׳יי פול אוטקן קבע שהנשיא כנראה מפר את החוקה כשהוא מאפשר לחברות בוול סטריט לשלם עד $100 אלף בחודש על גישה מוקדמת לפוסטים שלו דרך שירות Truth API, ודחה את בקשת הממשל לבטל את התביעה. הוא לא אסר על טראמפ לפרסם, וטיעונים נוספים יוגשו עד 15 בינואר. Trump Media אינה צד בתביעה.",
+   "src": "CBS News (AP)",
+   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+   "time": "01:03"
+  },
+  {
    "id": "2026-12-29-asia-tech-down-fed-minutes",
    "date": "2026-12-29",
    "t": [
