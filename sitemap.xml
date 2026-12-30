@@ -118,7 +118,6 @@
 <url><loc>https://wallstreeter.co.il/stock/ANRO.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/ANT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AON.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/AORT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AOS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/APA.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/APAM.html</loc></url>
@@ -186,6 +185,7 @@
 <url><loc>https://wallstreeter.co.il/stock/AVT.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AVTR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AVY.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/AWI.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AWK.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AXGN.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/AXON.html</loc></url>
@@ -890,7 +890,6 @@
 <url><loc>https://wallstreeter.co.il/stock/HZN.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/HZO.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IAG.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/IAM.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IART.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IAUX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/IBKR.html</loc></url>
@@ -1288,6 +1287,7 @@
 <url><loc>https://wallstreeter.co.il/stock/NWL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/NWS.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/NWSA.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/NXDR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/NXE.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/NXPI.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/NXT.html</loc></url>
@@ -1334,6 +1334,7 @@
 <url><loc>https://wallstreeter.co.il/stock/OSBC.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/OSCR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/OSK.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/OSPN.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/OSW.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/OTEX.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/OTF.html</loc></url>
@@ -1780,6 +1781,7 @@
 <url><loc>https://wallstreeter.co.il/stock/TOL.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/TOST.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/TOWN.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/TPB.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/TPC.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/TPG.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/TPL.html</loc></url>
@@ -1865,6 +1867,7 @@
 <url><loc>https://wallstreeter.co.il/stock/URGN.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/URI.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/UROY.html</loc></url>
+<url><loc>https://wallstreeter.co.il/stock/USA.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/USAR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/USB.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/USFD.html</loc></url>
@@ -1998,7 +2001,6 @@
 <url><loc>https://wallstreeter.co.il/stock/XIFR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/XMTR.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/XNCR.html</loc></url>
-<url><loc>https://wallstreeter.co.il/stock/XNDU.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/XOM.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/XP.html</loc></url>
 <url><loc>https://wallstreeter.co.il/stock/XPEV.html</loc></url>
