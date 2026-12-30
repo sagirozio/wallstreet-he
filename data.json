@@ -139554,6 +139554,35 @@
  },
  "news": [
   {
+   "id": "2026-12-30-yen-spike-intervention",
+   "date": "2026-12-30",
+   "t": [
+    "FXY"
+   ],
+   "tag": "מטבעות",
+   "tone": "neu",
+   "title": "הין זינק פתאום ל-162.05 לדולר; בשוק חוששים מהתערבות של יפן",
+   "body": "הין התחזק עד 0.4% ל-162.05 לדולר בשעות הצהריים בטוקיו, וחזר לכ-162.4 בתחילת המסחר באירופה. לפי FXStreet, בסיכום הדיונים האחרון של הבנק המרכזי של יפן כמה חברי ועדה הגדירו היחלשות נוספת של הין סיכון משמעותי למחירים.",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-as-intervention-risks-grow-traders-await-fed-minutes-202612300655",
+   "time": "08:55"
+  },
+  {
+   "id": "2026-12-30-futures-up-asia-hk-china",
+   "date": "2026-12-30",
+   "t": [
+    "SPY",
+    "QQQ"
+   ],
+   "tag": "חוזים",
+   "tone": "pos",
+   "title": "החוזים עולים: נאסד״ק 100 +0.5%; הונג קונג ושנגחאי עולות",
+   "body": "לפי Bloomberg, החוזים על S&P 500 עלו 0.2% אחרי שמחקו ירידות מוקדמות, והחוזים על נאסד״ק 100 עלו 0.5%. הנג סנג עלה 1.2% ומדד שנגחאי 0.7%, בעוד Samsung ירדה 2.9% ו-SK Hynix ירדה 3%. היום יתפרסם פרוטוקול הפד.",
+   "src": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end,-yen-advances:-markets-wrap/92612489",
+   "time": "07:55"
+  },
+  {
    "id": "2026-12-30-asia-close-year-end",
    "date": "2026-12-30",
    "t": [
