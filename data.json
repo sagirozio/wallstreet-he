@@ -139604,6 +139604,21 @@
  },
  "news": [
   {
+   "id": "2026-12-29-asia-tech-down-fed-minutes",
+   "date": "2026-12-29",
+   "t": [
+    "EWJ",
+    "EWY"
+   ],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אסיה פותחת בירידה בהובלת הטכנולוגיה; הקוספי יורד 1.3%",
+   "body": "לפי Reuters, בתחילת המסחר ירד הניקיי ב-0.23%, הקוספי הקוריאני ב-1.3% ומדד MSCI אסיה-פסיפיק ללא יפן ב-0.55%, על רקע מתקפות הסייבר והחשש סביב מסחר ה-AI. החוזים על הנאסד״ק עלו ב-0.12% ועל ה-S&P 500 ב-0.02%; הברנט ירד ב-0.9% ל-$88.57 והשווקים ממתינים לפרוטוקול הפד שיתפרסם היום.",
+   "src": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
+   "time": "03:33"
+  },
+  {
    "id": "2026-12-29-futures-flat-fed-minutes",
    "date": "2026-12-29",
    "t": [
