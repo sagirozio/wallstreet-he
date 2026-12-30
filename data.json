@@ -139571,6 +139571,21 @@
  },
  "news": [
   {
+   "id": "2026-12-30-djt-falls-truth-social-ruling",
+   "date": "2026-12-30",
+   "k": "stock",
+   "t": [
+    "DJT"
+   ],
+   "tag": "משפטי",
+   "tone": "neg",
+   "title": "Trump Media יורדת יותר מ-8% אחרי פסיקת השופט על גישה מוקדמת בתשלום לפוסטים של טראמפ",
+   "body": "לפי AP, מניית Trump Media & Technology Group ירדה כ-8.4% במסחר הבוקר, אחרי ששופט פדרלי קבע שטראמפ כנראה מפר את החוקה כשהוא מאפשר לחברות בוול סטריט לראות פוסטים ב-Truth Social מוקדם. השופט ביקש טיעונים נוספים בכתב לפני החלטה על צו.",
+   "src": "AP",
+   "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes",
+   "time": "18:28"
+  },
+  {
    "id": "2026-12-30-trump-putin-call-ceasefire",
    "date": "2026-12-30",
    "t": [],
