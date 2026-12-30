@@ -47306,7 +47306,7 @@
   }
  ],
  "overview": {
-  "asOf": "30.12.2026 · 15:40",
+  "asOf": "30.12.2026 · 15:35",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47382,12 +47382,12 @@
    {
     "h": "SharonAI מזנקת לפני הפתיחה",
     "tone": "pos",
-    "t": "SharonAI עולה כ-9% במסחר המקדים אחרי גיוס של $330 מיליון במחיר $38.14 ליחידה, כ-25% מעל הסגירה אתמול, למימון 80 MW בפארק Albury."
+    "t": "SharonAI עולה כ-9% במסחר המקדים אחרי גיוס של $330 מיליון במחיר $38.14 ליחידה, כ-25% מעל הסגירה אתמול, וחוזה GPU של כ-$920 מיליון ל-4.75 שנים עם חברת AI אמריקאית."
    },
    {
     "h": "קובה, איראן והשבבים ברקע",
     "tone": "neg",
-    "t": "טראמפ אמר שהנשק שארה״ב תקפה בקובה ״ייתכן שהגיע מאיראן״ וכתב שטהרן ״נואשת״ להסכם; חוק ייצוא השבבים לסין נכנס לתוקף ביום שישי, ובייג׳ינג שוקלת בתגובה הגבלות על מתכות נדירות."
+    "t": "טראמפ אמר שרוביו מנהל ״שיחות טובות מאוד״ עם קובה ושהנשק שם ״ייתכן שהגיע מאיראן״, ומניות הביטחון יורדות קלות לפני הפתיחה; חוק ייצוא השבבים לסין נכנס לתוקף ביום שישי, ובייג׳ינג שוקלת בתגובה הגבלות על מתכות נדירות."
    }
   ],
   "macro": {
@@ -47476,7 +47476,7 @@
    "from": 14.82,
    "note": "המדד עלה ל-15.55 מ-15.43 אתמול (TheStreet: 15.56), ומ-14.82 בסגירת יום חמישי, 24.12 (נתוני המסחר באתר)."
   },
-  "rev": 202612301540,
+  "rev": 202612301535,
   "market": {
    "note": "סגירה ביום שלישי, 29.12.2026: ירידה שנייה ברציפות. השבבים (מדד פילדלפיה -1.9%) והתקשורת (-1.2%) הובילו את הירידות לפני כניסת חוק ייצוא השבבים לתוקף ביום שישי ואחרי מכרז 7 שנים חלש; ה-S&P 500 ננעל מתחת לממוצעי 50 ו-200 הימים (״צלב מוות״ ראשון מאז אפריל 2025). האנרגיה עלתה 1.3% בהובלת מניות הזיקוק, ומניות הסייבר עלו. תשואת ה-10 שנים 5.07%, הברנט $89.37, ה-WTI ‏$78.93. לפי AP, TheStreet, StockTitan, TipRanks ונתוני המסחר באתר.",
    "idx": [
@@ -139571,436 +139571,35 @@
  },
  "news": [
   {
-   "id": "2026-12-30-defense-premarket-cuba",
+   "id": "2026-12-30-trump-cuba-talks-extremely-good",
+   "date": "2026-12-30",
    "t": [
-    "NOC",
     "LMT",
-    "ROP"
-   ],
-   "tag": "ביטחון",
-   "tone": "neg",
-   "time": "14:52",
-   "title": "מניות הביטחון יורדות לפני הפתיחה עם ההרגעה מול קובה; Northrop Grumman כ-3.5%−",
-   "body": "לפי Investing.com, Northrop Grumman יורדת 3.5% ו-Lockheed Martin יורדת 0.7% במסחר המקדים, כשההרגעה במתיחות בין ארה״ב לקובה מקטינה את פרמיית הסיכון הגיאופוליטי שתמכה בסקטור. Roper Technologies יורדת 6.1% ומופיעה באותה רשימה, בלי סיבה ספציפית לחברה.",
-   "src": "Investing.com / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-bessent-trump-accounts-spacex",
-   "t": [
-    "SPCX"
-   ],
-   "tag": "ממשל",
-   "tone": "neu",
-   "time": "15:30",
-   "title": "בסנט: SpaceX תפקיד היום מניות ב-4 מיליון ״חשבונות טראמפ״ חדשים",
-   "body": "לפי שר האוצר סקוט בסנט ב-X, משפחות פתחו 4 מיליון ״חשבונות טראמפ״ נוספים אחרי ש-SpaceX ואילון מאסק הפקידו מניות ב-9.2 מיליון החשבונות הראשונים; היום יופקדו שתי מניות בכל חשבון חדש. לפי Yahoo Finance, יותר מ-80% מ-70 מיליון החשבונות האפשריים טרם נפתחו, ו-70 מיליון מניות חדשות יגדילו את מספר מניות SpaceX בכ-0.5%.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/treasury-secretary-4-million-newly-claimed-trump-accounts-will-receive-spacex-stock-wednesday-123936788.html",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-bessent-investment-supercycle",
-   "t": [
-    "NVDA",
-    "DELL"
-   ],
-   "tag": "ממשל",
-   "tone": "neu",
-   "time": "01:48",
-   "title": "בסנט: ״מחזור ההשקעות בעיצומו״; ההשקעה העסקית צמחה בקצב שנתי של 11.4%",
-   "body": "שר האוצר סקוט בסנט אמר שההשקעה העסקית הקבועה הריאלית בארה״ב צמחה בקצב שנתי של 11.4% עד הרבעון השלישי של 2026, וכינה זאת ״מחזור השקעות-על בעיצומו״, לפי Yahoo Finance הכתבה מציינת את Dell ו-Nvidia כנהנות מההשקעות.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=335e6819599df5b9cb7a8944de3fd7c205e7248ff4e959a5c8dcfa499513e3e7",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-indonesia-nvidia-chips",
-   "t": [
-    "NVDA"
-   ],
-   "tag": "שבבים",
-   "tone": "neu",
-   "time": "15:30",
-   "title": "אינדונזיה: שבבי Nvidia אצלנו משמשים למרכזי נתונים ולא נמכרים הלאה",
-   "body": "לפי Reuters, השר לענייני כלכלה של אינדונזיה איירלנגה הרטרטו אמר היום שהשבבים משמשים את מרכזי הנתונים במדינה ואינם מיוצאים מחדש, ושממשל ארה״ב מודאג מהעברת שבבים. החודש הוסיף ממשל טראמפ לרשימה השחורה של הסחר גם חברה אינדונזית בת של Megaspeed; לאינדונזיה 800 MW של מרכזי נתונים ועוד 1.3 GW בתכנון.",
-   "src": "Reuters / BNN Bloomberg",
-   "url": "https://bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-yields-gilts-kocher",
-   "t": [
-    "TLT"
-   ],
-   "tag": "אג״ח",
-   "tone": "neg",
-   "time": "13:25",
-   "title": "ה-10 שנים ב-5.08% וה-30 שנים ב-5.47%; תשואת האג״ח הבריטית בשיא של 3 שבועות",
-   "body": "לפי IG, תשואת ה-10 שנים בארה״ב עמדה הבוקר על 5.0785%, ה-2 שנים על 4.87% וה-30 שנים על 5.47%, כ-93 נקודות בסיס מעל תחילת השנה. בבריטניה עלתה תשואת ה-10 שנים ל-5.08%, שיא של שלושה שבועות. חבר הנהלת ה-ECB מרטין קוכר אמר ל-Bloomberg שהמפתח להרגעת שוק האג״ח הוא צמצום הגירעונות בידי הממשלות.",
-   "src": "IG / Bloomberg",
-   "url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-bitcoin-etf-outflows-year",
-   "t": [
-    "BLK"
-   ],
-   "tag": "קריפטו",
-   "tone": "neg",
-   "time": "13:01",
-   "title": "תעודות הביטקוין בדרך לשנה הראשונה עם פדיונות נטו",
-   "body": "לפי סיכום השנה של Yahoo Finance, Morgan Stanley, BlackRock ו-Bitwise השיקו השנה קרנות קריפטו חדשות, אבל תעודות הביטקוין הספוט כמעט בוודאות יסיימו את 2026 בפדיונות נטו – לראשונה מאז השקתן. הביטקוין נסחר סביב $48.5 אלף.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=17c2ffb8cfb1e8d86da1383cb30761cf929f58e1abc0135477b3874619bc7831",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-taiwan-chip-orders-double",
-   "t": [
-    "TSM",
-    "UMC"
-   ],
-   "tag": "שבבים",
-   "tone": "neu",
-   "time": "13:36",
-   "title": "הזמנות הייצוא של שבבים מטאיוואן הוכפלו בנובמבר; Piper Sandler מזהירה מ״הזמנות כפולות״",
-   "body": "לפי Yahoo Finance, הזמנות הייצוא של שבבים מטאיוואן עלו ביותר מ-100% במונחים נומינליים בנובמבר. Piper Sandler מזהירה מתופעה של הזמנות כפולות אצל הלקוחות, שעלולה להוביל לתיקון מלאי אצל TSMC.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=15f053607b1a8b06829db052d1d763fce2b34917b4d20c9e24a49d86017a5c18",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "2026-12-30-noc-premarket-cuba",
-   "date": "2026-12-30",
-   "t": [
-    "NOC"
-   ],
-   "tag": "ביטחון",
-   "tone": "neg",
-   "time": "14:52",
-   "title": "Northrop Grumman יורדת 3.5% לפני הפתיחה",
-   "body": "לפי Investing.com, הירידה במסחר המקדים מגיעה עם ההרגעה במתיחות בין ארה״ב לקובה, שמקטינה את פרמיית הסיכון שתמכה במניות הביטחון בימים האחרונים.",
-   "src": "Investing.com / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-lmt-f35-software-apache",
-   "date": "2026-12-30",
-   "t": [
-    "LMT"
-   ],
-   "tag": "ביטחון",
-   "tone": "neu",
-   "time": "14:52",
-   "title": "Lockheed Martin: חוזה של $100 מיליון לשדרוג תוכנת ה-F-35; המניה יורדת 0.7% לפני הפתיחה",
-   "body": "לפי Yahoo Finance, החברה זכתה בחוזה של $100 מיליון לשדרוג התוכנה של ה-F-35, כולל רשת הנתונים המבצעית; תוכנית ה-F-35 היא כ-27% מהמכירות. בהודעות החוזים של הפנטגון מ-29.12 נכלל גם שינוי חוזה של $69.8 מיליון לתמיכה בחיישני ה-Apache. במסחר המקדים המניה יורדת 0.7% עם מניות הביטחון (Investing.com).",
-   "src": "Yahoo Finance / Investing.com",
-   "url": "https://finnhub.io/api/news?id=67a4422409cd68fa0b17cc5b71368ed700b9e913ff323720208817017fe4f6c6",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-rtx-fa18-contract",
-   "date": "2026-12-30",
-   "t": [
+    "NOC",
     "RTX"
    ],
-   "tag": "ביטחון",
+   "tag": "טראמפ",
    "tone": "neu",
-   "time": "11:03",
-   "title": "RTX: חוזה של עד $137.4 מיליון לתמיכה במערכת התרעת המכ״ם של ה-F/A-18",
-   "body": "לפי הודעות החוזים של הפנטגון מ-29.12, Raytheon קיבלה חוזה בהיקף של עד $137,444,482 לתמיכה במקלט התרעת המכ״ם של מטוסי ה-F/A-18.",
-   "src": "Washington Policy Review",
-   "url": "https://washingtonpolicyreview.substack.com/p/washington-policy-review-december-c38",
-   "k": "stock"
+   "title": "טראמפ: רוביו מנהל ״שיחות טובות מאוד״ עם קובה; מניות הביטחון יורדות קלות לפני הפתיחה",
+   "body": "בכינוס מנהיגי חצי הכדור המערבי במאר-א-לאגו ביום שלישי אמר טראמפ שמזכיר המדינה מרקו רוביו, שמשוחח מדי יום עם נציגי קובה כדי להעביר את דרישות וושינגטון, ״מנהל שיחות טובות מאוד... שיחות טובות במיוחד״; רוביו סירב לפרט עם מי הוא משוחח. לפי Investing.com, במסחר המקדים ירדו Lockheed Martin כ-0.6%, Northrop Grumman כ-0.4% ו-RTX כ-0.2%.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316",
+   "time": "15:00"
   },
   {
-   "id": "2026-12-30-rop-premarket-drop",
+   "id": "2026-12-30-shaz-920m-gpu-contract",
    "date": "2026-12-30",
+   "k": "stock",
    "t": [
-    "ROP"
+    "SHAZ"
    ],
-   "tag": "תוכנה",
-   "tone": "neg",
-   "time": "14:52",
-   "title": "Roper Technologies יורדת 6.1% לפני הפתיחה, ללא הודעה מהחברה",
-   "body": "Investing.com מנה את Roper בין המניות היורדות במסחר המקדים, באותה פסקה עם מניות הביטחון, אך לא ציין סיבה ספציפית לחברה; לא נמצאה הודעה של החברה.",
-   "src": "Investing.com / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-zs-premarket-cyber",
-   "date": "2026-12-30",
-   "t": [
-    "ZS"
-   ],
-   "tag": "סייבר",
+   "tag": "חוזה",
    "tone": "pos",
-   "time": "14:52",
-   "title": "Zscaler עולה 3.7% לפני הפתיחה עם מניות הסייבר",
-   "body": "לפי Investing.com, מניות הסייבר ממשיכות לעלות אחרי ש-Alphabet חשפה שתוקף העתיק קוד של שני מודלי Gemini; Okta מובילה עם 4.3%+, ו-Zscaler עולה 3.7%.",
-   "src": "Investing.com / Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-avgo-premarket",
-   "date": "2026-12-30",
-   "t": [
-    "AVGO"
-   ],
-   "tag": "שבבים",
-   "tone": "pos",
-   "time": "14:47",
-   "title": "Broadcom עולה 1.1% לפני הפתיחה אחרי שתי ירידות",
-   "body": "לפי Unusual Whales, Broadcom עולה 1.1% במסחר המקדים (נכון ל-07:45 שעון ניו יורק) כשהטכנולוגיה מתייצבת אחרי שני ימי ירידות, לפני פרוטוקול הפד.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-fed-minutes-2026-12-30",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-iep-tender-clearing-price",
-   "date": "2026-12-30",
-   "t": [
-    "IEP"
-   ],
-   "tag": "אג״ח",
-   "tone": "neu",
-   "time": "14:21",
-   "title": "Icahn Enterprises קבעה מחיר של $570 לכל $1,000 אג״ח במכרז הרכישה",
-   "body": "החברה פרסמה את תוצאות שלב ההיענות המוקדם במכרז לרכישת חלק מהאג״ח הבכירות שלה תמורת מזומן: מחיר הסליקה נקבע ל-$570 לכל $1,000 ערך נקוב, הגבוה בטווח של $500–$570 שפורסם, והיא בחרה בסליקה מוקדמת. המכרז הוא עד $300 מיליון; הסליקה המוקדמת צפויה ב-4 בינואר והמועד הסופי ב-14 בינואר.",
-   "src": "GlobeNewswire / Panabee",
-   "url": "https://finnhub.io/api/news?id=63a28ef818cbc572b7083b910f59884f04d1b6ec3d4b3b2a8f52d66c0d4973f3",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-sfm-price-cuts",
-   "date": "2026-12-30",
-   "t": [
-    "SFM"
-   ],
-   "tag": "קמעונאות",
-   "tone": "neu",
-   "time": "14:00",
-   "title": "Sprouts מורידה מחירים ביותר מ-1,000 מוצרים",
-   "body": "Sprouts Farmers Market הודיעה היום על הורדת מחירים ביותר מ-1,000 מוצרים בכל החנות. בנובמבר אמרה החברה שאסטרטגיית התמחור החדשה תתחיל ב-1 בינואר, אחרי ירידה של 0.9% במכירות בחנויות זהות ברבעון השלישי ותחזית לירידה של 2%–4% ברביעי (Supermarket News).",
-   "src": "Business Wire / Supermarket News",
-   "url": "https://finnhub.io/api/news?id=26dd721bba85d2fc3c827b4f013816c237b1f69e7a1b903ef4588ee2bb5b3f8a",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-shop-ark-sale",
-   "date": "2026-12-30",
-   "t": [
-    "SHOP"
-   ],
-   "tag": "מוסדיים",
-   "tone": "neu",
-   "time": "13:39",
-   "title": "ARK של קתי ווד מכרה מניות Shopify בכ-$10 מיליון",
-   "body": "לפי TIKR, ב-23 בדצמבר מכרו ARKK ו-ARKW יחד 57,255 מניות Shopify, בשווי של כ-$10 מיליון לפי מחיר הסגירה ($178.48). אתמול עלתה המניה 1.25% ל-$177.25, קרוב לשיא 52 השבועות.",
-   "src": "TIKR / Yahoo",
-   "url": "https://finnhub.io/api/news?id=e41a4e8f15cc388fde92c4a5ffe73e74875e1acfa40324dfa9a2e15b543c6eb0",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-alv-share-count",
-   "date": "2026-12-30",
-   "t": [
-    "ALV"
-   ],
-   "tag": "רכישה עצמית",
-   "tone": "neu",
-   "time": "09:33",
-   "title": "Autoliv ביטלה מניות שרכשה; 70.76 מיליון מניות במחזור",
-   "body": "לפי הודעת החברה, נכון ל-30 בדצמבר 2026 מספר המניות המונפקות הוא 73,167,949, מהן 70,757,562 במחזור, אחרי ביטול מניות שנרכשו בתוכנית הרכישה העצמית.",
-   "src": "PR Newswire",
-   "url": "https://finnhub.io/api/news?id=76925834ebd77133d9ba8fe6094d0d48cdf9d13c3b99b36e0758200e90a02844",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-pcg-winter-storm",
-   "date": "2026-12-30",
-   "t": [
-    "PCG"
-   ],
-   "tag": "תשתיות",
-   "tone": "neu",
-   "time": "02:44",
-   "title": "PG&E גייסה כ-4,000 עובדים לקראת סערת חורף",
-   "body": "לפי החברה, כ-4,000 עובדים, ובהם כ-400 צוותים, ערוכים לסערה שצפויה להביא רוחות חזקות, גשם כבד ושלג בהרים לצפון ומרכז קליפורניה החל מהיום.",
-   "src": "PG&E / Yahoo",
-   "url": "https://finnhub.io/api/news?id=a6ce6afa3ee941f0e01904e005c1f85d48c813b9cef896d0d2b63a51166c04b5",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-meta-wang-apology",
-   "date": "2026-12-30",
-   "t": [
-    "META"
-   ],
-   "tag": "AI",
-   "tone": "neu",
-   "time": "05:20",
-   "title": "מנהל ה-AI של Meta אלכסנדר וואנג התנצל על דבריו על החלפת עובדים ב-AI",
-   "body": "לפי Yahoo Finance, וואנג כתב ב-X ביום שלישי שחלק מדבריו שהודלפו, על בינה מלאכותית שתחליף עובדים ותשנה את הקפיטליזם, היו ״טיפשיים ושגויים לגמרי״, והתנצל.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=fc73f129ec56c46782c149a8d374fca5a27d20574caa876ef13c0391f58a8697",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-29-ngg-nyc-gas-rate",
-   "date": "2026-12-29",
-   "t": [
-    "NGG"
-   ],
-   "tag": "תשתיות",
-   "tone": "neu",
-   "time": "23:01",
-   "title": "National Grid מבקשת להעלות את חשבון הגז בניו יורק בכ-$410 בשנה",
-   "body": "לפי הדיווח, לפי התוכנית לשנה אחת לקוח ביתי טיפוסי שמחמם בגז ישלם $34.13 יותר בחודש; הבקשה מוגשת יום אחרי שפג תוקף הקפאת התעריפים.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=ca23383611551e60756848b4d8bc402eb079b74c9578f5403827aefba2616d7f",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-ivz-trian-cut",
-   "date": "2026-12-30",
-   "t": [
-    "IVZ"
-   ],
-   "tag": "מוסדיים",
-   "tone": "neu",
-   "time": "00:06",
-   "title": "Trian של נלסון פלץ הקטינה את אחזקתה ב-Invesco ב-83%",
-   "body": "לפי Yahoo Finance, קרן Trian הקטינה את האחזקה ב-Invesco ב-83%, אחרי עסקת ההפרטה של Janus Henderson. מניית Invesco נסגרה אתמול ב-$28.06.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=0d9e834d4fa061d0ffa235c0b2ae2e3cf312664ec0a4d4fe3a50d0fe56e88b7e",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-cifr-ercot-base-load",
-   "date": "2026-12-30",
-   "t": [
-    "CIFR"
-   ],
-   "tag": "מרכזי נתונים",
-   "tone": "pos",
-   "time": "00:05",
-   "title": "Cipher Digital קיבלה מעמד Base Load סופי מ-ERCOT לשני פרויקטים בטקסס",
-   "body": "לפי Yahoo Finance, מפעיל הרשת בטקסס ERCOT העניק סיווג Base Load סופי לפרויקטי החשמל Colchis ו-Stingray של החברה, והם נכללים בתכנון ארוך הטווח של הרשת למתקני מחשוב עתירי הספק.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=f3de832f2e0646f17d0710aba4dbb0bfd6b9ff1d21555640176cc80de4266d35",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-jef-comptroller-awards",
-   "date": "2026-12-30",
-   "t": [
-    "JEF"
-   ],
-   "tag": "ממשל תאגידי",
-   "tone": "neg",
-   "time": "08:10",
-   "title": "מבקר מדינת ניו יורק בוחן מענקי מניות של $162.7 מיליון להנהלת Jefferies",
-   "body": "לפי Yahoo Finance, משרד המבקר של מדינת ניו יורק החל לבחון את מענקי השימור במניות שהעניקה Jefferies למנכ״ל ריץ׳ הנדלר ולנשיא בריאן פרידמן, בהיקף של $162.7 מיליון, ואת התאמתם לאינטרס של בעלי המניות.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=9a72be5d06066b0dd4ba6ee3d5044959a2783577440c01a040be0b6617c1c3a4",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-29-pltr-burry-short",
-   "date": "2026-12-29",
-   "t": [
-    "PLTR"
-   ],
-   "tag": "מוסדיים",
-   "tone": "neu",
-   "time": "23:04",
-   "title": "מייקל ברי שוב מחזיק בפוזיציית שורט על Palantir",
-   "body": "לפי Yahoo Finance, ברי חזר להמר נגד Palantir כשהחברה נסחרת בשווי של כ-$500 מיליארד; המניה עלתה אתמול 1.1%.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=c4c5122ceef757820e75f2a30ad4b3a9e14a0a3eb7a4e391e6da19a2f6f7985a",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-stm-picadvanced-closed",
-   "date": "2026-12-30",
-   "t": [
-    "STM"
-   ],
-   "tag": "שבבים",
-   "tone": "neu",
-   "time": "15:30",
-   "title": "STMicroelectronics השלימה את רכישת PICadvanced הפורטוגלית",
-   "body": "לפי Evertiq, STMicroelectronics השלימה את רכישת PICadvanced, חברה פורטוגלית שמתכננת מעגלים פוטוניים ואלקטרוניים משולבים ומספקת אריזה אופטית ובדיקות. הרכישה הוכרזה החודש; המחיר לא פורסם.",
-   "src": "Evertiq",
-   "url": "https://evertiq.com/news/2026-12-30-stmicroelectronics-closes-acquisition-of-picadvanced",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-29-unh-surgery-partners-bid",
-   "date": "2026-12-29",
-   "t": [
-    "UNH"
-   ],
-   "tag": "רכישות",
-   "tone": "neu",
-   "time": "21:50",
-   "title": "UnitedHealth מציעה $28 למניה ל-Surgery Partners, מעל עסקת HealthSpan",
-   "body": "UnitedHealth הציעה $28 במזומן למניה, עם תוספת של $0.20 בחודש מ-1 במרץ 2027 עד $30 – 12% מעל העסקה של $25 שנחתמה עם HealthSpan. ועדה מיוחדת של Surgery Partners קבעה ב-28.12 שההצעה עשויה להוביל להצעה עדיפה ופתחה במגעים, אך הדירקטוריון עדיין ממליץ על עסקת HealthSpan; ההצבעה נקבעה ל-25 בינואר.",
-   "src": "FourWeekMBA / Yahoo",
-   "url": "https://fourweekmba.com/unitedhealth-bids-28-surgery-partners-12-percent/",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-29-cri-store-closures",
-   "date": "2026-12-29",
-   "t": [
-    "CRI"
-   ],
-   "tag": "קמעונאות",
-   "tone": "neg",
-   "time": "22:56",
-   "title": "Carter's סוגרת 40 חנויות",
-   "body": "לפי הדיווח, רשת בגדי הילדים Carter's סוגרת 40 חנויות, בהן שתיים בקליפורניה.",
-   "src": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=92420705a801c190109d3a7f5efad023c11acfea4bdb934af54d81ac633a595c",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-purr-court-ruling",
-   "date": "2026-12-30",
-   "t": [
-    "PURR"
-   ],
-   "tag": "קריפטו",
-   "tone": "neg",
-   "time": "04:18",
-   "title": "Hyperliquid Strategies ירדה 8.5% אחרי הפסיקה נגד חוזי הפרפצ׳ואל",
-   "body": "לפי Yahoo Finance, המניה ירדה אתמול 8.46% ל-$7.47, על רקע איום על תוכניות ההתרחבות בארה״ב אחרי פסיקת בית המשפט הפדרלי שעצרה את אישור ה-CFTC לחוזי פרפצ׳ואל על מניות.",
-   "src": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=d4749912e968516fdac0805891fd2fe35de1e0fff7cf1a301fc4c357fa43084c",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-vvv-transfer-portal",
-   "date": "2026-12-30",
-   "t": [
-    "VVV"
-   ],
-   "tag": "שירותים",
-   "tone": "neu",
-   "time": "14:00",
-   "title": "Valvoline מחזירה את ״פורטל ההעברה״ עם הנחה של עד $30",
-   "body": "Valvoline הודיעה היום על החזרת ה-Instant Transfer Portal ברשת Valvoline Instant Oil Change, שמציע לנהגים הנחה של עד $30 בהחלפת שמן.",
-   "src": "Business Wire / Yahoo",
-   "url": "https://finnhub.io/api/news?id=8a07ba448ce25993357403ea02b6db735b5c325ec3b2f7c37b8294f6af2b773b",
-   "k": "stock"
+   "title": "SharonAI חתמה על חוזה GPU של כ-$920 מיליון ל-4.75 שנים",
+   "body": "לפי ההודעה שהוגשה ל-SEC, החוזה עם חברת AI אמריקאית הוא על כ-10.6 MW של כוח מחשוב GPU, בממוצע כ-$193 מיליון בשנה. הלקוח ישלם מראש 25% מהחוזה, כ-$230 מיליון, שישמשו לפירעון החוב הבכיר של האשכול המשרת אותו.",
+   "src": "SharonAI / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002068385/000149315226058705/ex99-1.htm",
+   "time": "14:00"
   },
   {
    "id": "2026-12-30-shaz-financing-330m",
