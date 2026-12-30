@@ -101,6 +101,17 @@ except Exception as e: print("ohlc check failed", e)
 # a session missing at Yahoo: on 23.12.2026 its daily data went from 21.12 straight to 23.12, and the "day" change of SPY and the sector ETFs
 # was a two-day change. Our own close history (Massive, branch `history`) is the second source: every session it holds must be in the site's
 # series and in the chart's candles, and the day change the site shows must match the history's. "מצופה" makes the self-repair re-run the update.
+# the Macro and rates page is written by the content runs only: from late November to 30.12.2026 it showed a Fed meeting that had passed
+def macro_check(m, today):
+    out = []
+    mt = date_of(m.get("meeting"))
+    if not mt: out.append("מאקרו וריבית: אין תאריך לישיבת הפד הבאה")
+    elif mt < today: out.append(f"מאקרו וריבית: ישיבת הפד שמוצגת כ\"הבאה\" ({m.get('meeting')}) כבר עברה, הריבית וההסתברויות לא עודכנו")
+    us = [x for x in (date_of(c.get("u")) for c in m.get("cards", [])) if x]
+    if not us or (today - max(us)).days > 45: out.append(f"מאקרו וריבית: הנתון האחרון בכרטיסים מ-{max(us) if us else 'לא ידוע'}, לא עודכן יותר מ-45 יום")
+    f = date_of(m.get("fedU"))
+    if not f or (today - f).days > 14: out.append(f"מאקרו וריבית: ההסתברויות של FedWatch מ-{f or 'לא ידוע'}, יותר מ-14 יום")
+    return out
 def sessions_check(d, H, candles=None):
     """H = {date: {symbol: close}} from our history. Returns the list of problems (pure, so it can be tested)."""
     out = []; sec = d.get("sectors") or {}; dates = sec.get("pyDates") or []; hd = sorted(H)
@@ -132,6 +143,8 @@ except Exception as e: print("sessions check failed", e)
 # breadth rows counted on too few stocks (a session Yahoo had only partly filled: 0 up / 1 down on 15.12.2026). "מצופה" makes the self-repair below re-run the update
 for r in (d.get("breadth", {}).get("rows") or [])[:5]:
     if (r.get("up") or 0) + (r.get("dn") or 0) < 400: P.append(f"רוחב שוק {r.get('d')}: חושב על {(r.get('up') or 0) + (r.get('dn') or 0)} מניות בלבד, מצופה ~500")
+try: P += macro_check(d.get("overview", {}).get("macro", {}), ny)
+except Exception as e: print("macro check failed", e)
 # hand-typed numbers (manual.json) whose check against the source is overdue
 try:
     for k, m in (json.loads((root / "manual.json").read_text(encoding="utf8")) if (root / "manual.json").exists() else {}).items():

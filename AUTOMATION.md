@@ -66,6 +66,13 @@ Never invent a reason for a move — no source, no explanation.
 - Evening: `market` `{"note", "idx":[{"k":"S&P 500","v":"7,416.59","d":-1.92}, נאסד״ק, דאו ג׳ונס, ראסל 2000]}` and
   `vix` `{"v","c","week","from","note"}`. Macro labels keep the indicator name (CPI, PPI, PCE, ריבית…).
 - `macro` (shown on the Macro and rates page): every card in `cards` gets `u` = the date the figure was released or last changed (`DD.MM.YYYY`, from the official release: BLS, BEA, the Fed); `rateU` = date of the last Fed decision, `fedU` = date of the FedWatch reading used. Never write today's date unless you re-read the source today. Without `u` the site shows "נבדק <date of the last run>" instead.
+  **When to update it (the block stood unchanged from late November to 30.12.2026 because no run owned it): the evening run checks it every day.**
+  Rewrite the matching part when (a) the Fed decided: `rate`, `rateU`, `rateNote`, `meeting` = the next meeting, and the odds for that meeting;
+  (b) a card's figure was released or revised (CPI, PPI, jobs and unemployment, GDP estimate): the card and its `u`; (c) `fedU` is more than
+  7 days old: read FedWatch again (`hold` / `hike25` / `hike50` or the cut keys the page knows, summing to 100, for the meeting in `meeting`);
+  (d) an entry in `calendar` (`d` = `D.M`, no year) has passed: drop it and keep the next 3 to 5 events. Every figure from the official release
+  and one second source. `meeting` always ends with the decision's full date (`26–27.1.2027`); the health check reports a meeting that has
+  passed, cards with no release in 45 days and odds older than 14 days.
 
 **`news`** — prepend; never edit or delete old items (archive). No duplicates (check today's titles and tickers).
 `{"id":"YYYY-MM-DD-slug","date":"YYYY-MM-DD","t":["NVDA"],"tag":"…","tone":"pos|neg|neu","title":"<Hebrew>","body":"<1–3 sentences, numbers>","src":"…","url":"…","time":"HH:MM"}`
