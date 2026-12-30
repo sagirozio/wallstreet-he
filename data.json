@@ -139604,6 +139604,22 @@
  },
  "news": [
   {
+   "id": "2026-12-29-futures-flat-fed-minutes",
+   "date": "2026-12-29",
+   "t": [
+    "SPY",
+    "QQQ",
+    "DIA"
+   ],
+   "tag": "חוזים",
+   "tone": "neu",
+   "title": "החוזים יציבים אחרי הסגירה; היום פרוטוקול הפד",
+   "body": "לפי Investing.com, נכון ל-01:53 (שעון ישראל) החוזים על ה-S&P 500 ועל הנאסד״ק 100 ירדו כ-0.1%, ל-7,448.50 ול-27,993.75, והחוזה על הדאו עמד ללא שינוי ב-50,815. המשקיעים ממתינים לפרוטוקול ישיבת הפד מדצמבר, שיתפרסם היום, והשוק יהיה סגור ביום שישי.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5031579",
+   "time": "02:22"
+  },
+  {
    "id": "2026-12-29-api-crude-build",
    "date": "2026-12-29",
    "t": [
