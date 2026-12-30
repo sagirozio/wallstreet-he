@@ -139554,6 +139554,427 @@
  },
  "news": [
   {
+   "id": "2026-12-30-trump-shield-americas-cuba-declaration",
+   "date": "2026-12-30",
+   "t": [],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ ומנהיגי ״מגן אמריקה״ חתמו על הצהרה משותפת נגד קובה",
+   "body": "לפי Benzinga, בארוחה במאר-א-לאגו ביום שלישי בערב, עם נציגים של 14 מדינות החברות בקואליציה (בהן נשיא ארגנטינה חוויאר מיליי ונשיא אל סלבדור נאיב בוקלה), חתמו טראמפ ומנהיגי הקואליציה על הצהרה שמביעה דאגה מיכולות הרחפנים והטילים של קובה. ההצהרה, שהבית הלבן פרסם ב-X, קוראת למשטר בקובה להימנע מהסלמת אלימות נגד אזרחיו ונגד מדינות הקואליציה; לא ברור אם כל הממשלות חתמו.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/news/politics/26/12/64496862/trump-javier-milei-and-nayib-bukele-rally-latin-american-allies-behind-warning-to-cuba-after-us-strikes-on-havana-refrain-from-escalating-violence",
+   "time": "09:20"
+  },
+  {
+   "id": "2026-12-30-trump-canada-auto-tariffs-jan1-no-order",
+   "date": "2026-12-30",
+   "t": [
+    "GM",
+    "F",
+    "STLA"
+   ],
+   "tag": "טראמפ",
+   "tone": "neg",
+   "title": "יומיים לפני המועד: טרם נחתם צו למכסים של 50% על רכב מקנדה",
+   "body": "טראמפ איים להכפיל ל-50% את המכסים על מכוניות, משאיות וחלקי חילוף מקנדה ב-1 בינואר, אך עד פרסום הדיווח לא חתם על צו נשיאותי, לפי CP24. שר הסחר של אונטריו ויק פדלי יבלה את רוב ינואר בארה״ב בפגישות עם מחוקקים, וראש הממשלה מארק קרני אמר שלא ימהר לחתום על הסכם גרוע; השר דומיניק לבלאן ונציג הסחר ג׳יימיסון גריר קיימו שיחות ״מעמיקות״ ונקבעו שיחות נוספות.",
+   "src": "CP24",
+   "url": "https://cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks",
+   "time": "02:26"
+  },
+  {
+   "id": "2026-12-30-white-house-49-equity-deals-30-7b",
+   "date": "2026-12-30",
+   "t": [
+    "INTC",
+    "GFS",
+    "USAR",
+    "MP"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "הבית הלבן: 49 עסקאות בשווי $30.7 מיליארד, כולל אחזקות מניות בחברות",
+   "body": "לפי The National, הבית הלבן הודיע על 49 עסקאות בשווי כולל של $30.7 מיליארד, בהן אחזקות הון ומימון אחר בחברות. Intel, שבה רכש הממשל 10% באוגוסט 2025 במחיר של $24.48 למניה, נסחרה ביום שלישי בכ-$58; USA Rare Earth ירדה יותר מ-40% מתחילת השנה ו-MP Materials ירדה 19%.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/30/trumps-government-backed-companies-deliver-mixed-results-as-share-prices-swing/",
+   "time": "10:55"
+  },
+  {
+   "id": "2026-12-30-china-soe-buybacks-ultra-long-bonds",
+   "date": "2026-12-30",
+   "t": [
+    "FXI",
+    "MCHI"
+   ],
+   "tag": "סין",
+   "tone": "neu",
+   "title": "סין תורה לחברות הממשלתיות להגביר רכישות עצמיות; הונפקה מנה ראשונה של אג״ח ל-2027",
+   "body": "לפי Xinhua, רשות הנכסים הממשלתיים של סין תנחה את החברות הממשלתיות הגדולות להגביר רכישות עצמיות והגדלת אחזקות. ועדת התכנון הודיעה היום על מנה ראשונה של 40 מיליארד יואן ($6 מיליארד) באג״ח ממשלתיות ארוכות במיוחד ל-2027, לתמיכה בתוכנית החלפת מוצרי הצריכה (Reuters).",
+   "src": "Reuters (Business Recorder)",
+   "url": "https://www.brecorder.com/news/40455990/china-stocks-slip-as-tech-shares-weigh-despite-buyback-guidance",
+   "time": "07:30"
+  },
+  {
+   "id": "2026-12-30-hong-kong-close-up-1pct-byd",
+   "date": "2026-12-30",
+   "t": [
+    "EWH",
+    "FXI"
+   ],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "הונג קונג ננעלה בעלייה של 1%; BYD זינקה 6.4% אחרי תוכנית ההחלפה ל-2027",
+   "body": "מדד האנג סנג עלה 1.01% ל-22,723.81 נקודות ומדד הטכנולוגיה עלה 0.37%, לפי Longbridge. BYD עלתה 6.37% אחרי שתוכנית סבסוד ההחלפה של 2027 תתמוך רק ברכבים חשמליים ותבטל את הסבסוד לגריטת רכבי דלק; מניות הספנות המשיכו לעלות.",
+   "src": "Longbridge",
+   "url": "https://longbridge.com/en/news/310053497",
+   "time": "10:10"
+  },
+  {
+   "id": "2026-12-30-europe-open-best-month-since-april",
+   "date": "2026-12-30",
+   "t": [
+    "VGK",
+    "SPY",
+    "QQQ"
+   ],
+   "tag": "אירופה",
+   "tone": "pos",
+   "title": "אירופה עולה ובדרך לחודש הטוב מאז אפריל; החוזים בארה״ב כמעט ללא שינוי",
+   "body": "ה-STOXX 600 עלה 0.2% ל-663.63 נקודות, בהובלת הבריאות והכימיה; Reckitt עלתה כ-2% אחרי שהודיעה שתשלם עד $425 מיליון ליישוב יותר מ-15 אלף תביעות בארה״ב על תרכובות מזון לתינוקות (Reuters). לפי JBizNews, ב-10:20 (שעון ישראל) החוזים על ה-S&P 500 והדאו היו כמעט ללא שינוי והחוזה על הנאסד״ק 100 עלה כ-0.2%.",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
+   "time": "10:07"
+  },
+  {
+   "id": "2026-12-30-brent-falls-1-5pct-88",
+   "date": "2026-12-30",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neg",
+   "title": "הנפט ממשיך לרדת: הברנט יורד כ-1.5% לכ-$88",
+   "body": "לפי JBizNews, ב-10:32 (שעון ישראל) ירד הברנט בכ-1.5% לכ-$88 לחבית. לפי HDFC Sky, הלחץ נובע מנתוני ה-API על עלייה של 8.5 מיליון חביות במלאי הנפט הגולמי בארה״ב, בעוד שלתקיפות החות׳ים על מתקני אנרגיה בסעודיה הייתה השפעה מוגבלת על המחיר.",
+   "src": "JBizNews",
+   "url": "https://jbiznews.com/european-stocks-open-higher-oil-falls-fed-minutes-december-30/",
+   "time": "10:32"
+  },
+  {
+   "id": "2026-12-30-fed-minutes-today-hike-odds-85",
+   "date": "2026-12-30",
+   "t": [
+    "TLT",
+    "SPY"
+   ],
+   "tag": "פד",
+   "tone": "neu",
+   "title": "היום ב-21:00: פרוטוקול הפד; השוק מתמחר 85% להעלאת ריבית בינואר",
+   "body": "פרוטוקול ישיבת דצמבר, שבה העלה הפד את הריבית לטווח של 4%–4.25%, יתפרסם ב-21:00 שעון ישראל. לפי CME FedWatch (דרך Reuters) השוק מגלם 85% להעלאה נוספת של רבע אחוז בינואר; תשואת ה-10 שנים עמדה בבוקר על כ-5.07% (JBizNews).",
+   "src": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
+   "time": "10:40"
+  },
+  {
+   "id": "2026-12-30-usar-close-up-5",
+   "date": "2026-12-30",
+   "t": [
+    "USAR"
+   ],
+   "tag": "מתכות נדירות",
+   "tone": "pos",
+   "k": "stock",
+   "title": "USA Rare Earth נסגרה בעלייה של 5%, כמחצית מהעלייה בשיא היום",
+   "body": "המניה נסגרה ב-$7.24, עלייה של 5.00%, אחרי שעלתה במהלך היום בכ-10%. לפי TechFlow ו-StockTitan, מניות המתכות הנדירות עלו על רקע ההימורים שסין תגביל יצוא בתגובה לחוק ייצוא השבבים; Critical Metals עלתה 19.09%.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "time": "23:15"
+  },
+  {
+   "id": "2026-12-30-stub-president-change-falls-8",
+   "date": "2026-12-30",
+   "t": [
+    "STUB"
+   ],
+   "tag": "מינויים",
+   "tone": "neg",
+   "title": "StubHub ירדה 8.3% לשפל אחרי שינוי בהנהלה",
+   "body": "המניה נסגרה ב-$4.22, ירידה של 8.26%. לפי Motley Fool, הדירקטוריון החליט שנאיאב איסלאם לא יכהן עוד כנשיא החל מ-30 בדצמבר וימשיך כמנהל המוצר הראשי; החברה לא נימקה. במקביל, סמנכ״לית הכספים קוני ג׳יימס תפרוש ב-4 בינואר ותוחלף במייקל נונן, סמנכ״ל הכספים של Tripadvisor.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/29/why-stubhub-stock-took-a-hit-on-tuesday/",
+   "time": "00:26",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-bsx-fda-early-alert-watchman-flx",
+   "date": "2026-12-30",
+   "t": [
+    "BSX"
+   ],
+   "tag": "רגולציה",
+   "tone": "neg",
+   "title": "ה-FDA: Boston Scientific מוציאה מהשוק סדרות של Watchman FLX",
+   "body": "לפי התראה מוקדמת של ה-FDA, Boston Scientific שלחה ב-17 בדצמבר מכתב הוצאה דחוף לסדרות מסוימות של מערכת ההחדרה של Watchman FLX, בגלל חשש שחלקיקים מהציפוי הפנימי של הצינורית יתנתקו ויגרמו לחסימה בכלי דם. השתל עצמו לא נפגע ולא דווח על פציעות או מוות. המניה נסגרה בירידה של 2.19% (נתוני המסחר באתר).",
+   "src": "FDA",
+   "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+   "time": "21:22",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-ibm-california-quantum-fast-grant",
+   "date": "2026-12-30",
+   "t": [
+    "IBM"
+   ],
+   "tag": "קוונטים",
+   "tone": "pos",
+   "title": "IBM תשתתף במענק הקוונטים של מדינת קליפורניה",
+   "body": "IBM הודיעה שקליפורניה העניקה מענק במסגרת תוכנית Quantum FAST ליוזמה משותפת של UCLA ו-USC בהשתתפותה, להכשרת סטודנטים בפיתוח תוכנה ואלגוריתמים למחשבים קוונטיים. המחשבים הקוונטיים של IBM בענן יהיו זמינים דרך USC ו-Lawrence Berkeley National Lab; סכום המענק לא פורסם.",
+   "src": "IBM",
+   "url": "https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem",
+   "time": "00:12",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-gl-skarjune-coo",
+   "date": "2026-12-30",
+   "t": [
+    "GL"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "Globe Life מינתה מנהלת תפעול ראשית",
+   "body": "לפי דיווח 8-K, דולורס סקרג׳ון (61), מנהלת האדמיניסטרציה הראשית מאז 2023, תכהן כמנהלת התפעול הראשית מ-1 בינואר 2027. החברה מסרה שאין למינוי הסדרי תגמול חדשים.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000320335/000032033526000244/gl-20261229.htm",
+   "time": "23:08",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-geo-meehan-president-coo",
+   "date": "2026-12-30",
+   "t": [
+    "GEO"
+   ],
+   "tag": "מינויים",
+   "tone": "neu",
+   "title": "GEO Group מינתה את דייוויד מיהן לנשיא ולמנהל התפעול",
+   "body": "מיהן, שהצטרף לחברה ב-2005 וכיהן מתחילת 2026 כסגן נשיא בכיר של GEO Care, ייכנס לתפקיד ב-1 בינואר 2027. בעבר עבד ב-Walt Disney וב-Accenture.",
+   "src": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20261227234344/en/The-GEO-Group-Appoints-David-Meehan-as-President-and-Chief-Operating-Officer",
+   "time": "23:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-vz-legacy-plans-price-hike-jan7",
+   "date": "2026-12-30",
+   "t": [
+    "VZ"
+   ],
+   "tag": "תקשורת",
+   "tone": "neu",
+   "title": "Verizon תעלה מחירים בתוכניות ותיקות מ-7 בינואר",
+   "body": "לפי Android Headlines, מנויי Get More ו-Play More Unlimited (גרסאות 3.0 ו-4.0) ו-One Unlimited for iPhone ישלמו $5 יותר לקו בחודש, ומנויי Above ו-Beyond Unlimited $1 יותר.",
+   "src": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/verizon-legacy-plan-price-increase.html",
+   "time": "23:33",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-ggg-q4-date-jan25",
+   "date": "2026-12-30",
+   "t": [
+    "GGG"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Graco תפרסם את דוח הרבעון הרביעי ב-25 בינואר",
+   "body": "החברה תפרסם את התוצאות אחרי סגירת המסחר ביום שני, 25 בינואר 2027.",
+   "src": "Graco (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/graco-inc-announces-fourth-quarter-221500778.html",
+   "time": "22:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-rli-q4-date-jan20",
+   "date": "2026-12-30",
+   "t": [
+    "RLI"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "RLI תפרסם את דוח הרבעון הרביעי ב-20 בינואר",
+   "body": "חברת הביטוח תפרסם את תוצאות הרבעון הרביעי של 2026 אחרי סגירת המסחר ביום רביעי, 20 בינואר 2027.",
+   "src": "RLI (Business Wire)",
+   "url": "https://finnhub.io/api/news?id=f6e136dbf0178b611c465df6e580caefd3a275a6957864764efd035a6c3c5ad6",
+   "time": "21:10",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-aci-q3-date-jan12",
+   "date": "2026-12-30",
+   "t": [
+    "ACI"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Albertsons תפרסם את דוח הרבעון השלישי ב-12 בינואר",
+   "body": "החברה תפרסם את תוצאות הרבעון השלישי של שנת הכספים 2026 אחרי סגירת המסחר ביום שלישי, 12 בינואר 2027, ותקיים שיחת ועידה באותו יום ב-17:00 שעון ניו יורק.",
+   "src": "StockTitan",
+   "url": "https://www.stocktitan.net/news/ACI/albertsons-companies-announces-third-quarter-fiscal-2026-earnings-cekp6x331w5i.html",
+   "time": "23:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-nov-q4-date-feb4",
+   "date": "2026-12-30",
+   "t": [
+    "NOV"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "NOV תפרסם את דוח הרבעון הרביעי ב-4 בפברואר",
+   "body": "יצרנית ציוד הקידוח תפרסם את תוצאות הרבעון הרביעי ושנת 2026 אחרי סגירת המסחר ביום חמישי, 4 בפברואר 2027, ושיחת הוועידה תתקיים למחרת.",
+   "src": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427954/0/en/nov-announces-fourth-quarter-and-full-year-2026-earnings-conference-call.html",
+   "time": "13:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-kex-q4-date-jan28",
+   "date": "2026-12-30",
+   "t": [
+    "KEX"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Kirby תפרסם את דוח הרבעון הרביעי ב-28 בינואר",
+   "body": "חברת הספנות הימית והפנימית תפרסם את התוצאות ביום חמישי, 28 בינואר 2027, ב-14:00 שעון ישראל, לפני פתיחת המסחר.",
+   "src": "Kirby",
+   "url": "https://investors.kirbycorp.com/news-releases/news-release-details/kirby-corporation-announces-date-2026-fourth-quarter-earnings",
+   "time": "00:30",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-aub-q4-call-jan21",
+   "date": "2026-12-30",
+   "t": [
+    "AUB"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Atlantic Union Bankshares תציג את תוצאות הרבעון הרביעי ב-21 בינואר",
+   "body": "לפי דיווח 8-K, הבנק יקיים את שיחת הוועידה על תוצאות הרבעון הרביעי ושנת 2026 ביום חמישי, 21 בינואר 2027, ב-16:00 שעון ישראל.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000883948/000088394826000097/aub-20261229.htm",
+   "time": "13:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-stla-samsung-sdi-starplus-812m",
+   "date": "2026-12-30",
+   "t": [
+    "STLA"
+   ],
+   "tag": "רכב",
+   "tone": "neu",
+   "title": "Samsung SDI תקנה את חלקה של Stellantis במיזם הסוללות StarPlus ב-$812 מיליון",
+   "body": "לפי Reuters, Samsung SDI תרכוש את 49% של Stellantis במיזם StarPlus Energy ותחזיק בו במלואו; ההשלמה צפויה ב-2027, בכפוף לאישורים. המפעל בקוקומו שבאינדיאנה נבנה לסוללות לרכב חשמלי והחל החודש לשלוח מערכות לאגירת אנרגיה. בפברואר רשמה Stellantis הוצאות של 22.2 מיליארד אירו בצמצום תוכניות הרכב החשמלי.",
+   "src": "Reuters (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/articles/samsung-sdi-full-control-us-081207511.html",
+   "time": "10:12",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-dlr-goodman-venture-nextdc",
+   "date": "2026-12-30",
+   "t": [
+    "DLR"
+   ],
+   "tag": "מרכזי נתונים",
+   "tone": "neu",
+   "title": "המיזם של Digital Realty ו-Goodman ״מאוכזב״ מתגובת NEXTDC",
+   "body": "לפי Reuters, המיזם Ackland של Goodman ו-Digital Realty ביקש שני מושבים בדירקטוריון של חברת מרכזי הנתונים האוסטרלית NEXTDC והגדלת אחזקה בעסקת נכסים תמורת מניות, ו-NEXTDC דחתה את ההצעות. בסידני ירדה Goodman עד 1.4% ו-NEXTDC עד 1.9%.",
+   "src": "Reuters (WTVB)",
+   "url": "https://wtvbam.com/2026/12/29/goodman-digital-realty-venture-disappointed-by-nextdc-response-to-board-asset-proposals/",
+   "time": "02:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-kbr-trinzic-spinoff-jan4",
+   "date": "2026-12-30",
+   "t": [
+    "KBR"
+   ],
+   "tag": "ספין-אוף",
+   "tone": "neu",
+   "title": "KBR תשלים את פיצול Trinzic ב-4 בינואר",
+   "body": "לפי דיווח 8-K, KBR תחלק 80.1% ממניות Trinzic (מגזר Mission Technology Solutions) לבעלי המניות, מניה אחת לכל שתי מניות KBR, לפני הפתיחה ב-4 בינואר, ותשמור 19.9%. Trinzic נסחרת על בסיס ״כשתונפק״ מ-29 בדצמבר ותיסחר תחת TZIC.",
+   "src": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001357615/000114036126048343/ef20087755_8k.htm",
+   "time": "11:00",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-bili-falls-5-china-adrs",
+   "date": "2026-12-30",
+   "t": [
+    "BILI"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "Bilibili ירדה יותר מ-5% עם מניות סין בניו יורק",
+   "body": "לפי TechFlow, מדד Nasdaq Golden Dragon China ירד 3.79% ביום שלישי; Bilibili ו-VNET ירדו יותר מ-5%, JD.com ו-Baidu יותר מ-2%. לא צוינה סיבה ספציפית לחברות.",
+   "src": "TechFlow",
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
+   "time": "03:14",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-wdc-falls-memory-prices",
+   "date": "2026-12-30",
+   "t": [
+    "WDC"
+   ],
+   "tag": "זיכרון",
+   "tone": "neg",
+   "title": "Western Digital ירדה 2.1% עם מניות האחסון",
+   "body": "לפי TechFlow, מניות האחסון ירדו ביום שלישי על רקע החשש מהאטה בעליית מחירי הזיכרון: Western Digital ירדה 2.12%, SanDisk ב-1.35% ו-Seagate ב-0.62%.",
+   "src": "TechFlow",
+   "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8",
+   "time": "03:14",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-apo-slok-ai-compute-quintuple",
+   "date": "2026-12-30",
+   "t": [
+    "APO"
+   ],
+   "tag": "AI",
+   "tone": "neu",
+   "title": "הכלכלן של Apollo: כוח המחשוב ל-AI בארה״ב יגדל פי חמישה עד 2028",
+   "body": "לפי טורסטן סלוק, הכלכלן הראשי של Apollo, בהסתמך על נתוני Epoch AI, המחשוב המצטבר במרכזי הנתונים הגדולים בארה״ב צפוי לעלות מכ-13 מיליון ל-74 מיליון ״שנות H100״ עד 2028, והקיבולת המותקנת מכ-17 מיליון ל-58 מיליון יחידות שוות-ערך ל-H100.",
+   "src": "Apollo",
+   "url": "https://apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-30-gfs-gov-stake-year",
+   "date": "2026-12-30",
+   "t": [
+    "GFS"
+   ],
+   "tag": "שבבים",
+   "tone": "neu",
+   "title": "GlobalFoundries: מניה של כ-$39 לעומת שיא של $92.53 במאי",
+   "body": "לפי The National, מניית GlobalFoundries, שבה רכש הממשל האמריקאי השנה אחזקת מיעוט, נסחרת בכ-$39 אחרי שיא של $92.53 במאי, ועדיין עולה יותר מ-5% מתחילת השנה.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/30/trumps-government-backed-companies-deliver-mixed-results-as-share-prices-swing/",
+   "time": "10:55",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-30-yen-spike-intervention",
    "date": "2026-12-30",
    "t": [
