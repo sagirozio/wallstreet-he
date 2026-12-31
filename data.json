@@ -139337,6 +139337,36 @@
  },
  "news": [
   {
+   "id": "2026-12-30-china-up-hk-down-nye",
+   "date": "2026-12-30",
+   "t": [
+    "FXI",
+    "EWH"
+   ],
+   "tag": "אסיה",
+   "tone": "neu",
+   "title": "סין עולה, הונג קונג יורדת ביום המסחר האחרון של השנה; החוזים בירידה קלה",
+   "body": "מדד שנג׳ן עלה 0.9% ומדד שנגחאי 0.3%, ואילו ה-Hang Seng ירד 0.2%; הבורסות ביפן ובדרום קוריאה סגורות. החוזים על ה-S&P 500 והנאסד״ק ירדו 0.1% והחוזים על הדאו 0.2%.",
+   "src": "Sweden Herald",
+   "url": "https://swedenherald.com/article/asian-markets-mixed-on-new-years-eve-as-chinese-stocks-rise-and-hang-seng-falls",
+   "time": "05:27"
+  },
+  {
+   "id": "2026-12-30-bitcoin-51k-month-high",
+   "date": "2026-12-30",
+   "t": [
+    "COIN",
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "pos",
+   "title": "הביטקוין קופץ מעל $51,000, לשיא של חודש",
+   "body": "לפי Bloomberg הביטקוין עלה 5.5% ל-$51,509 והאת׳ר 5.6% ל-$1,654, למרות פרוטוקול הפד. לפי HK MoneyClub העלייה התוך-יומית הגיעה ליותר מ-7%, לרמה הגבוהה ביותר מאז 3 בדצמבר, אך המטבע עדיין בירידה של יותר מ-40% מתחילת השנה.",
+   "src": "Bloomberg (swissinfo), HK MoneyClub",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-drop-in-thin-trading,-oil-advances:-markets-wrap/92616744",
+   "time": "04:05"
+  },
+  {
    "id": "2026-12-30-trump-iran-strikes-oil",
    "date": "2026-12-30",
    "t": [
