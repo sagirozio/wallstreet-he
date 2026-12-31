@@ -40,6 +40,22 @@ def _rs_score(c, i):
     return 0.4 * q + 0.2 * h + 0.2 * (h + y) / 2 + 0.2 * y
 
 
+def atr_mult(o, a=14, m=50):
+    """Stretch above the average in units of the stock's daily range ("ATR% multiple from the 50-MA"), at the last close:
+    (close / SMA50 - 1) / (ATR14 / close), ATR Wilder's. The same count as the chart's option (ocAxVals in src/chart.js). None without enough bars."""
+    h, l, c = o["h"], o["l"], o["c"]; n = len(c)
+    if n < max(a, m) + 1 or c[-1] <= 0: return None
+    atr = ts = 0.0
+    for i in range(n):
+        tr = h[i] - l[i] if i == 0 else max(h[i] - l[i], abs(h[i] - c[i - 1]), abs(l[i] - c[i - 1]))
+        if i < a:
+            ts += tr
+            if i == a - 1: atr = ts / a
+        else: atr = (atr * (a - 1) + tr) / a
+    ma = sum(c[-m:]) / m
+    return round((c[-1] / ma - 1) / (atr / c[-1]), 1) if atr > 0 and ma > 0 else None
+
+
 def report_days(C):
     """of(t, D) -> (rd, pre): rd = the sessions that traded on a report of stock t; pre(i) = session i is the session before one."""
     ed = (_load("earndates.json", {}).get("d") or {})
@@ -208,7 +224,7 @@ def build(C):
         t = max(mem, key=lambda x: (RS[x], dist[x] or -999)); sg = sales(t)
         v = sorted(RS[x] for x in mem); m = len(v) // 2
         med = v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2          # the industry's strength: the median RS rating of its stocks
-        rows.append([ind, t, RS[t], dist[t], sg[0] if sg else None, len(mem), round(med)])
+        rows.append([ind, t, RS[t], dist[t], sg[0] if sg else None, len(mem), round(med), atr_mult(C[t])])   # 8th: the leader's ATR multiple from its 50-day average
     rows.sort(key=lambda r: (-r[6], -r[2], -(r[3] or -999)))        # the strongest industry first
     L["ind"] = rows[:40]
 
@@ -248,7 +264,7 @@ def build(C):
         c = C[t]["c"]; n = len(c); g = gmed.get(ind_of[t])
         if g is None or g < cut or pr[t] < 90 or dist[t] is None or dist[t] < -15: continue
         m50 = sma(c, 50, n); m200 = sma(c, 200, n)
-        if c[-1] > m50 > m200 > sma(c, 200, n - 20): rows.append([t, ind_of[t], round(g), RS.get(t), dist[t], round(capn(caps[t]) / 1e9, 1)])
+        if c[-1] > m50 > m200 > sma(c, 200, n - 20): rows.append([t, ind_of[t], round(g), RS.get(t), dist[t], round(capn(caps[t]) / 1e9, 1), atr_mult(C[t])])   # 7th: ATR multiple from the 50-day average
     L["mkt"] = rows
 
     return {"asOf": last, "n": len(uni), "L": L}
