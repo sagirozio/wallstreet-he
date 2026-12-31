@@ -2455,6 +2455,7 @@ document.addEventListener('input',e=>{ const ds=e.target.dataset; if(!ds) return
   if(ds.ocso!=null||ds.ocscin!=null){ const box=ocBox(e.target), d=box&&(OCDR[box._t]||[]).find(x=>x.id===box._sel); if(!d) return;
     if(ds.ocso!=null){ d.o=+e.target.value; const v=e.target.parentElement.querySelector('.pov'); if(v) v.textContent=d.o+'%'; } else { d.c=e.target.value; box._lock=1; }
     ocDraw(box); return; }
+  if(ds.ocax){ const ax=OCPREF.ax, k=ds.ocax; if(k==='on') ax.on=e.target.checked?1:0; else { const v=k==='x'?Math.round(+e.target.value*2)/2:Math.round(+e.target.value), R={m:[2,300],a:[2,100],x:[1,30]}[k]; if(!R||!(v>=R[0]&&v<=R[1])) return; ax[k]=v; } ocPrefSave(); ocEach(ocDraw); return; }
   if(ds.ocvm){ const vm=OCPREF.vma, k=ds.ocvm; if(k==='on'){ vm.on=e.target.checked?1:0; if(vm.on&&!OCPREF.v){ OCPREF.v=1; document.querySelectorAll('.ocbox [data-oc="v"]').forEach(i=>{ i.checked=true; }); } } else if(k==='c') vm.c=e.target.value; else { const v=Math.round(+e.target.value); if(!(v>=2&&v<=300)) return; vm.n=v; } ocPrefSave(); ocEach(ocDraw); return; }
   const k=ds.ocm; if(!k) return; const row=e.target.closest('.mar'), m=OCMA[+row.dataset.i]; if(!m) return;
   if(k==='on') m.on=e.target.checked?1:0; else if(k==='c') m.c=e.target.value; else if(k==='u'||k==='k') m[k]=e.target.value; else if(k==='n'){ const v=Math.round(+e.target.value); if(!(v>=2&&v<=700)) return; m.n=v; }

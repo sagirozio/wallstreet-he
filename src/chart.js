@@ -33,7 +33,7 @@ const ocMaSave=()=>{ try{ localStorage.setItem('ocMA',JSON.stringify(OCMA)); }ca
 const OC_LOOK={dh:1,nm:1,eg:1,pm:1,bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:''};
 /* lg = logarithmic price scale; mg = strong magnet (a drawing point always takes the bar's nearest open / high / low / close); vx = highlight unusual volume (2x the 50-bar average or more); cmp = the symbol compared on the chart ('' = none) */
 const OC_CMC='#c084fc', OCBAD={}, OCEQ={};
-let OCPREF=(()=>{ const d={v:1,ty:'c',tf:'D',n:0,lg:0,mg:0,vx:1,cmp:'',vma:{on:0,n:50,c:'#f5b942'},...OC_LOOK};   /* the look of the chart, see OC_LOOK */ try{ const p=Object.assign(d,JSON.parse(localStorage.getItem('ocPref')||'{}')); p.vma=Object.assign({on:0,n:50,c:'#f5b942'},p.vma||{}); if(!OC_TF[p.tf]) p.tf='D'; return p; }catch(e){ return d; } })();
+let OCPREF=(()=>{ const d={v:1,ty:'c',tf:'D',n:0,lg:0,mg:0,vx:1,cmp:'',vma:{on:0,n:50,c:'#f5b942'},ax:{on:0,a:14,m:50,x:10},...OC_LOOK};   /* the look of the chart, see OC_LOOK */ try{ const p=Object.assign(d,JSON.parse(localStorage.getItem('ocPref')||'{}')); p.vma=Object.assign({on:0,n:50,c:'#f5b942'},p.vma||{}); if(!OC_TF[p.tf]) p.tf='D'; return p; }catch(e){ return d; } })();
 let ocPrefT=0; const ocPrefFlush=()=>{ clearTimeout(ocPrefT); ocPrefT=0; try{ localStorage.setItem('ocPref',JSON.stringify(OCPREF)); }catch(e){} try{ ocSyPrefCh(); }catch(e){} }, ocPrefSave=()=>{ clearTimeout(ocPrefT); ocPrefT=setTimeout(ocPrefFlush,250); };
 window.addEventListener('pagehide',()=>{ if(ocPrefT) ocPrefFlush(); });
 /* drawings per symbol: {id, k:'t' trend line | 'h' horizontal line, a:{d,x,p}, b:{d,x,p}, c, ext, al:{on,dir,ct,hit}}.
@@ -65,7 +65,7 @@ function ocSyncPush(){ clearTimeout(ocSyT); ocSyT=setTimeout(()=>{ const u=windo
 function ocSyncIn(){ const u=window.CLK&&CLK.user; if(!u) return; let ch=0, need=0; try{ const R=(u.unsafeMetadata||{}).chart;
     if(!R||R.v!==1||typeof R.d!=='object'){ if(Object.keys(OCDR).length||+localStorage.getItem('ocPT')) ocSyncPush(); return; }
     const lpt=+localStorage.getItem('ocPT')||0, rpt=+R.pt||0;
-    if(rpt>lpt&&R.p&&typeof R.p==='object'){ const keep={n:OCPREF.n,tf:OCPREF.tf,sp:OCPREF.sp}; Object.assign(OCPREF,R.p,keep); OCPREF.vma=Object.assign({on:0,n:50,c:'#f5b942'},OCPREF.vma||{});
+    if(rpt>lpt&&R.p&&typeof R.p==='object'){ const keep={n:OCPREF.n,tf:OCPREF.tf,sp:OCPREF.sp}; Object.assign(OCPREF,R.p,keep); OCPREF.vma=Object.assign({on:0,n:50,c:'#f5b942'},OCPREF.vma||{}); OCPREF.ax=Object.assign({on:0,a:14,m:50,x:10},OCPREF.ax||{});
       if(Array.isArray(R.ma)) OCMA=R.ma.filter(m=>m&&m.n>=2).slice(0,12).map(m=>({n:Math.round(+m.n),c:/^#[0-9a-f]{6}$/i.test(m.c)?m.c:'#58a6ff',o:Math.max(10,Math.min(100,+m.o||100)),w:Math.max(.5,Math.min(5,+m.w||1.5)),on:m.on?1:0,u:['D','W','M'].includes(m.u)?m.u:'D',k:m.k==='e'?'e':'s'}));
       localStorage.setItem('ocPref',JSON.stringify(OCPREF)); localStorage.setItem('ocMA',JSON.stringify(OCMA)); localStorage.setItem('ocPT',String(rpt)); OCSJ=JSON.stringify([ocSyPrefs(),OCMA]); ch=2; }
     else if(lpt>rpt) need=1;
@@ -135,6 +135,15 @@ function ocMaOf(A,n,kind){ const M=A._ma||(A._ma={}), key=(kind||'s')+n; if(M[ke
   return M[key]=r; }
 function ocMaVals(t,m,B){ const C=B._mv||(B._mv={}), k=(m.u||'D')+(m.k||'s')+m.n; if(C[k]) return C[k]; const U=B.length&&B[0].tm&&!(m.u&&m.u!=='D')?B:ocAgg(ocData(t),m.u||'D'), v=ocMaOf(U,m.n,m.k); if(U===B) return C[k]=v;   /* on the hourly chart an average counts hours (MA50 = 50 hours), like the bars on screen: a daily MA200 sits far from the price and squeezes the scale */
   const r=new Array(B.length).fill(null); let j=-1; for(let i=0;i<B.length;i++){ while(j+1<U.length&&U[j+1].d<=B[i].d) j++; if(j>=0) r[i]=v[j]; } return C[k]=r; }
+/* stretch above the average, in units of the stock's own daily range ("ATR% multiple from the 50-MA"): A = ATR / close, B = close / SMA - 1, the multiple = B / A.
+   ATR is Wilder's (the first value a plain average of the true ranges, then smoothed), as charting packages count it. Returns per bar [multiple, B %, A %, the multiple at the bar's high] or null.
+   The dot marks a bar whose HIGH reached the threshold (checked against the TradingView script on IRWD, 2.12.2026: 9.64 at the close, 11.06 at the high, and it is marked there) */
+function ocAxVals(A,a,m){ const C=A._ax||(A._ax={}), k=a+'.'+m; if(C[k]) return C[k]; const r=new Array(A.length).fill(null); let atr=null, ts=0, s=0;
+  for(let i=0;i<A.length;i++){ const x=A[i], pc=i?A[i-1].c:null, tr=pc==null?x.h-x.l:Math.max(x.h-x.l,Math.abs(x.h-pc),Math.abs(x.l-pc));
+    if(i<a){ ts+=tr; if(i===a-1) atr=ts/a; } else atr=(atr*(a-1)+tr)/a;
+    s+=x.c; if(i>=m) s-=A[i-m].c;
+    if(atr>0&&i>=m-1&&x.c>0){ const ma=s/m, B=(x.c/ma-1)*100, P=atr/x.c*100; r[i]=[B/P,B,P,(x.h/ma-1)*100/P]; } }
+  return C[k]=r; }
 function ocVma(A,n){ const M=A._vm||(A._vm={}); if(M[n]) return M[n]; const r=new Array(A.length).fill(null), q=[]; let s=0;   /* a bar without volume (today's live candle) keeps the last value */
   for(let i=0;i<A.length;i++){ const v=A[i].v; if(!v){ r[i]=i?r[i-1]:null; continue; } q.push(v); s+=v; if(q.length>n) s-=q.shift(); if(q.length>=n) r[i]=s/n; } return M[n]=r; }
 const ocMaL=m=>(m.k==='e'?'E':'')+m.n+(m.u&&m.u!=='D'?m.u:'');
@@ -143,7 +152,8 @@ function ocMaPanel(box){ const el=box.querySelector('.ocMaP'); if(!el) return; c
   el.innerHTML=`<div class="mah"><b>ממוצעים נעים</b><span class="mhs">על מחירי הסגירה · נשמר בדפדפן הזה</span><button data-ocmset class="mx" aria-label="סגירה">×</button></div><div class="mhd"><span></span><span>צבע</span><span>תקופה</span><span>סוג</span><span>נר</span><span>שקיפות</span><span>עובי</span><span></span></div>`+
     (OCMA.length?OCMA.map((m,i)=>`<div class="mar" data-i="${i}"><input type="checkbox" data-ocm="on"${m.on?' checked':''} aria-label="הצגה"><input type="color" data-ocm="c" value="${m.c}" aria-label="צבע"><input type="number" data-ocm="n" min="2" max="700" step="1" value="${m.n}" inputmode="numeric" aria-label="תקופה">${sel('k',m.k||'s',[['s','SMA'],['e','EMA']])}${sel('u',m.u||'D',[['D','יומי'],['W','שבועי'],['M','חודשי']])}<span class="mapc"><input type="number" data-ocm="o" min="5" max="100" step="5" value="${m.o}" inputmode="numeric" aria-label="שקיפות באחוזים"><i>%</i></span><input type="number" data-ocm="w" min="0.5" max="8" step="0.5" value="${m.w}" inputmode="decimal" aria-label="עובי הקו"><button data-ocmdel title="מחיקה" aria-label="מחיקת ממוצע ${ocMaL(m)}">×</button></div>`).join(''):'<div class="mar mnone">אין ממוצעים.</div>')+
     `<div class="maf">${OCMA.length<12?'<button data-ocmadd>+ הוסף ממוצע</button>':'<span>עד 12 ממוצעים</span>'}${OCMA.length>1?'<button data-ocmtone title="צובע את כל הממוצעים בגוונים של כחול: הקצר בהיר, הארוך כהה">גוון אחד לכולם</button>':''}</div>`+
-    `<div class="mvr"><label><input type="checkbox" data-ocvm="on"${vm.on?' checked':''}> ממוצע נע לנפח</label><input type="number" data-ocvm="n" min="2" max="300" step="1" value="${vm.n}" inputmode="numeric" aria-label="תקופת ממוצע הנפח"><input type="color" data-ocvm="c" value="${vm.c}" aria-label="צבע ממוצע הנפח"></div>`; }
+    `<div class="mvr"><label><input type="checkbox" data-ocvm="on"${vm.on?' checked':''}> ממוצע נע לנפח</label><input type="number" data-ocvm="n" min="2" max="300" step="1" value="${vm.n}" inputmode="numeric" aria-label="תקופת ממוצע הנפח"><input type="color" data-ocvm="c" value="${vm.c}" aria-label="צבע ממוצע הנפח"></div>`+
+    `<div class="mvr mxa"><label title="המרחק של המחיר מהממוצע, מחולק בתנודה היומית הרגילה של המניה (ATR באחוזים). נקודה מעל כל נר שעבר את הסף, ושלושת המספרים של הנר האחרון בפינת הגרף"><input type="checkbox" data-ocax="on"${OCPREF.ax.on?' checked':''}> מתיחה מהממוצע (ATR)</label><span class="mxl">ממוצע</span><input type="number" data-ocax="m" min="2" max="300" step="1" value="${OCPREF.ax.m}" inputmode="numeric" aria-label="תקופת הממוצע"><span class="mxl">ATR</span><input type="number" data-ocax="a" min="2" max="100" step="1" value="${OCPREF.ax.a}" inputmode="numeric" aria-label="תקופת ה-ATR"><span class="mxl">סף</span><input type="number" data-ocax="x" min="1" max="30" step="0.5" value="${OCPREF.ax.x}" inputmode="decimal" aria-label="מכפיל ה-ATR שמעליו מסומנת נקודה"></div>`; }
 /* the figures line above the chart: market cap, ADR, RS, distance from the 52-week high (stocks only) */
 function ocFx(t){ let s; try{ s=stockIndex()[t]; }catch(e){} if(!s||!s.r) return ''; const r=s.r, P=[]; if(s.cap) P.push(['Mkt cap','$'+s.cap]); if(r.adr!=null) P.push(['ADR',r.adr.toFixed(1)+'%']); if(r.rs!=null) P.push(['RS',r.rs]);
   if(r.hi!=null) P.push(['Off high<small class="ocfw">52W</small>',r.hi.toFixed(0)+'%']); return P.map(([k,v])=>`<span>${k} <b>${esc(String(v))}</b></span>`).join(''); }
@@ -712,6 +722,9 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
       if(up){ wu+=w2; pu+=b2; } else { wd+=w2; pd+=b2; } } });
   if(line) V.forEach(x=>{ lp1+=(lp1?'L':'M')+R(X(x.k))+' '+R(Y(x.c)); });
   if(vu) o+=`<path d="${vu}" fill="${UP}" opacity=".4"${CE}/>`; if(vd) o+=`<path d="${vd}" fill="${DN}" opacity=".4"${CE}/>`; if(vuh) o+=`<path class="vx" d="${vuh}" fill="${UP}" opacity=".95"${CE}/>`; if(vdh) o+=`<path class="vx" d="${vdh}" fill="${DN}" opacity=".95"${CE}/>`;
+  { const ax=OCPREF.ax; if(ax&&ax.on&&!line){ const av=ocAxVals(A,ax.a,ax.m); let dd='';   /* a dot over every bar whose high was at least `x` ATRs above its average */
+      V.forEach(x=>{ const v=av[x.a]; if(v&&v[3]>=ax.x&&x.k>=0&&x.k<=nn-1) dd+=`<circle cx="${R(X(x.k))}" cy="${R(Math.max(pt+4,Y(x.h)-7))}" r="${cw<5?1.6:2.4}"/>`; });
+      if(dd) o+=`<g class="ocax" fill="#f5b942">${dd}</g>`; } }
   if(vm){ let d=''; V.forEach(x=>{ const v=vm[x.a]; if(v!=null) d+=(d?'L':'M')+R(X(x.k))+' '+R(H-pb-v*m/mv*vh); }); if(d) o+=`<path d="${d}" fill="none" stroke="${OCPREF.vma.c}" stroke-width="1.3" stroke-linejoin="round"/>`; }
   if(line) o+=`<path d="${lp1}" fill="none" stroke="${/^#[0-9a-f]{6}$/i.test(OCPREF.lc||'')?OCPREF.lc:INK}" stroke-width="${Math.max(.5,Math.min(8,+OCPREF.lw||1.7))}" stroke-linejoin="round" stroke-linecap="round"/>`;
   else if(ohlc){ const bwid=F(OW/DPR), hx=c=>/^#[0-9a-f]{6}$/i.test(c||''), BU=hx(OCPREF.bu)?OCPREF.bu:UP, BDC=hx(OCPREF.bd)?OCPREF.bd:DN; if(wu) o+=`<path class="cu" d="${wu}" fill="none" stroke="${BU}" stroke-width="${bwid}"${CE}/>`; if(wd) o+=`<path class="cd" d="${wd}" fill="none" stroke="${BDC}" stroke-width="${bwid}"${CE}/>`; }
@@ -794,6 +807,9 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
     else if(box._tool==='q'||box._tool==='g'){ const xc=Xi(p.cur.i), yc=Y(p.cur.p); o+=`<rect x="${R(Math.min(xa,xc))}" y="${R(Math.min(ya,yc))}" width="${R(Math.abs(xc-xa))}" height="${R(Math.abs(yc-ya))}" fill="${OC_DRC[0]}" fill-opacity=".14" stroke="${OC_DRC[0]}" stroke-width="1.2"/>`+hdl(xa,ya,OC_DRC[0]); }
     else o+=`<line x1="${R(xa)}" y1="${R(ya)}" x2="${R(box._tool==='r'?xa:Xi(p.cur.i))}" y2="${R(Y(p.cur.p))}" stroke="${OC_DRC[0]}" stroke-width="1.6"/>`+hdl(xa,ya,OC_DRC[0]); }
   o+='</g>';
+  { const ax=OCPREF.ax; if(ax&&ax.on){ const v=ocAxVals(A,ax.a,ax.m)[V[V.length-1].a];   /* the three figures of the last bar on screen; red once the multiple reaches the threshold */
+      if(v){ const hot=v[0]>=ax.x, c=hot?DN:TX, hl=`paint-order="stroke" stroke="${BG||(dark?'#0c0d10':'#fff')}" stroke-width="3"`, rows=[['ATR× from MA'+ax.m,v[0].toFixed(2)],['From MA'+ax.m,(v[1]>0?'+':'')+v[1].toFixed(1)+'%'],['ATR',v[2].toFixed(2)+'%']];
+        o+=`<g class="ocaxt" font-size="${sm?10:11}" text-anchor="end">`+rows.map((r,i)=>`<text x="${W-pr-8}" y="${R(pt+ph-8-(rows.length-1-i)*(sm?13:15))}" fill="${i?TX:c}" ${hl}>${r[0]} <tspan font-weight="700" fill="${i?INK:hot?DN:INK}">${r[1]}</tspan></text>`).join('')+'</g>'; } } }
   const ly=SN(Y(lp),oy,N1), lc=lup?UP:DN, lin=lp>=lo&&lp<=hi;   /* the latest price stays on the axis even when the chart is panned away; hidden when outside the visible price range */
   if(lin) o+=`<line x1="${pl}" x2="${W-pr}" y1="${F(ly)}" y2="${F(ly)}" stroke="${lc}" stroke-width="${F(N1/DPR)}" stroke-dasharray="4 4"${CE}/>`;
   o+=tags;
