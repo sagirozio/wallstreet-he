@@ -139337,6 +139337,36 @@
  },
  "news": [
   {
+   "id": "2026-12-30-asia-open-oil-up",
+   "date": "2026-12-30",
+   "t": [
+    "EWA",
+    "USO"
+   ],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "אוסטרליה פותחת בירידה של 0.8%; הנפט עולה 1.2% במסחר באסיה",
+   "body": "לפי Bloomberg מדד ה-ASX 200 האוסטרלי ירד 0.8% במסחר מקוצר ומדד MSCI אסיה-פסיפיק ירד 0.1%, בעוד הבורסות ביפן ובקוריאה סגורות. חוזי ה-S&P 500 ירדו 0.1%, תשואת ה-10 שנים עלתה בנקודת בסיס ל-5.07%, ה-WTI עלה 1.2% ל-$77.27 לחבית והביטקוין עלה 2.3% לכ-$49,950. לפי הדיווח, פרוטוקול הפד והחשש מתגובה סינית לחוק השבבים מכבידים על המשקיעים.",
+   "src": "Bloomberg via swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744",
+   "time": "02:16"
+  },
+  {
+   "id": "2026-12-30-cai-sp600",
+   "date": "2026-12-30",
+   "k": "stock",
+   "t": [
+    "CAI"
+   ],
+   "tag": "מדדים",
+   "tone": "pos",
+   "title": "Caris Life Sciences עולה כ-7% במסחר המאוחר לפני ההצטרפות ל-S&P SmallCap 600",
+   "body": "לפי Stocktwits, Caris תחליף את NCR Atleos, שנרכשת על ידי Brink's, במדד S&P SmallCap 600 לפני הפתיחה ב-5 בינואר 2027. המניה נסגרה בירידה של 0.4% ועלתה לכ-7% אחרי הסגירה; מתחילת השנה היא ירדה כ-39%.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/cai-stock-gains-after-hours-on-s-and-p-small-cap-600-inclusion-while-pzza-stock-slips-on-ouster/cN3GFFjRaX5",
+   "time": "02:04"
+  },
+  {
    "id": "2026-12-30-futures-flat-nye",
    "date": "2026-12-30",
    "t": [
