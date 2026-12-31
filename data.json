@@ -139438,6 +139438,50 @@
  },
  "news": [
   {
+   "id": "2026-12-31-trump-china-cars-2042",
+   "date": "2026-12-31",
+   "t": [
+    "GM"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ חתם על חוק שאוסר מכוניות סיניות בארה״ב לפחות עד 2042",
+   "body": "לפי Reuters, נשיא ארה״ב חתם על חקיקה שמונעת ממכוניות מתוצרת סין להיכנס לשוק האמריקאי לפחות עד 2042, ומשרד המסחר רשאי להאריך את האיסור ללא הגבלה; האיסור על משאיות ואוטובוסים כבדים מסין הוארך עד 2032. לפי הדיווח General Motors תומכת בחוק, ו-Mercedes-Benz פטורה בזכות שינוי בסף הבעלות הסינית.",
+   "src": "Reuters (דרך Entrepreneur)",
+   "url": "https://apac.entrepreneur.com/business-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042",
+   "time": "11:02"
+  },
+  {
+   "id": "2026-12-31-rbrk-premarket",
+   "date": "2026-12-31",
+   "k": "stock",
+   "t": [
+    "RBRK"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "Rubrik עולה כ-5.3% במסחר המקדים, אחרי זינוק של 10% אתמול",
+   "body": "לפי Investing.com, המניה עלתה לשיא של $173.40 כשמשקיעים קונים מניות הגנת מידע אחרי אירועי האבטחה ב-Google וב-Anthropic; Wedbush מנתה את Rubrik בין שלוש חברות הסייבר שממוקמות הכי טוב מול איומי AI.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-surging-today-93CH-5108546",
+   "time": "11:53"
+  },
+  {
+   "id": "2026-12-31-crwd-premarket",
+   "date": "2026-12-31",
+   "k": "stock",
+   "t": [
+    "CRWD"
+   ],
+   "tag": "סייבר",
+   "tone": "pos",
+   "title": "CrowdStrike עולה כ-3.1% במסחר המקדים עם המשך גל הסייבר",
+   "body": "לפי Investing.com, מניות הסייבר ממשיכות לעלות אחרי שגוגל דיווחה שקוד של מודלי Gemini נגנב ב-24–25 בדצמבר; במסחר המקדים Okta עולה כ-3.1%, Cloudflare כ-2.9% ו-Palo Alto Networks כ-2.6%.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
+   "time": "11:37"
+  },
+  {
    "id": "2026-12-31-trekor-copper-tariff",
    "date": "2026-12-31",
    "k": "stock",
