@@ -139438,259 +139438,31 @@
  },
  "news": [
   {
-   "id": "2026-12-30-california-ab1709-ruling",
-   "date": "2026-12-30",
-   "t": [
-    "GOOGL",
-    "META"
-   ],
-   "tag": "משפטי",
-   "tone": "neg",
-   "title": "שופט פדרלי דחה את בקשת Google, Meta ו-TikTok לחסום את חוק הרשתות לבני נוער בקליפורניה",
-   "body": "לפי Reuters, השופט אדוארד דבילה מסן חוזה קבע בהחלטה של 61 עמודים שהחברות לא צפויות להוכיח שחוק AB 1709 מפר את התיקון הראשון לחוקה או את סעיף 230. החוק, שנכנס לתוקף ב-1 בינואר, אוסר להציע למשתמשים מתחת לגיל 16 תכונות כמו המלצות מותאמות אישית והפעלה אוטומטית של סרטונים. דובר של Google ו-YouTube אמר שהן יערערו.",
-   "src": "Reuters",
-   "url": "https://whbl.com/2026/12/30/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/",
-   "time": "23:56"
-  },
-  {
-   "id": "2026-12-31-reuters-weakest-year-since-2022",
+   "id": "2026-12-31-trump-death-bets-act",
    "date": "2026-12-31",
-   "t": [
-    "SPY",
-    "NVDA",
-    "FTNT"
-   ],
-   "tag": "שוק",
+   "t": [],
+   "tag": "טראמפ",
    "tone": "neu",
-   "title": "Reuters: וול סטריט בדרך לשנה החלשה מאז 2022; מדד השבבים עלה כ-34%",
-   "body": "ה-S&P 500 עולה כ-7% ב-2026 ומדד השבבים של פילדלפיה כ-34%. Fortinet, עם עלייה של כ-170%, היא המניה השנייה בביצועיה במדד, ושווי Nvidia ירד לקצת יותר מ-$3.2 טריליון, מיותר מ-$5 טריליון בשיא. ה-S&P 500 בדרך לירידה בכל אחד מהחודשים ספטמבר עד דצמבר, לראשונה מאז הקמתו ב-1957.",
-   "src": "Reuters",
-   "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-   "time": "13:45"
+   "title": "טראמפ חתם על חוק שאוסר חוזי הימור על מלחמה, טרור ומוות בבורסות הפיקוח של ה-CFTC",
+   "body": "לפי הודעת הסנאטור Adam Schiff, טראמפ חתם ב-30 בדצמבר על חוק DEATH BETS, שאוסר על גופים הרשומים ב-CFTC לרשום חוזים על טרור, התנקשות, מלחמה, מבצעים צבאיים של ארה״ב או מותו של אדם. החוק לא חל על חוזי ספורט.",
+   "src": "Senator Adam Schiff",
+   "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+   "time": "15:30"
   },
   {
-   "id": "2026-12-31-last-day-streak-detrick",
+   "id": "2026-12-31-nvda-samsung-electro-mechanics",
    "date": "2026-12-31",
+   "k": "stock",
    "t": [
-    "SPY"
+    "NVDA"
    ],
-   "tag": "שוק",
-   "tone": "neu",
-   "title": "ה-S&P 500 ירד ביום המסחר האחרון של השנה בכל אחת מחמש השנים האחרונות",
-   "body": "לפי ריאן דטריק, אסטרטג השוק הראשי של Carson Group (דרך Benzinga), זה רצף שיא; הרצפים הארוכים הקודמים היו של ארבע שנים. אם דצמבר יסתיים בירידה, 2026 תהיה השנה הראשונה מאז 1928 עם שמונה חודשי ירידה ועדיין עלייה שנתית. בין 2006 ל-2025 המדד עלה רק ב-30% מימי המסחר האחרונים של השנה.",
-   "src": "Benzinga",
-   "url": "https://benzinga.com/markets/market-summary/26/12/64523529/sp-500-could-make-wall-street-history-on-2026s-final-trading-day-despite-8-losing-months-top-analyst-flags-potential-first-since-1928",
-   "time": "10:31"
-  },
-  {
-   "id": "2026-12-31-mu-premarket-streak",
-   "date": "2026-12-31",
-   "t": [
-    "MU"
-   ],
-   "tag": "זיכרון",
-   "tone": "neg",
-   "title": "Micron יורדת כ-1.4% לפני הפתיחה, אחרי שמונה ימי ירידות ברציפות",
-   "body": "לפי Reuters המניה יורדת כ-1.4% במסחר המקדים. לפי Benzinga הרצף התחיל ב-18.12, ומהסגירה של $859.81 ב-17.12 עד הסגירה של $712.35 ביום שלישי ירדה המניה כ-17%; בין הסיבות שצוינו: הוצאת יצרנית הזיכרון הסינית CXMT מרשימת הפנטגון ביום שני וחוק פיקוח הייצוא שנכנס לתוקף ב-1 בינואר.",
-   "src": "Reuters / Benzinga",
-   "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-   "time": "13:45",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-amd-premarket",
-   "date": "2026-12-31",
-   "t": [
-    "AMD"
-   ],
-   "tag": "שבבים",
-   "tone": "neg",
-   "title": "AMD יורדת כ-1.2% במסחר המקדים עם מניות השבבים",
-   "body": "AMD יורדת 1.18% ל-$467.46 לפני הפתיחה. Invezz קושרת את הירידה בשבבים לעליית תשואת ה-10 שנים מעל 5.14%, לפרוטוקול הפד ולחוק פיקוח הייצוא לסין שנכנס לתוקף ב-1 בינואר.",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
-   "time": "14:50",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-intc-premarket",
-   "date": "2026-12-31",
-   "t": [
-    "INTC"
-   ],
-   "tag": "שבבים",
-   "tone": "neg",
-   "title": "Intel יורדת כ-1% במסחר המקדים",
-   "body": "Intel יורדת 0.97% ל-$56.02 לפני הפתיחה, יחד עם Nvidia ו-AMD, על רקע עליית התשואות וכניסת חוק פיקוח הייצוא לתוקף ב-1 בינואר (Invezz).",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
-   "time": "14:50",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-ftnt-year",
-   "date": "2026-12-31",
-   "t": [
-    "FTNT"
-   ],
-   "tag": "סייבר",
+   "tag": "השקעות",
    "tone": "pos",
-   "title": "Fortinet מסיימת את 2026 עם עלייה של כ-170%, השנייה בטובה ב-S&P 500",
-   "body": "לפי Reuters המניה עלתה השנה כ-170%. לפי Trefis, עד 28.12 עלתה המניה תשעה ימים ברציפות, בכ-20.4%, והוסיפה כ-$25.3 מיליארד לשווי השוק.",
-   "src": "Reuters / Trefis",
-   "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-   "time": "13:45",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-lrcx-chip-selloff",
-   "date": "2026-12-31",
-   "t": [
-    "LRCX"
-   ],
-   "tag": "שבבים",
-   "tone": "neg",
-   "title": "Lam Research ירדה 3% אתמול עם מכירות במניות השבבים",
-   "body": "לפי Zacks, Lam Research ירדה ביום רביעי 3% כחלק מירידה רחבה במניות השבבים.",
-   "src": "Zacks",
-   "url": "https://www.zacks.com/stock/news/3053176/company-news-for-dec-31-2026",
-   "time": "15:25",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-ual-oil",
-   "date": "2026-12-31",
-   "t": [
-    "UAL"
-   ],
-   "tag": "תעופה",
-   "tone": "pos",
-   "title": "United Airlines עלתה 1.9% אתמול כשהנפט ירד",
-   "body": "לפי Zacks המניה עלתה ביום רביעי 1.9%, אחרי שמחירי הנפט ירדו בעקבות דיווח של Reuters על עלייה במלאי הנפט בארה״ב. הבוקר הנפט מזנק בכ-6%.",
-   "src": "Zacks",
-   "url": "https://www.zacks.com/stock/news/3053176/company-news-for-dec-31-2026",
-   "time": "15:25",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-aapl-year",
-   "date": "2026-12-31",
-   "t": [
-    "AAPL"
-   ],
-   "tag": "מגה-קאפ",
-   "tone": "pos",
-   "title": "Apple בדרך לעלייה של יותר מ-25% ב-2026",
-   "body": "לפי Reuters, Apple צפויה לסיים את השנה עם עלייה של יותר מ-25%, מהבולטות בין שבע ענקיות הטכנולוגיה.",
-   "src": "Reuters",
-   "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-   "time": "13:45",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-shaz-premarket",
-   "date": "2026-12-31",
-   "t": [
-    "SHAZ"
-   ],
-   "tag": "מרכזי נתונים",
-   "tone": "neg",
-   "title": "SharonAI יורדת כ-4.8% במסחר המקדים",
-   "body": "לפי Benzinga המניה יורדת ל-$27.02 לפני הפתיחה, יום אחרי שהודיעה על חוזה GPU של $920 מיליון ומימון של $330 מיליון מ-Oaktree.",
-   "src": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64525892/agroz-sharonai-blaize-holdings-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session",
-   "time": "15:11",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-bro-q4-date",
-   "date": "2026-12-31",
-   "t": [
-    "BRO"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Brown & Brown תפרסם את דוח הרבעון הרביעי ב-25 בינואר",
-   "body": "החברה תפרסם את התוצאות ביום שני, 25.1.2027, אחרי סגירת המסחר, ותקיים שיחת ועידה למחרת, 26.1.",
-   "src": "GlobeNewswire",
-   "url": "https://finnhub.io/api/news?id=2345c3634edc6fc61707e7b75a7742ee906b7978a3e7148d5bb8c96dee32bb2a",
-   "time": "13:30",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-wtfc-q4-date",
-   "date": "2026-12-30",
-   "t": [
-    "WTFC"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Wintrust Financial תפרסם את דוח הרבעון הרביעי ב-19 בינואר",
-   "body": "הבנק יפרסם את תוצאות הרבעון והשנה ביום שלישי, 19.1.2027, אחרי סגירת המסחר, וישיק שיחת ועידה ב-20.1.",
-   "src": "GlobeNewswire",
-   "url": "https://finnhub.io/api/news?id=08806f649c1c69bc70646d7889c04dd477b9b3ef3b4c7bf84795e689a66fa2e8",
-   "time": "23:15",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-ozk-q4-date",
-   "date": "2026-12-30",
-   "t": [
-    "OZK"
-   ],
-   "tag": "דוחות",
-   "tone": "neu",
-   "title": "Bank OZK תפרסם את דוח הרבעון הרביעי ב-19 בינואר",
-   "body": "הבנק צפוי לדווח על תוצאות הרבעון והשנה ביום שלישי, 19.1.2027, אחרי סגירת המסחר.",
-   "src": "GlobeNewswire",
-   "url": "https://finnhub.io/api/news?id=1861c5fffce6d222d17751996ad2a9ae507e9c13e3bc4d63c9abbcf76b35860b",
-   "time": "23:01",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-ccc-holders-approve",
-   "date": "2026-12-30",
-   "t": [
-    "CCC"
-   ],
-   "tag": "מיזוגים",
-   "tone": "neu",
-   "title": "בעלי המניות של CCC Intelligent Solutions אישרו את הרכישה בהובלת GTCR",
-   "body": "החברה הודיעה שבעלי המניות הצביעו בעד המיזוג המוצע בהובלת GTCR, יחד עם Elliott.",
-   "src": "GlobeNewswire",
-   "url": "https://finnhub.io/api/news?id=702ce1ac8ad57321960c044d139ea8f7c4f99cb9566ed77f0d92c7088d360bbf",
-   "time": "23:05",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-30-acmr-prelim-date",
-   "date": "2026-12-30",
-   "t": [
-    "ACMR"
-   ],
-   "tag": "שבבים",
-   "tone": "neu",
-   "title": "ACM Research תפרסם ב-22 בינואר הערכה ראשונית להכנסות 2026 ותחזית ל-2027",
-   "body": "כמו בשנים קודמות, החברה תפרסם ב-22.1.2027 טווח ראשוני להכנסות של 2026 ותחזית הכנסות ראשונית ל-2027.",
-   "src": "GlobeNewswire",
-   "url": "https://finnhub.io/api/news?id=4962f476ec6860e3ea9e8334c56927ccb96915534da52cc79c1fe4d6f79fa6dc",
-   "time": "23:05",
-   "k": "stock"
-  },
-  {
-   "id": "2026-12-31-hubg-nasdaq-extension",
-   "date": "2026-12-31",
-   "t": [
-    "HUBG"
-   ],
-   "tag": "רגולציה",
-   "tone": "pos",
-   "title": "Hub Group קיבלה מנאסד״ק אישור להמשך הרישום והארכה להגשת דוחות באיחור",
-   "body": "החברה הודיעה שקיבלה ב-30.12 מכתב החלטה מנאסד״ק שמאשר את המשך הרישום ומאריך את המועד להשלמת הדוחות שהתעכבו, ושמינתה רשמית את BDO כרואת החשבון המבקרת ל-2026.",
-   "src": "GlobeNewswire",
-   "url": "https://finnhub.io/api/news?id=085a54d2e95a23504634f88163214de2d6091f95d31c6b7743fdac495c669577",
-   "time": "00:00",
-   "k": "stock"
+   "title": "דיווח: Nvidia תשקיע כ-$6.8 מיליארד בהרחבת מפעלי המצעים של Samsung Electro-Mechanics",
+   "body": "לפי KED Global, Nvidia עומדת להשקיע כ-9 טריליון וון (כ-$6.8 מיליארד) בהרחבת כושר הייצור של מצעים לאריזת שבבים מתקדמת ב-Samsung Electro-Mechanics, במפעלים חדשים בסג׳ונג ובבוסאן. החברות לא הודיעו על כך רשמית.",
+   "src": "KED Global",
+   "url": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010",
+   "time": "08:54"
   },
   {
    "id": "2026-12-31-us-indices-2026-ytd",
