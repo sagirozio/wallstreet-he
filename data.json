@@ -139337,6 +139337,22 @@
  },
  "news": [
   {
+   "id": "2026-12-30-futures-flat-nye",
+   "date": "2026-12-30",
+   "t": [
+    "SPY",
+    "QQQ",
+    "DIA"
+   ],
+   "tag": "חוזים",
+   "tone": "neu",
+   "title": "החוזים כמעט ללא שינוי לפני יום המסחר האחרון של 2026",
+   "body": "לפי BBN Times, בהסתמך על CNBC, חוזי ה-S&P 500 נסחרו בין ללא שינוי לירידה של 0.1% אחרי הסגירה, וחוזי הדאו ירדו 6 עד 21 נקודות. מחר בורסות המניות פתוחות בשעות הרגילות ושוק האג״ח ננעל מוקדם, ב-21:00 שעון ישראל; ב-15:30 יתפרסמו תביעות האבטלה השבועיות (תחזית: כ-185 אלף, לעומת 181 אלף). ביום שישי, 1 בינואר, השווקים סגורים.",
+   "src": "BBN Times",
+   "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-flat-after-index-falls-0-84-to-7-331-as-fed-points-to-more-rate-rises-what-to-expect-on-new-year-s-eve",
+   "time": "02:35"
+  },
+  {
    "id": "2026-12-30-asia-futures-fed-minutes",
    "date": "2026-12-30",
    "t": [
