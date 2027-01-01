@@ -50,6 +50,16 @@ const CFD={
   mx:{l:'ממוצע נע מעל ממוצע נע',s:'ממוצע מעל ממוצע',g:'טכני',t:'mx',q:'ma sma ממוצע מעל ממוצע חיתוך ממוצעים cross סדר ממוצעים'},
   stg:{l:'שלב (Stage Analysis)',s:'שלב',g:'טכני',t:'stg',q:'stage שלב שלבים מגמה בסיס פסגה weinstein ממוצע 30 שבועות'},
   hi:{l:'מרחק מהשיא השנתי',s:'משיא שנתי',g:'טכני',u:'%',v:r=>r.hi,pre:[-3,-5,-10,-25],q:'שיא 52 high'},
+  dm50:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 50',g:'טכני',u:'%',v:r=>r.rr.a50,pre:[-5,0,5,10,20],q:'מרחק מהממוצע אחוז מעל הממוצע מתיחה extension distance sma ma ממוצע נע'},
+  dm5:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 5',g:'טכני',u:'%',v:r=>r.rr.a5,pre:[-5,0,5,10,20],q:''},
+  dm8:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 8',g:'טכני',u:'%',v:r=>r.rr.a8,pre:[-5,0,5,10,20],q:''},
+  dm10:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 10',g:'טכני',u:'%',v:r=>r.rr.a10,pre:[-5,0,5,10,20],q:''},
+  dm20:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 20',g:'טכני',u:'%',v:r=>r.rr.a20,pre:[-5,0,5,10,20],q:''},
+  dm21:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 21',g:'טכני',u:'%',v:r=>r.rr.a21,pre:[-5,0,5,10,20],q:''},
+  dm65:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 65',g:'טכני',u:'%',v:r=>r.rr.a65,pre:[-5,0,5,10,20],q:''},
+  dm100:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 100',g:'טכני',u:'%',v:r=>r.rr.a100,pre:[-5,0,5,10,20],q:''},
+  dm150:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 150',g:'טכני',u:'%',v:r=>r.rr.a150,pre:[-5,0,5,10,20],q:''},
+  dm200:{l:'מרחק מממוצע נע (%)',s:'מרחק מ-SMA 200',g:'טכני',u:'%',v:r=>r.rr.a200,pre:[-5,0,5,10,20],q:''},
   ath:{l:'מרחק משיא כל הזמנים (ATH)',s:'מ-ATH',g:'טכני',u:'%',v:r=>r.ath,pre:[-1,-5,-10,-25],q:'ath שיא כל הזמנים'},
   d:{l:'שינוי יומי',s:'יומי',g:'ביצועים',u:'%',v:r=>r.d,pre:[3,5,10],q:'יומי היום 1d'},
   w:{l:'שינוי שבועי',s:'שבוע',g:'ביצועים',u:'%',v:r=>r.rr.w,pre:[5,10,20],q:'שבוע 1w'},
@@ -70,9 +80,9 @@ const CFD={
 };
 const CF_MA=[5,8,10,20,21,50,65,100,150,200];
 const CF_PF=['d','w','m','q','h','y','ytd'], CF_PFL=[['d','יום'],['w','שבוע'],['m','חודש'],['q','3 חודשים'],['h','6 חודשים'],['ytd','YTD'],['y','שנה']];
-const CF_GRP=[{keys:CF_PFL,l:'ביצועים (%)',s:'ביצועים',def:'h'},{keys:[['dv10','10 ימים'],['dv','3 חודשים']],l:'מחיר × ווליום ממוצע (מיליון $)',s:'מחיר×ווליום',def:'dv10'},{keys:[['av10','10 ימים'],['av','3 חודשים']],l:'ווליום ממוצע (מיליון מניות)',s:'ווליום ממוצע',def:'av10'}];
+const CF_GRP=[{keys:CF_PFL,l:'ביצועים (%)',s:'ביצועים',def:'h'},{keys:[['dv10','10 ימים'],['dv','3 חודשים']],l:'מחיר × ווליום ממוצע (מיליון $)',s:'מחיר×ווליום',def:'dv10'},{keys:[['av10','10 ימים'],['av','3 חודשים']],l:'ווליום ממוצע (מיליון מניות)',s:'ווליום ממוצע',def:'av10'},{keys:[5,8,10,20,21,50,65,100,150,200].map(n=>['dm'+n,'SMA '+n]),l:'מרחק מממוצע נע (%)',s:'מרחק מממוצע',kl:'ממוצע',def:'dm50'}];   /* the price's distance from a simple average, in %: the figures a5 .. a200 of scripts/themes.py */
 const cfGrp=k=>CF_GRP.find(g=>g.keys.some(x=>x[0]===k));
-const cfHas=k=>Object.values(stockIndex()).some(s=>s.r&&s.r[k]!=null);   /* a period appears once the nightly data has it */   /* performance is one parameter: the period is chosen in its editor */
+const cfHas=k=>{ const q=/^dm\d+$/.test(k)?'a'+k.slice(2):k; return Object.values(stockIndex()).some(s=>s.r&&s.r[q]!=null); };   /* a period appears once the nightly data has it */   /* performance is one parameter: the period is chosen in its editor */
 const CF_STG=['בסיס אחרי ירידה','מגמת עלייה','פסגה אחרי עלייה','מגמת ירידה'];   /* stages 1-4 (scripts/stage.py) */
 let CF=[];
 let _cfMa=null; const cfMaOk=()=>_cfMa&&_cfMa.length>2?_cfMa:(_cfMa=CF_MA.filter(n=>Object.values(stockIndex()).some(s=>s.r&&s.r['a'+n]!=null)));   /* 20 / 150 appear once the nightly data has them */   /* [{k, op:'gt'|'lt'|'bt', a, b}] or {k:'ma', op:'above'|'below', n} */
@@ -110,7 +120,7 @@ function cfOpenEdit(i,k,anchor){ const p=cfPop(), G=cfGrp(k), isPf=!!G, D0=CFD[k
   const st={...f}; p.setAttribute('aria-label','הגדרת מסנן '+(G?G.l:D0.l));
   const draw=()=>{ const seg=(name,opts,cur)=>`<div class="cfo" role="group">${opts.map(([v,l])=>`<button type="button" data-${name}="${v}" aria-pressed="${String(cur)===String(v)}" class="${String(cur)===String(v)?'on':''}">${l}</button>`).join('')}</div>`;
     const D=CFD[st.k]||D0;
-    p.innerHTML=`<div class="cfh">${esc(G?G.l:D.l)}</div>`+(G?`<div class="cfpl2">טווח זמן</div>`+seg('cfpf',G.keys.filter(x=>CF_PF.includes(x[0])||x[0]===st.k||cfHas(x[0])),st.k):'')+(k==='mx'
+    p.innerHTML=`<div class="cfh">${esc(G?G.l:D.l)}</div>`+(G?`<div class="cfpl2">${G.kl||'טווח זמן'}</div>`+seg('cfpf',G.keys.filter(x=>CF_PF.includes(x[0])||x[0]===st.k||cfHas(x[0])),st.k):'')+(k==='mx'
       ? `<div class="cfpl2">הממוצע</div>`+seg('cfxa',cfMaOk().map(n=>[n,'SMA '+n]),st.a)+`<div class="cfpl2">נמצא מעל הממוצע</div>`+seg('cfxb',cfMaOk().map(n=>[n,'SMA '+n]),st.b)+(st.a===st.b?`<div class="cfpl2" style="color:var(--red)">צריך לבחור שני ממוצעים שונים</div>`:'')
       : k==='stg'
       ? seg('cfsg',CF_STG.map((l,j)=>[j+1,(j+1)+' · '+l]),st.n)+`<div class="cfpl2">לפי ממוצע 30 שבועות והכיוון שלו. שלב 2 = מחיר מעל ממוצע עולה. <a href="#glossary/STAGE">ההסבר המלא</a></div>`
