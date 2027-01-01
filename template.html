@@ -3806,7 +3806,7 @@ const BRCOLS = [
 ];
 /* market monitor: counts of big moves per session (scripts/mmon.py, MMON.json on the ohlc branch), merged into the breadth table. Counts only, no names */
 let MMON=null, mmP=null;
-const mmLoad=()=>{ if(!mmP) mmP=fetch(OC_URL('MMON'),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{ MMON=j&&j.rows?j:{rows:[]}; renderBreadth(); }).catch(()=>{ MMON={rows:[]}; }); };
+const mmLoad=()=>{ if(!mmP) mmP=fetch(OC_URL('MMON'),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{ MMON=j&&j.rows?j:{rows:[]}; try{ if(HUB.f==='x4') hubLazy(); }catch(e){} renderBreadth(); }).catch(()=>{ MMON={rows:[]}; }); };
 function renderBreadth(){ if(!MMON) mmLoad();
   const b=FALLBACK.breadth||{rows:[]}, rows=b.rows||[], last=rows[0]||{};
   const prev=k=>{ for(let i=1;i<rows.length;i++) if(rows[i][k]!=null) return rows[i]; return null; };

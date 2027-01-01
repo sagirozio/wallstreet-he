@@ -5,7 +5,8 @@ um50, dm50; the % is the distance from the window's lowest / highest close). Bui
 MMON.json on the ohlc branch next to the candles.
 
 Rules (the universe = the site's stocks: market cap above $1B, average volume 500k+):
-  u4 / d4   up / down 4% or more on the day, on volume above the previous session's
+  u4 / d4   up / down 4% or more on the day, on volume above the previous session's and above 100,000 shares
+            (Stockbee's scan: c/c1>=1.04 and v>v1 and v>100000)
   r5 / r10  the sum of u4 over the last 5 / 10 sessions divided by the sum of d4 over the same sessions
   uq / dq   the close 25%+ above the lowest close / 25%+ below the highest close of the last 65 sessions (a quarter)
   um / dm   the same over the last 20 sessions (a month)
@@ -37,7 +38,7 @@ def build(C, uni):
         for i in range(max(65, len(d) - n - 5), len(d)):
             k = pos.get(d[i])
             if k is None or not c[i - 1]: continue
-            tot[k] += 1; ch = c[i] / c[i - 1] - 1; vu = (v[i] or 0) > (v[i - 1] or 0)
+            tot[k] += 1; ch = c[i] / c[i - 1] - 1; vu = (v[i] or 0) > max(v[i - 1] or 0, 100000)
             if ch >= .04 and vu:
                 cnt["u4"][k] += 1
                 if d[i] in mv: mv[d[i]]["u"].append([t, round(ch * 100, 1)])
@@ -91,13 +92,13 @@ def build(C, uni):
         rows.append(r)
     rows = [r for r in rows if "r10" in r][-KEEP:]
     # for the page's live count during the next session: each stock's lowest / highest close of the last 64 and 19 sessions
-    # (the quarter / month windows less today) and its last close
+    # (the quarter / month windows less today), and its last volume (the screener's live 4% preset compares the volume so far with it)
     ref = {}
     for t in uni:
         j = C.get(t)
         if not j or len(j["c"]) < 70 or j["d"][-1] != days[-1]: continue
         c = j["c"]; q, m = c[-64:], c[-19:]
-        ref[t] = [min(q), max(q), min(m), max(m)]
+        ref[t] = [min(q), max(q), min(m), max(m), int(j["v"][-1] or 0)]
     for x in mv.values():
         for key, l in x.items(): l.sort(key=lambda a: a[1] if key.startswith("d") else -a[1])   # the biggest move first
     return {"rows": rows[::-1], "ref": ref, "refD": days[-1], "mv": mv} if rows else None   # newest first

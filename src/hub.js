@@ -153,15 +153,24 @@ document.addEventListener('click',e=>{ const t=e.target; if(!t.closest) return;
   if(t.closest('[data-cfclr]')){ CF=[]; cfClose(); cfApply(); return; }
   if(!t.closest('#cfPop')) cfClose(); });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&$('cfPop')&&$('cfPop').classList.contains('on')){ cfClose(); const b=$('cfRow')&&$('cfRow').querySelector('[data-cfp]'); if(b) b.focus(); } });
-const HUB_F=[['all','הכל'],['big','ענקיות'],['up','זינקו היום'],['top','הכי חזקות'],['dbl','הכפילו ב-2026'],['hi','קרוב לשיא'],['ath','קרוב ל-ATH'],['rs','RS 90+'],['er','מדווחות השבוע']];
+const HUB_F=[['all','הכל'],['big','ענקיות'],['up','זינקו היום'],['x4','4%+ בווליום'],['top','הכי חזקות'],['dbl','הכפילו ב-2026'],['hi','קרוב לשיא'],['ath','קרוב ל-ATH'],['rs','RS 90+'],['er','מדווחות השבוע']];
 /* the "strongest" preset: the top 2% of all the site's stocks by the return of the chosen period (the cut is taken before any other filter) */
 const HUB_TOP=.02, HUB_TPL={m:'1M',q:'3M',h:'6M'};
 function hubTopCut(ix,k){ const v=Object.values(ix).filter(s=>s.cap&&s.r&&s.r[k]!=null).map(s=>s.r[k]).sort((a,b)=>b-a); return v.length?v[Math.max(0,Math.ceil(v.length*HUB_TOP)-1)]:null; }
-function hubRows(){ const ix=stockIndex(), cut=HUB.f==='top'?hubTopCut(ix,HUB.tp):null, now=Date.now(), wk=new Date(now+7*864e5).toISOString().slice(0,10), td=new Date(now-864e5).toISOString().slice(0,10);
+/* the "4%+ on volume" preset, Stockbee's expansion day: up 4% or more from the previous close, on volume above the previous session's and above 100,000 shares.
+   In a session newer than the nightly candles the rule runs on the live quotes and the volume so far (live.json, every 3 minutes) against the previous session's
+   volume (MMON.ref[t][4], scripts/mmon.py), so a stock joins once its volume has passed all of yesterday's; otherwise the names mmon.py saved for the last session
+   by the same rule on daily candles. A Set of tickers, empty until MMON.json arrives (mmLoad then redraws the table).
+   shortcut: a page left open over a nightly update compares with an older session's volume, reload MMON.json with the nightly data if that is ever seen */
+function hubX4(){ if(!MMON){ mmLoad(); return new Set(); } const o=new Set();
+  if(liveOn()&&LIVE.q&&LIVE.date>MMON.refD){ const V=LIVE.vol||{}; for(const t in MMON.ref||{}){ const q=LIVE.q[t], v=V[t]&&V[t][0], v1=MMON.ref[t][4]; if(q&&q[1]>=4&&v1>0&&v>v1&&v>1e5) o.add(t); } }
+  else (((MMON.mv||{})[MMON.refD]||{}).u||[]).forEach(x=>o.add(x[0]));
+  return o; }
+function hubRows(){ const ix=stockIndex(), cut=HUB.f==='top'?hubTopCut(ix,HUB.tp):null, x4=HUB.f==='x4'?hubX4():null, now=Date.now(), wk=new Date(now+7*864e5).toISOString().slice(0,10), td=new Date(now-864e5).toISOString().slice(0,10);
   return Object.values(ix).filter(s=>s.cap&&s.r).map(s=>{ const L=liveQ(s.t), d=L&&liveOn()?L[1]:s.r.d, x=(SCR||{})[s.t]||{};
     return {t:s.t,co:s.co,en:s.co,cap:s.cap,cn:capNum(s.cap),px:L?L[0]:null,d,m:s.r.m,q:s.r.q,h:s.r.h,ytd:s.r.ytd,rs:s.r.rs,hi:s.r.hi,ath:s.r.ath,adr:s.r.adr,sec:s.sec,ind:s.ind,e:x.e,g:x.g,ga:x.ga,pe:x.pe,x,rr:s.r}; })
    .filter(r=>{ if(HUB.sec&&r.sec!==HUB.sec) return false; if(HUB.ind&&r.ind!==HUB.ind) return false; if(!scPass(r)) return false; if(CF.length&&!cfPass(r)) return false; switch(HUB.f){
-     case 'big': return r.cn>=2e11; case 'up': return r.d!=null&&r.d>=10; case 'dbl': return r.ytd!=null&&r.ytd>=100; case 'top': return cut!=null&&r[HUB.tp]!=null&&r[HUB.tp]>=cut;
+     case 'big': return r.cn>=2e11; case 'up': return r.d!=null&&r.d>=10; case 'x4': return x4.has(r.t); case 'dbl': return r.ytd!=null&&r.ytd>=100; case 'top': return cut!=null&&r[HUB.tp]!=null&&r[HUB.tp]>=cut;
      case 'hi': return r.hi!=null&&r.hi>=-5; case 'ath': return r.ath!=null&&r.ath>=-5; case 'rs': return r.rs!=null&&r.rs>=90; case 'er': return r.e&&r.e>=td&&r.e<=wk; default: return true; } }); }
 /* ---------- screener as a grid of small candle charts (desktop only): the same stocks in the same order as the table, 9 at a time.
    Each card loads the stock's 5-year daily file when it scrolls into view; price axis on the right, moving averages 50 and 200 ---------- */
@@ -288,7 +297,7 @@ function renderHub(){ if($('cfRow')&&!$('cfRow').innerHTML) renderCfRow();
   const box=(l,v,sub,c)=>`<div><small>${l}</small><b class="num ${c||''}">${v}</b>${sub?` <span>${sub}</span>`:''}</div>`;
   $('hubSum').innerHTML=box('עלו היום',up.toLocaleString('en-US'),`/ ירדו ${dn.toLocaleString('en-US')}`,'up')+(br.hi!=null?box('שיא 52 שבועות',br.hi,`שפל ${br.lo}`):'')+box('זינקו 10%+',u10,`צנחו ${d10}`)+(SCR?box('מדווחות השבוע',erW,`היום ${erT}`):'');
   // chips + sectors
-  $('hubChips').innerHTML=HUB_F.filter(([k])=>k!=='ath'||HUB.f==='ath'||Object.values(stockIndex()).some(s=>s.r&&s.r.ath!=null)).map(([k,l])=>`<button data-hf="${k}" class="${HUB.f===k?'on':''}"${k==='top'?' title="2% המניות עם התשואה הגבוהה ביותר בתקופה, מתוך כל מניות האתר"':''}>${l}</button>`+(k==='top'&&HUB.f==='top'?`<span class="hxp" role="group" aria-label="תקופה">${Object.entries(HUB_TPL).map(([p,pl])=>`<button data-htp="${p}" class="${HUB.tp===p?'on':''}" aria-pressed="${HUB.tp===p}">${pl}</button>`).join('')}</span>`:'')).join('');
+  $('hubChips').innerHTML=HUB_F.filter(([k])=>k!=='ath'||HUB.f==='ath'||Object.values(stockIndex()).some(s=>s.r&&s.r.ath!=null)).map(([k,l])=>`<button data-hf="${k}" class="${HUB.f===k?'on':''}"${k==='top'?' title="2% המניות עם התשואה הגבוהה ביותר בתקופה, מתוך כל מניות האתר"':k==='x4'?' title="עלו 4% ומעלה מהסגירה הקודמת, בווליום גבוה משל יום המסחר הקודם ומעל 100 אלף מניות. בזמן המסחר: מתעדכן כל 3 דקות, ומניה נכנסת כשהווליום שלה עובר את של אתמול"':''}>${l}</button>`+(k==='top'&&HUB.f==='top'?`<span class="hxp" role="group" aria-label="תקופה">${Object.entries(HUB_TPL).map(([p,pl])=>`<button data-htp="${p}" class="${HUB.tp===p?'on':''}" aria-pressed="${HUB.tp===p}">${pl}</button>`).join('')}</span>`:'')).join('');
   $('hubTable').dataset.tp=HUB.f==='top'?HUB.tp:'';
   const sel=$('hubSec'); if(sel.options.length<2){ [...new Set(all.map(s=>s.sec).filter(Boolean))].sort().forEach(x=>{ const o=document.createElement('option'); o.value=x; o.textContent=x; sel.appendChild(o); }); }
   if(sel.value!==HUB.sec) sel.value=HUB.sec;
@@ -309,7 +318,7 @@ function renderHub(){ if($('cfRow')&&!$('cfRow').innerHTML) renderCfRow();
   hubUrlWrite(); hubGrid();
 }
 document.addEventListener('click',e=>{ const tp=e.target.closest&&e.target.closest('[data-htp]'); if(tp){ HUB.tp=tp.dataset.htp; HUB.sort=HUB.tp; HUB.dir=-1; HUB.lim=40; renderHub(); return; }
-  const f=e.target.closest&&e.target.closest('[data-hf]'); if(f){ HUB.f=f.dataset.hf; HUB.lim=40; if(HUB.f==='top'){ HUB.sort=HUB.tp; HUB.dir=-1; } else if(HUB.f==='up'){ HUB.sort='d'; HUB.dir=-1; } else if(HUB.f==='dbl'){ HUB.sort='ytd'; HUB.dir=-1; } else if(HUB.f==='rs'){ HUB.sort='rs'; HUB.dir=-1; } else if(HUB.f==='all'||HUB.f==='big'){ HUB.sort='cap'; HUB.dir=-1; } if(HUB.f==='er') loadScr().then(renderHub); renderHub(); return; }
+  const f=e.target.closest&&e.target.closest('[data-hf]'); if(f){ HUB.f=f.dataset.hf; HUB.lim=40; if(HUB.f==='top'){ HUB.sort=HUB.tp; HUB.dir=-1; } else if(HUB.f==='up'||HUB.f==='x4'){ HUB.sort='d'; HUB.dir=-1; } else if(HUB.f==='dbl'){ HUB.sort='ytd'; HUB.dir=-1; } else if(HUB.f==='rs'){ HUB.sort='rs'; HUB.dir=-1; } else if(HUB.f==='all'||HUB.f==='big'){ HUB.sort='cap'; HUB.dir=-1; } if(HUB.f==='er') loadScr().then(renderHub); renderHub(); return; }
   const h=e.target.closest&&e.target.closest('[data-hs]'); if(h){ const c=h.dataset.hs; if(HUB.sort===c) HUB.dir*=-1; else { HUB.sort=c; HUB.dir=c==='t'?1:-1; } renderHub(); return; }
   if(e.target.closest&&e.target.closest('[data-hm]')){ HUB.lim+=40; renderHub(); } });
 

@@ -1,9 +1,9 @@
 /* ---------- window: the stocks behind one number of the breadth table, grouped by industry (first built for the "4%+ היום" column, then for every column that counts stocks).
    Names: MMON.mv[date] = {u:[[ticker,%],...], d:[...]} for the last 10 sessions (scripts/mmon.py, same rule as the counts: 4%+ on volume above
-   the previous session's); for the live row the same live count the table shows (live quotes, no volume rule until the close). ---------- */
+   the previous session's and above 100,000 shares); for the live row the same live count the table shows (live quotes, no volume rule until the close). ---------- */
 let MV4=null;   /* {col, d, side:'u'|'d', open:Set of industries} */
 /* every column of the breadth table that counts stocks: [title up, title down, the rule, the universe] */
-const MV4_T={'4':['עלו 4% ומעלה','ירדו 4% ומעלה','שינוי של 4% ומעלה מהסגירה הקודמת, בווליום גבוה מזה של היום הקודם.',0],
+const MV4_T={'4':['עלו 4% ומעלה','ירדו 4% ומעלה','שינוי של 4% ומעלה מהסגירה הקודמת, בווליום גבוה מזה של היום הקודם ומעל 100 אלף מניות.',0],
   q:['25%+ מעל השפל של הרבעון','25%+ מתחת לשיא של הרבעון','המרחק מהסגירה הנמוכה / הגבוהה ביותר של 65 ימי המסחר האחרונים.',0],
   m:['25%+ מעל השפל של החודש','25%+ מתחת לשיא של החודש','המרחק מהסגירה הנמוכה / הגבוהה ביותר של 20 ימי המסחר האחרונים.',0],
   m50:['50%+ מעל השפל של החודש','50%+ מתחת לשיא של החודש','המרחק מהסגירה הנמוכה / הגבוהה ביותר של 20 ימי המסחר האחרונים.',0],

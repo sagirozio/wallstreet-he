@@ -37,6 +37,11 @@ PAGES = [
     ("evidence", "#evidence", ""),
     ("watch", "#watch", ""),
     ("stock", "#stock/NVDA", ""),
+    # the screener's "4%+ on volume" preset: live = 4%+ with the volume so far above the previous session's and above 100,000; no live session = the names of the last session
+    ("scan4", "#page/stocks?f=x4", "(()=>{ if(!document.querySelector('#hubChips [data-hf=x4].on')) return 'the 4% preset is not on'; const L0=LIVE, M0=MMON; try{ const z=[1,1,1,1]; "
+     "MMON={rows:[],refD:'2000-01-03',ref:{AAPL:[...z,1e6],MSFT:[...z,1e6],NVDA:[...z,5e4],AMZN:[...z,1e6],META:z},mv:{'2000-01-03':{u:[['TSLA',5]],d:[]}}}; "
+     "LIVE={date:nyToday(),state:'REGULAR',q:{AAPL:[100,5],MSFT:[100,5],NVDA:[100,6],AMZN:[100,3.9],META:[100,9]},vol:{AAPL:[2e6,1e6],MSFT:[1e6,1e6],NVDA:[9e4,1e6],AMZN:[3e6,1e6],META:[3e6,1e6]}}; "
+     "const a=hubRows().map(r=>r.t).join(); LIVE=null; const b=hubRows().map(r=>r.t).join(); return a==='AAPL'&&b==='TSLA'?'':'4% preset: live ['+a+'] closed ['+b+']'; } finally{ LIVE=L0; MMON=M0; } })()"),
 ]
 GENERIC = """(()=>{ const m=document.querySelector('main')||document.body, r=[];
   if((m.innerText||'').trim().length<120) r.push('page is empty');
