@@ -90,6 +90,26 @@ def openc(pg, base, t, wait=1500):
     pg.evaluate("spTab('ch')"); pg.wait_for_timeout(wait)
 
 
+# The chart's movement (src/chart.js: ocKinV, ocKin). The page's clock and frames are replaced for the length of the check, so the result does not depend
+# on the machine: a drag of 1px per ms is released and the glide must cover 1 / -ln(0.997) px less one bar (the rule the glide ends by); a drag that is
+# purely sideways must leave the price scale automatic. Returns '' or what went wrong.
+MOVE = """(()=>{ const box=document.querySelector('#ownCd'), svg=box&&box.querySelector('.ocS'); if(!svg||!box._g) return 'chart move: no chart';
+  const P=performance, raf=window.requestAnimationFrame, caf=window.cancelAnimationFrame, keep=[box._n,box._off,box._y], Q=new Map(); let T=P.now(), id=1e9, out='';
+  const tick=dt=>{ T+=dt; const q=[...Q.values()]; Q.clear(); q.forEach(cb=>cb(T)); };
+  try{ P.now=()=>T; window.requestAnimationFrame=cb=>{ Q.set(++id,cb); return id; }; window.cancelAnimationFrame=i=>{ Q.delete(i); };
+    let r=svg.getBoundingClientRect(), g=box._g; box._y=null; box._off=300; box._n=(g.W-g.pl-g.pr)*(r.width/g.W)/8; ocDraw(box); g=box._g; r=svg.getBoundingClientRect();
+    const px=r.width/g.W*g.cw, y=r.top+r.height*.35; let x=r.left+r.width*.3;
+    const ev=t=>{ const e=new PointerEvent(t,{bubbles:true,cancelable:true,pointerId:1,pointerType:'mouse',isPrimary:true,button:0,buttons:t==='pointerup'?0:1,clientX:x,clientY:y}); Object.defineProperty(e,'timeStamp',{value:T}); svg.dispatchEvent(e); };
+    ev('pointerdown'); for(let i=0;i<21;i++){ tick(8); x+=8; ev('pointermove'); } tick(8); ev('pointerup');
+    const o=box._off; let n=0; while(box._kin&&n++<600) tick(16.667);
+    const got=(box._off-o)*px, want=1/-Math.log(.997)-px;
+    if(!(Math.abs(got-want)<=2)) out='chart move: a 1px/ms flick glided '+got.toFixed(1)+'px, expected '+want.toFixed(1)+'px';
+    else if(box._y) out='chart move: a sideways drag made the price scale manual';
+  }catch(e){ out='chart move: '+e.message; }
+  finally{ ocKinStop(box); delete P.now; window.requestAnimationFrame=raf; window.cancelAnimationFrame=caf; Q.forEach(cb=>raf.call(window,cb)); box._n=keep[0]; box._off=keep[1]; box._y=keep[2]; ocDraw(box); }
+  return out; })()"""
+
+
 def run(p, base, name, only=None, pages=None, **kw):
     fails, warns = [], []
     b, pg, errs = mk(p, base, **kw)
@@ -107,6 +127,9 @@ def run(p, base, name, only=None, pages=None, **kw):
                     if n < 20: r = (r + "; " if r else "") + "the chart did not draw"
                     else:
                         for tf in ("W", "M", "D"): pg.evaluate(f"(b=>b&&b.click())(document.querySelector('#ownCd [data-octf={tf}]'))"); pg.wait_for_timeout(250)
+                        # the chart's movement: a scripted flick under a stopped clock glides exactly as far as the formula says, and the price scale stays automatic
+                        m = pg.evaluate(MOVE)
+                        if m: r = (r + "; " if r else "") + m
                         # the "all tools" panel lists the tools, and a row presses the real button (the settings panel opens)
                         m = pg.evaluate("(()=>{ const b=document.querySelector('#ownCd .tvb [data-ocmo]'); if(!b) return 'no all-tools button'; b.click(); const p=document.querySelector('#ownCd .ocMoP'); if(p.hidden||p.querySelectorAll('.mor').length<15) return 'the all-tools panel is empty'; p.querySelector('[data-ocmoa=stp]').click(); return document.querySelector('#ownCd .ocStP').hidden?'a row of the all-tools panel did not open its tool':''; })()")
                         if m: r = (r + "; " if r else "") + m
