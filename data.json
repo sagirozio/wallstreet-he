@@ -47343,7 +47343,7 @@
   }
  ],
  "overview": {
-  "asOf": "01.01.2027 · 14:55",
+  "asOf": "01.01.2027 · 15:23",
   "strip": [
    {
     "k": "נאסד״ק",
@@ -47417,9 +47417,9 @@
     "t": "הברנט עבר את $89 ביום המסחר האחרון של השנה על רקע האפשרות לתקיפה חדשה באיראן; טראמפ אמר בליל השנה החדשה ״שום דבר לא מיידי״. הקואליציה בהובלת סעודיה דיווחה שנטרלה 26 מוקשים צפים של החות׳ים בנתיבי השיט בדרום הים האדום. JetBlue ירדה 13.1% ו-Frontier ‏10.3%."
    },
    {
-    "h": "מכס של 35% על מכוניות קנדיות",
-    "tone": "neg",
-    "t": "טראמפ חתם על העלאת המכס על מכוניות נוסעים מקנדה ל-35% מ-25%, וגם על חלקי רכב מרכזיים; לרכב שעומד בכללי USMCA המכס חל רק על הרכיב הלא-אמריקאי (הבית הלבן, Reuters)."
+    "h": "השבוע: דוח התעסוקה ומדדי ISM",
+    "tone": "neu",
+    "t": "לפי סקר LSEG, הכלכלנים צופים תוספת של 67 אלף משרות בדצמבר ואבטלה של 4.1% בדוח של יום שישי, 8 בינואר; לפני כן יתפרסמו מדדי ISM ונתוני JOLTS, וה-CPI ב-13 בינואר."
    },
    {
     "h": "Anthropic סוגרת בירידה של 5.7%",
@@ -47513,7 +47513,7 @@
    "from": 14.82,
    "note": "המדד עלה ל-17.69 מ-16.82 אתמול (Yahoo Finance: 5.17%+), ומ-14.82 בסגירת יום חמישי, 24.12 (נתוני המסחר באתר)."
   },
-  "rev": "202701011455",
+  "rev": "202701011523",
   "market": {
    "note": "סגירה ביום חמישי, 31.12.2026, יום המסחר האחרון של השנה: ירידה רביעית ברציפות. הנפט זינק כ-6% על רקע דיווחים שטראמפ שוקל תקיפות חדשות באיראן, ומכס הנחושת הזניק את מניות הכרייה. אנרגיה היה הסקטור היחיד שעלה; התעשייה, הטכנולוגיה והנדל״ן ירדו הכי הרבה. ב-2026: ה-S&P 500 עלה 6.1%, הנאסד״ק 5.3%, הדאו 3% והראסל 2000 ‏5.4%. לפי Yahoo Finance, Motley Fool, Unusual Whales ונתוני המסחר באתר.",
    "idx": [
@@ -139185,6 +139185,174 @@
  },
  "news": [
   {
+   "id": "2027-01-01-medicare-negotiated-prices-2027",
+   "date": "2027-01-01",
+   "t": [
+    "NVO",
+    "PFE",
+    "BMY",
+    "MRK"
+   ],
+   "tag": "ממשל",
+   "tone": "neu",
+   "title": "מהיום: המחירים המוסכמים של Medicare ל-15 תרופות נוספות נכנסים לתוקף; Ozempic ב-$274",
+   "body": "זהו הסבב השני של תוכנית המשא ומתן על מחירי תרופות במדיקר, שהמחירים בו פורסמו בנובמבר 2025. לפי MedPath ו-The Boston Report, המחיר החודשי של Ozempic, Wegovy ו-Rybelsus של Novo Nordisk יורד ל-$274, הנחה של 71% ממחיר המחירון של 2024 ($959). ההנחות נעות בין 38% ל-85%, והגדולות הן ל-Janumet (‏85%), Tradjenta (‏84%) ו-Breo Ellipta (‏83%). ברשימה גם Ibrance, Xtandi ו-Pomalyst. לפי CMS המבוטחים יחסכו כ-$685 מיליון מכיסם ב-2027.",
+   "src": "The Boston Report, MedPath (CMS)",
+   "url": "https://thebostonreport.com/2027/01/01/medicare-2027-drug-prices",
+   "time": "15:23"
+  },
+  {
+   "id": "2027-01-01-week-ahead-jobs-ism-jan4",
+   "date": "2027-01-01",
+   "t": [
+    "SPY",
+    "QQQ",
+    "TLT"
+   ],
+   "tag": "מאקרו",
+   "tone": "neu",
+   "title": "השבוע הראשון של 2027: דוח התעסוקה ביום שישי, מדדי ISM ו-JOLTS",
+   "body": "לפי סקר LSEG, הכלכלנים צופים תוספת של 67 אלף משרות בדצמבר ושיעור אבטלה של 4.1%; הדוח יפורסם ביום שישי, 8 בינואר. ביום שלישי יתפרסמו מדד ISM לתעשייה ונתוני המשרות הפנויות (JOLTS), ביום רביעי דוח ADP ו-Constellation Brands תפרסם דוח אחרי הנעילה, וביום חמישי מדד ISM לשירותים. מדד המחירים לצרכן (CPI) יפורסם ב-13 בינואר. לפי FedWatch, השוק מתמחר העלאת ריבית בישיבת הפד ב-26–27 בינואר.",
+   "src": "The Globe and Mail (LSEG, CME), Admiral Markets",
+   "url": "https://finwire.io/news/stock-markets-news/wall-streets-week-ahead-jobs-data-could-provide-early-2027-jolt-for-us-stocks",
+   "time": "15:23"
+  },
+  {
+   "id": "2027-01-01-al-faya-tanker-hormuz",
+   "date": "2027-01-01",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "גיאופוליטיקה",
+   "tone": "neg",
+   "title": "מכלית הותקפה במצר הורמוז; שלושה אנשי צוות נעדרים",
+   "body": "לפי Gulf News, המכלית MT Al Faya בדגל ליבריה הותקפה במצר הורמוז; על הסיפון היו 13 מלחים הודים, ושלושה אנשי צוות, בהם שני הודים, נעדרים. זהות התוקף לא פורסמה.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+   "time": "15:23"
+  },
+  {
+   "id": "2027-01-01-uae-iran-call-hormuz",
+   "date": "2027-01-01",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "גיאופוליטיקה",
+   "tone": "neu",
+   "title": "שר החוץ של איראן שוחח עם שר החוץ של איחוד האמירויות; פזשכיאן: שיבוש בהורמוז ״לא משרת אף אחד״",
+   "body": "לפי Gulf News, עבאס עראקצ׳י התקשר לשיח׳ עבדאללה בן זאיד והשניים דנו בהתפתחויות באזור; נשיא איראן מסעוד פזשכיאן אמר שהביטחון של איראן אינו נתון למשא ומתן ושהשיבוש במצר הורמוז ״לא משרת אף אחד״. פיקוד המרכז האמריקאי (CENTCOM) מסר שמטוסים אמריקאיים סייעו באבטחת יותר מ-4,500 ספינות מסחר במעבר במצר.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+   "time": "15:23"
+  },
+  {
+   "id": "2027-01-01-clf-celso-goncalves-ceo",
+   "date": "2027-01-01",
+   "t": [
+    "CLF"
+   ],
+   "tag": "מנהלים",
+   "tone": "neu",
+   "title": "Celso Goncalves נכנס היום לתפקיד מנכ״ל Cleveland-Cliffs",
+   "body": "לפי הודעת החברה מ-2 בדצמבר, Lourenco Goncalves עובר מתפקיד היו״ר והמנכ״ל לתפקיד יו״ר פעיל, ובנו Celso, עד כה נשיא וסמנכ״ל הכספים, מתמנה לנשיא ומנכ״ל החל מ-1 בינואר 2027. Paul Finan, בחברה 16 שנה, מתמנה לסמנכ״ל הכספים.",
+   "src": "Business Wire via Finviz",
+   "url": "https://finviz.com/news/429407/cleveland-cliffs-announces-planned-leadership-succession-lourenco-goncalves-to-become-executive-chairman-and-celso-goncalves-to-become-chief-executive-officer",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-enb-harradence-ceo",
+   "date": "2027-01-01",
+   "t": [
+    "ENB"
+   ],
+   "tag": "מנהלים",
+   "tone": "neu",
+   "title": "Michele Harradence נכנסת היום לתפקיד מנכ״לית Enbridge",
+   "body": "לפי הודעת החברה מספטמבר, Greg Ebel פרש מתפקיד הנשיא והמנכ״ל ב-31 בדצמבר, ו-Harradence, עד כה נשיאת חטיבת הפצת הגז והאחסון, מתמנה לנשיאה ומנכ״לית ולדירקטוריון מ-1 בינואר 2027. Ebel ישמש יועץ לדירקטוריון ולמנכ״לית עד מאי 2027.",
+   "src": "BOE Report",
+   "url": "https://boereport.com/2026/09/08/enbridge-announces-retirement-of-greg-ebel-and-names-michele-harradence-as-president-and-chief-executive-officer-effective-january-1-2027/",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-nue-laxton-board",
+   "date": "2027-01-01",
+   "t": [
+    "NUE"
+   ],
+   "tag": "מנהלים",
+   "tone": "neu",
+   "title": "Steve Laxton, המנכ״ל הבא של Nucor, מצטרף היום לדירקטוריון",
+   "body": "לפי הודעת החברה מ-15 בדצמבר, Laxton, נשיא החברה ומנהל התפעול, יחליף את Leon Topalian כמנכ״ל ב-1 במאי 2027; Topalian יכהן אז כיו״ר פעיל בתפקיד מעבר. Laxton הצטרף ל-Nucor ב-2003 והיה סמנכ״ל הכספים בשנים 2022–2026.",
+   "src": "Nucor via Finviz",
+   "url": "https://finviz.com/news/433581/nucor-announces-president-and-chief-operating-officer-steve-laxton-to-succeed-leon-topalian-as-chief-executive-officer",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-crcl-interim-cfo",
+   "date": "2027-01-01",
+   "t": [
+    "CRCL"
+   ],
+   "tag": "מנהלים",
+   "tone": "neu",
+   "title": "Circle: מנהלת החשבונות הראשית Tamara Schulz מונתה לסמנכ״לית כספים זמנית",
+   "body": "לפי דיווח 8-K מ-31 בדצמבר, Jeremy Fox-Geen סיים את תפקידו כסמנכ״ל הכספים ב-31 בדצמבר, ו-Schulz מכהנת כסמנכ״לית כספים זמנית מ-1 בינואר לצד תפקידה כמנהלת החשבונות הראשית. לפי הדיווח, עזיבתו לא נבעה ממחלוקת עם החברה. הדיווח לא מתאר הליך לחיפוש סמנכ״ל כספים קבוע.",
+   "src": "SEC (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001876042/000187604226000336/crcl-20261231.htm",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-mu-trendforce-q1-prices",
+   "date": "2027-01-01",
+   "t": [
+    "MU"
+   ],
+   "tag": "שבבים",
+   "tone": "neg",
+   "title": "TrendForce: עליית מחירי ה-DRAM תאט ברבעון הראשון ומחירי ה-NAND ירדו",
+   "body": "לפי TheStreet, TrendForce צופה שמחירי החוזים של DRAM רגיל יעלו ברבעון הראשון של 2027 ב-3% עד 8%, בערך חצי מהעלייה של 10% עד 15% ברבעון הרביעי, ושמחירי ה-NAND ירדו ב-3% עד 8%. מניית Micron ירדה 4.54% ל-$712.35 ב-29 בדצמבר, ו-17.2% מאז הדוח ב-17 בדצמבר.",
+   "src": "TheStreet (TrendForce)",
+   "url": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-rddt-2026-decline",
+   "date": "2027-01-01",
+   "t": [
+    "RDDT"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "neg",
+   "title": "Reddit ירדה כ-50% ב-2026 עד 22.12, מהחלשות ב-S&P 500",
+   "body": "לפי Inc., שבדק את השינוי מסגירת 2025 עד 22 בדצמבר 2026, Reddit ירדה כ-50% והייתה בין עשר המניות החלשות במדד, שעלה באותה תקופה 6.9%.",
+   "src": "Inc.",
+   "url": "https://inc.com/phil-rosen/stock-market-outlook-sp-500-moderna-745-percent/91459412",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-now-2026-decline",
+   "date": "2027-01-01",
+   "t": [
+    "NOW"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "neg",
+   "title": "ServiceNow ירדה כ-48% ב-2026 עד 22.12",
+   "body": "לפי Inc., שבדק את השינוי מסגירת 2025 עד 22 בדצמבר 2026, ServiceNow ירדה כ-48%, מעט מחוץ לעשר החלשות ב-S&P 500.",
+   "src": "Inc.",
+   "url": "https://inc.com/phil-rosen/stock-market-outlook-sp-500-moderna-745-percent/91459412",
+   "time": "15:23",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-31-houthi-red-sea-mines",
    "date": "2026-12-31",
    "t": [
@@ -145693,7 +145861,7 @@
    "body": "משרד הבריאות (אמ״ר) אישר את הטיפול לסרטן לבלב מתקדם מקומית או גרורתי; לפי החברה זה האישור הראשון בעולם בהתוויה זו והאישור הראשון שלה לגידול באיבר פנימי. לפי Benzinga המניה עלתה 8.2% ל-$13.65.",
    "src": "GlobeNewswire / Benzinga",
    "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
-   "time": "15:45"
+   "time": "15:23"
   },
   {
    "id": "2026-12-28-uuuu-rare-earth",
@@ -156112,7 +156280,7 @@
    "body": "ICE צופה שהעסקה תתרום לרווח המתואם למניה כבר בשנה המלאה הראשונה, וחיסכון שנתי של כ-$100 מיליון בהוצאות בתוך שלוש שנים. החברה תמשיך ברכישה עצמית של $400 מיליון ברבעון עד שהמינוף יחזור ל-3.0.",
    "src": "ICE (דיווח ל-SEC)",
    "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm",
-   "time": "15:45"
+   "time": "15:23"
   },
   {
    "id": "2026-12-18-ntsk-wells-fargo",
@@ -167210,7 +167378,7 @@
    "body": "הדירקטוריון אישר דיבידנד רבעוני של $1.36 למניה, שישולם ב-15 בינואר 2027 לבעלי המניות ב-31 בדצמבר.",
    "src": "Lennox",
    "url": "https://finnhub.io/api/news?id=b5d936059c5adb413d28f7508aec81310a87f745b55809361934dd5bf615fb58",
-   "time": "15:45"
+   "time": "15:23"
   },
   {
    "id": "2026-12-11-clf-insider-buys",
@@ -180929,7 +181097,7 @@
    "body": "לפי Reuters, המכירות הזהות של Kroger עלו ב-0.1% בלבד מול צפי של 0.6% (LSEG), כשלקוחות עוברים למוצרים זולים יותר. מנכ״ל Hormel אמר שהחברה צופה ״סביבה צרכנית מאתגרת״ גם ב-2027, והמניה ירדה בכ-7.3% במסחר המקדים; Dollar General ירדה בכ-5% למרות העלאת הקצה התחתון של התחזית.",
    "src": "Reuters / Hormel / RTTNews",
    "url": "https://wsau.com/2026/12/03/grocer-kroger-misses-comparable-sales-estimate-as-consumers-trade-down/",
-   "time": "15:45"
+   "time": "15:23"
   },
   {
    "id": "2026-12-03-premarket-etfs",
