@@ -139136,6 +139136,20 @@
  },
  "news": [
   {
+   "id": "2026-12-31-india-opens-2027-lower",
+   "date": "2026-12-31",
+   "t": [
+    "INDA"
+   ],
+   "tag": "אסיה",
+   "tone": "neg",
+   "title": "הודו פותחת את 2027 בירידה על רקע המתיחות בין ארה״ב לאיראן; רוב אסיה סגורה בחג",
+   "body": "לפי ANI, בפתיחת המסחר ביום שישי ירד מדד Sensex בבומביי ב-0.37% ל-81,942.70 נקודות ו-Nifty 50 ירד ב-0.46% ל-25,194.35, אחרי שהברנט עלה ביום חמישי כ-6.9% ל-$90.15 לחבית. מדדי הבינוניות והקטנות ירדו יותר (0.55% ו-0.73%). שאר הבורסות הגדולות באסיה סגורות בשל חג השנה החדשה, וכך גם וול סטריט; המסחר בארה״ב יתחדש ביום שני.",
+   "src": "The Tribune (ANI)",
+   "url": "https://www.tribuneindia.com/news/business/indian-markets-open-2027-on-weak-note-us-iran-tensions-push-crude-above-usd-90-drag-sensex-nifty-lower",
+   "time": "06:07"
+  },
+  {
    "id": "2026-12-31-trump-iran-nothing-imminent",
    "date": "2026-12-31",
    "t": [
