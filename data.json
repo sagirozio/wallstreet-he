@@ -139163,6 +139163,21 @@
  },
  "news": [
   {
+   "id": "2027-01-01-rezaei-warns-global-crisis",
+   "date": "2027-01-01",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "גיאופוליטיקה",
+   "tone": "neg",
+   "title": "מזכיר המועצה לביטחון לאומי של איראן: תקיפה חדשה תביא ל״משבר כלכלי עולמי חסר תקדים״",
+   "body": "לפי Times of Israel, מוחסן רזאי כתב ברשת X ש״כל תוקפנות חדשה נגד איראן תיענה ברמה חדשה של עוצמה ויכולת התקפית״, ושהצד התוקף ״יישא באחריות למשבר הכלכלי העולמי חסר התקדים״; הוא לא נקב בשם ארה״ב או ישראל. ההצהרה באה אחרי שטראמפ אמר שאין דבר ״מיידי״ מול איראן, ולפני פגישת שרי החוץ של חמש מדינות בטהרן ביום ראשון.",
+   "src": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/iran-any-aggression-will-be-met-with-offensive-capability-unlike-anything-seen-before",
+   "time": "22:40"
+  },
+  {
    "id": "2027-01-01-unh-adventhealth-extension",
    "date": "2027-01-01",
    "t": [
