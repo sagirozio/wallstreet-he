@@ -1027,6 +1027,7 @@ $('gq').addEventListener('blur',()=>setTimeout(()=>$('gqRes').classList.add('hid
 //#include src/hub.js
 //#include src/rotmap.js
 //#include src/movers.js
+//#include src/colorpick.js
 /* ---------- thematic ETFs (מחקר → תעודות סל) ---------- */
 const ETF={g:'',sort:'m',dir:-1,open:new Set()};
 /* ---------- hover preview (mouse only): the pointer rests on a stock's symbol anywhere on the site -> a small card with the last 6 months as candles, the price and the day's change.
@@ -2451,7 +2452,7 @@ document.addEventListener('change',e=>{ const ds=e.target.dataset; if(!ds) retur
 const ocMaAll=()=>{ ocMaSave(); document.querySelectorAll('.ocbox').forEach(b=>{ if(!b._g) return; ocMaChips(b); }); ocEach(ocDraw); };
 document.addEventListener('input',e=>{ const ds=e.target.dataset; if(!ds) return;
   if(ds.ocsel){ const v=+e.target.value, k=ds.ocsel; OCPREF[k]=v?1:0; if(v) OCPREF[k==='wm'?'wmw':k+'n']=v; ocPrefSave(); ocEach(ocDraw); const b0=e.target.closest('.ocbox'); if(b0&&k==='wm') ocStPanel(b0); return; }
-  if(ds.ocst||ds.ocbgin!=null){ if(ds.ocbgin!=null) OCPREF.bg=e.target.value; else if(ds.ocst==='wmo') OCPREF.wmo=+e.target.value; else if(['cu','cd','lc','bu','bd'].includes(ds.ocst)) OCPREF[ds.ocst]=e.target.value; else if(ds.ocst==='lw'){ const v=+e.target.value; if(!(v>=.5&&v<=8)) return; OCPREF.lw=v; } else OCPREF[ds.ocst]=e.target.checked?1:0; ocPrefSave(); ocEach(ocDraw); return; }
+  if(ds.ocst||ds.ocbgin!=null){ if(ds.ocbgin!=null) OCPREF.bg=e.target.value; else if(ds.ocst==='wmo') OCPREF.wmo=+e.target.value; else if(['cu','cd','lc','bu','bd'].includes(ds.ocst)){ OCPREF[ds.ocst]=e.target.value; if(ds.cpko){ OCPREF.co=Math.max(10,Math.min(100,+ds.cpko||100)); document.querySelectorAll('[data-ocst="cu"],[data-ocst="cd"]').forEach(x=>{ x.dataset.cpko=OCPREF.co; }); } } else if(ds.ocst==='lw'){ const v=+e.target.value; if(!(v>=.5&&v<=8)) return; OCPREF.lw=v; } else OCPREF[ds.ocst]=e.target.checked?1:0; ocPrefSave(); ocEach(ocDraw); return; }
   if(ds.ocsfo!=null){ const box=ocBox(e.target), d=box&&(OCDR[box._t]||[]).find(x=>x.id===box._sel); if(!d) return; d.fo=+e.target.value; const v=e.target.parentElement.querySelector('.pov'); if(v) v.textContent=d.fo+'%'; box._lock=1; ocDraw(box); return; }
   if(ds.ocso!=null||ds.ocscin!=null){ const box=ocBox(e.target), d=box&&(OCDR[box._t]||[]).find(x=>x.id===box._sel); if(!d) return;
     if(ds.ocso!=null){ d.o=+e.target.value; const v=e.target.parentElement.querySelector('.pov'); if(v) v.textContent=d.o+'%'; } else { d.c=e.target.value; box._lock=1; }

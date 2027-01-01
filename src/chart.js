@@ -30,7 +30,7 @@ let OCMA=(()=>{ try{ const a=JSON.parse(localStorage.getItem('ocMA')||'null'); i
 const ocMaSave=()=>{ try{ localStorage.setItem('ocMA',JSON.stringify(OCMA)); }catch(e){} try{ ocSyPrefCh(); }catch(e){} };
 /* chart type, volume bars, volume average, bar size and zoom: one choice for every chart */
 /* look: bg = background ('' = the site's); wm = watermark on, wmw = its weight 1-3, wmo = its strength in %; gh / gv = horizontal / vertical grid lines on, ghn / gvn = how dense 1-3 */
-const OC_LOOK={dh:1,nm:1,eg:1,pm:1,bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:''};
+const OC_LOOK={dh:1,nm:1,eg:1,pm:1,bg:'',wm:1,wmw:2,wmo:6,gh:1,ghn:2,gv:0,gvn:2,cu:'#2ea463',cd:'#ef4444',lc:'',lw:1.7,bu:'',bd:'',co:100};   /* co: opacity of the candle bodies, 10 to 100 (set in the colour picker of the candle colours) */
 /* lg = logarithmic price scale; mg = strong magnet (a drawing point always takes the bar's nearest open / high / low / close); vx = highlight unusual volume (2x the 50-bar average or more); cmp = the symbol compared on the chart ('' = none) */
 const OC_CMC='#c084fc', OCBAD={}, OCEQ={};
 let OCPREF=(()=>{ const d={v:1,ty:'c',tf:'D',n:0,lg:0,mg:0,vx:1,cmp:'',vma:{on:0,n:50,c:'#f5b942'},ax:{on:0,a:14,m:50,x:10},...OC_LOOK};   /* the look of the chart, see OC_LOOK */ try{ const p=Object.assign(d,JSON.parse(localStorage.getItem('ocPref')||'{}')); p.vma=Object.assign({on:0,n:50,c:'#f5b942'},p.vma||{}); if(!OC_TF[p.tf]) p.tf='D'; return p; }catch(e){ return d; } })();
@@ -680,7 +680,7 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
       else if(!OCBAD[cs]){ OCBAD[cs]=1; ocEnsure(cs).then(j=>{ if(j) delete OCBAD[cs]; ocReq(box); }); } } } box._cm=CM;
   const lgw=!!OCPREF.lg; if(lgw&&lo>0&&hi>lo){ const r=Math.log(hi/lo)*.06||.01; lo*=Math.exp(-r); hi*=Math.exp(r); } else { const pad=(hi-lo)*.06||hi*.01||1; lo=Math.max(0,lo-pad); hi+=pad; } if(box._y){ lo=box._y[0]; hi=box._y[1]; }
   const LG=lgw&&lo>0&&hi>lo, lhi=LG?Math.log(hi):0, llo=LG?Math.log(lo):0;   /* logarithmic price scale: equal distances = equal % moves */
-  const cw=(W-pl-pr)/nn, X=i=>pl+cw*(i+.5), Xi=i=>pl+cw*(i-s0+.5), Y=LG?v=>pt+(lhi-Math.log(v>0?v:lo))/(lhi-llo)*ph:v=>pt+(hi-v)/(hi-lo)*ph, UP=/^#[0-9a-f]{6}$/i.test(OCPREF.cu||'')?OCPREF.cu:'#2ea463', DN=/^#[0-9a-f]{6}$/i.test(OCPREF.cd||'')?OCPREF.cd:'#ef4444', R=v=>v.toFixed(2);
+  const cw=(W-pl-pr)/nn, X=i=>pl+cw*(i+.5), Xi=i=>pl+cw*(i-s0+.5), Y=LG?v=>pt+(lhi-Math.log(v>0?v:lo))/(lhi-llo)*ph:v=>pt+(hi-v)/(hi-lo)*ph, UP=/^#[0-9a-f]{6}$/i.test(OCPREF.cu||'')?OCPREF.cu:'#2ea463', DN=/^#[0-9a-f]{6}$/i.test(OCPREF.cd||'')?OCPREF.cd:'#ef4444', CO=+OCPREF.co>=10&&+OCPREF.co<100?` fill-opacity="${(+OCPREF.co/100).toFixed(2)}"`:'', R=v=>v.toFixed(2);
   box._g={W,H,pl,pr,pt,pb,ph,cw,lo,hi,s0,vh:0,vmx:0,lg:LG,dpr:DPR,ox,oy,gn:GN,ex:exact};
   /* look: background colour, watermark, horizontal / vertical grid lines (the visitor's choice); the text and grid colours follow a light or a dark background */
   /* the quick-view window is one surface in the site's own colour: the background the reader chose for the chart applies on the stock page and in full screen, not inside the window (a black chart in a dark-grey window, or the whole window turned black, both read as too heavy) */
@@ -728,7 +728,7 @@ function ocDraw(box){ const svg=box.querySelector('.ocS'), t=box._t; if(box._rq)
   if(vm){ let d=''; V.forEach(x=>{ const v=vm[x.a]; if(v!=null) d+=(d?'L':'M')+R(X(x.k))+' '+R(H-pb-v*m/mv*vh); }); if(d) o+=`<path d="${d}" fill="none" stroke="${OCPREF.vma.c}" stroke-width="1.3" stroke-linejoin="round"/>`; }
   if(line) o+=`<path d="${lp1}" fill="none" stroke="${/^#[0-9a-f]{6}$/i.test(OCPREF.lc||'')?OCPREF.lc:INK}" stroke-width="${Math.max(.5,Math.min(8,+OCPREF.lw||1.7))}" stroke-linejoin="round" stroke-linecap="round"/>`;
   else if(ohlc){ const bwid=F(OW/DPR), hx=c=>/^#[0-9a-f]{6}$/i.test(c||''), BU=hx(OCPREF.bu)?OCPREF.bu:UP, BDC=hx(OCPREF.bd)?OCPREF.bd:DN; if(wu) o+=`<path class="cu" d="${wu}" fill="none" stroke="${BU}" stroke-width="${bwid}"${CE}/>`; if(wd) o+=`<path class="cd" d="${wd}" fill="none" stroke="${BDC}" stroke-width="${bwid}"${CE}/>`; }
-  else { if(wu) o+=`<path d="${wu}" fill="${UP}"${CE}/><path class="cu" d="${pu}" fill="${UP}"${CE}/>`; if(wd) o+=`<path d="${wd}" fill="${DN}"${CE}/><path class="cd" d="${pd}" fill="${DN}"${CE}/>`; }
+  else { if(wu) o+=`<path d="${wu}" fill="${UP}"${CE}/><path class="cu" d="${pu}" fill="${UP}"${CO}${CE}/>`; if(wd) o+=`<path d="${wd}" fill="${DN}"${CE}/><path class="cd" d="${pd}" fill="${DN}"${CO}${CE}/>`; }
   MAS.forEach(m=>{ let d=''; V.forEach(x=>{ const v=m.v[x.a]; if(v!=null) d+=(d?'L':'M')+R(X(x.k))+' '+R(Y(v)); }); if(d) o+=`<path class="ma" d="${d}" fill="none" stroke="${m.c}" stroke-opacity="${m.o/100}" stroke-width="${m.w}" stroke-linejoin="round" stroke-linecap="round"/>`; });
   if(CM){ let d=''; CM.P.forEach(([k,v])=>{ d+=(d?'L':'M')+R(X(k))+' '+R(Y(v)); }); o+=`<path class="cmp" d="${d}" fill="none" stroke="${OC_CMC}" stroke-width="1.6" stroke-linejoin="round"/>`; }
   /* report days: an "E" at the bottom of the chart on each past report candle (the session that reacted: "ed" in s/T.json), hollow for the next report (the calendar) */
@@ -908,7 +908,7 @@ document.addEventListener('input',e=>{ const i=e.target.closest&&e.target.closes
 function ocStPanel(box){ const el=box.querySelector('.ocStP'); if(!el) return; const P=OCPREF, cur=String(P.bg||'').toLowerCase(), cust=cur&&!OC_BGS.includes(cur);
   /* a compact settings sheet: sections (symbol, background and grid, watermark), one row per setting: the name on the right, the control on the left */
   const sel=(k,v,L,lbl)=>`<select class="s2s" data-ocsel="${k}" aria-label="${lbl}">${L.map((l,i)=>`<option value="${i}"${i===v?' selected':''}>${l}</option>`).join('')}</select>`;
-  const row=(l,c)=>`<div class="s2r"><span class="s2l">${l}</span><span class="s2c">${c}</span></div>`, sw=(k,v,lbl)=>`<input type="color" class="s2w" data-ocst="${k}" value="${v}" aria-label="${lbl}">`;
+  const row=(l,c)=>`<div class="s2r"><span class="s2l">${l}</span><span class="s2c">${c}</span></div>`, sw=(k,v,lbl)=>`<input type="color" class="s2w" data-ocst="${k}"${k==='cu'||k==='cd'?` data-cpko="${+P.co>=10&&+P.co<=100?+P.co:100}"`:''} value="${v}" aria-label="${lbl}">`;
   const lc=/^#[0-9a-f]{6}$/i.test(P.lc||'')?P.lc:(document.documentElement.classList.contains('light')?'#111827':'#e6edf3');
   el.innerHTML=`<div class="s2h"><b>הגדרות הגרף</b><button data-ocstp class="s2x" aria-label="סגירה">×</button></div>`+
     `<div class="s2g">${P.ty==='b'?'ברים (OHLC)':P.ty==='l'?'גרף קו':'נרות'}</div>`+   /* only the chart type in use: fewer rows */
