@@ -139185,6 +139185,410 @@
  },
  "news": [
   {
+   "id": "2027-01-01-chip-export-law-in-force",
+   "date": "2027-01-01",
+   "t": [
+    "NVDA",
+    "AMD"
+   ],
+   "tag": "טראמפ",
+   "tone": "neg",
+   "title": "חוק פיקוח הייצוא על שבבי AI לסין נכנס היום לתוקף, בלי חתימת טראמפ",
+   "body": "החוק, שעבר בסנאט בהסכמה פה אחד ובבית הנבחרים ברוב של 331 מול 0, אוסר מכירת שבבי Blackwell של Nvidia לסין ומחייב רישיון לייצוא שבבי מרכזי נתונים מתקדמים לגורמים במדינות מדאיגות. טראמפ כתב ב-27.12 ב-Truth Social שלא יחתום עליו ולא יטיל וטו, ולכן הוא נכנס לתוקף בלי חתימתו. הקנס האזרחי המרבי עולה ל-$1.2 מיליון להפרה או פי ארבעה מערך העסקה, ומשרד המסחר צריך לפרסם תוך 60 יום כללים על גישה מרחוק לשבבים דרך הענן. המסחר הראשון תחת החוק ביום שני.",
+   "src": "FinanceFeeds, Chip Dispatch",
+   "url": "https://financefeeds.com/nvidia-stock-chip-export-law-what-changes-friday/",
+   "time": "10:50"
+  },
+  {
+   "id": "2027-01-01-tariffs-cabinets-furniture-copper-in-force",
+   "date": "2027-01-01",
+   "t": [
+    "XHB",
+    "FCX"
+   ],
+   "tag": "טראמפ",
+   "tone": "neg",
+   "title": "מהיום: מכס של 50% על ארונות מטבח ו-30% על רהיטים מרופדים, ו-15% על נחושת מזוקקת",
+   "body": "לפי Business of Home (ב-Yahoo Finance) ו-Importivity, המכס לפי סעיף 232 על ארונות מטבח וארונות אמבטיה עולה היום מ-25% ל-50%, ועל רהיטי עץ מרופדים מ-25% ל-30%, אחרי שההעלאה נדחתה בשנה בדצמבר 2025. לבריטניה יש תקרה של 10%, ולאיחוד האירופי, יפן, דרום קוריאה וטייוואן תקרה של 15%. במקביל נכנס לתוקף המכס של 15% על נחושת מזוקקת שטראמפ חתם עליו השבוע.",
+   "src": "Yahoo Finance (Business of Home), Importivity, CBC",
+   "url": "https://importivity.com/tariff-news/section-232-lumber-furniture-cabinets/",
+   "time": "10:50"
+  },
+  {
+   "id": "2027-01-01-trump-new-year-message",
+   "date": "2027-01-01",
+   "t": [
+    "SPY"
+   ],
+   "tag": "טראמפ",
+   "tone": "neu",
+   "title": "טראמפ בברכת השנה החדשה: ״2027 תהיה השנה הגדולה ביותר״",
+   "body": "לפי ANI (ב-The Tribune), טראמפ אמר בברכתו שהכלכלה האמריקאית ״פורחת״, שההכנסות בשיא ושיותר אנשים עובדים מאי פעם. לפי הדיווח, הוא ציין שיתמקד בהורדת עלויות הבריאות ובחיזוק מעמדה של ארה״ב באנרגיה, בטכנולוגיה ובתעשייה.",
+   "src": "The Tribune (ANI)",
+   "url": "https://tribuneindia.com/news/usa-news/donald-trump-wishes-americans-happy-new-year-vows-to-make-2027-greatest-year",
+   "time": "09:52"
+  },
+  {
+   "id": "2027-01-01-carney-auto-tariff-response",
+   "date": "2027-01-01",
+   "t": [
+    "GM",
+    "F",
+    "STLA"
+   ],
+   "tag": "סחר",
+   "tone": "neg",
+   "title": "קרני על המכס של 35% על רכב קנדי: ״לא מוצדק לחלוטין״",
+   "body": "לפי Fox Business, ראש ממשלת קנדה מארק קרני כתב ברשתות החברתיות שההעלאה מפרה את התחייבויות ארה״ב בהסכם CUSMA, ושאוטווה ״לא תהסס לנקוט צעדים מתאימים״ אם המכס ייכנס לתוקף. דובר הבית הלבן אמר שההעלאה היא תגובה למכסי הנגד של קנדה על רכב אמריקאי. המכס ייכנס לתוקף עד שבוע אחרי פרסום הודעה של משרד המסחר, שעד ליל חמישי לא פורסמה.",
+   "src": "Fox Business",
+   "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+   "time": "01:35"
+  },
+  {
+   "id": "2027-01-01-mofcom-countermeasures-car-ban",
+   "date": "2027-01-01",
+   "t": [
+    "GM"
+   ],
+   "tag": "סין",
+   "tone": "neg",
+   "title": "משרד המסחר הסיני: ננקוט צעדי נגד נגד חוק איסור המכוניות הסיניות",
+   "body": "לפי The News, דובר משרד המסחר הסיני אמר היום שסין ״מתנגדת בתוקף״ לחוק ו״תנקוט בנחישות צעדי נגד״, וכינה אותו חד-צדדיות ופרוטקציוניזם שמפרים את כללי ארגון הסחר העולמי. צעדים ספציפיים לא פורטו; לפי המשרד הם יפורסמו ״בבוא העת״. אתמול הגיב משרד החוץ הסיני.",
+   "src": "The News (Pakistan)",
+   "url": "https://www.thenews.com.pk/latest/1429857-china-pledges-countermeasures-over-us-law-banning-chinese-cars-through-2042",
+   "time": "10:23"
+  },
+  {
+   "id": "2027-01-01-korea-exports-record-december",
+   "date": "2027-01-01",
+   "t": [
+    "EWY",
+    "MU"
+   ],
+   "tag": "אסיה",
+   "tone": "pos",
+   "title": "היצוא של דרום קוריאה זינק 103% בדצמבר לשיא של $141.3 מיליארד",
+   "body": "לפי Korea Times ו-Seoul Economic Daily, יצוא השבבים בדצמבר עלה בכ-258% ל-$74.45 מיליארד, היצוא לארה״ב עלה ב-163% והיצוא לסין ב-146.7%. ב-2026 כולה הגיע היצוא לשיא של $1.19 טריליון (עלייה של 68%), ויצוא השבבים ל-$534.2 מיליארד לעומת $173.4 מיליארד ב-2025.",
+   "src": "Korea Times, Seoul Economic Daily",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+   "time": "02:32"
+  },
+  {
+   "id": "2027-01-01-houthi-missile-drones-intercepted",
+   "date": "2027-01-01",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "גיאופוליטיקה",
+   "tone": "neg",
+   "title": "הקואליציה בהובלת סעודיה: יירטנו טיל שיוט, שני כטב״מים וסירת נפץ של החות׳ים",
+   "body": "לפי Gulf News, דובר הקואליציה טורכי אל-מאלכי הודיע הבוקר שטיל שיוט שנורה לעבר אזור ריאד יורט, כטב״ם שטס לעבר הבירה הושמד, כטב״ם נוסף יורט מעל מערב סעודיה וסירה עמוסת חומר נפץ הושמדה בדרום הים האדום. על נפגעים או נזק לא דווח.",
+   "src": "Gulf News",
+   "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130",
+   "time": "02:08"
+  },
+  {
+   "id": "2027-01-01-bitcoin-starts-2027-below-50k",
+   "date": "2027-01-01",
+   "t": [
+    "COIN",
+    "MSTR"
+   ],
+   "tag": "קריפטו",
+   "tone": "neg",
+   "title": "הביטקוין פותח את 2027 מתחת ל-$50,000, בירידה של כ-4% ביממה",
+   "body": "לפי crypto.news, הביטקוין נסחר הבוקר סביב $49,110 (טווח יומי של $48,948–$51,365) והאת׳ר ירד כ-3.3% ל-$1,592. לפי הדיווח, פוזיציות לונג בביטקוין בהיקף של כ-$90 מיליון חוסלו ב-24 שעות, על רקע המתיחות מול איראן ועליית התשואות. Crypto Times מדווח על מחיר דומה, כ-$49,105.",
+   "src": "crypto.news, Crypto Times",
+   "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+   "time": "07:51"
+  },
+  {
+   "id": "2027-01-01-brent-2027-forecasts",
+   "date": "2027-01-01",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "סחורות",
+   "tone": "neu",
+   "title": "אחרי עלייה של כ-48% ב-2026: הבנקים צופים ברנט נמוך יותר ב-2027",
+   "body": "לפי The National, הברנט נסגר ב-31.12 ב-$90.33 לחבית, העלייה השנתית הגדולה מאז 2021. ה-EIA צופה ממוצע של $85 ב-2027, Morgan Stanley כ-$75 בסוף 2027, Goldman Sachs כ-$78 בדצמבר ו-Barclays העלתה את תחזית הממוצע ל-$88. לפי Kpler, הכנסות איראן מיצוא נפט צפויות לרדת לאפס לראשונה אחרי אמצע ינואר.",
+   "src": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+   "time": "09:17"
+  },
+  {
+   "id": "2027-01-01-eqh-corebridge-merger-closes",
+   "date": "2027-01-01",
+   "t": [
+    "EQH"
+   ],
+   "tag": "מיזוגים",
+   "tone": "neu",
+   "title": "המיזוג של Equitable ו-Corebridge מושלם היום; EQF תיסחר מיום שני",
+   "body": "לפי Briefs, המיזוג בהחלפת מניות בין Equitable Holdings ל-Corebridge Financial, שהוכרז במרץ 2026, נסגר ב-1 בינואר 2027 אחרי שהתקבלו כל האישורים. החברה המאוחדת, Equitable Financial, תיסחר בבורסת ניו יורק תחת הסימול EQF החל מ-4 בינואר.",
+   "src": "Briefs",
+   "url": "https://www.briefs.co/news/corebridge-and-equitable-secure-approvals-merger-to-close-ja/",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-syk-stiles-ceo",
+   "date": "2027-01-01",
+   "t": [
+    "SYK"
+   ],
+   "tag": "מנהלים",
+   "tone": "neu",
+   "title": "Spencer Stiles נכנס היום לתפקיד מנכ״ל Stryker",
+   "body": "לפי דיווח 8-K מאוקטובר, Stiles, עד כה נשיא ומנהל התפעול, מחליף את Kevin Lobo ומצטרף לדירקטוריון; Lobo, שסיים אתמול את תפקידו כמנכ״ל, הופך ליו״ר הפעיל.",
+   "src": "SEC (StockTitan)",
+   "url": "https://www.stocktitan.net/sec-filings/SYK/8-k-stryker-corp-reports-material-event-2764de25abef.html",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-fcfs-stuart-ceo",
+   "date": "2027-01-01",
+   "t": [
+    "FCFS"
+   ],
+   "tag": "מנהלים",
+   "tone": "neu",
+   "title": "Brent Stuart מתמנה היום למנכ״ל FirstCash",
+   "body": "לפי Investing.com, T. Brent Stuart, נשיא ומנהל התפעול, הופך ב-1 בינואר 2027 למנכ״ל ונשיא החברה, והמנכ״ל Rick Wessel הופך ליו״ר הפעיל. התוכנית הוכרזה ביולי.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/firstcash-announces-ceo-succession-plan-effective-jan-2027-93CH-4745730",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-apo-founders-board-rights",
+   "date": "2026-12-31",
+   "t": [
+    "APO"
+   ],
+   "tag": "ממשל תאגידי",
+   "tone": "neu",
+   "title": "Marc Rowan ו-Leon Black ויתרו על זכותם למנות דירקטורים ב-Apollo",
+   "body": "לפי Reuters, המנכ״ל Rowan והמייסד Black ויתרו לצמיתות על הזכות למנות את עצמם או נציגים לדירקטוריון Apollo Global Management. Black וגופים משפחתיים העבירו לגוף בשליטת נושאי משרה ב-Apollo את זכות ההצבעה על מניותיהם במקרה שהמייסד Joshua Harris ישתמש בזכות המינוי שלו, שנותרה בידיו.",
+   "src": "Reuters (SRN News)",
+   "url": "https://srnnews.com/apollos-rowan-black-relinquish-board-nomination-rights/",
+   "time": "00:57",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-awk-nc-approval",
+   "date": "2026-12-31",
+   "t": [
+    "AWK"
+   ],
+   "tag": "מיזוגים",
+   "tone": "pos",
+   "title": "צפון קרוליינה אישרה את מיזוג American Water ו-Essential Utilities",
+   "body": "לפי הודעת החברות, ועדת השירותים הציבוריים של צפון קרוליינה אישרה את המיזוג המתוכנן, האישור הרגולטורי החיובי השישי בתהליך. לפני כשבועיים התקבל אישור בניו ג׳רזי.",
+   "src": "American Water (הודעה לעיתונות)",
+   "url": "https://finnhub.io/api/news?id=bddf9215bf430ba8c44708b640cc0e9b4eb14304349652eaf729a6bd0bbcb022",
+   "time": "23:15",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-sndk-earnings-date",
+   "date": "2026-12-31",
+   "t": [
+    "SNDK"
+   ],
+   "tag": "דוחות",
+   "tone": "neu",
+   "title": "Sandisk תפרסם את דוח הרבעון השני ב-28 בינואר",
+   "body": "Sandisk הודיעה שתקיים את שיחת הוועידה על רבעון 2 של שנת הכספים 2027 ביום חמישי, 28 בינואר, ב-13:30 שעון החוף המערבי. לפי TradingKey, המניה עלתה ב-2026 כ-194.8% עד 24.12, השלישית בטובות ב-S&P 500.",
+   "src": "Business Wire, TradingKey",
+   "url": "https://finnhub.io/api/news?id=a6b7c30be1bd86648ad0efdce44cdfca9e4785688925e5fc669bb3ad37105bf2",
+   "time": "23:30",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-nke-7eleven-case-dismissed",
+   "date": "2027-01-01",
+   "t": [
+    "NKE"
+   ],
+   "tag": "משפטי",
+   "tone": "neu",
+   "title": "Nike סגרה את תביעת סימן המסחר מול 7-Eleven על צבעי ה-Air Max 95",
+   "body": "לפי מסמכי בית המשפט שצוטטו ב-Yahoo Finance, התיק נסגר בביטול מרצון. המחלוקת עסקה בגרסת Air Max 95 שלטענת 7-Eleven חיקתה את צבעי המותג שלה, ירוק, כתום ואדום.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=6bac36d848853de917366f73eeb1f73a90488d526dd537a63ff3d08b51344948",
+   "time": "00:05",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-all-esurance-settlement",
+   "date": "2026-12-31",
+   "t": [
+    "ALL"
+   ],
+   "tag": "משפטי",
+   "tone": "neg",
+   "title": "הסדר ייצוגי: Esurance של Allstate תחזיר כסף ליותר מ-11,000 נהגים בניו יורק",
+   "body": "לפי מסמך בבית המשפט, התביעה טענה ש-Esurance, בבעלות Allstate, שילמה למבוטחים שרכבם הושבת כליל ביותר מ-$2 מיליון פחות מהמגיע להם, בגין מס מכירה.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=634d2e1404f1bf2ae215b2973a82c4a0cbbb5d4aefa6830cf73f7b1782ef0ec2",
+   "time": "23:14",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-aaoi-share-authorization-vote",
+   "date": "2026-12-31",
+   "t": [
+    "AAOI"
+   ],
+   "tag": "גיוס הון",
+   "tone": "neg",
+   "title": "Applied Optoelectronics ירדה כ-4% אחרי שקבעה הצבעה על הגדלת ההון הרשום",
+   "body": "לפי Yahoo Finance, החברה מבקשת מבעלי המניות אישור להנפיק מניות נוספות, והמניה נסחרה ב-31.12 סביב $28.93, ירידה של 4%. לפי דיווח נוסף, המניה ירדה כ-30% בחודש האחרון ונגעה בשפל של 52 שבועות.",
+   "src": "Yahoo Finance",
+   "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2",
+   "time": "21:53",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-cop-rejoins-wspa",
+   "date": "2026-12-31",
+   "t": [
+    "COP"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "ConocoPhillips ו-BP חוזרות היום לארגון הלובי של הנפט בחוף המערבי",
+   "body": "לפי Bloomberg (ב-Investing.com), שתי החברות מצטרפות מחדש ל-Western States Petroleum Association, שפועל בקליפורניה, אריזונה, נבדה, אורגון וושינגטון, החל מיום שישי.",
+   "src": "Investing.com (Bloomberg)",
+   "url": "https://finnhub.io/api/news?id=d8614d9c91676bd4bfb33ec63a95781202a6dee7579c0498d69a65bec7a33cbc",
+   "time": "18:19",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-chrw-insurance-2027",
+   "date": "2026-12-31",
+   "t": [
+    "CHRW"
+   ],
+   "tag": "לוגיסטיקה",
+   "tone": "neu",
+   "title": "C.H. Robinson: עליית דמי הביטוח ב-2027 מוגבלת למרות פסקי הדין נגדה",
+   "body": "לפי FreightWaves, החברה הודיעה שהיא מרוצה מחידוש הביטוח ל-2027, בהתאם למה שאמרו מנהליה במשך חודשים: פסקי הדין בתיקים Montgomery נגד Caribe Transport II ו-Lipe נגד Lupus Superior לא ישפיעו מהותית על התעריפים.",
+   "src": "FreightWaves",
+   "url": "https://finnhub.io/api/news?id=59ba6ec48eba8bed6f15c88166d3ecff3f39160fb68969ecb645e5e2fc67f2da",
+   "time": "23:21",
+   "k": "stock"
+  },
+  {
+   "id": "2026-12-31-xel-hyperscaler-deal",
+   "date": "2026-12-31",
+   "t": [
+    "XEL"
+   ],
+   "tag": "חשמל",
+   "tone": "pos",
+   "title": "Xcel Energy חתמה על אספקת חשמל למרכז נתונים של ענקית ענן שלא נחשפה",
+   "body": "לפי דיווח ל-SEC שצוטט ב-Benzinga, Xcel חתמה על הסכם עם חברת ענן גדולה, ששמה לא פורסם, לאספקת חשמל למרכז נתונים גדול; לפי הכותרת מדובר בהשקעה של $8 מיליארד, והמניה עלתה מעט.",
+   "src": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=de26ef74cffb288a4364e71fe9481b4506d7e09a379da22495f4506c7444108a",
+   "time": "18:43",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-fico-worst-2026",
+   "date": "2027-01-01",
+   "t": [
+    "FICO"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "neg",
+   "title": "Fair Isaac, המניה החלשה ב-S&P 500 ב-2026: ירידה של כ-62%",
+   "body": "לפי TradingKey, המניה ירדה 62.4% עד 24.12 (כולל דיבידנדים). לפי Saxo, שמייחסת את הירידה לתחרות הזולה יותר של VantageScore במשכנתאות בארה״ב, הירידה עד 22.12 הייתה 62.9%.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361210-best-and-worst-sp-500-stocks-of-2026-moderna-sandisk-fair-isaac-fis-memory-stocks-2027-spx-7430-trendline-december-25-2026-tradingkey",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-fis-2026-decline",
+   "date": "2027-01-01",
+   "t": [
+    "FIS"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "neg",
+   "title": "FIS ירדה כ-60% ב-2026, השנייה בחלשות ב-S&P 500",
+   "body": "לפי TradingKey, המניה ירדה 60.4% עד 24.12. ב-4 בנובמבר החברה הורידה את תחזית הרווח המתואם ל-2026 והודיעה על עזיבת סמנכ״ל הכספים, והמניה צנחה ביותר מ-20% באותו יום.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361210-best-and-worst-sp-500-stocks-of-2026-moderna-sandisk-fair-isaac-fis-memory-stocks-2027-spx-7430-trendline-december-25-2026-tradingkey",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-intu-2026-decline",
+   "date": "2027-01-01",
+   "t": [
+    "INTU"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "neg",
+   "title": "Intuit ירדה 56.5% ב-2026 עד 24.12, מהחלשות במדד",
+   "body": "לפי TradingKey, Intuit במקום השלישי מהסוף ב-S&P 500 ב-2026 (עד 24.12, כולל דיבידנדים), אחרי Fair Isaac ו-FIS.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361210-best-and-worst-sp-500-stocks-of-2026-moderna-sandisk-fair-isaac-fis-memory-stocks-2027-spx-7430-trendline-december-25-2026-tradingkey",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-lulu-2026-decline",
+   "date": "2027-01-01",
+   "t": [
+    "LULU"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "neg",
+   "title": "Lululemon בין חמש החלשות ב-S&P 500 ב-2026: ירידה של 53.7%",
+   "body": "לפי TradingKey, המניה ירדה 53.7% עד 24.12, אחרי Fair Isaac, FIS, Intuit ו-Coinbase.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361210-best-and-worst-sp-500-stocks-of-2026-moderna-sandisk-fair-isaac-fis-memory-stocks-2027-spx-7430-trendline-december-25-2026-tradingkey",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-dell-2026-gain",
+   "date": "2027-01-01",
+   "t": [
+    "DELL"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "pos",
+   "title": "Dell השנייה בטובות ב-S&P 500 ב-2026: עלייה של כ-197%",
+   "body": "לפי TradingKey, Dell עלתה 196.8% עד 24.12 (כולל דיבידנדים), שנייה רק ל-Moderna, שעלתה 750.7%.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361210-best-and-worst-sp-500-stocks-of-2026-moderna-sandisk-fair-isaac-fis-memory-stocks-2027-spx-7430-trendline-december-25-2026-tradingkey",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
+   "id": "2027-01-01-ftnt-2026-gain",
+   "date": "2027-01-01",
+   "t": [
+    "FTNT"
+   ],
+   "tag": "סיכום שנה",
+   "tone": "pos",
+   "title": "Fortinet עלתה כ-155% ב-2026, בין הטובות במדד",
+   "body": "לפי TradingKey, Fortinet עלתה 154.6% עד 24.12, בין שבע הטובות ב-S&P 500, לצד Palo Alto Networks (172%) ו-Okta (166.5%).",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361210-best-and-worst-sp-500-stocks-of-2026-moderna-sandisk-fair-isaac-fis-memory-stocks-2027-spx-7430-trendline-december-25-2026-tradingkey",
+   "time": "10:50",
+   "k": "stock"
+  },
+  {
    "id": "2026-12-31-tanker-sohar-projectile",
    "date": "2026-12-31",
    "t": [
