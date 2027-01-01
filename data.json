@@ -139185,6 +139185,21 @@
  },
  "news": [
   {
+   "id": "2026-12-31-tanker-sohar-projectile",
+   "date": "2026-12-31",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "גיאופוליטיקה",
+   "tone": "neg",
+   "title": "מכלית דיווחה על פיצוץ מקליע לא מזוהה מול סוחאר שבעומאן",
+   "body": "לפי סוכנות הביטחון הימי הבריטית UKMTO, מכלית דיווחה על פיצוץ שנגרם מקליע לא מזוהה בצד השמאלי שלה, כ-9 מיילים ימיים צפונית לנמל סוחאר. לא דווח על נפגעים, והיקף הנזק לא ידוע (Reuters).",
+   "src": "Reuters / MarketScreener",
+   "url": "https://marketscreener.com/news/tanker-reports-explosion-off-oman-s-sohar-ukmto-says-ce7959d9dd8af12d",
+   "time": "02:20"
+  },
+  {
    "id": "2027-01-01-india-recovers-flat",
    "date": "2027-01-01",
    "t": [
