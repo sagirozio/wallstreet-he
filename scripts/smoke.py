@@ -92,7 +92,7 @@ def openc(pg, base, t, wait=1500):
 
 # The chart's movement (src/chart.js: ocKinV, ocKin). The page's clock and frames are replaced for the length of the check, so the result does not depend
 # on the machine: a drag of 1px per ms is released and the glide must cover 1 / -ln(0.997) px less one bar (the rule the glide ends by); a drag that is
-# purely sideways must leave the price scale automatic. Returns '' or what went wrong.
+# purely sideways must leave the price scale automatic; the button "back to the last bar" is half way after 200ms and there after 400. Returns '' or what went wrong.
 MOVE = """(()=>{ const box=document.querySelector('#ownCd'), svg=box&&box.querySelector('.ocS'); if(!svg||!box._g) return 'chart move: no chart';
   const P=performance, raf=window.requestAnimationFrame, caf=window.cancelAnimationFrame, keep=[box._n,box._off,box._y], Q=new Map(); let T=P.now(), id=1e9, out='';
   const tick=dt=>{ T+=dt; const q=[...Q.values()]; Q.clear(); q.forEach(cb=>cb(T)); };
@@ -105,8 +105,26 @@ MOVE = """(()=>{ const box=document.querySelector('#ownCd'), svg=box&&box.queryS
     const got=(box._off-o)*px, want=1/-Math.log(.997)-px;
     if(!(Math.abs(got-want)<=2)) out='chart move: a 1px/ms flick glided '+got.toFixed(1)+'px, expected '+want.toFixed(1)+'px';
     else if(box._y) out='chart move: a sideways drag made the price scale manual';
+    if(!out){ box._off=300; ocDraw(box); const nb=box.querySelector('[data-ocnow]'); nb.click(); tick(200); const half=box._off; tick(250);   /* back to the last bar: 400ms at an even pace */
+      if(!(Math.abs(half-150)<1)||box._off!==0||box._kin) out='chart move: back to the last bar is '+half.toFixed(1)+' bars away after 200ms (expected 150), '+box._off+' at the end'; }
   }catch(e){ out='chart move: '+e.message; }
   finally{ ocKinStop(box); delete P.now; window.requestAnimationFrame=raf; window.cancelAnimationFrame=caf; Q.forEach(cb=>raf.call(window,cb)); box._n=keep[0]; box._off=keep[1]; box._y=keep[2]; ocDraw(box); }
+  return out; })()"""
+
+
+# The crosshair a finger leaves on the chart (src/chart.js: box._trk): after a long press it stays when the finger lifts, a drag somewhere else moves it by the
+# finger's own movement while the chart stays, and a touch that does not move ends it. Real timers: the long press is 350ms. Returns '' or what went wrong.
+TRACK = """(async()=>{ const box=document.querySelector('#ownCd'), svg=box&&box.querySelector('.ocS'); if(!svg||!box._g) return 'chart crosshair: no chart';
+  const sleep=ms=>new Promise(r=>setTimeout(r,ms)), r=svg.getBoundingClientRect(), x=r.left+r.width*.4, y=r.top+r.height*.35, x1=r.left+r.width*.2, y1=r.top+r.height*.6; let out='';
+  const ev=(t,px,py)=>svg.dispatchEvent(new PointerEvent(t,{bubbles:true,cancelable:true,pointerId:7,pointerType:'touch',isPrimary:true,button:0,buttons:t==='pointerup'?0:1,clientX:px,clientY:py}));
+  const shown=()=>!!box._hv&&getComputedStyle(svg.querySelector('.ocC')).display!=='none';
+  try{ ev('pointerdown',x,y); await sleep(450); ev('pointerup',x,y); await sleep(650);
+    if(!shown()||!box._trk) out='chart crosshair: it did not stay after the finger lifted';
+    else { const h={...box._hv}, g=box._g, o=box._off; ev('pointerdown',x1,y1); ev('pointermove',x1+6,y1); ev('pointermove',x1+36,y1-20); const dx=(box._hv.xx-h.xx)*r.width/g.W, dy=(box._hv.yy-h.yy)*r.height/g.H; ev('pointerup',x1+36,y1-20);
+      if(Math.abs(dx-30)>1||Math.abs(dy+20)>1||box._off!==o) out='chart crosshair: a drag elsewhere moved it by '+dx.toFixed(1)+', '+dy.toFixed(1)+' (expected 30, -20)'+(box._off!==o?', and the chart moved':'');
+      else { ev('pointerdown',x1,y1); ev('pointerup',x1,y1); if(shown()||box._trk) out='chart crosshair: a touch that did not move did not end it'; } }
+  }catch(e){ out='chart crosshair: '+e.message; }
+  finally{ if(box._trk&&typeof ocTrkOff==='function') ocTrkOff(box); }
   return out; })()"""
 
 
@@ -129,6 +147,8 @@ def run(p, base, name, only=None, pages=None, **kw):
                         for tf in ("W", "M", "D"): pg.evaluate(f"(b=>b&&b.click())(document.querySelector('#ownCd [data-octf={tf}]'))"); pg.wait_for_timeout(250)
                         # the chart's movement: a scripted flick under a stopped clock glides exactly as far as the formula says, and the price scale stays automatic
                         m = pg.evaluate(MOVE)
+                        if m: r = (r + "; " if r else "") + m
+                        m = pg.evaluate(TRACK)
                         if m: r = (r + "; " if r else "") + m
                         # the "all tools" panel lists the tools, and a row presses the real button (the settings panel opens)
                         m = pg.evaluate("(()=>{ const b=document.querySelector('#ownCd .tvb [data-ocmo]'); if(!b) return 'no all-tools button'; b.click(); const p=document.querySelector('#ownCd .ocMoP'); if(p.hidden||p.querySelectorAll('.mor').length<15) return 'the all-tools panel is empty'; p.querySelector('[data-ocmoa=stp]').click(); return document.querySelector('#ownCd .ocStP').hidden?'a row of the all-tools panel did not open its tool':''; })()")

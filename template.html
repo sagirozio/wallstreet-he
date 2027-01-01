@@ -2372,6 +2372,7 @@ function ocCross(box){ const svg=box.querySelector('.ocS'), g=box._g, V=box._V, 
   ocInfo(box,x); }
 function ocHover(e){ if(e.pointerType==='touch') return;   /* touch: the crosshair comes only with a long press (the hold in the pan handler) */
   const svg=e.target.closest&&e.target.closest('.ocS'); if(!svg) return; const box=ocBox(svg), g=box&&box._g; if(!g) return;
+  if(box._trk) ocTrkOff(box);   /* a mouse takes over from the crosshair a finger left on */
   const r=svg.getBoundingClientRect(); box._hv={xx:(e.clientX-r.left)/r.width*g.W,yy:(e.clientY-r.top)/r.height*g.H}; if(e.pointerType!=='touch') OCHB=box; ocCross(box); if(box._mv) ocMvSync(box); }
 /* the two-chart screen: the other pane shows its crosshair on the bar that holds the same date (the same hour on two hourly charts, the last hour of the day
    from a daily chart), at the same price */
@@ -2393,7 +2394,7 @@ document.addEventListener('pointermove',e=>{ if(!OCP.has(e.pointerId)) return; O
   box._n=nn; box._off=ocClamp(box,L-nn-(ci-PIN.f*nn)); box._uz=1; ocReq(box); });
 const ocPinEnd=e=>{ OCP.delete(e.pointerId); if(OCP.size<2) PIN=null; };
 document.addEventListener('pointerup',ocPinEnd); document.addEventListener('pointercancel',ocPinEnd);
-let OCXT=0; const ocXOff=e=>{ if(e.pointerType!=='touch') return; clearTimeout(OCXT); OCXT=setTimeout(()=>{ document.querySelectorAll('.ocbox').forEach(b=>{ if(!b._hv||(OCD&&OCD.box===b)) return; b._hv=null; const c=b.querySelector('.ocS .ocC'); if(c) c.style.display='none'; ocInfo(b); }); },500); };   /* the figures stay readable for a moment, then the chart is clean again */
+let OCXT=0; const ocXOff=e=>{ if(e.pointerType!=='touch') return; clearTimeout(OCXT); OCXT=setTimeout(()=>{ document.querySelectorAll('.ocbox').forEach(b=>{ if(!b._hv||b._trk||(OCD&&OCD.box===b)) return; b._hv=null; const c=b.querySelector('.ocS .ocC'); if(c) c.style.display='none'; ocInfo(b); }); },500); };   /* the figures stay readable for a moment, then the chart is clean again */
 document.addEventListener('pointerup',ocXOff); document.addEventListener('pointercancel',ocXOff); document.addEventListener('pointerdown',e=>{ if(e.pointerType==='touch') clearTimeout(OCXT); },true);
 window.addEventListener('resize',()=>ocEach(ocDraw));
 document.addEventListener('pointerleave',e=>{ if(e.pointerType==='touch') return; const s=e.target; if(s&&s.classList&&s.classList.contains('ocS')){ const b=ocBox(s); if(b){ if(OCD&&OCD.box===b) return; b._hv=null; if(OCHB===b) OCHB=null; const c=s.querySelector('.ocC'); if(c) c.style.display='none'; ocInfo(b); if(b._mv){ b._hx=null; ocMvSync(b); } } } },true);
@@ -2409,7 +2410,7 @@ document.addEventListener('click',e=>{ const c=e.target.closest&&e.target.closes
   else if(ds.occx!=null){ ocCmpSet(box,''); return; }
   else if(ds.occadd!=null){ const i=box.querySelector('.ocCin'); if(!i.value.trim()){ i.focus(); return; } ocCmpSet(box,i.value); return; }
   else if(ds.ocau!=null) box._y=null;
-  else if(ds.ocnow!=null){ box._off=0; box._y=null; }
+  else if(ds.ocnow!=null){ box._y=null; ocToLast(box); return; }
   else if(ds.octf!=null){ if(box._mv) box._mvtf=ds.octf; if(ds.octf==='H'&&!OCHR[box._t]){ if(OCHR[box._t]===false) ocToast('אין נתונים שעתיים ל-'+esc(box._t)+'.'); else ocHourWant(box); return; } box._hw=0;
     ocKinStop(box); box._ms=null; const o=OC_TF[box._tf||'D'][1], n=OC_TF[ds.octf][1]; box._n=Math.round(box._n*o/n); box._off=(box._off||0)*o/n; if(ds.octf==='H'){ box._n=Math.min(140,box._n); box._off=0; } box._y=null; box._tf=ds.octf; box._pend=null; }   /* same time span, other bar size */
   else if(ds.octy!=null){ OCPREF.ty=ds.octy; ocPrefSave(); ocEach(ocDraw); return; }
