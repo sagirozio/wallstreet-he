@@ -1,1 +1,1 @@
-{"p":{},"f":{"hq":"Boston, MA, United States","emp":520,"web":"https://www.onespan.com"},"e":{"d":"2027-02-25","est":true},"an":{"rec":null,"next":{"d":"2027-02-24","h":"","eps":0.32,"rev":0.067,"q":"Q4 2026"},"asOf":"2027-01-01"}}
+{"p":{},"f":{"hq":"Boston, MA, United States","emp":520,"web":"https://www.onespan.com"},"e":{"d":"2027-02-25","est":true},"an":{"rec":{"p":"2026-12","now":[2,4,4,0,0],"old":[2,5,3,0,0]},"next":{"d":"2027-02-24","h":"","eps":0.32,"rev":0.067,"q":"Q4 2026"},"asOf":"2027-01-02"}}
