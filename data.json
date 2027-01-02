@@ -139339,6 +139339,48 @@
  },
  "news": [
   {
+   "id": "2027-01-02-irgc-fifth-fleet-bahrain",
+   "date": "2027-01-02",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "גיאופוליטיקה",
+   "tone": "neg",
+   "title": "משמרות המהפכה טוענים שהשמידו תשתיות של הצי החמישי האמריקאי בבחריין",
+   "body": "לפי Reuters, שמצטט את סוכנות Tasnim, משמרות המהפכה טוענים שהשמידו תשתיות תקשורת ותמיכה של הצי החמישי בבחריין, וגם מתקני מכ״ם ותקשורת לוויינית בעומאן; לא התקבל אישור או תגובה מבחריין, מעומאן או מארה״ב. לפי CBS News, בחריין וסעודיה גינו את התקיפות האיראניות על שטחן, ובדובאי נהרג אדם משברי יירוט.",
+   "src": "Reuters / CBS News",
+   "url": "https://www.devdiscourse.com/article/international/4027692-irans-revolutionary-guards-say-they-destroyed-us-fifth-fleet-infrastructure-in-bahrain-no-confirmation",
+   "time": "09:04"
+  },
+  {
+   "id": "2027-01-02-oil-weekend-ig",
+   "date": "2027-01-02",
+   "t": [
+    "USO",
+    "XLE"
+   ],
+   "tag": "אנרגיה",
+   "tone": "neu",
+   "title": "הנפט עלה כמעט 8% במסחר סוף השבוע של IG; Eurasia Group: ״סביר״ זינוק ל-$100",
+   "body": "לפי Reuters, ה-WTI עלה כמעט 8% במסחר סוף השבוע בפלטפורמה של IG, אחרי שב-31.12 נסגר הברנט בעלייה של 7.1% ל-$90.33 לחבית וה-WTI עלה 5.9% ל-$80.87. לפי Eurasia Group המחירים ״צפויים לזנק ל-$100 ומעלה״, וב-Phillip Nova אמרו שמהלך לכיוון $100 לברנט ״לא ניתן לשלול״.",
+   "src": "Reuters / TimesLIVE",
+   "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+   "time": "09:43"
+  },
+  {
+   "id": "2027-01-02-axios-israel-khamenei",
+   "date": "2027-01-02",
+   "t": [],
+   "tag": "גיאופוליטיקה",
+   "tone": "neu",
+   "title": "Axios: ישראל מסרה לארה״ב שהיא מעריכה שמוג׳תבא חמינאי נהרג",
+   "body": "לפי Axios, שמצוטט ב-Gulf News, גורם אמריקאי אמר שלישראל יש ״ראיות משכנעות״ שחמינאי היה בבניין שהותקף; לפי New York Times, ישראל בודקת אם נהרג בתקיפה במשהד. מותו לא אושר, ואיראן לא פרסמה הודעה רשמית על מצבו.",
+   "src": "Gulf News / Axios",
+   "url": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083",
+   "time": "07:35"
+  },
+  {
    "id": "2027-01-02-irgc-tanker-terminal-ban",
    "date": "2027-01-02",
    "t": [
